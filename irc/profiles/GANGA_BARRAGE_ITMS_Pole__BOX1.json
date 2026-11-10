@@ -1,0 +1,6 @@
+{
+ "camera": "GANGA_BARRAGE_ITMS_Pole__BOX1",
+ "capture_time": "2026-10-21T12:19:12.495680+05:30",
+ "status": "error",
+ "error": "TimeoutError: The read operation timed out"
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "IMA_TIRAHA__Box4",
+ "capture_time": "2026-10-16T16:04:14.729031+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "le that is an auto. I'll keep car: 4 (some are distant/uncertain). Could include an SUV. Fine. bus_or_truck: there's possibly a small truck far; I'll keep 0 (none clearly a bus/truck). Actually the white vehicle at top-right [990,100] could be a small truck/van. I'll set bus_or_truck: 0 and note uncertainty? Keep 0. Fine.\n\nNow write final JSON. Must start with { and end with }. No markdown. Ensure valid JSON (double quotes, no trailing commas). Booleans lowercase true/false. Numbers as numbers where schema shows number (A2 value 1, B2 value 2, F12 value 0, traffic counts). \n\nFor arm_items, one"
+}

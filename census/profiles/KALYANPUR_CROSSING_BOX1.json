@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Bright-daylight view of a jammed divided arterial at a railway level crossing in a commercial strip (Panki/Kanpur) with mixed traffic and encroached footpaths.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "other",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.5,
+    "usability_for_analytics": "good",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 318,
+      "y": 762,
+      "kind": "kerb",
+      "desc": "concrete median barrier segment joint",
+      "confidence": "medium"
+    },
+    {
+      "x": 772,
+      "y": 800,
+      "kind": "kerb",
+      "desc": "concrete median barrier segment joint",
+      "confidence": "medium"
+    },
+    {
+      "x": 1085,
+      "y": 812,
+      "kind": "road_edge",
+      "desc": "concrete median barrier edge at carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1395,
+      "y": 800,
+      "kind": "road_edge",
+      "desc": "end of concrete median barrier at opening",
+      "confidence": "medium"
+    },
+    {
+      "x": 1465,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "right footpath kerb at road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1178,
+      "y": 350,
+      "kind": "pole_base",
+      "desc": "railway level-crossing gantry right post base",
+      "confidence": "medium"
+    },
+    {
+      "x": 1640,
+      "y": 400,
+      "kind": "building_corner",
+      "desc": "right commercial building and billboard support corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1305,
+      "y": 560,
+      "kind": "pole_base",
+      "desc": "fixed utility pole at right footpath by stalls",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching",
+      "railway_level_crossing"
+    ],
+    "overlay_text_visible": "01-01-1970 Thu 23:24:54 ; From Panki"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 13,
+      "bus_or_truck": 3,
+      "auto_rickshaw": 11,
+      "two_wheeler": 16,
+      "cycle": 3,
+      "pedestrians": 35
+    },
+    "current_density": "jammed",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Many fixed landmarks (concrete median barrier joints, level-crossing gantry posts, poles, building corner) well spread with clear daylight and good span => high.",
+  "_camera_id": "cmty6jroa0064o3fijxk5mf95",
+  "_camera_name": "KALYANPUR CROSSING_BOX1",
+  "_lat": "26.50159",
+  "_lng": "80.25456",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KALYANPUR_CROSSING_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:40:26+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6037,
+    "prompt_tokens": 3498,
+    "total_tokens": 9535
+  }
+}

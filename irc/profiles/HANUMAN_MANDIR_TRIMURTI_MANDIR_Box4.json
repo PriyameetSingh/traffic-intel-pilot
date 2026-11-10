@@ -1,0 +1,8 @@
+{
+ "camera": "HANUMAN_MANDIR_TRIMURTI_MANDIR_Box4",
+ "capture_time": "2026-10-21T12:19:46.914097+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": ": \"low\"},\n   \"I7_high_mast\": {\"state\": \"absent\", \"confidence\": \"medium\"}\n },\n \"pavement_visibility\": {\n   \"J1_surface_type\": {\"state\": \"present\", \"value\": \"bituminous\", \"confidence\": \"high\"},\n   \"J2_surface_defects\": {\"state\": \"present\", \"value\": \"patches\", \"confidence\": \"low\"},\n   \"J3_utility_covers\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"J4_drain_inlets\": {\"state\": \"not_visible\", \"confidence\": \"low\"},\n   \"J5_waterlogging\": {\"state\": \"absent\", \"confidence\": \"high\"},\n   \"K2_sight_obstructions\": {\"state\": \"present\", \"value\": \"parked, hoardings, vegetation\", \"confidence\": \"medium\"},\n   \""
+}

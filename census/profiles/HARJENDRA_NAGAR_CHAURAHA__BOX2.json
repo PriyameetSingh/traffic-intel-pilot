@@ -1,0 +1,139 @@
+{
+  "scene_summary": "Daytime mid-block view of a divided commercial arterial with a fenced median, moving autos/cars/two-wheelers on the right carriageway and an encroached service lane/footpath with shops on the left.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.68,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 388,
+      "y": 898,
+      "kind": "pole_base",
+      "desc": "base of sign pole with yellow diamond board on left footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 612,
+      "y": 815,
+      "kind": "kerb",
+      "desc": "median fence/kerb base near resting dogs, lower mid-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 472,
+      "y": 762,
+      "kind": "manhole",
+      "desc": "circular cover on left service-lane edge near parked bicycle",
+      "confidence": "medium"
+    },
+    {
+      "x": 1010,
+      "y": 455,
+      "kind": "kerb",
+      "desc": "median railing base point mid-frame along fence line",
+      "confidence": "high"
+    },
+    {
+      "x": 1245,
+      "y": 285,
+      "kind": "kerb",
+      "desc": "median/fence base farther up the road near divider start",
+      "confidence": "medium"
+    },
+    {
+      "x": 1365,
+      "y": 640,
+      "kind": "crosswalk_corner",
+      "desc": "faded transverse white bar edge on carriageway near beige SUV",
+      "confidence": "low"
+    },
+    {
+      "x": 1695,
+      "y": 725,
+      "kind": "road_edge",
+      "desc": "right carriageway edge/kerb beside parked vehicles",
+      "confidence": "medium"
+    },
+    {
+      "x": 90,
+      "y": 690,
+      "kind": "building_corner",
+      "desc": "left shop-front corner at edge of service lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 1410,
+      "y": 572,
+      "kind": "lane_marking_corner",
+      "desc": "short white lane-line segment on main carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1810,
+      "y": 300,
+      "kind": "building_corner",
+      "desc": "right-side stall/shop structure corner near parked red car",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:19:45; From Ramadevi"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 4,
+      "two_wheeler": 4,
+      "cycle": 1,
+      "pedestrians": 6
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "long median fence line, poles and shop corners give usable spans, but haze/glare and a diagonal cable occlusion reduce reliability.",
+  "_camera_id": "cmty6j7io004vo3fijd8dgcz4",
+  "_camera_name": "HARJENDRA NAGAR CHAURAHA _BOX2",
+  "_lat": "26.416167",
+  "_lng": "80.392278",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HARJENDRA_NAGAR_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-21T13:15:25+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3700,
+    "prompt_tokens": 3498,
+    "total_tokens": 7198
+  }
+}

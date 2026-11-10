@@ -1,0 +1,8 @@
+{
+ "camera": "HARSH_NAGAR_TIRAHA_BOX1",
+ "capture_time": "2026-10-16T16:04:00.528032+05:30",
+ "model": "kimi-k3",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "y with pavers near shops; condition fair. value \"concrete\". state present. confidence low. OK.\n\nD4: state \"not_visible\" (side roads not in frame). value \"\" . (Only state? D4 has value yes|no.) I'll set state \"not_visible\", value \"\" . Hmm D4 value enum yes|no. For not_visible I'll set value \"\" . Accept. Actually, to reduce empty strings, for D4 I could set state \"not_visible\" and value \"no\" \u2014 but that asserts no continuity. I'll use \"\" . Fine.\n\nLet me finalize and write JSON. I must ensure valid JSON, no trailing commas, all keys as specified. I'll include confidence on most items (optional but"
+}

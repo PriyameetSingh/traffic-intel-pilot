@@ -1,0 +1,8 @@
+{
+ "camera": "ALLENGANJ_Box4",
+ "capture_time": "2026-10-16T16:01:24.947070+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "eholder? The rules say don't guess. Better: set state \"not_visible\" and set value to \"4-arm\" is a guess. Instead, I'll set state \"not_visible\" and OMIT value? But schema requires value. Hmm. The instruction: \"Every exported item uses EXACTLY the key names above with its (state, value, confidence?) envelope.\" So include value. For not_visible, I'll set value to the most likely but mark confidence low. Given it's a junction in Kanpur with multi-camera, 4-arm is the common default; I'll put \"4-arm\" low. Acceptable with low confidence and a note. Actually, I'll reconsider: maybe the junction IS a "
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "RAMA_DEVI_CHAURAHA_BOX2",
+ "capture_time": "2026-10-21T12:22:18.473733+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "ent\", \"value\": \"3, encroaching n\", \"confidence\": \"low\"},\n   \"M4_boundary_walls\": {\"state\": \"not_visible\"}\n },\n \"gcp_candidates\": [\n   {\"x\": 0.148, \"y\": 0.693, \"kind\": \"kerb\", \"desc\": \"left footpath kerb corner at yellow guard-rail\", \"confidence\": \"medium\"},\n   {\"x\": 0.124, \"y\": 0.452, \"kind\": \"building_corner\", \"desc\": \"left poster-wall/building corner at carriageway edge\", \"confidence\": \"medium\"},\n   {\"x\": 0.200, \"y\": 0.438, \"kind\": \"road_edge\", \"desc\": \"left carriageway edge opposite approaching truck\", \"confidence\": \"low\"},\n   {\"x\": 0.326, \"y\": 0.662, \"kind\": \"other\", \"desc\": \"corner of bit"
+}

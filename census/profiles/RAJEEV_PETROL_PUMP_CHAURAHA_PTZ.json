@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Elevated daytime view of an undivided, poorly patched urban carriageway with an auto-rickshaw at the left edge and a two-wheeler receding up the road.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.88,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 958,
+      "y": 360,
+      "kind": "other",
+      "desc": "upper corner of rectangular patched trench mid-road",
+      "confidence": "medium"
+    },
+    {
+      "x": 940,
+      "y": 560,
+      "kind": "other",
+      "desc": "lower edge of same patched trench",
+      "confidence": "medium"
+    },
+    {
+      "x": 1010,
+      "y": 850,
+      "kind": "other",
+      "desc": "edge of large gravel resurfacing patch lower center",
+      "confidence": "medium"
+    },
+    {
+      "x": 1305,
+      "y": 795,
+      "kind": "other",
+      "desc": "corner of fixed gravel patch beside loose debris",
+      "confidence": "medium"
+    },
+    {
+      "x": 1635,
+      "y": 910,
+      "kind": "other",
+      "desc": "corner of large pothole patch lower right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1695,
+      "y": 205,
+      "kind": "road_edge",
+      "desc": "asphalt edge where unpaved shoulder begins",
+      "confidence": "medium"
+    },
+    {
+      "x": 1885,
+      "y": 283,
+      "kind": "manhole",
+      "desc": "circular manhole/patch on right side",
+      "confidence": "low"
+    },
+    {
+      "x": 1815,
+      "y": 190,
+      "kind": "kerb",
+      "desc": "concrete slab/kerb edge at top right",
+      "confidence": "medium"
+    },
+    {
+      "x": 70,
+      "y": 20,
+      "kind": "building_corner",
+      "desc": "wall/fence corner at extreme top left",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:10"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed road edges and patch corners are available but there are no lane markings, crosswalk or strong kerb corners, so landmark quality is only moderate.",
+  "_camera_id": "cmty6lej500avo3fiqj2fzslp",
+  "_camera_name": "RAJEEV PETROL PUMP CHAURAHA_PTZ",
+  "_lat": "26.487107",
+  "_lng": "80.322412",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAJEEV_PETROL_PUMP_CHAURAHA_PTZ.jpg",
+  "_captured_at": "2026-10-16T18:07:36+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3208,
+    "prompt_tokens": 3498,
+    "total_tokens": 6706
+  }
+}

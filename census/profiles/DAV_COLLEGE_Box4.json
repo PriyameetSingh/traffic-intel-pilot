@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime elevated view along an undivided urban street with light free-flowing traffic, parked vehicles on the left shoulder, pedestrians on a narrow footpath, and poster-covered commercial walls.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1290,
+      "y": 535,
+      "kind": "manhole",
+      "desc": "round manhole in right lane",
+      "confidence": "high"
+    },
+    {
+      "x": 648,
+      "y": 560,
+      "kind": "manhole",
+      "desc": "manhole near left kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 838,
+      "y": 588,
+      "kind": "lane_marking_corner",
+      "desc": "white edge line bends at shoulder",
+      "confidence": "high"
+    },
+    {
+      "x": 360,
+      "y": 720,
+      "kind": "road_edge",
+      "desc": "kerb and road edge lower left",
+      "confidence": "medium"
+    },
+    {
+      "x": 700,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "footpath kerb along poster wall",
+      "confidence": "medium"
+    },
+    {
+      "x": 180,
+      "y": 975,
+      "kind": "road_edge",
+      "desc": "white edge line at bottom left",
+      "confidence": "medium"
+    },
+    {
+      "x": 1362,
+      "y": 168,
+      "kind": "pole_base",
+      "desc": "sign pole base on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 252,
+      "y": 172,
+      "kind": "building_corner",
+      "desc": "metal gate frame corner on left building",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:18:58; From Green Park"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 4,
+      "cycle": 0,
+      "pedestrians": 3
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "enough fixed landmarks (manholes, kerbs, gate and pole bases) spread across the frame with a clear ground plane",
+  "_camera_id": "cmty6ifle002qo3firt5hb92y",
+  "_camera_name": "DAV COLLEGE_Box4",
+  "_lat": "26.479927",
+  "_lng": "80.34959",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DAV_COLLEGE_Box4.jpg",
+  "_captured_at": "2026-10-21T13:28:54+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3952,
+    "prompt_tokens": 3498,
+    "total_tokens": 7450
+  }
+}

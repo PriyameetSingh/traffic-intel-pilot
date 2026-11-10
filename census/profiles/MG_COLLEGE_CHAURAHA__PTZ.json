@@ -1,0 +1,128 @@
+{
+  "scene_summary": "Daytime view of an undivided urban road with an auto-rickshaw and motorcycles in free flow, construction material piled on the right shoulder, and heavy foreground occlusion from pole-mounted camera equipment and cables on the left.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "tilted",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1005,
+      "y": 378,
+      "kind": "pole_base",
+      "desc": "black sign/electrical pole base at left road edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1338,
+      "y": 548,
+      "kind": "manhole",
+      "desc": "circular manhole cover mid-carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 1862,
+      "y": 595,
+      "kind": "pole_base",
+      "desc": "railway crossing warning sign post base on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1420,
+      "y": 415,
+      "kind": "road_edge",
+      "desc": "paved road edge meeting gravel shoulder on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1097,
+      "y": 225,
+      "kind": "pole_base",
+      "desc": "utility pole base mid-distance left side",
+      "confidence": "medium"
+    },
+    {
+      "x": 815,
+      "y": 355,
+      "kind": "building_corner",
+      "desc": "corner of red boundary wall along left side",
+      "confidence": "medium"
+    },
+    {
+      "x": 1050,
+      "y": 295,
+      "kind": "kerb",
+      "desc": "left road edge where pavement meets wall line",
+      "confidence": "low"
+    },
+    {
+      "x": 1156,
+      "y": 185,
+      "kind": "pole_base",
+      "desc": "distant utility pole base further down road",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "railway_crossing_sign",
+      "utility_poles",
+      "boundary_wall",
+      "construction_material_piles"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:27"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed landmarks (pole bases, manhole, sign post, road edge) span the visible road, but left third of frame is occluded by foreground camera hardware and cables",
+  "_camera_id": "cmty6kzaw009lo3fitinuxkku",
+  "_camera_name": "MG COLLEGE CHAURAHA _PTZ",
+  "_lat": "26.478564",
+  "_lng": "80.345896",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MG_COLLEGE_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-21T14:00:44+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2787,
+    "prompt_tokens": 3498,
+    "total_tokens": 6285
+  }
+}

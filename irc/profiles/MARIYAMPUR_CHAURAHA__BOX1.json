@@ -1,0 +1,398 @@
+{
+ "camera": "MARIYAMPUR_CHAURAHA__BOX1",
+ "capture_time": "2026-10-16T16:06:11.202552+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:06:04 ; From Fazalganj",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 1,
+    "confidence": "med"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center arm: main road away from camera (Fazalganj approach)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "absent"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no"
+   },
+   "D5_kerb_ramps": {
+    "state": "absent"
+   },
+   "D6_tactile_paving": {
+    "state": "absent"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "absent"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "present",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "one_side, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "present_faded",
+    "confidence": "low"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent"
+   },
+   "F10_word_messages": {
+    "state": "absent"
+   },
+   "F11_kerb_painting": {
+    "state": "absent"
+   },
+   "F12_parking_bays": {
+    "state": "absent"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 90% worn"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "faded",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "2 heads, overhead span at top center, rear aspect to camera, partly cable-obstructed",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "2W:4, auto:2 (right kerb); left edge held by stalls"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "8, on footpath"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "steel tubular/utility poles shared with power lines, spacing irregular; no dedicated luminaire clearly seen",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches, cracks"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1, flush"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, stalls, vegetation"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "poles ~4 on edges, in_carriageway n; many (>8) cables cross over carriageway"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "1, right kerb (Hindi board)"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": ">8, encroaching y"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 560,
+    "y": 710,
+    "kind": "other",
+    "desc": "large oval utility patch in carriageway",
+    "confidence": "medium"
+   },
+   {
+    "x": 245,
+    "y": 503,
+    "kind": "manhole",
+    "desc": "round cover on left shoulder",
+    "confidence": "medium"
+   },
+   {
+    "x": 770,
+    "y": 930,
+    "kind": "lane_marking_corner",
+    "desc": "faded transverse stop-line remnant",
+    "confidence": "low"
+   },
+   {
+    "x": 150,
+    "y": 920,
+    "kind": "road_edge",
+    "desc": "left paved edge at bottom of frame",
+    "confidence": "low"
+   },
+   {
+    "x": 1285,
+    "y": 778,
+    "kind": "pole_base",
+    "desc": "steel pole base by right-side stalls",
+    "confidence": "medium"
+   },
+   {
+    "x": 1815,
+    "y": 895,
+    "kind": "pole_base",
+    "desc": "Hindi signboard post base, right edge",
+    "confidence": "medium"
+   },
+   {
+    "x": 1380,
+    "y": 1000,
+    "kind": "road_edge",
+    "desc": "right carriageway edge at bottom",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 4,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 3,
+    "two_wheeler": 5,
+    "cycle": 0,
+    "pedestrians": 5
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Single signalized approach (Fazalganj) looking along the main road; junction box and other arms are not in this frame, so A1 arm-count is inferred (low confidence) while vehicle signal heads are clearly seen overhead (rear aspect). Left-hand traffic: cars queue toward camera on the camera-right half while the opposing half is empty. Dense overhead power/telecom cables cross the carriageway and partly occlude the signal span. Hawker/food stalls with awnings encroach both unpaved edges (left row and right yellow/red awnings), eliminating any usable footpath. Large oval utility patch mid-carriageway; one round cover on the left shoulder. A Hindi signboard on the right kerb is partly hidden by foliage/pole and is not legible as a regulatory sign. Foreground yellow/black e-rickshaw and a scooter (rider with red turban) filter alongside the white Creta. Timestamp overlay is future-dated (2026)."
+ }
+}

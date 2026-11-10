@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime signalised T-junction at the mouth of a dark underpass, with a parked yellow backhoe by the signal pole, heavy overhead cable clutter and a faded zebra crossing in the foreground.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "t_junction",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 558,
+      "y": 1005,
+      "kind": "pole_base",
+      "desc": "rusty signal pole base on red concrete plinth",
+      "confidence": "high"
+    },
+    {
+      "x": 1175,
+      "y": 1068,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner bottom centre",
+      "confidence": "medium"
+    },
+    {
+      "x": 1398,
+      "y": 1052,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner bottom right of centre",
+      "confidence": "medium"
+    },
+    {
+      "x": 85,
+      "y": 1040,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe fragment bottom left",
+      "confidence": "low"
+    },
+    {
+      "x": 1615,
+      "y": 585,
+      "kind": "kerb",
+      "desc": "right edge where paving meets dirt shoulder by cart",
+      "confidence": "medium"
+    },
+    {
+      "x": 425,
+      "y": 350,
+      "kind": "road_edge",
+      "desc": "left carriageway edge receding into distance",
+      "confidence": "medium"
+    },
+    {
+      "x": 1138,
+      "y": 205,
+      "kind": "building_corner",
+      "desc": "right blue pillar base of underpass structure",
+      "confidence": "medium"
+    },
+    {
+      "x": 772,
+      "y": 215,
+      "kind": "building_corner",
+      "desc": "left blue pillar base of underpass structure",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:12 | From Bhairo Ghat"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 0,
+      "two_wheeler": 1,
+      "cycle": 2,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed landmarks span near-to-far (signal-pole base, faded zebra corners, kerbs, underpass pillars) but heavy cable clutter and worn paint keep it short of clean.",
+  "_camera_id": "cmty6i33c001lo3fionst07p9",
+  "_camera_name": "BHAIRO GHAT (KHALASI LINE) _BOX2",
+  "_lat": "26.489751",
+  "_lng": "80.330733",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BHAIRO_GHAT_KHALASI_LINE__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:15:28+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7051,
+    "prompt_tokens": 3498,
+    "total_tokens": 10549
+  }
+}

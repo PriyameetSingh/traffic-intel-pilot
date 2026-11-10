@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Hazy daytime mid-block urban road with light moving traffic and heavy roadside encroachment by carts/stalls on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1005,
+      "y": 1000,
+      "kind": "road_edge",
+      "desc": "white edge line at bottom center foreground",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 760,
+      "kind": "lane_marking_corner",
+      "desc": "white edge line mid-foreground",
+      "confidence": "high"
+    },
+    {
+      "x": 760,
+      "y": 560,
+      "kind": "road_edge",
+      "desc": "white edge line beside parked cycle-rickshaw",
+      "confidence": "medium"
+    },
+    {
+      "x": 640,
+      "y": 405,
+      "kind": "road_edge",
+      "desc": "white edge line receding into background",
+      "confidence": "medium"
+    },
+    {
+      "x": 1185,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "shoulder/kerb edge at encroached stall line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1695,
+      "y": 990,
+      "kind": "pole_base",
+      "desc": "tree/pole trunk base at right foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 1620,
+      "y": 735,
+      "kind": "pole_base",
+      "desc": "utility pole base behind right-side stalls",
+      "confidence": "low"
+    },
+    {
+      "x": 300,
+      "y": 470,
+      "kind": "road_edge",
+      "desc": "left carriageway edge in mid-distance",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 3,
+      "cycle": 5,
+      "pedestrians": 3
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "usable fixed references (edge line, poles, kerb) exist, but haze, crossing cables and right-side tree/stall occlusion limit landmark quality.",
+  "_camera_id": "cmty6i4nq001ro3figukzf0kc",
+  "_camera_name": "BANNS MANDI CHAURAHA_Box4",
+  "_lat": "26.461709",
+  "_lng": "80.341626",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BANNS_MANDI_CHAURAHA_Box4.jpg",
+  "_captured_at": "2026-10-16T17:12:08+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4321,
+    "prompt_tokens": 3498,
+    "total_tokens": 7819
+  }
+}

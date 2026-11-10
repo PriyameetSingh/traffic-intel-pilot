@@ -1,0 +1,115 @@
+{
+  "scene_summary": "Daytime fixed-camera view looking along the edge of an asphalt carriageway at Motijheel, with a painted kerb and an overgrown, littered verge occupying the left half and no traffic present.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.95,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "overgrown",
+      "tilted"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1015,
+      "y": 1045,
+      "kind": "road_edge",
+      "desc": "kerb meets carriageway at bottom edge",
+      "confidence": "high"
+    },
+    {
+      "x": 965,
+      "y": 880,
+      "kind": "lane_marking_corner",
+      "desc": "yellow edge-line segment lower third",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 690,
+      "kind": "kerb",
+      "desc": "concrete kerb edge mid-lower",
+      "confidence": "medium"
+    },
+    {
+      "x": 520,
+      "y": 457,
+      "kind": "manhole",
+      "desc": "circular drain/culvert opening in verge",
+      "confidence": "medium"
+    },
+    {
+      "x": 860,
+      "y": 430,
+      "kind": "kerb",
+      "desc": "kerb edge beside verge plant",
+      "confidence": "medium"
+    },
+    {
+      "x": 835,
+      "y": 200,
+      "kind": "kerb",
+      "desc": "kerb joint upper area",
+      "confidence": "low"
+    },
+    {
+      "x": 1040,
+      "y": 1075,
+      "kind": "kerb",
+      "desc": "lower end of painted kerb at frame bottom",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "01-02-1970 Fri 00:40:43 ; From Motijheel"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed kerb line plus one off-line drain give usable points, but they are near-collinear and half the frame is overgrown verge, limiting span.",
+  "_camera_id": "cmty6lgik00b2o3fi4b6dgwo5",
+  "_camera_name": "POST-MARTAM HOUSE TIRAHA_BOX1",
+  "_lat": "26.479282",
+  "_lng": "80.312501",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "POST-MARTAM_HOUSE_TIRAHA_BOX1.jpg",
+  "_captured_at": "2026-10-23T12:21:20+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5014,
+    "prompt_tokens": 4877,
+    "total_tokens": 9891
+  }
+}

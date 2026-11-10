@@ -1,0 +1,8 @@
+{
+ "camera": "GUTAIYA_CROSSING_TIRAHA__PTZ",
+ "capture_time": "2026-10-23T11:26:47.048610+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "d be an issue; but usability good. I'll leave issues empty.\n\nLet me also reconsider A6_control and A1 given \"junction box not in frame.\" For A6, since no control device is visible and the junction is out of frame, I'll set A6 state \"not_visible\", value \"uncontrolled\", confidence \"low\". Hmm but we see the approach with no signal; if the approach were signalised we'd likely see a signal head or stop line. We see neither, but the stop line/signal would be at the junction (possibly just out of frame top/bottom). I'll set A6 {\"state\":\"not_visible\",\"value\":\"uncontrolled\",\"confidence\":\"low\"}. \n\nWait,"
+}

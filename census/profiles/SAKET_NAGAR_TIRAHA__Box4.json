@@ -1,0 +1,121 @@
+{
+  "scene_summary": "Daytime elevated view of an undivided urban mid-block carriageway with mixed traffic including two cars, two scooters and one e-rickshaw, with no junction, markings or footpath visible.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.9,
+    "usability_for_analytics": "good",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 414,
+      "y": 528,
+      "kind": "other",
+      "desc": "NW corner of rectangular bitumen repair patch",
+      "confidence": "medium"
+    },
+    {
+      "x": 636,
+      "y": 540,
+      "kind": "other",
+      "desc": "NE edge of same road repair patch",
+      "confidence": "medium"
+    },
+    {
+      "x": 612,
+      "y": 620,
+      "kind": "other",
+      "desc": "SE corner of road repair patch",
+      "confidence": "low"
+    },
+    {
+      "x": 292,
+      "y": 302,
+      "kind": "other",
+      "desc": "edge of pale resurfaced road strip upper-left",
+      "confidence": "low"
+    },
+    {
+      "x": 760,
+      "y": 768,
+      "kind": "other",
+      "desc": "transverse concrete slab joint mid-frame",
+      "confidence": "low"
+    },
+    {
+      "x": 1180,
+      "y": 1005,
+      "kind": "other",
+      "desc": "transverse road joint near bottom edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1662,
+      "y": 838,
+      "kind": "other",
+      "desc": "fixed dark oil-stain cluster on right lane",
+      "confidence": "low"
+    },
+    {
+      "x": 1815,
+      "y": 690,
+      "kind": "road_edge",
+      "desc": "right carriageway edge debris line",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:42 ; From Deep Talkies"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Clear usable view with readable plates, but carriageway has no lane markings or crosswalk, leaving only road patches and slab joints as weak fixed GCPs.",
+  "_camera_id": "cmty6sgpa000xo3qa41iiqmff",
+  "_camera_name": "SAKET NAGAR  TIRAHA _Box4",
+  "_lat": "26.434058",
+  "_lng": "80.308537",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SAKET_NAGAR_TIRAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T18:16:24+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3980,
+    "prompt_tokens": 3498,
+    "total_tokens": 7478
+  }
+}

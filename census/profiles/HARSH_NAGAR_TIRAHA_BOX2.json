@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Congested undivided urban mid-block street with mixed traffic, encroached right footpath with fruit vendors, a large Hindi billboard, and a zebra crossing at the bottom of frame.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.58,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1118,
+      "y": 1072,
+      "kind": "crosswalk_corner",
+      "desc": "near zebra stripe corner at bottom edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1248,
+      "y": 1000,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner mid-bottom",
+      "confidence": "high"
+    },
+    {
+      "x": 1335,
+      "y": 962,
+      "kind": "crosswalk_corner",
+      "desc": "far zebra stripe corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1452,
+      "y": 704,
+      "kind": "kerb",
+      "desc": "footpath kerb beside fruit cart",
+      "confidence": "medium"
+    },
+    {
+      "x": 1698,
+      "y": 736,
+      "kind": "pole_base",
+      "desc": "billboard support pole base",
+      "confidence": "medium"
+    },
+    {
+      "x": 1568,
+      "y": 76,
+      "kind": "building_corner",
+      "desc": "billboard frame top-left corner",
+      "confidence": "high"
+    },
+    {
+      "x": 1024,
+      "y": 198,
+      "kind": "building_corner",
+      "desc": "metal gate pillar corner",
+      "confidence": "low"
+    },
+    {
+      "x": 72,
+      "y": 905,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at frame border",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:03:16 ; From Coca Cola"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 12,
+      "bus_or_truck": 3,
+      "auto_rickshaw": 4,
+      "two_wheeler": 14,
+      "cycle": 3,
+      "pedestrians": 8
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "usable fixed landmarks (zebra crossing, billboard frame, pole bases) span the view, but heavy cable occlusion and congestion limit clean ground-plane points.",
+  "_camera_id": "cmty6jimr005fo3fi31wdplla",
+  "_camera_name": "HARSH NAGAR TIRAHA_BOX2",
+  "_lat": "26.476167",
+  "_lng": "80.324944",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HARSH_NAGAR_TIRAHA_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:34:09+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3767,
+    "prompt_tokens": 3498,
+    "total_tokens": 7265
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "PASHUPATI_NAGAR_CHAURAHA_Box4",
+ "capture_time": "2026-10-16T16:06:56.457008+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " state not_visible, value \"\" (no side roads in frame). \n\nD5: {\"state\":\"not_visible\"} (no value in template).\n\nD6: state not_visible, value \"\" . (enum present_good|present_poor; not visible \u2192 \"\")\n\nD7: state present, value \"no\" (no crosswalk on visible arm). confidence med. Wait, but the junction crosswalk is occluded by the truck (near). For the visible arm (departure), there's no crosswalk (correct, crosswalks are at the junction which is at the near end). So on the visible road, no crosswalk \u2192 \"no\". But the near-arm crosswalk (at junction) is occluded. The item says \"per visible arm: yes|no\"."
+}

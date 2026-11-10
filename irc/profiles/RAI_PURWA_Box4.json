@@ -1,0 +1,8 @@
+{
+ "camera": "RAI_PURWA_Box4",
+ "capture_time": "2026-10-21T12:22:24.871037+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "s cleaner: atmospheric visibility is clear (sharp shadows, distant vehicles visible), but there's glare/exposure washout. So view_meta visibility=\"clear\", issues=[\"glare\"], K5 value \"glare\". Wait but the image does look hazy (low contrast). Distant vehicles at top are still visible. I'll go visibility=\"haze\" because of the low-contrast milky cast, and issues=[\"glare\"]. K5=\"haze\". This is a judgment call; I'll commit: visibility \"haze\", issues [\"glare\"], K5 \"haze\". Fine. (Slight redundancy acceptable.)\n\nHmm, let me just decide firmly: The scene has strong sunlight (sharp shadows) AND a hazy/low"
+}

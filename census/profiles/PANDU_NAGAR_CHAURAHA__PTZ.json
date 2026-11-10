@@ -1,0 +1,121 @@
+{
+  "scene_summary": "Daytime fixed-camera view of a multi-lane urban carriageway with several cars and a motorcycle, vehicles on the right edge appearing parked and no road markings visible.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.5,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1505,
+      "y": 500,
+      "kind": "road_edge",
+      "desc": "right carriageway edge beside parked white SUV front wheel",
+      "confidence": "medium"
+    },
+    {
+      "x": 1620,
+      "y": 660,
+      "kind": "road_edge",
+      "desc": "paved-to-unpaved shoulder transition on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1560,
+      "y": 905,
+      "kind": "road_edge",
+      "desc": "lower right road and shoulder boundary",
+      "confidence": "low"
+    },
+    {
+      "x": 1455,
+      "y": 800,
+      "kind": "other",
+      "desc": "dark oil stain on asphalt",
+      "confidence": "low"
+    },
+    {
+      "x": 1180,
+      "y": 280,
+      "kind": "other",
+      "desc": "curved tyre skid mark on road",
+      "confidence": "low"
+    },
+    {
+      "x": 950,
+      "y": 245,
+      "kind": "other",
+      "desc": "dark oil patch mid carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 965,
+      "y": 405,
+      "kind": "other",
+      "desc": "small red mark on asphalt",
+      "confidence": "low"
+    },
+    {
+      "x": 720,
+      "y": 425,
+      "kind": "other",
+      "desc": "edge of asphalt discoloration band",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:50"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "Few reliable fixed landmarks (no lane markings, crosswalk, poles or building corners) and heavy vehicle occlusion of the carriageway => low.",
+  "_camera_id": "cmty6l8mi00a9o3fi3w8tqihc",
+  "_camera_name": "PANDU NAGAR CHAURAHA _PTZ",
+  "_lat": "26.41313",
+  "_lng": "80.32536",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PANDU_NAGAR_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T18:01:30+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3341,
+    "prompt_tokens": 3498,
+    "total_tokens": 6839
+  }
+}

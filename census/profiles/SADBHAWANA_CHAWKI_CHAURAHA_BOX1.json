@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime view of a divided urban market road with a concrete median barrier, the far carriageway carrying light moving traffic while the near service lane is heavily encroached by fruit stalls, parked autos and two-wheelers.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 742,
+      "y": 352,
+      "kind": "kerb",
+      "desc": "corner where low kerb steps up to taller concrete median barrier",
+      "confidence": "high"
+    },
+    {
+      "x": 1268,
+      "y": 704,
+      "kind": "kerb",
+      "desc": "near end corner of concrete median barrier",
+      "confidence": "high"
+    },
+    {
+      "x": 912,
+      "y": 506,
+      "kind": "kerb",
+      "desc": "vertical segment joint on concrete median barrier face",
+      "confidence": "medium"
+    },
+    {
+      "x": 512,
+      "y": 292,
+      "kind": "road_edge",
+      "desc": "far-left start of median barrier at road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1496,
+      "y": 706,
+      "kind": "manhole",
+      "desc": "small dark rectangular patch/manhole on near carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1858,
+      "y": 392,
+      "kind": "building_corner",
+      "desc": "corner of permanent roadside shop structure at right edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 812,
+      "y": 58,
+      "kind": "building_corner",
+      "desc": "corner of closed-shutter building across the road",
+      "confidence": "medium"
+    },
+    {
+      "x": 170,
+      "y": 744,
+      "kind": "kerb",
+      "desc": "left edge where paved lane meets stall/shoulder area",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:39 | From Pared"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 5,
+      "two_wheeler": 12,
+      "cycle": 1,
+      "pedestrians": 14
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Long concrete median gives a good baseline with some off-line building/kerb points, but the strongest GCPs are near-collinear on the barrier and the near lane is encroached and partly occluded.",
+  "_camera_id": "cmty6sgp0000lo3qa0rw6vy3l",
+  "_camera_name": "SADBHAWANA CHAWKI CHAURAHA_BOX1",
+  "_lat": "26.472855",
+  "_lng": "80.344472",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SADBHAWANA_CHAWKI_CHAURAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T18:12:25+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6501,
+    "prompt_tokens": 3498,
+    "total_tokens": 9999
+  }
+}

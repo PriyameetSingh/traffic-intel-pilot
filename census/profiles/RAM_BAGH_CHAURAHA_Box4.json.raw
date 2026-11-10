@@ -1,0 +1,31 @@
+OK.
+
+Let me reconsider divided/median once more. The concrete strip: In the upper-left/center, there's a raised kerb median separating the road that goes into the background. The silver Creta is on the near side of that background road (coming toward camera), and to the left of the median (further from camera) there are other vehicles (auto, bike) going the other way. So that background arm is divided by a kerb median. For the overall junction, divided=true, median_type="kerb" is reasonable. But the foreground main carriageway (where the WagonR and e-rickshaws are) is not divided. The schema's "divided" and "lanes_main_carriageway" refer to the main carriageway. Which is the main carriageway? Probably the larger road the camera is primarily monitoring. Given the camera name "From Bajaria Thana" looking at the junction, the main carriageway could be the road going into the background (which is divided). I'll keep divided=true, median_type="kerb". lanes_main_carriageway: the divided road in background appears to have 2 lanes each way but we see one side (2 lanes). I'll say lanes_main_carriageway = 2 (per direction visible) — but the schema likely wants total lanes on the main carriageway. Given uncertainty, I'll say 2. Hmm, if divided with 2 lanes each side, total 4. But we mostly see one carriageway of it. I'll set lanes_main_carriageway = 2 (visible lanes on the near carriageway). Actually, to be safe and simple: lanes_main_carriageway = 2, divided = true. Fine.
+
+junction_arms_visible: I'll set 3. kind: I'll go "four_arm_chauraha" (it's a chauraha = crossroads; even if one arm is partly behind camera, the visible arms are 3). Actually if it's a four-arm and we see 3 arms (the fourth is behind/below camera), junction_arms_visible=3 is consistent. Good.
+
+service_lane_visible: I'll set false (no formal separated service lane; the side areas are encroached parking/shop forecourts). footpath_visible=true, footpath_condition="encroached".
+
+crosswalk_visible=false, crosswalk_condition="none". traffic_signal_visible=false. road_markup_quality="none".
+
+visibility: "clear" (bright, shadows distinct). time_of_day "day".
+
+camera_view tilt: "moderate". ground_plane_share: I'll estimate 0.6. The road/ground occupies from about y=120 (where the far road is) down to bottom, but the top ~15% is trees/buildings/sky and the far background. Actually the road surface is visible from roughly y=90 (far background road) to y=1080, but a lot of the upper part is occupied by vehicles, buildings, trees. The actual ground plane (road + footpath) share: I'd say about 0.62. I'll use 0.6.
+
+issues: ["cable_occlusion"] — there are wires at top-left. Also the near pole occludes; I'll add "other" with the understanding it's the foreground pole/sign occlusion. But "other" is vague. The list allows multiple. I'll include ["cable_occlusion","other"]. Hmm, but if I include "other" I should be sure. The foreground pole is a fixed occlusion in the scene (not a camera issue per se). Cable occlusion (wires crossing the frame) is a real issue at top-left. I'll just list ["cable_occlusion"]. Keep it honest and minimal. Actually there are also many wires on the left building and crossing. "cable_occlusion" fits. Final issues: ["cable_occlusion"].
+
+usability_for_analytics: "good".
+
+Now assemble JSON strictly. Ensure numbers are numbers, booleans booleans. gcp_candidates x,y integers.
+
+Let me finalize vehicle counts to be consistent and reasonable:
+car: 3 (white WagonR, silver Creta, white SUV/van behind Creta). There's also possibly a dark vehicle far back; keep 3.
+bus_or_truck: 0
+auto_rickshaw: 6
+two_wheeler: 7
+cycle: 3
+pedestrians: 12
+
+I'll go with these.
+
+Double-check overlay text: top-left "10-21-2026 Wed 12:22:40" (the time shows 12:22:40; the image text in prompt shows "12:22:40" but the user image shows "12:22:40"? The prompt image shows "10-21-2026 Wed 12:22:40" — actually the user's image text reads "10-21-2026 Wed 12:22:40"? Let me re-read: the image shows "10-21

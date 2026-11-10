@@ -1,0 +1,8 @@
+{
+ "camera": "KARSET_CHAURAHA_PARADE_CHAURAHA__Box4",
+ "capture_time": "2026-10-16T16:05:04.503476+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "fence\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"I5_workzone_barricades\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"I6_street_lighting\": {\"state\": \"not_visible\", \"value\": null},\n   \"I7_high_mast\": {\"state\": \"absent\", \"confidence\": \"med\"}\n },\n \"pavement_visibility\": {\n   \"J1_surface_type\": {\"state\": \"present\", \"value\": \"bituminous\", \"confidence\": \"high\"},\n   \"J2_surface_defects\": {\"state\": \"present\", \"value\": \"patches\", \"confidence\": \"low\"},\n   \"J3_utility_covers\": {\"state\": \"not_visible\", \"value\": null},\n   \"J4_drain_inlets\": {\"state\": \"not_visible\"},\n   \"J5_waterlogging\": {\"state\": \""
+}

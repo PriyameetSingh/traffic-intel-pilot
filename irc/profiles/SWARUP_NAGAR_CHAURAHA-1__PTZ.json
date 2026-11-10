@@ -1,0 +1,8 @@
+{
+ "camera": "SWARUP_NAGAR_CHAURAHA-1__PTZ",
+ "capture_time": "2026-10-21T12:22:49.943309+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "dge. I'll say value \"poles ~4 at kerb/footpath, cables numerous spanning overhead; in_carriageway n (poles), cables overhead y\". Simplify: \"many (\u22486 poles, dense cable web), in_carriageway n\". state present. high. I'll write value \"dense cable web on ~6 poles; poles not in carriageway (n), cables span overhead\". confidence high.\n\n- M2_billboards: value \"count, position\". Billboards/hoardings: the big red \"VAGMI\" banner across the road (1, spanning carriageway far), \"Mahindra Finance\" sign top-right (building sign), \"VAGMI\" and various shop boards on right buildings, a yellow board on the right"
+}

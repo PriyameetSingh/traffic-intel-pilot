@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a busy divided urban commercial street with a police SUV, auto-rickshaws, two-wheelers and cars moving past a concrete-barrier median, with foliage occluding the right edge.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "overgrown",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 132,
+      "y": 604,
+      "kind": "kerb",
+      "desc": "foreground end of concrete median barrier, lower left",
+      "confidence": "high"
+    },
+    {
+      "x": 470,
+      "y": 492,
+      "kind": "kerb",
+      "desc": "jersey barrier corner along median",
+      "confidence": "medium"
+    },
+    {
+      "x": 888,
+      "y": 382,
+      "kind": "kerb",
+      "desc": "concrete median barrier segment beside riders",
+      "confidence": "medium"
+    },
+    {
+      "x": 1305,
+      "y": 287,
+      "kind": "kerb",
+      "desc": "far end of median barrier row on right",
+      "confidence": "low"
+    },
+    {
+      "x": 1148,
+      "y": 252,
+      "kind": "pole_base",
+      "desc": "tall vertical pole base at fence line",
+      "confidence": "low"
+    },
+    {
+      "x": 74,
+      "y": 352,
+      "kind": "other",
+      "desc": "red-white striped fixed crash barrier on left wall",
+      "confidence": "medium"
+    },
+    {
+      "x": 724,
+      "y": 38,
+      "kind": "building_corner",
+      "desc": "corner of roadside shop building",
+      "confidence": "low"
+    },
+    {
+      "x": 1410,
+      "y": 565,
+      "kind": "road_edge",
+      "desc": "right carriageway edge by stationary white car",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:01:57 | From Kalyanpur"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 3,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 5,
+      "two_wheeler": 4,
+      "cycle": 1,
+      "pedestrians": 6
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "concrete median barriers, fence and pole give fixed linear references across the frame, but the right edge is overgrown and there are no lane markings.",
+  "_camera_id": "cmty6i0ev001eo3fiz0rh2sd0",
+  "_camera_name": "BITHOOR ROAD TIRAHA (On VMSB Pole)_BOX1",
+  "_lat": "26.50302",
+  "_lng": "80.25307",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BITHOOR_ROAD_TIRAHA_On_VMSB_Pole__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:17:05+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6287,
+    "prompt_tokens": 3498,
+    "total_tokens": 9785
+  }
+}

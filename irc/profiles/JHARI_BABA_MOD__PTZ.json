@@ -1,0 +1,8 @@
+{
+ "camera": "JHARI_BABA_MOD__PTZ",
+ "capture_time": "2026-10-21T12:20:26.090059+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "ly, I'll set E5 auto stand to \"not_visible\"? There are many parked two-wheelers but no auto stand; autos aren't even visible. Set absent. OK moving on.\n\nG1 {\"state\":\"absent\",\"value\":\"none\"}; G2 {\"state\":\"absent\",\"value\":\"none\"}; G3 {\"state\":\"absent\"}; G4 {\"state\":\"absent\",\"value\":\"ok\"}? I'll set G4 {\"state\":\"not_visible\"}? No signs. I'll set G4 {\"state\":\"absent\"} (no signs to be visible) and omit value. G5 {\"state\":\"absent\",\"value\":\"missing\"}. G6 {\"state\":\"absent\",\"value\":\"0\"}. G8 {\"state\":\"absent\"}. G9 {\"state\":\"absent\"}.\n\nHmm G4 value \"ok|obstructed\" \u2014 if no signs, I'll just set state absent"
+}

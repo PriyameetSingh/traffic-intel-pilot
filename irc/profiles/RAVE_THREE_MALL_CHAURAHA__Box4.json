@@ -1,0 +1,8 @@
+{
+ "camera": "RAVE_THREE_MALL_CHAURAHA__Box4",
+ "capture_time": "2026-10-21T12:22:24.358224+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " set A6 value \"uncontrolled\" confidence \"low\" and note the possible signal. Hmm, inconsistent with G6 present. Let me set G6 to present low (possible signal rear) and A6 to \"signal\" low? If there's a signal head at the junction, control=signal. But the junction is behind; the black box on the right might be a signal for cross traffic. Given uncertainty, I'll set A6 \"uncontrolled\" med (no signal indication visible for this approach; no stop line) and keep G6 as not_visible? To reduce contradiction, I'll set G6 state \"not_visible\" value \"none\" confidence low (no signal head clearly identifiable;"
+}

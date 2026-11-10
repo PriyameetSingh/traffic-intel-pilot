@@ -1,0 +1,141 @@
+{
+  "scene_summary": "Daytime view of a divided four-arm urban intersection with a zebra crossing, moderate mixed traffic including cars and two-wheelers, political banners and encroaching stalls on the left footpath, and a traffic signal on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "paint",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.65,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 245,
+      "y": 548,
+      "kind": "crosswalk_corner",
+      "desc": "near bottom-left corner of zebra crossing",
+      "confidence": "high"
+    },
+    {
+      "x": 1155,
+      "y": 558,
+      "kind": "crosswalk_corner",
+      "desc": "near bottom-right corner of zebra crossing",
+      "confidence": "high"
+    },
+    {
+      "x": 305,
+      "y": 482,
+      "kind": "crosswalk_corner",
+      "desc": "far top-left corner of zebra crossing",
+      "confidence": "high"
+    },
+    {
+      "x": 1125,
+      "y": 492,
+      "kind": "crosswalk_corner",
+      "desc": "far top-right corner of zebra crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 1445,
+      "y": 515,
+      "kind": "pole_base",
+      "desc": "traffic signal pole base on right footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 552,
+      "y": 388,
+      "kind": "pole_base",
+      "desc": "banner pole base on left kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 835,
+      "y": 437,
+      "kind": "lane_marking_corner",
+      "desc": "stop line corner ahead of white car",
+      "confidence": "medium"
+    },
+    {
+      "x": 1335,
+      "y": 468,
+      "kind": "kerb",
+      "desc": "right footpath kerb edge near signal pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 420,
+      "y": 402,
+      "kind": "kerb",
+      "desc": "left kerb where side road meets main road",
+      "confidence": "medium"
+    },
+    {
+      "x": 1695,
+      "y": 438,
+      "kind": "building_corner",
+      "desc": "corner of walled structure with red paint on right",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching",
+      "traffic_signal",
+      "utility_poles"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:30"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 8,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 0,
+      "two_wheeler": 4,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear stable view spanning the junction with abundant fixed landmarks (crosswalk corners, pole bases, kerbs, stop line) for reliable calibration.",
+  "_camera_id": "cmty6lmti00bmo3fic68491ky",
+  "_camera_name": "RAVE THREE MALL CHAURAHA _PTZ",
+  "_lat": "26.490528",
+  "_lng": "80.327722",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAVE_THREE_MALL_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T18:13:31+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2570,
+    "prompt_tokens": 3498,
+    "total_tokens": 6068
+  }
+}

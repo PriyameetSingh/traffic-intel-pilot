@@ -1,0 +1,8 @@
+{
+ "camera": "DARSHAN_PURVA_CHAURAHA__BOX1",
+ "capture_time": "2026-10-16T16:02:49.843020+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "confidence\": \"medium\"},\n   {\"x\": 1574, \"y\": 687, \"kind\": \"kerb\", \"desc\": \"right footpath paver edge by parked scooter\", \"confidence\": \"medium\"},\n   {\"x\": 1697, \"y\": 553, \"kind\": \"building_corner\", \"desc\": \"corner of closed-shutter shop on right arm\", \"confidence\": \"low\"},\n   {\"x\": 1075, \"y\": 756, \"kind\": \"manhole\", \"desc\": \"dark rectangular utility patch on carriageway\", \"confidence\": \"low\"}\n ],\n \"traffic_snapshot\": {\n   \"vehicles_visible\": {\"car\": 3, \"bus_or_truck\": 0, \"auto_rickshaw\": 0, \"two_wheeler\": 12, \"cycle\": 0, \"pedestrians\": 9},\n   \"current_density\": \"free_flow\"\n },\n \"notes\": \"Single"
+}

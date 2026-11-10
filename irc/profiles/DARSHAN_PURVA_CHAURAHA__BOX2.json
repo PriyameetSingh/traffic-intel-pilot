@@ -1,0 +1,8 @@
+{
+ "camera": "DARSHAN_PURVA_CHAURAHA__BOX2",
+ "capture_time": "2026-10-16T16:02:45.452953+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": ",\n \"pavement_visibility\": {\n   \"J1_surface_type\": {\"state\": \"present\", \"value\": \"bituminous\", \"confidence\": \"low\"},\n   \"J2_surface_defects\": {\"state\": \"present\", \"value\": \"edge_break|patches\", \"confidence\": \"low\"},\n   \"J3_utility_covers\": {\"state\": \"present\", \"value\": \"1, flush\", \"confidence\": \"med\"},\n   \"J4_drain_inlets\": {\"state\": \"not_visible\"},\n   \"J5_waterlogging\": {\"state\": \"absent\"},\n   \"K2_sight_obstructions\": {\"state\": \"present\", \"value\": \"stalls\", \"confidence\": \"med\"},\n   \"K5_visibility_condition\": {\"state\": \"present\", \"value\": \"clear\", \"confidence\": \"high\"},\n   \"M1_overhead_cables_p"
+}

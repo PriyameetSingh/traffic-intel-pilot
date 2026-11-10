@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Daytime elevated view of a busy divided commercial junction (Ganga Bairaj) with mixed two-wheeler/auto/pedestrian traffic, heavily crossed by overhead cables and a foreground utility pole.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 276,
+      "y": 584,
+      "kind": "pole_base",
+      "desc": "base of black utility/light pole on left footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 884,
+      "y": 502,
+      "kind": "crosswalk_corner",
+      "desc": "near-left corner of faded zebra crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 1048,
+      "y": 538,
+      "kind": "crosswalk_corner",
+      "desc": "far-right corner of faded zebra crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 786,
+      "y": 470,
+      "kind": "other",
+      "desc": "corner of fixed metal barricade frame by median end",
+      "confidence": "medium"
+    },
+    {
+      "x": 612,
+      "y": 438,
+      "kind": "kerb",
+      "desc": "end corner of planted concrete median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1512,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at service-lane/shop apron mouth",
+      "confidence": "medium"
+    },
+    {
+      "x": 1640,
+      "y": 455,
+      "kind": "building_corner",
+      "desc": "corner pillar of right-side commercial shop block",
+      "confidence": "medium"
+    },
+    {
+      "x": 196,
+      "y": 706,
+      "kind": "road_edge",
+      "desc": "left kerb/footpath edge on lower-left carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 758,
+      "y": 974,
+      "kind": "manhole",
+      "desc": "small circular dark cover/stain on near carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "16-10-2026 Fri 16:05:10 / Ganga Bairaj 1"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 3,
+      "two_wheeler": 6,
+      "cycle": 1,
+      "pedestrians": 12
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Junction spans multiple arms with usable fixed landmarks (poles, planted median, faded crosswalk, shop corners), but dense cable occlusion and a large foreground pole limit clean well-spread GCPs.",
+  "_camera_id": "cmty6ik6y0032o3fio4x7b0fw",
+  "_camera_name": "EIDGAH CHAURAHA _PTZ",
+  "_lat": "26.475722",
+  "_lng": "80.326444",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "EIDGAH_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T17:30:31+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6405,
+    "prompt_tokens": 3498,
+    "total_tokens": 9903
+  }
+}

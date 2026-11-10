@@ -1,0 +1,8 @@
+{
+ "camera": "GUMTI_NO.5_CHAURAHA__BOX2",
+ "capture_time": "2026-10-23T11:26:50.445465+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " \"absent\" (no designated pedestrian refuge island; the median is a barrier, not a refuge, and at the crossing it's open). Confidence: I'll add low. Hmm. Decision: D14 state \"absent\" (no marked ped refuge; crossing leads to open junction). I'll note in notes that the concrete median may informally serve as refuge. Actually, I'll switch to \"present\" because there IS a physical median island (raised concrete barrier) between opposing flows that pedestrians can stand on/behind. Many IRC inventories would count a raised median as providing refuge. I'll say present. Final: present. (No confidence in"
+}

@@ -1,0 +1,127 @@
+
+===== samples/ai-cmu0ydxdw53sapa0171ceoxut-1791553614927.jpg =====
+usage: {'completion_tokens': 6000, 'prompt_tokens': 3131, 'total_tokens': 9131}
+UNPARSED RESPONSE:
+(430,350),(1012,636),(905,700),(1870,670); bottom (1090,800),(1290,970). That's spread. Maybe add one more bottom-left to balance: the left road edge at bottom where the shoulder meets frame, e.g., (0, 700) is frame edge. There's a fixed feature: the corner of the left sidewalk/kerb near (120, 700)? The left side has parked scooters and a cart; the road edge there is not crisp. I'll add a point at the bottom edge where the left lane line/road edge exits: (700, 1079) lane_marking_corner (the faded white line reaches bottom edge). Actually the white line on the road: there's a longitudinal white line slightly left of center going from bottom (~x=720) up to (~x=560,y=300). At the bottom edge it exits around (735, 1079). That's a lane marking at frame edge — acceptable, medium-low. I'll include it as the 9th, but mark low because it's at frame edge and faded. Hmm, the prompt wants fixed permanent features; lane markings are semi-permanent (can fade). They listed "lane_marking_corner" as a valid kind, so it's fine.
+
+Let me finalize 9 GCPs. Actually, to keep quality high, I'll do 8 solid ones and maybe 1 extra = 9. Let me write them with accurate-ish coordinates.
+
+Re-estimating coordinates precisely (image 1920x1080):
+- Utility pole with cables: vertical pole at x ≈ 1008, base where it meets the kerb/ground ≈ y 640. There's also a smaller pole/post with the blue lamp at x≈1020. The main cable pole base: (1008, 638). kind pole_base, high.
+- Concrete divider kerb (right edge of main carriageway): it runs from near (800, 560) down to (1400, 1080). Clear corners/joints: 
+   - (888, 690) a kerb joint/corner (where a small plant grows at base) — there's vegetation at (1010, 660). The kerb corner near (905, 700). high.
+   - (1105, 815) kerb joint. high.
+   - (1300, 975) kerb block corner near bottom. medium.
+- The rectangular concrete drain/apron upper-center: corners approx (548, 122), (706, 140), (690, 225), (560, 205). Use (560, 205) "road_edge" (corner of concrete apron meeting asphalt) medium; and (700, 145) "other" medium. I'll use one: (560, 205) road_edge medium.
+- White lane line meets concrete apron: around (585, 300) lane_marking_corner medium.
+- Manhole right: (1872, 670) other medium (oval dark cover on right lane, just left of red parked car). 
+- Manhole/road feature left: I see a dark circular manhole on the left carriageway around (300, 360)? Let me instead use the fixed corner where the left shoulder/kerb meets the road near the parked white scooter: there's a road edge at (170, 470) (left edge of carriageway). Not crisp. I'll use a manhole at (430, 350) — but I'm not certain. Alternative: the bicycle/cyclist area has a fixed drain grate near (300, 360). I'll mark (300, 360) "other" (road drain/manhole) low. Hmm low confidence GCPs are allowed but better to have medium+. 
+
+Let me swap the uncertain left manhole for a clearer fixed point: the base of the signboard pole on the right. The big clinic sign is mounted on a pole that continues down;
+
+===== samples/ai-cmu0ydxdz54eapa01ld5tgwfj-1791541841817.jpg =====
+usage: {'completion_tokens': 6000, 'prompt_tokens': 3131, 'total_tokens': 9131}
+{
+  "x": 604,
+  "y": 1046,
+  "kind": "crosswalk_corner",
+  "desc": "corner of white zebra/lane stripe at bottom edge of frame",
+  "confidence": "medium"
+}
+
+===== samples/ai-cmu0ydxdy54dspa01jnhuvr0n-1791541819860.jpg =====
+usage: {'completion_tokens': 6000, 'prompt_tokens': 3131, 'total_tokens': 9131}
+UNPARSED RESPONSE:
+p_candidates objects exactly with keys x,y,kind,desc,confidence. kind values from allowed. Use "road_edge", "kerb", "pole_base". Avoid "building_corner" unless necessary. Use 8 candidates. Need maybe include one "lane_marking_corner" if there is a visible lane marking. On the right carriageway, a white painted line runs along the road near the divider? Actually there is a solid white line on the right road at x~1390 y~160 to x~1920 y~650 (edge line). A point on it could be "road_edge" not lane marking. There may be a white lane line segment near the bus at top center (x=815 y=55) but not fixed corner. Use road_edge.
+
+Need maybe include "ground_plane_share_of_frame": 0.58. Let's settle 0.55. The drivable ground includes left road, central carriageway, right carriageway. The billboard/plants occupy left third lower; vehicles occupy much but still drivable. I'd say 0.56. Use 0.55.
+
+Camera height hint: The view is elevated but not extremely high; maybe medium_pole. It looks down at maybe 6-8 m, seeing vehicle roofs and billboard at eye level. The large billboard top is near frame top; camera likely mounted on a pole/building at similar height to billboard (maybe 7-9 m). Options: low_pole|medium_pole|high_mast|building. It seems a medium pole or building. The camera has a wide view and some housing vignette; mounted on a pole at roadside maybe 6-7 m. Choose "medium_pole". If it were building, the billboard is close and large; but traffic cameras often on poles. The angle is steep enough; high_mast would be higher and more top-down. Choose medium_pole.
+
+Issues: "foreground billboard and vegetation occlude left arm", "heavy vehicle occlusion/queue", "slight wide-angle/fisheye and housing vignette at top corners", "oblique tilted view with few visible lane markings", "haze/low contrast", "possible compression blur". Need list concise.
+
+Occlusions: list things blocking road view: "large billboard on left", "foreground bushes/planter", "queued yellow truck/autos/cars", "concrete median/barrier", "pedestrians/riders on right", "parked motorcycles/shops on right shoulder". Maybe include "camera housing vignette" in issues not occlusions.
+
+Need final JSON only. Ensure valid JSON string escaping. No markdown. Let's craft with 9 gcp candidates. Need coordinates within 1920x1080. Let's refine coordinates:
+
+Candidate details:
+1. (96, 1004) kind road_edge desc "bottom-left kerb where left carriageway meets planted verge" confidence low. Is this fixed? yes. But at x96 y1004, I see green plants and concrete slope; the actual road edge maybe at x120 y900. The bottom-left corner has a concrete kerb sloping from (0,770) to (360,1080)? Hmm. Use (142, 968) maybe. Let's set (132, 1008) low.
+2. (742, 1046) kerb "lower visible end of yellow-black striped median kerb" medium. At bottom near x742 y1046, there is the striped curb? The yellow truck roof begins around x950, black car x900-1250 y550-900; at x742 y1046 maybe road/curb left of black car, visible. Good.
+3. (770, 803
+
+===== samples/ai-cmu0ydxdx541ppa01bt69rlhe-1791540562467.jpg =====
+usage: {'completion_tokens': 5256, 'prompt_tokens': 3131, 'total_tokens': 8387}
+{
+  "scene_summary": "Oblique fixed view of a single urban carriageway with a manhole, a yellow edge line on the right, the near shoulder buried under construction rubble, and heavy out-of-focus cables crossing the frame.",
+  "time_of_day": "day",
+  "weather_visibility": "clear",
+  "junction_arms_visible": 1,
+  "road_layout": "single two-way urban street viewed obliquely from one side; no intersection arms visible, near kerb/shoulder covered by debris, parked scooter at right edge",
+  "ground_plane_share_of_frame": 0.66,
+  "gcp_candidates": [
+    {
+      "x": 392,
+      "y": 104,
+      "kind": "other",
+      "desc": "centre of circular manhole cover on carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 1000,
+      "y": 82,
+      "kind": "other",
+      "desc": "dark rectangular asphalt patch / utility cut near top-centre",
+      "confidence": "low"
+    },
+    {
+      "x": 1695,
+      "y": 160,
+      "kind": "road_edge",
+      "desc": "point on yellow edge line along right side of carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 240,
+      "y": 648,
+      "kind": "kerb",
+      "desc": "near-side kerb where asphalt meets rubble shoulder, lower-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 600,
+      "y": 742,
+      "kind": "road_edge",
+      "desc": "edge of paved road at dirt shoulder beside white sack",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 1005,
+      "kind": "road_edge",
+      "desc": "paved-road to shoulder boundary near bottom-centre",
+      "confidence": "low"
+    },
+    {
+      "x": 1830,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "right-side kerb/road edge adjacent to parked scooter",
+      "confidence": "low"
+    }
+  ],
+  "occlusions": [
+    "thick out-of-focus cables/wires crossing diagonally across most of the frame",
+    "construction rubble, broken bricks and garbage covering the near-side shoulder (lower-left)",
+    "parked scooter/motorcycle at the right edge",
+    "timestamp and 'Camera 01' text overlays (minor)"
+  ],
+  "camera_height_hint": "medium_pole",
+  "issues": [
+    "severe blurred foreground cable occlusion blocks a large portion of the road and corrupts feature detection",
+    "near-side kerb/road edge is partly buried under construction debris, so it is not a stable reference",
+    "only one clearly reliable fixed landmark (manhole); no crosswalk and almost no lane markings",
+    "parked vehicle at right edge occludes the right kerb",
+    "oblique/tilted view with few fixed points in the preferred bottom half",
+    "image is somewhat soft/low contrast, reducing corner localisation accuracy"
+  ]
+}

@@ -1,0 +1,440 @@
+{
+ "camera": "MG_COLLEGE_CHAURAHA__Box4",
+ "capture_time": "2026-10-21T12:21:27.213192+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "From Kanpur Court",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "T",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center/main arm (road away from camera)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right",
+    "confidence": "med"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "yes",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "present",
+    "value": "zebra",
+    "confidence": "med"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "faded",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "absent"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "present",
+    "confidence": "low"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles",
+    "confidence": "low"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "absent"
+   },
+   "E3_bus_shelter": {
+    "state": "absent"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "absent"
+   },
+   "E6_metro_access": {
+    "state": "absent"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "broken",
+    "confidence": "low"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "present_faded",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "present_faded",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F10_word_messages": {
+    "state": "absent"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible"
+   },
+   "F12_parking_bays": {
+    "state": "absent"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white",
+    "confidence": "med"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "faded, est 60% worn",
+    "confidence": "low"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "absent"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "absent"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car 1 (white SUV under far banner); tractor 1 on left shoulder (class not listed)",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent"
+   },
+   "I2_crash_barrier": {
+    "state": "present",
+    "confidence": "low"
+   },
+   "I3_bollards_delineators": {
+    "state": "present",
+    "confidence": "med"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "med"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches, edge_break",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "hoardings, parked",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": ">=6 cable spans crossing the view; poles at frame edges; in_carriageway n",
+    "confidence": "high"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "2 large banners spanning the road at top of frame",
+    "confidence": "high"
+   },
+   "M3_trees": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "confidence": "low"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1048,
+    "y": 600,
+    "kind": "crosswalk_corner",
+    "desc": "far-left corner of zebra bar row",
+    "confidence": "low"
+   },
+   {
+    "x": 1215,
+    "y": 700,
+    "kind": "crosswalk_corner",
+    "desc": "near corner of zebra bar",
+    "confidence": "medium"
+   },
+   {
+    "x": 1435,
+    "y": 735,
+    "kind": "crosswalk_corner",
+    "desc": "right zebra bar corner at lane line",
+    "confidence": "medium"
+   },
+   {
+    "x": 985,
+    "y": 640,
+    "kind": "lane_marking_corner",
+    "desc": "corner of broken lane-line dash",
+    "confidence": "low"
+   },
+   {
+    "x": 430,
+    "y": 650,
+    "kind": "road_edge",
+    "desc": "left edge paved carriageway meets unpaved shoulder",
+    "confidence": "medium"
+   },
+   {
+    "x": 1690,
+    "y": 470,
+    "kind": "kerb",
+    "desc": "right kerb at base of railing/coned edge",
+    "confidence": "low"
+   },
+   {
+    "x": 700,
+    "y": 258,
+    "kind": "pole_base",
+    "desc": "vertical support between the two overhead banners",
+    "confidence": "medium"
+   },
+   {
+    "x": 1868,
+    "y": 132,
+    "kind": "building_corner",
+    "desc": "top-right shop building corner",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 2,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 1,
+    "two_wheeler": 1,
+    "cycle": 0,
+    "pedestrians": 2
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Midday sun with hard shadows. Numerous overhead cable spans cross the entire frame and two large Hindi political/religious banners (Vijay Dashami greetings) span the road at the far end, blocking the far arm and any sign gantries. A red tractor stands on the unpaved left shoulder (not in vehicle class list). Orange/white traffic cones line the right edge as informal delineation beside the shop frontage; a yellow-black guard rail runs along the raised right walkway. A white SUV appears parked under the far banner. Junction geometry is uncertain from this single view (near, far and left arms seen; right side is built-up shop frontage), so T vs 4-arm is low confidence. Timestamp overlay reads 10-21-2026 Wed 12:21:24."
+ }
+}

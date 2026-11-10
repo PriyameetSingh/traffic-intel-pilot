@@ -1,0 +1,8 @@
+{
+ "camera": "PATHAMAI_MANDIR_PTZ",
+ "capture_time": "2026-10-21T12:22:10.621135+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": ", set value to \"\" (empty string) OR omit value key. The template for those items includes a value key, but the overarching rule says use the (state, value, confidence?) envelope \u2014 confidence optional (has ?), value not marked optional. However for the state-only items in the template there's no value at all, which shows the envelope is \"as defined per item\". For items WITH a value in the template, I should provide value. If absent and enum lacks none, I'll provide value:\"\" . I'll accept empty strings. It's valid JSON.\n\nHmm, but empty string for e.g. G6 (count) \u2014 I'd rather put \"0\". For G6 I'll"
+}

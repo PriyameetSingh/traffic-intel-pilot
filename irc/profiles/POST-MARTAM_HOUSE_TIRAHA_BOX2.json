@@ -1,0 +1,464 @@
+{
+ "camera": "POST-MARTAM_HOUSE_TIRAHA_BOX2",
+ "capture_time": "2026-10-23T11:28:18.560454+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "01-02-1970 Fri 00:40:44 | From Gol Chauraha",
+   "usability_for_analytics": "good",
+   "issues": [
+    "glare",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial",
+    "confidence": "high"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "near/center through arm (bottom to far cross road)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "high"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "high"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "high"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right",
+    "confidence": "high"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "med"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "D11_crosswalk_condition": {
+    "state": "absent",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "absent",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "absent"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "signs",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "E3_bus_shelter": {
+    "state": "absent"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "present"
+   },
+   "E6_metro_access": {
+    "state": "absent"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F10_word_messages": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F11_kerb_painting": {
+    "state": "present",
+    "value": "black_yellow, faded",
+    "confidence": "med"
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "value": "0",
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white|yellow standard ok",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 90% worn",
+    "confidence": "med"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "G2_warning_signs": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "ok",
+    "confidence": "high"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "G6_signal_heads": {
+    "state": "absent",
+    "value": "0",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, far side and right edge",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car:2, two_wheeler:3, truck_tanker:1, auto_rickshaw:1",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches, cracks",
+    "confidence": "med"
+   },
+   "J3_utility_covers": {
+    "state": "absent",
+    "value": "0",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, vegetation",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "2 poles (left edge mast, right sign pole), in_carriageway n; no overhead cables clearly seen",
+    "confidence": "low"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "~6 shop fascia boards on right building wall; 0 freestanding hoardings",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "shrub row along left edge, encroaching y (slight over kerb); 1 potted plant right",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 130,
+    "y": 1035,
+    "kind": "kerb",
+    "desc": "bottom-left kerb/road edge at black-yellow painted kerb",
+    "confidence": "high"
+   },
+   {
+    "x": 70,
+    "y": 805,
+    "kind": "kerb",
+    "desc": "left kerb with black-yellow painting, mid-left",
+    "confidence": "medium"
+   },
+   {
+    "x": 100,
+    "y": 545,
+    "kind": "road_edge",
+    "desc": "left road edge where planter strip meets carriageway",
+    "confidence": "medium"
+   },
+   {
+    "x": 1245,
+    "y": 650,
+    "kind": "kerb",
+    "desc": "right footpath kerb corner beside tanker front wheel",
+    "confidence": "medium"
+   },
+   {
+    "x": 1455,
+    "y": 705,
+    "kind": "kerb",
+    "desc": "right footpath kerb near pedestrian/sign area",
+    "confidence": "medium"
+   },
+   {
+    "x": 1833,
+    "y": 600,
+    "kind": "pole_base",
+    "desc": "base of blue HALT and GO sign pole on right footpath",
+    "confidence": "high"
+   },
+   {
+    "x": 1648,
+    "y": 232,
+    "kind": "building_corner",
+    "desc": "red building door/window frame corner on right",
+    "confidence": "medium"
+   },
+   {
+    "x": 1058,
+    "y": 116,
+    "kind": "other",
+    "desc": "base of white cylindrical column, fixed structure far side",
+    "confidence": "medium"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 2,
+    "bus_or_truck": 1,
+    "auto_rickshaw": 1,
+    "two_wheeler": 6,
+    "cycle": 1,
+    "pedestrians": 5
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Overlay timestamp is invalid (01-02-1970 epoch default) though scene is clearly daytime. Camera name 'From Gol Chauraha' suggests a circle/4-arm junction, but no central island is visible in this view; cross traffic is seen only at the far end (top), so junction type is low confidence. Strong sun/shadow contrast across the carriageway (glare) hides the left portion. Blue 'HALT & GO FOR TSR' sign with auto symbol marks a three-wheeler halt point on the right; an auto-rickshaw is loading there. A green/white TATA water tanker is stopped/slow on the right carriageway edge. Right side has a continuous concrete footpath fronting a red commercial building with Hindi fascia boards; a wheelchair/trolley is parked by the doorway. Left edge is a raised planter strip (not a walkable footpath) with black-yellow kerb painting. No lane markings, crosswalk, signals or speed limit signs are visible."
+ }
+}

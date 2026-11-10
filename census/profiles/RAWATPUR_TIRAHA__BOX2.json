@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime view from Gurudev Crossing of a congested urban chauraha with an orange electric city bus, queued cars, autos and two-wheelers, commercial shops and a large billboard on the right, and pedestrians on the right arm.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "good",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 338,
+      "y": 832,
+      "kind": "lane_marking_corner",
+      "desc": "lower corner of dashed white lane segment on left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 326,
+      "y": 612,
+      "kind": "lane_marking_corner",
+      "desc": "dashed white lane segment corner mid-left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 186,
+      "y": 388,
+      "kind": "other",
+      "desc": "yellow-black striped fixed kerb marker on far left",
+      "confidence": "medium"
+    },
+    {
+      "x": 1448,
+      "y": 466,
+      "kind": "road_edge",
+      "desc": "inner corner where right junction arm meets main road",
+      "confidence": "medium"
+    },
+    {
+      "x": 1580,
+      "y": 588,
+      "kind": "kerb",
+      "desc": "right footpath kerb edge by parked motorcycles",
+      "confidence": "low"
+    },
+    {
+      "x": 1712,
+      "y": 500,
+      "kind": "pole_base",
+      "desc": "base of large orange billboard pole on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1006,
+      "y": 170,
+      "kind": "building_corner",
+      "desc": "front top corner of blue roadside shop",
+      "confidence": "high"
+    },
+    {
+      "x": 1390,
+      "y": 212,
+      "kind": "building_corner",
+      "desc": "right corner of shop signboard frame above stall",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2025 Wed 12:22:24 | From Gurudev Crossing"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 12,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 4,
+      "two_wheeler": 8,
+      "cycle": 0,
+      "pedestrians": 8
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Clear view with fixed landmarks (shop corners, poles, lane dashes) spanning near-to-far, but the road plane is heavily covered by queued vehicles and the near-left is blocked by the camera structure, limiting clean ground GCPs.",
+  "_camera_id": "cmty6sgp6000to3qaulari7hh",
+  "_camera_name": "RAWATPUR TIRAHA _BOX2",
+  "_lat": "26.483536",
+  "_lng": "80.298795",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAWATPUR_TIRAHA__BOX2.jpg",
+  "_captured_at": "2026-10-21T14:09:35+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7978,
+    "prompt_tokens": 3498,
+    "total_tokens": 11476
+  }
+}

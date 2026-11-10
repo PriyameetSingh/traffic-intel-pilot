@@ -1,0 +1,137 @@
+{
+  "scene_summary": "Daytime mid-block urban street view with light mixed traffic, parked vehicles on both sides, and significant foliage occlusion on the right of frame.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 88,
+      "y": 878,
+      "kind": "crosswalk_corner",
+      "desc": "lower-left zebra crossing edge at frame bottom",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 1075,
+      "kind": "crosswalk_corner",
+      "desc": "lower-right end of faded zebra crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 622,
+      "y": 452,
+      "kind": "pole_base",
+      "desc": "base of utility pole beside electrical cabinet",
+      "confidence": "high"
+    },
+    {
+      "x": 466,
+      "y": 438,
+      "kind": "other",
+      "desc": "corner of fixed electrical transformer cabinet on footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 352,
+      "y": 408,
+      "kind": "other",
+      "desc": "base of large roadside tree trunk",
+      "confidence": "high"
+    },
+    {
+      "x": 225,
+      "y": 372,
+      "kind": "building_corner",
+      "desc": "corner of metal gate/fence pillar at property entrance",
+      "confidence": "medium"
+    },
+    {
+      "x": 395,
+      "y": 565,
+      "kind": "kerb",
+      "desc": "kerb point where paved shoulder meets carriageway edge line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1128,
+      "y": 232,
+      "kind": "pole_base",
+      "desc": "base of sign pole for Mayor Home Decor board",
+      "confidence": "medium"
+    },
+    {
+      "x": 1150,
+      "y": 305,
+      "kind": "road_edge",
+      "desc": "right carriageway edge where shoulder meets road",
+      "confidence": "low"
+    },
+    {
+      "x": 1012,
+      "y": 55,
+      "kind": "building_corner",
+      "desc": "corner of distant building behind signboards",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-06-2026 16:01:22 ; From Chunni ganj"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 5,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 3,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed landmarks (poles, cabinet, tree, crosswalk) available but right side heavily occluded by overgrown foliage",
+  "_camera_id": "cmty6hhuc0005o3fiw44lslc3",
+  "_camera_name": "ALLENGANJ_BOX2",
+  "_lat": "26.485343",
+  "_lng": "80.324388",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "ALLENGANJ_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:06:49+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2110,
+    "prompt_tokens": 3498,
+    "total_tokens": 5608
+  }
+}

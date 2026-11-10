@@ -1,0 +1,8 @@
+{
+ "camera": "HARSH_NAGAR_TIRAHA_Box4",
+ "capture_time": "2026-10-16T16:04:02.837449+05:30",
+ "model": "kimi-k3",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " front (grille, number plate UP32QU6179) \u2192 also front, but it's at the bottom (close to camera) \u2014 if front is visible and it's at bottom, it could be moving toward the camera (i.e., the camera looks at oncoming traffic) OR it's stopped at the junction facing the camera. The motorcycles: we see riders' fronts (faces) \u2192 coming toward camera. So this carriageway carries traffic TOWARD the camera (the near arm approach to the junction, with the junction behind the camera). The stop line/zebra at the bottom (behind the vehicles) would then be... hmm. If traffic moves toward the camera (down-frame),"
+}

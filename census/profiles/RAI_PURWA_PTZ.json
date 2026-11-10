@@ -1,0 +1,122 @@
+{
+  "scene_summary": "Midday view of an undivided urban carriageway with a parked goods three-wheeler and a motorcycle on the right shoulder, heavy overhead-cable shadows across the road.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.9,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 690,
+      "y": 1070,
+      "kind": "crosswalk_corner",
+      "desc": "faded white transverse marking at bottom edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1128,
+      "y": 1056,
+      "kind": "crosswalk_corner",
+      "desc": "faded white road marking bottom centre",
+      "confidence": "medium"
+    },
+    {
+      "x": 1488,
+      "y": 1072,
+      "kind": "lane_marking_corner",
+      "desc": "faint white paint remnant bottom right",
+      "confidence": "low"
+    },
+    {
+      "x": 1548,
+      "y": 402,
+      "kind": "road_edge",
+      "desc": "asphalt to concrete shoulder boundary right side",
+      "confidence": "high"
+    },
+    {
+      "x": 1708,
+      "y": 232,
+      "kind": "kerb",
+      "desc": "shoulder/kerb corner beside parked three-wheeler",
+      "confidence": "medium"
+    },
+    {
+      "x": 1772,
+      "y": 426,
+      "kind": "other",
+      "desc": "edge of dark bitumen patch on right shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 1505,
+      "y": 60,
+      "kind": "road_edge",
+      "desc": "far right carriageway edge near frame top",
+      "confidence": "low"
+    },
+    {
+      "x": 1185,
+      "y": 470,
+      "kind": "other",
+      "desc": "longitudinal pavement seam/crack mid carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10 .. 2020 Wed 12:22:08"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "One solid road-edge/kerb line plus faded bottom markings give some span, but heavy cable shadows and worn paint limit reliable fixed points.",
+  "_camera_id": "cmty6leif00auo3fi2pzi2f6f",
+  "_camera_name": "RAI PURWA_PTZ",
+  "_lat": "26.459578",
+  "_lng": "80.328265",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAI_PURWA_PTZ.jpg",
+  "_captured_at": "2026-10-21T14:05:19+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5372,
+    "prompt_tokens": 3498,
+    "total_tokens": 8870
+  }
+}

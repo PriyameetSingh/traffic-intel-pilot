@@ -1,0 +1,32 @@
+h? The road seems to carry traffic in both directions without a median (the autos and bikes). The dashed lines: I see two dashed lines making 3 lanes in the direction going away, and the near side (toward camera) is where the bus is. Hmm. Let me just say lanes_main_carriageway: 3 (total marked lanes visible on the main carriageway). Could be 4. I'll go with 3.
+- divided: false
+- median_type: "none"
+- service_lane_visible: true (right side verge/shoulder used by stalls; left side parking strip). I'll say true.
+- footpath_visible: true
+- footpath_condition: "encroached"
+- crosswalk_visible: false
+- crosswalk_condition: "none"
+- traffic_signal_visible: false
+- road_markup_quality: "faded" (lane dashes visible but road worn; some markings faint). I'll say "faded". Actually the dashes look fairly white/clear in the middle. But edges are worn. I'll choose "clear" for the visible lane markings? The rule options: clear|faded|worn|none. The dashed lane lines are reasonably distinct (white). I'll say "clear". Hmm, but the road surface is worn and some markings are faint. I'll go "faded" to be balanced. Decision: "faded".
+
+Wait, reconsider divided: There is no physical median; opposing traffic separated only by (maybe) a center line. I set divided:false, median_type:"none". Good. But is there even a center line? The dashed lines I see are lane lines within one direction. It's ambiguous if it's one-way or two-way. Given vehicles (autos, bikes) all seem to head away from camera on the right/center, and the left side has parked/oncoming? The motorcycle in white (mid-left) is heading toward the camera or away? Hard. I'll treat it as an undivided multi-lane road. Fine.
+
+scene_summary: "Daytime mid-block urban arterial with mixed traffic (autos, motorcycles, a yellow bus) moving past encroached commercial verges, viewed from an elevated pole with crossing cables." One sentence.
+
+overlay_text_visible: "10-16-2026 Fri 16:06:50; From Ganga Ganj".
+
+Let me also double check gcp coordinates are within 1920x1080 and spread, mostly bottom half (y>=540). My list:
+1 (280,950) bottom-left ✓
+2 (640,690) bottom-mid ✓
+3 (910,795) bottom-mid ✓
+4 (1180,560) right-mid (just above half) ✓ (560>540)
+5 (1415,560) right-mid ✓
+6 (1620,700) right-bottom ✓
+7 (150,860) left-bottom ✓
+8 (1040,430) mid (top half) — one exception, acceptable but rule says prefer bottom half. Let me replace #8 with a bottom-half fixed feature to be safe. Is there a fixed feature lower-center? The road has a dark patch/manhole around (700, 600)? There's a manhole/oval on the road near the auto (around original x=940,y=430). In 1920x1080 that's high. Lower down, the road is mostly featureless except dashes (already used) and the foreground bus (vehicle, not allowed) and a person (not allowed). 
+
+Alternative fixed bottom-half point: the corner where the right-side red cart/stall meets the kerb — but carts are movable. The shop structures on the right are fixed; I have #6. The concrete base of the pole #5. There's also a fixed sign/board on the right (the brown board on a pole around x=1690,y=480 original) — that's a fixed signboard. In 1920x1080 ~ (1580, 340) — top half. 
+
+I think having 7 bottom-half + 1 mid is fine; the rule says "prefer" not "only". But to be safe, I'll make all 8 in y>=540 if possible. Let me change #8 to a bottom-half point: There's a white dashed lane line lower-center that I can use as another lane_marking_corner, e.g., (470, 840) where a short white dash/edge is near the bottom (the diagonal white line at lower-left of the road). Actually at the very bottom-left there's a white painted line forming an L (used in #1). There's also a short white dash around (240, 1180) in original → out of 1080 range. 
+
+I'll just keep #8 but move it to y=540+ by choosing the manhole that appears around mid-road lower: I recall a dark oval (manhole) on the road roughly at original (940, 432) which is high; and there might be a patch around (700, 560) original → (656, 394) still high. The

@@ -1,0 +1,8 @@
+{
+ "camera": "GANGA_BARRAGE_2_Electric_Pole__BOX2",
+ "capture_time": "2026-10-21T12:19:19.441170+05:30",
+ "model": "kimi-k3",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "objects that look like loudspeakers or signal aspects mounted on the building (around x=1900,y=250 and x=1990,y=240). Those might be traffic signal heads for a side road or just fixtures. Ambiguous; I won't count them as signal heads (could be lights/speakers on the building). I'll mention in notes as ambiguous. G6 count: I'll say \"2\" (the main overhead rear-facing signal and a secondary head on the same gantry) \u2014 actually I see one big housing. I'll say count \"1\" clearly, value \"1 overhead (rear view; aspect not legible), plus gantry; visibility obstructed\". confidence med. Hmm, but there may"
+}

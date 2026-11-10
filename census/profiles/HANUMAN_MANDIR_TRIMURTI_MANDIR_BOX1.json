@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime view of a mixed commercial-residential junction approach with light free-flow traffic, parked vehicles along the right shoulder, and clear visibility.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "t_junction",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.65,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 272,
+      "y": 832,
+      "kind": "pole_base",
+      "desc": "signboard pole base at left road edge",
+      "confidence": "high"
+    },
+    {
+      "x": 986,
+      "y": 691,
+      "kind": "manhole",
+      "desc": "circular manhole mid-carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 196,
+      "y": 742,
+      "kind": "kerb",
+      "desc": "lower-left footpath kerb corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1054,
+      "y": 408,
+      "kind": "building_corner",
+      "desc": "Polaroid shop front left pillar",
+      "confidence": "medium"
+    },
+    {
+      "x": 1342,
+      "y": 512,
+      "kind": "building_corner",
+      "desc": "shop entrance pillar near parked scooters",
+      "confidence": "medium"
+    },
+    {
+      "x": 1638,
+      "y": 592,
+      "kind": "building_corner",
+      "desc": "orange roadside booth corner right",
+      "confidence": "medium"
+    },
+    {
+      "x": 842,
+      "y": 352,
+      "kind": "building_corner",
+      "desc": "brick boundary wall corner with painted sign",
+      "confidence": "medium"
+    },
+    {
+      "x": 612,
+      "y": 540,
+      "kind": "road_edge",
+      "desc": "paved road to gravel shoulder transition",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:19:42; From Gandhi Gram"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 3,
+      "cycle": 1,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Enough fixed landmarks (pole bases, shop corners, manhole, kerb) well spread across a clear ground plane.",
+  "_camera_id": "cmty6j5ny004no3fial6pfh74",
+  "_camera_name": "HANUMAN MANDIR/TRIMURTI MANDIR_BOX1",
+  "_lat": "26.413653",
+  "_lng": "80.384124",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HANUMAN_MANDIR_TRIMURTI_MANDIR_BOX1.jpg",
+  "_captured_at": "2026-10-21T13:07:29+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3884,
+    "prompt_tokens": 3498,
+    "total_tokens": 7382
+  }
+}

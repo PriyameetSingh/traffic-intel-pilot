@@ -1,0 +1,114 @@
+{
+  "scene_summary": "A single blue-and-white e-rickshaw (Bharat Taxi) approaches the camera on a curving urban carriageway bordered on the left by red delineator posts and a narrow concrete footpath, while the right side falls under a large overhead shadow.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.9,
+    "usability_for_analytics": "good",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 250,
+      "y": 1060,
+      "kind": "road_edge",
+      "desc": "white edge line at bottom of frame",
+      "confidence": "high"
+    },
+    {
+      "x": 150,
+      "y": 900,
+      "kind": "kerb",
+      "desc": "concrete footpath kerb lower-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 185,
+      "y": 600,
+      "kind": "pole_base",
+      "desc": "base of red delineator post",
+      "confidence": "medium"
+    },
+    {
+      "x": 225,
+      "y": 380,
+      "kind": "kerb",
+      "desc": "footpath kerb edge mid-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 365,
+      "y": 250,
+      "kind": "lane_marking_corner",
+      "desc": "edge line tangent where road curves",
+      "confidence": "medium"
+    },
+    {
+      "x": 1690,
+      "y": 185,
+      "kind": "other",
+      "desc": "rectangular asphalt patch on right lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 505,
+      "y": 735,
+      "kind": "lane_marking_corner",
+      "desc": "small white road marking fragment",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:09"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed edge line, kerb and delineator bases give usable landmarks but they cluster on the left; the right side is shadowed asphalt with few features, so spans are limited.",
+  "_camera_id": "cmty6ku9d0096o3fig8i2yk4x",
+  "_camera_name": "MERCHANT CHAMBER TIRAHA _PTZ",
+  "_lat": "26.482448",
+  "_lng": "80.34366",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MERCHANT_CHAMBER_TIRAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T17:53:19+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4257,
+    "prompt_tokens": 3498,
+    "total_tokens": 7755
+  }
+}

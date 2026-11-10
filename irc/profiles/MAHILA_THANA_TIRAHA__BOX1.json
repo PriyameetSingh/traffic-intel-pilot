@@ -1,0 +1,8 @@
+{
+ "camera": "MAHILA_THANA_TIRAHA__BOX1",
+ "capture_time": "2026-10-23T11:27:48.735082+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": ") a green truck/bus. So bus_or_truck: 2. OK.\n\nnotes: Mention: signalised junction; silver SUV (UP78CR7668) stopped on/past the zebra crossing (encroaching on crosswalk); parallel parking along right kerb adjacent to junction (likely illegal, no marked bays); orange delineator posts at near corner; trees overhang left footpath; boundary wall with murals on right; timestamp overlay 23-10-2026 (future date, likely camera clock error) and \"From Sarsaiya Ghat\" label; left-hand traffic; two-wheelers weaving. Keep concise.\n\nNow, overlay_text: transcribe camera-name/location text. The frame has \"23-10"
+}

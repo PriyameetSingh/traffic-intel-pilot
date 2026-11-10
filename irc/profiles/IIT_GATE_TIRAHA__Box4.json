@@ -1,0 +1,492 @@
+{
+ "camera": "IIT_GATE_TIRAHA__Box4",
+ "capture_time": "2026-10-16T16:04:19.799994+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "haze",
+   "overlay_text": "10-16-2026 Fri 16:04:10 | From Mandhana | P-6",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion",
+    "glare"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "T",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": true,
+    "confidence": "high"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "metro_viaduct",
+    "confidence": "low"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial",
+    "confidence": "high"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "main divided road, near-to-far diagonal",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "divided",
+     "confidence": "high"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 3,
+     "confidence": "med"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "planted",
+     "confidence": "high"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "present",
+     "confidence": "low"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "two_way",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "med"
+    }
+   },
+   {
+    "arm_label": "left side road / commercial service area",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "low"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B9_median_opening": {
+     "state": "not_visible"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "absent",
+    "confidence": "med"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D6_tactile_paving": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D15_ped_signal": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "D16_fob_subway": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D17_ped_railing": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles, signs",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "present",
+    "value": "informal, right side kerb",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "present_faded",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "one_side, faded",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible"
+   },
+   "F10_word_messages": {
+    "state": "not_visible"
+   },
+   "F11_kerb_painting": {
+    "state": "present",
+    "value": "black_white, faded",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F18_object_markers": {
+    "state": "present",
+    "value": "red-white striped pier marker on P-6",
+    "confidence": "high"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white standard ok",
+    "confidence": "med"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "faded, est 50% worn",
+    "confidence": "med"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible"
+   },
+   "G3_direction_gantry": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible"
+   },
+   "G6_signal_heads": {
+    "state": "absent",
+    "value": "0 heads visible in covered junction area",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side shoulder and left service area",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "two_wheeler 5, car 3, auto_rickshaw 2",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "4, on service_road/footpath left side",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "present",
+    "value": "guardrail on far right carriageway edge",
+    "confidence": "low"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "I4_median_fence": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible"
+   },
+   "I7_high_mast": {
+    "state": "absent",
+    "confidence": "low"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "hoardings, vegetation, piers",
+    "confidence": "high"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "haze",
+    "confidence": "med"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "2 poles, diagonal cable crossing right half of view, in_carriageway n",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "4, on median pole and left commercial side",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "6+, encroaching n",
+    "confidence": "low"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.06,
+    "y": 0.6,
+    "kind": "pole_base",
+    "desc": "base of viaduct pier P-6 with red-white chevron stripes, left edge",
+    "confidence": "high"
+   },
+   {
+    "x": 0.464,
+    "y": 0.29,
+    "kind": "pole_base",
+    "desc": "sign/hoarding pole base at median edge, center",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.49,
+    "y": 0.435,
+    "kind": "kerb",
+    "desc": "median kerb nose near truck path",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.415,
+    "y": 0.985,
+    "kind": "lane_marking_corner",
+    "desc": "white lane line meeting bottom edge center",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.725,
+    "y": 0.995,
+    "kind": "road_edge",
+    "desc": "white edge line at bottom right of frame",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.8,
+    "y": 0.79,
+    "kind": "kerb",
+    "desc": "right side kerb edge near parked scooters",
+    "confidence": "low"
+   },
+   {
+    "x": 0.66,
+    "y": 0.4,
+    "kind": "road_edge",
+    "desc": "far carriageway edge corner right of median",
+    "confidence": "low"
+   },
+   {
+    "x": 0.115,
+    "y": 0.935,
+    "kind": "kerb",
+    "desc": "left kerb at bottom near pier base",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 8,
+    "bus_or_truck": 4,
+    "auto_rickshaw": 4,
+    "two_wheeler": 12,
+    "cycle": 0,
+    "pedestrians": 10
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Camera appears mounted on/beside an elevated viaduct pier (marked P-6, red-white chevron protection), consistent with Kanpur Metro corridor through Mandhana. A diagonal cable/wire crosses the right half of the frame. Large political advertisement banner fixed to median pole; Z Square Mall hoarding on median. Left side has active commercial stalls and parked vehicles on an unpaved service area; right side unpaved shoulder used to park two-wheelers. No signals, crosswalk or stop line visible at the junction area. Overlay date reads 2026."
+ }
+}

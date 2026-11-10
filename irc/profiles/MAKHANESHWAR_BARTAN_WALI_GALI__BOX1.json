@@ -1,0 +1,8 @@
+{
+ "camera": "MAKHANESHWAR_BARTAN_WALI_GALI__BOX1",
+ "capture_time": "2026-10-21T12:21:25.357456+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "e front\", \"confidence\": \"low\"}\n ],\n \"traffic_snapshot\": {\n   \"vehicles_visible\": {\"car\": 0, \"bus_or_truck\": 0, \"auto_rickshaw\": 0, \"two_wheeler\": 4, \"cycle\": 0, \"pedestrians\": 2},\n   \"current_density\": \"free_flow\"\n },\n \"notes\": \"Camera looks along a commercial street mid-block; the actual junction is not in this frame (occluded by dense foreground foliage top/left). Ground-floor shops (general store with hanging sachets, stacked Amul crates on the forecourt, closed 'Insurance Point/Associates' shutter, Hindi signboard with phone) indicate commercial frontage, likely mixed with residences above"
+}

@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Daytime elevated view from Bada Chauraha along a divided commercial arterial, with the left carriageway heavily queued and the right carriageway moving past a signalised zebra crossing.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.82,
+    "usability_for_analytics": "good",
+    "issues": [
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 905,
+      "y": 835,
+      "kind": "pole_base",
+      "desc": "traffic signal pole base on central median",
+      "confidence": "high"
+    },
+    {
+      "x": 935,
+      "y": 635,
+      "kind": "pole_base",
+      "desc": "small signboard pole base on median",
+      "confidence": "medium"
+    },
+    {
+      "x": 895,
+      "y": 990,
+      "kind": "kerb",
+      "desc": "median nose black-yellow kerb at bottom",
+      "confidence": "high"
+    },
+    {
+      "x": 1105,
+      "y": 900,
+      "kind": "crosswalk_corner",
+      "desc": "near-left corner of zebra crossing",
+      "confidence": "high"
+    },
+    {
+      "x": 1440,
+      "y": 1000,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner mid crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 1505,
+      "y": 580,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane line on right carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1710,
+      "y": 395,
+      "kind": "road_edge",
+      "desc": "right kerb where footpath meets carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 800,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "left kerb edge of central planted median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1825,
+      "y": 250,
+      "kind": "building_corner",
+      "desc": "corner of black-yellow striped roadside wall",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:59; From Bada Chauraha"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 13,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 11,
+      "two_wheeler": 18,
+      "cycle": 0,
+      "pedestrians": 12
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear day view with signal pole, planted median kerb, zebra crossing and lane dashes spanning near-to-far field gives many fixed landmarks.",
+  "_camera_id": "cmty6jzze006vo3fi5ol58zzt",
+  "_camera_name": "KARSET CHAURAHA (PARADE CHAURAHA)_Box4",
+  "_lat": "26.47428",
+  "_lng": "80.3447",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KARSET_CHAURAHA_PARADE_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T17:43:11+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6315,
+    "prompt_tokens": 3498,
+    "total_tokens": 9813
+  }
+}

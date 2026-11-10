@@ -1,0 +1,8 @@
+{
+ "camera": "BARRA_BYPAS_CHAURAHA__BOX2",
+ "capture_time": "2026-10-16T16:02:12.836358+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "\"present\", \"confidence\": \"low\"},\n   \"E6_metro_access\": {\"state\": \"not_visible\"}\n },\n \"markings\": {\n   \"F1_centre_line\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"low\"},\n   \"F2_lane_lines\": {\"state\": \"present\", \"value\": \"missing\", \"confidence\": \"med\"},\n   \"F3_edge_lines\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"low\"},\n   \"F4_no_overtaking_double\": {\"state\": \"not_visible\"},\n   \"F5_stop_line\": {\"state\": \"present\", \"value\": \"missing, per arm\", \"confidence\": \"low\"},\n   \"F6_give_way_line\": {\"state\": \"not_visible\"},\n   \"F7_zebra_marking\": {\"state\": \"present\", \"value\": \"present"
+}

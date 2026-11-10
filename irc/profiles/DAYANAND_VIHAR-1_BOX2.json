@@ -1,0 +1,8 @@
+{
+ "camera": "DAYANAND_VIHAR-1_BOX2",
+ "capture_time": "2026-10-16T16:02:52.837027+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " \"absent\", \"value\": \"\", \"confidence\": \"low\"},\n   \"F11_kerb_painting\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"low\"},\n   \"F12_parking_bays\": {\"state\": \"present\", \"value\": 0, \"confidence\": \"med\"},\n   \"F13_bus_stop_lane_marking\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"F14_cycle_lane_marking\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"F15_rumble_transverse_bars\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"F16_speed_hump_marking\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"F17_keep_clear_box\": {\"state\": \"not_visible\", \"confidence\": \"low\"},\n   \"F18_object_markers\": {\"state\":"
+}

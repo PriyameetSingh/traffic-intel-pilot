@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a divided urban arterial at ITI Tiraha with a concrete-block median, mixed traffic on both carriageways and roadside stalls/parked vehicles encroaching the left side.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1008,
+      "y": 982,
+      "kind": "kerb",
+      "desc": "black-yellow painted median barrier corner at bottom center",
+      "confidence": "high"
+    },
+    {
+      "x": 958,
+      "y": 735,
+      "kind": "kerb",
+      "desc": "concrete median block corner mid-frame",
+      "confidence": "high"
+    },
+    {
+      "x": 920,
+      "y": 560,
+      "kind": "kerb",
+      "desc": "concrete median block corner upper-mid",
+      "confidence": "medium"
+    },
+    {
+      "x": 880,
+      "y": 410,
+      "kind": "kerb",
+      "desc": "stone/concrete median block near start of divider",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 760,
+      "kind": "lane_marking_corner",
+      "desc": "dashed white lane line on left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 990,
+      "y": 280,
+      "kind": "pole_base",
+      "desc": "base of yellow metal frame/sign structure beside median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1570,
+      "y": 345,
+      "kind": "road_edge",
+      "desc": "right carriageway edge where bitumen meets earthen shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 250,
+      "y": 455,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at shoulder near parked two-wheelers",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:50 ; From ITI Tiraha"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 7,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 2,
+      "two_wheeler": 7,
+      "cycle": 2,
+      "pedestrians": 7
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Concrete median blocks and the dashed lane line run deep into the scene, giving many fixed well-spread GCPs across both carriageways despite a thin cable occlusion.",
+  "_camera_id": "cmty6ld9g00apo3fivckrj834",
+  "_camera_name": "PANDU NAGAR CHAURAHA _Box4",
+  "_lat": "26.41313",
+  "_lng": "80.32536",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PANDU_NAGAR_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T18:02:10+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6321,
+    "prompt_tokens": 3498,
+    "total_tokens": 9819
+  }
+}

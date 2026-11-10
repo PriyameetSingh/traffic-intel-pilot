@@ -1,0 +1,8 @@
+{
+ "camera": "HALLET_HOSPITAL_GATE_TIRAHA_BOX2",
+ "capture_time": "2026-10-23T11:26:46.821969+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "ructed\" low (clutter). G5 state \"present\" value \"missing\" low (traffic signs missing). G6 state \"absent\" value \"0, none, visibility ok\" med. G8 absent. G9 absent low.\n\nKerbside: H1 present value \"parallel, both sides (predominantly right)\" med. H3 present value string low. H5 present value \"on carriageway\" med (also footpath; note). H7 present value \"0 on carriageway; shopfront displays on right footpath\" low. H9 not_visible. I1 absent value \"absent\". I2 absent. I3 absent low. I4 absent. I5 absent value \"absent\". I6 present value string low. I7 absent.\n\nPavement: J1 present bituminous high. J2"
+}

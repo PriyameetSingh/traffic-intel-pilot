@@ -1,0 +1,138 @@
+{
+  "scene_summary": "Elevated daytime view of a two-way urban mid-block road with a zebra crossing, light free-flow traffic, parked vehicles on the left edge, and pedestrians on the right footpath beneath a large commercial banner.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 600,
+      "y": 918,
+      "kind": "crosswalk_corner",
+      "desc": "bottom of leftmost zebra stripe",
+      "confidence": "high"
+    },
+    {
+      "x": 706,
+      "y": 762,
+      "kind": "crosswalk_corner",
+      "desc": "top of second zebra stripe from left",
+      "confidence": "medium"
+    },
+    {
+      "x": 895,
+      "y": 900,
+      "kind": "crosswalk_corner",
+      "desc": "bottom of central zebra stripe",
+      "confidence": "high"
+    },
+    {
+      "x": 1072,
+      "y": 812,
+      "kind": "crosswalk_corner",
+      "desc": "mid zebra stripe corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1265,
+      "y": 878,
+      "kind": "crosswalk_corner",
+      "desc": "bottom of right-of-centre zebra stripe",
+      "confidence": "high"
+    },
+    {
+      "x": 1625,
+      "y": 862,
+      "kind": "crosswalk_corner",
+      "desc": "bottom of rightmost zebra stripe",
+      "confidence": "high"
+    },
+    {
+      "x": 1490,
+      "y": 742,
+      "kind": "crosswalk_corner",
+      "desc": "top of rightmost zebra stripe",
+      "confidence": "medium"
+    },
+    {
+      "x": 452,
+      "y": 1005,
+      "kind": "road_edge",
+      "desc": "left carriageway edge near bottom of frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 1435,
+      "y": 565,
+      "kind": "kerb",
+      "desc": "right footpath kerb near woman in red",
+      "confidence": "medium"
+    },
+    {
+      "x": 1572,
+      "y": 476,
+      "kind": "pole_base",
+      "desc": "banner/sign pole base by pedestrian group",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:39; From Manoj Hotel"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 3,
+      "cycle": 0,
+      "pedestrians": 10
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed landmarks (zebra corners, kerbs, pole bases, road edge) span the carriageway with a clear stable view.",
+  "_camera_id": "cmty6lbds00ajo3finl5znbft",
+  "_camera_name": "PAC MOD  CHAURAHA_BOX2",
+  "_lat": "26.423283",
+  "_lng": "80.372333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PAC_MOD_CHAURAHA_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:59:11+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4633,
+    "prompt_tokens": 3498,
+    "total_tokens": 8131
+  }
+}

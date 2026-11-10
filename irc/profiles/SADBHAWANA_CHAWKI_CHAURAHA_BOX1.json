@@ -1,0 +1,408 @@
+{
+ "camera": "SADBHAWANA_CHAWKI_CHAURAHA_BOX1",
+ "capture_time": "2026-10-16T16:07:43.802024+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:07:39; From Pared",
+   "usability_for_analytics": "good",
+   "issues": []
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": true
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "far main carriageway (left-right, beyond concrete median)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "divided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "barrier"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "present"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor"
+    }
+   },
+   {
+    "arm_label": "near junction mouth / carriageway (foreground, camera side)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "present"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "absent"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no"
+   },
+   "D5_kerb_ramps": {
+    "state": "absent"
+   },
+   "D6_tactile_paving": {
+    "state": "absent"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "absent"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "absent"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "absent"
+   },
+   "E3_bus_shelter": {
+    "state": "absent"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "present"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none, faded"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent"
+   },
+   "F10_word_messages": {
+    "state": "absent"
+   },
+   "F11_kerb_painting": {
+    "state": "absent"
+   },
+   "F12_parking_bays": {
+    "state": "absent"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 100% worn"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible"
+   },
+   "G6_signal_heads": {
+    "state": "absent",
+    "value": "0"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, both sides"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "auto_rickshaw 4, two_wheeler 6, cycle_rickshaw 1"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "6, on footpath and carriageway edge"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "cracks, patches, edge_break"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, stalls, vegetation"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "multiple (~6) overhead cables crossing above carriageway, poles at edge, in_carriageway n"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "2, left roadside board and shopfront/awning boards"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "several (3+), behind far-side shops, encroaching n"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1240,
+    "y": 700,
+    "kind": "other",
+    "desc": "concrete median barrier terminal nose (near end)",
+    "confidence": "high"
+   },
+   {
+    "x": 1000,
+    "y": 585,
+    "kind": "kerb",
+    "desc": "concrete median barrier base, mid",
+    "confidence": "medium"
+   },
+   {
+    "x": 760,
+    "y": 470,
+    "kind": "kerb",
+    "desc": "concrete median barrier base",
+    "confidence": "medium"
+   },
+   {
+    "x": 520,
+    "y": 330,
+    "kind": "road_edge",
+    "desc": "median barrier start at far carriageway edge (left)",
+    "confidence": "medium"
+   },
+   {
+    "x": 820,
+    "y": 20,
+    "kind": "building_corner",
+    "desc": "shuttered shop building corner, top center",
+    "confidence": "medium"
+   },
+   {
+    "x": 1410,
+    "y": 230,
+    "kind": "building_corner",
+    "desc": "shop plinth corner under green awning (far side)",
+    "confidence": "low"
+   },
+   {
+    "x": 1865,
+    "y": 455,
+    "kind": "building_corner",
+    "desc": "permanent shop structure corner, right edge",
+    "confidence": "low"
+   },
+   {
+    "x": 35,
+    "y": 225,
+    "kind": "road_edge",
+    "desc": "far-left junction corner where median/shoulder meet",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 5,
+    "two_wheeler": 12,
+    "cycle": 2,
+    "pedestrians": 15
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Divided main road runs left-right with precast concrete Jersey median barrier; barrier terminates at the junction mouth (median opening) which two-wheelers/autos use to cross. Near (camera) side is a wide unmarked junction mouth heavily encroached by a fruit stall (bottom-left), an informal auto-rickshaw stand and parked two-wheelers; far side has continuous shopfronts with awnings/umbrellas and hawkers on the shoulder. No carriageway markings, zebra, stop/give-way lines, signals or legible regulatory/warning signs are visible; control appears uncontrolled. Numerous overhead cables cross the view. Overlay is future-dated (10-16-2026) and camera label reads 'From Pared'. Single white hatchback on far carriageway; traffic otherwise dominated by two-wheelers and auto-rickshaws, flowing but with friction from parking/stalls."
+ }
+}

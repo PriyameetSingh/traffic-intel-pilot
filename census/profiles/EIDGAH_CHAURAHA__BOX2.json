@@ -1,0 +1,132 @@
+{
+  "scene_summary": "Hazy daytime view along a divided commercial arterial with a planted median, signal pole and zebra crossing, with mixed two-wheeler/auto/pedestrian traffic and shop-front encroachment on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.68,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 942,
+      "y": 650,
+      "kind": "pole_base",
+      "desc": "traffic signal pole base at median",
+      "confidence": "high"
+    },
+    {
+      "x": 858,
+      "y": 540,
+      "kind": "kerb",
+      "desc": "planted median nose/kerb end",
+      "confidence": "high"
+    },
+    {
+      "x": 1255,
+      "y": 700,
+      "kind": "crosswalk_corner",
+      "desc": "near corner of zebra crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 1530,
+      "y": 820,
+      "kind": "crosswalk_corner",
+      "desc": "far corner of zebra crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 585,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "median kerb along left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 30,
+      "y": 905,
+      "kind": "pole_base",
+      "desc": "utility pole base with sign at left edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1665,
+      "y": 255,
+      "kind": "building_corner",
+      "desc": "corner of commercial building by NB Motors",
+      "confidence": "medium"
+    },
+    {
+      "x": 1450,
+      "y": 545,
+      "kind": "kerb",
+      "desc": "footpath kerb in front of shops",
+      "confidence": "medium"
+    },
+    {
+      "x": 330,
+      "y": 1000,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at bottom of frame",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "01-01-1970 Thu 04:51:55; From Harsh Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 1,
+      "two_wheeler": 10,
+      "cycle": 1,
+      "pedestrians": 7
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed landmarks (signal pole, median kerb, crosswalk, building corners) span the frame, but heavy cable occlusion, haze and faded markings cap confidence.",
+  "_camera_id": "cmty6imue0038o3fib15npnf8",
+  "_camera_name": "EIDGAH CHAURAHA _BOX2",
+  "_lat": "26.475722",
+  "_lng": "80.326444",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "EIDGAH_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:30:03+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6381,
+    "prompt_tokens": 3498,
+    "total_tokens": 9879
+  }
+}

@@ -1,0 +1,1452 @@
+[
+  {
+    "name": "ARRA ROAD EXIT_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ARRA ROAD EXIT_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ARRA ROAD EXIT_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ARRA ROAD EXIT_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "2 PURANI CHUNGI JAJMAU_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ATAL GHAT_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ATAL GHAT_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "2 PURANI CHUNGI JAJMAU_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BADA CHAURAHA (GPO)_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "2 PURANI CHUNGI JAJMAU_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "2 PURANI CHUNGI JAJMAU_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BADA CHAURAHA (GPO)_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BADA CHAURAHA (GPO)_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAGAHI CHOWK TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAGAHI CHOWK TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BADA CHAURAHA (GPO)_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAGAHI CHOWK TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAGIYA CROSSING_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAGIYA CROSSING_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAGAHI CHOWK TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAGIYA CROSSING_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAKAR GANJ CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAGIYA CROSSING_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAKAR GANJ CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAKARMANDI RAWATPUR_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAKAR GANJ CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAKAR GANJ CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAKARMANDI RAWATPUR_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAKARMANDI RAWATPUR_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BAKARMANDI RAWATPUR_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BANK OF BARODA CHAURAHA FAZALGANJ _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BANK OF BARODA CHAURAHA FAZALGANJ _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BANK OF BARODA CHAURAHA FAZALGANJ _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BANK OF BARODA CHAURAHA FAZALGANJ _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BARADEVI_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BARADEVI_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BARADEVI_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BARADEVI_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BHATIA TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BHATIA TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BHATIA TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BITHOOR ROAD TIRAHA (On VMSB Pole)_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "C.T.I TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BHATIA TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "BITHOOR ROAD TIRAHA (On VMSB Pole)_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAAR KAMBHA CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAAR KAMBHA CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAAR KAMBHA CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAAR KAMBHA CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAKERI STATION ROAD _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAKERI STATION ROAD _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAKERI STATION ROAD _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAWLA MARKET CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAKERI STATION ROAD _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "CHAWLA MARKET CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "COCA COLA CHAURAHA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "COOPER GANJ TIRAHA_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "COOPER GANJ TIRAHA_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "COOPER GANJ TIRAHA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "COOPER GANJ TIRAHA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DARSHAN PURVA CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DEPUTY PADAV CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DEPUTY PADAV CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DEEP TAKIES TIRAHA_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DEPUTY PADAV CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DEPUTY PADAV CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DOUBLE PULIYA TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DOUBLE PULIYA TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DOUBLE PULIYA TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "DOUBLE PULIYA TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "FAZAL GANJ CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "FAZAL GANJ CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "FAZAL GANJ CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "FAZAL GANJ CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GANGA BARRAGE (ITMS Pole)_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GANGA BARRAGE (ITMS Pole)_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GANGA BARRAGE 2 (Electric Pole)_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GHANTAGHAR JUNCTION _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GHANTAGHAR JUNCTION _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GHANTAGHAR JUNCTION _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GHANTAGHAR JUNCTION _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GOL CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GOL CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GOL CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GOPALA TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GOPALA TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GOPALA TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "GOPALA TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HALIM COLLEGE CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HALIM COLLEGE CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HARVANSH RAI CHOWK_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HARVANSH RAI CHOWK_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HIKVISION DS-2DE7330IW-AE (C)",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HIKVISION DS-2DE7330IW-AE (C)",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HIKVISION DS-2DE7330IW-AE (C)",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HIKVISION DS-2DE7330IW-AE (C)",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "HIKVISION DS-2DE7330IW-AE (C)",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ITI  TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ITI  TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ITI  TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ITI  TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "J K PRATHAM_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "J K PRATHAM_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "J K PRATHAM_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JAGAI PURWA CHOWK  LAL BANGLA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JAJMAU BRIDGE_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JAJMAU BRIDGE_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JAJMAU BRIDGE_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JAJMAU BRIDGE_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JANTA NAGAR_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JANTA NAGAR_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JANTA NAGAR_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JANTA NAGAR_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JARAULI PHASE 1_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JARAULI PHASE 1_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JARAULI PHASE 1_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JARAULI PHASE 1_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JARAULI PHASE 2_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JARAULI PHASE 2_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JARAULI PHASE 2_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JARAULI PHASE 2_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JHASI KANPUR HIGHWAY BRIDGE_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JHASI KANPUR HIGHWAY BRIDGE_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JHASI KANPUR HIGHWAY BRIDGE_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "JHASI KANPUR HIGHWAY BRIDGE_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KARGIL PARK _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KESHAV NAGAR NAHARIA_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KESHAV NAGAR NAHARIA_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KESHAV NAGAR NAHARIA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KIDWAI NAGAR CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KESHAV NAGAR NAHARIA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KIDWAI NAGAR CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KIDWAI NAGAR CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KIDWAI NAGAR CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KIDWAI NAGAR SIDE NO.1 CHAURAHA_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KIDWAI NAGAR SIDE NO.1 CHAURAHA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KIDWAI NAGAR SIDE NO.1 CHAURAHA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 1 OFFICE  (Electric Pole)_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 1 OFFICE  (Electric Pole)_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 2 OFFICE _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 2 OFFICE _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 4 OFFICE_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 5 OFFICE_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 5 OFFICE_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 5 OFFICE_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 5 OFFICE_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 6 OFFICE _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 6 OFFICE _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC ZONAL - 6 OFFICE _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC Zonal - 3 OFFICE _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC Zonal - 3 OFFICE _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC Zonal - 3 OFFICE _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KMC Zonal - 3 OFFICE _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KOYLA NAGAR CHOWKI_EXIT_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KOYLA NAGAR CHOWKI_EXIT_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KOYLA NAGAR CHOWKI_EXIT_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "KOYLA NAGAR CHOWKI_EXIT_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "LAL IMLI CHAURAHA_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "LAL IMLI CHAURAHA_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "LAL IMLI CHAURAHA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "LAL IMLI CHAURAHA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "LENIN PARK CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "LENIN PARK CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "LENIN PARK CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "LENIN PARK CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAINA WATI MARG EXIT(Electric Pole)_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAINA WATI MARG EXIT(Electric Pole)_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAINA WATI MARG EXIT(Electric Pole)_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAINA WATI MARG EXIT(Electric Pole)_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAINAWATI MARG TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAINAWATI MARG TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAINAWATI MARG TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAINAWATI MARG TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAKHANESHWAR (BARTAN WALI GALI)_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MAKHANESHWAR (BARTAN WALI GALI)_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MG COLLEGE CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MIG TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MIG TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MIG TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MIG TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MILITARY CAMP CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MILITARY CAMP CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MILITARY CAMP CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MILITARY CAMP CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "MOTI JHEEL GATE CHAURAHA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NAMAK FACTORY CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NAMAK FACTORY CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NAMAK FACTORY CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NAMAK FACTORY CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NAND LAL CHAURAHA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NEER JHEER CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NEER JHEER CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NEER JHEER CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "NEER JHEER CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "OLD POST OFFICE RAWATPUR_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "OLD POST OFFICE RAWATPUR_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "OLD POST OFFICE RAWATPUR_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "OLD POST OFFICE RAWATPUR_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "PADAM TOWER_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "PADAM TOWER_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "PADAM TOWER_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "PADAM TOWER_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "PANDU NAGAR CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "PANKI MANDIR CCTV_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "PASHUPATI NAGAR CHAURAHA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "POST-MARTAM HOUSE TIRAHA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAJEEV PETROL PUMP CHAURAHA_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAM GOPAL CHAURAHA 1_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAM GOPAL CHAURAHA 1_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAM GOPAL CHAURAHA 1_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAM GOPAL CHAURAHA 1_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAMLALA MANDIR_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAMLALA MANDIR_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAMLALA MANDIR_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RAMLALA MANDIR_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "RANI GHAT _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SACHAN GUEST HOUSE CHAURAHA_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SACHAN GUEST HOUSE CHAURAHA_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SACHAN GUEST HOUSE CHAURAHA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SACHAN GUEST HOUSE CHAURAHA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SADBHAWANA CHAWKI CHAURAHA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SANGEET TALKIES TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SANGEET TALKIES TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SANGEET TALKIES TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SANGEET TALKIES TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SARSAIYA GHAT CHOURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SHANIDEV MANDIR TIRAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SHANIDEV MANDIR TIRAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SHANIDEV MANDIR TIRAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SHANIDEV MANDIR TIRAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SWARUP NAGAR CHAURAHA 2_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "TAAT MILL CHAURAHA (ITMS Pole accidental)_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "TAAT MILL CHAURAHA (ITMS Pole accidental)_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "TAFCO PARMAT CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "TAFCO PARMAT CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "TIKARIYA_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "TIKARIYA_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "TIKARIYA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "TIKARIYA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "VANDE MATRAM _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "YADAV MARKET_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "YADAV MARKET_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "YADAV MARKET_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "YADAV MARKET_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "YASHODA NAGAR CHAURAHA _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "YASHODA NAGAR CHAURAHA _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "YASHODA NAGAR CHAURAHA _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "YASHODA NAGAR CHAURAHA _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ZAREEB CHOWKI _BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ZAREEB CHOWKI _BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ZAREEB CHOWKI _Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ZAREEB CHOWKI _PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ZOO TIRAHA_BOX1",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ZOO TIRAHA_Box4",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ZOO TIRAHA_BOX2",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "ZOO TIRAHA_PTZ",
+    "stage": "snapshot",
+    "error": "no_frame_or_small"
+  },
+  {
+    "name": "SWARUP NAGAR CHAURAHA-1 _PTZ",
+    "stage": "snapshot",
+    "error": "timeout"
+  },
+  {
+    "name": "BAKAR MANDI DHAL CHAURAHA_BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "DAV COLLEGE_BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "DAV COLLEGE_PTZ",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "C.T.I TIRAHA _Box4",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "COCA COLA CHAURAHA_BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "COCA COLA CHAURAHA_Box4",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GANGA BARRAGE (ITMS Pole)_BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GREEN PARK CHAURAHA_BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GREEN PARK CHAURAHA_BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "HALLET HOSPITAL GATE TIRAHA_BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GREEN PARK CHAURAHA_Box4",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GUTAIYA CROSSING TIRAHA _BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GUTAIYA CROSSING TIRAHA _PTZ",
+    "stage": "vlm",
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  {
+    "name": "GUMTI NO.5 CHAURAHA _BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GUTAIYA CROSSING TIRAHA _Box4",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "HALLET HOSPITAL GATE TIRAHA_Box4",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GUMTI NO.5 CHAURAHA _BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "GUTAIYA CROSSING TIRAHA _BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "HALLET HOSPITAL GATE TIRAHA_PTZ",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "HANUMAN MANDIR/TRIMURTI MANDIR_BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "HANUMAN MANDIR/TRIMURTI MANDIR_Box4",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "HANUMAN MANDIR/TRIMURTI MANDIR_PTZ",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "JAGAI PURWA CHOWK  LAL BANGLA_BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "JAGAI PURWA CHOWK  LAL BANGLA_BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "KARGIL PARK _BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "JHARI BABA MOD _BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "JHARI BABA MOD _BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "JHARI BABA MOD _Box4",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "MAHILA THANA TIRAHA _BOX1",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "KIDWAI NAGAR SIDE NO.1 CHAURAHA_BOX2",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "JHARI BABA MOD _PTZ",
+    "stage": "vlm",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  {
+    "name": "POST-MARTAM HOUSE TIRAHA_BOX2",
+    "stage": "vlm",
+    "error": "unparsable response"
+  },
+  {
+    "name": "SILVERTON TIRAHA _PTZ",
+    "stage": "vlm",
+    "error": "unparsable response"
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime elevated view of a divided arterial near Yashoda Nagar with a striped concrete median barrier, mixed two-wheeler and auto-rickshaw traffic, and encroaching roadside stalls on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.82,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 814,
+      "y": 466,
+      "kind": "kerb",
+      "desc": "near nose of striped concrete median barrier",
+      "confidence": "high"
+    },
+    {
+      "x": 420,
+      "y": 176,
+      "kind": "kerb",
+      "desc": "far start of striped concrete median barrier",
+      "confidence": "medium"
+    },
+    {
+      "x": 292,
+      "y": 112,
+      "kind": "kerb",
+      "desc": "yellow-black kerb segment on far carriageway edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1480,
+      "y": 840,
+      "kind": "manhole",
+      "desc": "rectangular manhole cover on near carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 820,
+      "y": 945,
+      "kind": "manhole",
+      "desc": "dark rectangular road patch bottom center",
+      "confidence": "low"
+    },
+    {
+      "x": 1612,
+      "y": 452,
+      "kind": "other",
+      "desc": "large tree trunk base at right road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1070,
+      "y": 246,
+      "kind": "other",
+      "desc": "tree trunk base beside service lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 1300,
+      "y": 400,
+      "kind": "road_edge",
+      "desc": "paved shoulder edge at encroaching stall line",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:52; From Yashoda Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 4,
+      "two_wheeler": 8,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Concrete median barrier plus manholes give fixed scale and good spread, but no lane paint or crosswalk and a wire across the upper frame cap it at medium.",
+  "_camera_id": "cmty6ljot00bbo3finiajtp7v",
+  "_camera_name": "PASHUPATI NAGAR CHAURAHA_BOX1",
+  "_lat": "26.46939314",
+  "_lng": "80.2380332",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PASHUPATI_NAGAR_CHAURAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T18:05:01+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7009,
+    "prompt_tokens": 3498,
+    "total_tokens": 10507
+  }
+}

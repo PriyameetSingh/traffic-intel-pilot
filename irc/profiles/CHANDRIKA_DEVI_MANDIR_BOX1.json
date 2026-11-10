@@ -1,0 +1,460 @@
+{
+ "camera": "CHANDRIKA_DEVI_MANDIR_BOX1",
+ "capture_time": "2026-10-16T16:02:32.283983+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:02:28; From Anwerganj",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "cable_occlusion",
+    "tilted",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 1,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "not_visible",
+    "value": "uncontrolled",
+    "confidence": "low"
+   },
+   "A7_channelised": {
+    "state": "not_visible",
+    "value": false,
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "not_visible",
+    "value": "none",
+    "confidence": "low"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "right arm, partially visible past banner",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "low"
+    },
+    "B2_lanes_per_direction": {
+     "state": "not_visible",
+     "value": 0,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "not_visible",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "not_visible",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B9_median_opening": {
+     "state": "not_visible",
+     "value": "absent",
+     "confidence": "low"
+    },
+    "B11_service_road": {
+     "state": "not_visible",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "not_visible",
+     "value": "none, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible",
+    "value": "none, per arm",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": "present_poor",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": "zebra",
+    "confidence": "low"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": "present, countdown no, push_button no",
+    "confidence": "low"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "not_visible",
+    "value": "none",
+    "confidence": "low"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": "kerbside, near_side",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible",
+    "value": "none",
+    "confidence": "low"
+   },
+   "F2_lane_lines": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F3_edge_lines": {
+    "state": "not_visible",
+    "value": "none, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": "missing, per arm",
+    "confidence": "low"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": "through, condition unknown",
+    "confidence": "low"
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": "STOP which seen",
+    "confidence": "low"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": "black_white, faded",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "not_visible",
+    "value": "0",
+    "confidence": "low"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": "white standard ok",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "not_visible",
+    "value": "missing, est % worn unknown",
+    "confidence": "low"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": "no_parking which seen",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": "junction_ahead which seen",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": "0, position unknown, visibility obstructed",
+    "confidence": "low"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "not_visible",
+    "value": "parallel, right side",
+    "confidence": "low"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "1 car, 1 two_wheeler stationary this frame",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "not_visible",
+    "value": "on carriageway",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "not_visible",
+    "value": "0, on footpath",
+    "confidence": "low"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible",
+    "value": "present, marked n, signed n",
+    "confidence": "low"
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible",
+    "value": "informal_ad_barricades",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": "pole type unknown, spacing unknown",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "med"
+   },
+   "J2_surface_defects": {
+    "state": "not_visible",
+    "value": "patches which seen",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible",
+    "value": "0 visible, flush",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "hoardings",
+    "confidence": "high"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "2+ cables crossing frame diagonally, in_carriageway n",
+    "confidence": "high"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "1 large festival banner foreground occluding view, shop signboards background right",
+    "confidence": "high"
+   },
+   "M3_trees": {
+    "state": "not_visible",
+    "value": "0, encroaching n",
+    "confidence": "low"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "value": "yellow wall left side",
+    "confidence": "med"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 430,
+    "y": 1075,
+    "kind": "pole_base",
+    "desc": "vertical banner support pole base, bottom left",
+    "confidence": "medium"
+   },
+   {
+    "x": 400,
+    "y": 640,
+    "kind": "building_corner",
+    "desc": "yellow wall/pillar vertical edge, left side",
+    "confidence": "medium"
+   },
+   {
+    "x": 1500,
+    "y": 960,
+    "kind": "kerb",
+    "desc": "road/kerb point near white car front wheel",
+    "confidence": "low"
+   },
+   {
+    "x": 1905,
+    "y": 895,
+    "kind": "road_edge",
+    "desc": "right edge of visible carriageway",
+    "confidence": "low"
+   },
+   {
+    "x": 1150,
+    "y": 1075,
+    "kind": "road_edge",
+    "desc": "bottom center road surface point",
+    "confidence": "low"
+   },
+   {
+    "x": 1545,
+    "y": 215,
+    "kind": "building_corner",
+    "desc": "background shop building corner, right",
+    "confidence": "medium"
+   },
+   {
+    "x": 1390,
+    "y": 50,
+    "kind": "building_corner",
+    "desc": "yellow structure corner, background top",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 1,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Frame dominated (~60%) by a large orange 'Shri Ramleela Committee' festival banner erected directly in front of the lens, plus diagonal cables crossing the view; junction geometry, markings, signs and signals cannot be assessed until banner is removed. White Hyundai (UP78HA4209) and a blue two-wheeler visible on the right arm; background shows commercial shops with Hindi signboards and debris near the kerb. Location overlay reads 'From Anwerganj' (Anwarganj, Kanpur)."
+ }
+}

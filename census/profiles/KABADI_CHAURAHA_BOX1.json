@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Busy commercial street with mixed moving traffic, vehicles parked along both kerbs, and shopfronts lining the road under hazy afternoon light.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 4,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 142,
+      "y": 705,
+      "kind": "pole_base",
+      "desc": "utility pole base on left footpath edge",
+      "confidence": "high"
+    },
+    {
+      "x": 360,
+      "y": 900,
+      "kind": "road_edge",
+      "desc": "left kerb where footpath meets carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 755,
+      "y": 820,
+      "kind": "manhole",
+      "desc": "round manhole cover mid-carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1210,
+      "y": 660,
+      "kind": "lane_marking_corner",
+      "desc": "dashed white lane line segment center road",
+      "confidence": "medium"
+    },
+    {
+      "x": 1190,
+      "y": 740,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane marking lower center of road",
+      "confidence": "medium"
+    },
+    {
+      "x": 1655,
+      "y": 610,
+      "kind": "kerb",
+      "desc": "right road edge beside parked scooters",
+      "confidence": "medium"
+    },
+    {
+      "x": 1810,
+      "y": 905,
+      "kind": "pole_base",
+      "desc": "pole base behind green auto-rickshaw at right edge",
+      "confidence": "low"
+    },
+    {
+      "x": 240,
+      "y": 360,
+      "kind": "building_corner",
+      "desc": "shopfront building corner on left side",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:51 ; From Darshan Purwa"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 11,
+      "bus_or_truck": 3,
+      "auto_rickshaw": 4,
+      "two_wheeler": 16,
+      "cycle": 1,
+      "pedestrians": 8
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "enough fixed landmarks (poles, kerbs, manhole, building corners) well spread with long visible road span => high",
+  "_camera_id": "cmty6jxej006lo3fify130sqf",
+  "_camera_name": "KABADI CHAURAHA_BOX1",
+  "_lat": "26.464519",
+  "_lng": "80.311614",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KABADI_CHAURAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:38:32+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3550,
+    "prompt_tokens": 3498,
+    "total_tokens": 7048
+  }
+}

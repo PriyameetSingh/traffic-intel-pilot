@@ -1,0 +1,122 @@
+{
+  "scene_summary": "Daytime signalized urban junction with a faded zebra crossing, green signal, and dense mixed traffic queued across multiple lanes while a pedestrian crosses.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 82,
+      "y": 905,
+      "kind": "pole_base",
+      "desc": "traffic-signal pole base with black-white chevron and yellow band at near-left corner",
+      "confidence": "high"
+    },
+    {
+      "x": 286,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "left median kerb edge where it meets the carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 300,
+      "y": 470,
+      "kind": "road_edge",
+      "desc": "left kerb/median line farther up the carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 352,
+      "y": 884,
+      "kind": "crosswalk_corner",
+      "desc": "lower corner of leftmost faded zebra stripe",
+      "confidence": "medium"
+    },
+    {
+      "x": 706,
+      "y": 1006,
+      "kind": "crosswalk_corner",
+      "desc": "bottom edge corner of a central zebra stripe",
+      "confidence": "medium"
+    },
+    {
+      "x": 1008,
+      "y": 806,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner just left of the crossing pedestrian",
+      "confidence": "medium"
+    },
+    {
+      "x": 1330,
+      "y": 858,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner just right of the crossing pedestrian",
+      "confidence": "medium"
+    },
+    {
+      "x": 1648,
+      "y": 792,
+      "kind": "crosswalk_corner",
+      "desc": "right end of faded zebra crossing at the carriageway edge",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:39 | From Ramadevi"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 15,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 5,
+      "two_wheeler": 11,
+      "cycle": 0,
+      "pedestrians": 5
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "clear day with fixed signal-pole base, a long kerb/median line and multiple crosswalk corners spread across the foreground, though zebra paint is faded.",
+  "_camera_id": "cmty6l9td00ado3fiyarsb21k",
+  "_camera_name": "PAC MOD  CHAURAHA_BOX1",
+  "_lat": "26.423283",
+  "_lng": "80.372333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PAC_MOD_CHAURAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T18:00:25+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7668,
+    "prompt_tokens": 3498,
+    "total_tokens": 11166
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "scene_summary": "Elevated daytime view of a wide unmarked urban carriageway with mixed two-wheeler, cycle, car and pedestrian traffic and a kerbed edge only on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "steep",
+    "ground_plane_share": 0.95,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 1745,
+      "y": 55,
+      "kind": "road_edge",
+      "desc": "top-right kerb/road edge line",
+      "confidence": "low"
+    },
+    {
+      "x": 1812,
+      "y": 150,
+      "kind": "kerb",
+      "desc": "right-side kerb at start of ramp cut",
+      "confidence": "medium"
+    },
+    {
+      "x": 1888,
+      "y": 226,
+      "kind": "kerb",
+      "desc": "corner of kerb/ramp structure on right edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1916,
+      "y": 246,
+      "kind": "road_edge",
+      "desc": "right frame edge where kerb meets road",
+      "confidence": "low"
+    },
+    {
+      "x": 1148,
+      "y": 920,
+      "kind": "manhole",
+      "desc": "dark circular patch/possible manhole lower-mid road",
+      "confidence": "low"
+    },
+    {
+      "x": 1018,
+      "y": 812,
+      "kind": "other",
+      "desc": "dark oil/road patch cluster",
+      "confidence": "low"
+    },
+    {
+      "x": 928,
+      "y": 1056,
+      "kind": "lane_marking_corner",
+      "desc": "short white mark at bottom frame edge",
+      "confidence": "low"
+    },
+    {
+      "x": 612,
+      "y": 1006,
+      "kind": "other",
+      "desc": "small road stain/patch lower-left of center",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:01:31"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 4,
+      "cycle": 1,
+      "pedestrians": 4
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Clear steep view with wide span, but almost no permanent markings; reliable GCPs limited to the right-side kerb and a few stains.",
+  "_camera_id": "cmty6hekj0000o3filfdaf1o7",
+  "_camera_name": "ARYA NAGAR CHAURAHA _PTZ",
+  "_lat": "26.483286",
+  "_lng": "80.320267",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "ARYA_NAGAR_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T17:09:28+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4939,
+    "prompt_tokens": 3498,
+    "total_tokens": 8437
+  }
+}

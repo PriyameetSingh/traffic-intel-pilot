@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Elevated view of a busy undivided commercial street with heavy two-wheeler flow, cars parked along both edges, and dense overhead power cables crossing the entire frame.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1258,
+      "y": 970,
+      "kind": "other",
+      "desc": "dark pothole/road patch on carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1712,
+      "y": 690,
+      "kind": "kerb",
+      "desc": "footpath kerb corner by parked scooters on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1524,
+      "y": 500,
+      "kind": "pole_base",
+      "desc": "utility pole base beside blue parked car",
+      "confidence": "low"
+    },
+    {
+      "x": 1128,
+      "y": 392,
+      "kind": "building_corner",
+      "desc": "front lower corner of dark multi-storey building",
+      "confidence": "medium"
+    },
+    {
+      "x": 246,
+      "y": 302,
+      "kind": "pole_base",
+      "desc": "base of VAROOZ signboard pole on left shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 880,
+      "y": 560,
+      "kind": "other",
+      "desc": "intersection of concrete pavement joints mid-road",
+      "confidence": "low"
+    },
+    {
+      "x": 330,
+      "y": 585,
+      "kind": "road_edge",
+      "desc": "left edge where shoulder parking meets carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1620,
+      "y": 820,
+      "kind": "kerb",
+      "desc": "right footpath kerb in shadow lower-right",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "From Coca Cola (bottom-right); timestamp '10-21-2026 Wed 12:..' top-left"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 8,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 22,
+      "cycle": 1,
+      "pedestrians": 6
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Good depth span with several fixed poles, building corners and kerbs, but dense cable occlusion and absent lane markings reduce reliable point picking.",
+  "_camera_id": "cmty6kp25008qo3fi6edhccuk",
+  "_camera_name": "MARIYAMPUR CHAURAHA _BOX2",
+  "_lat": "26.465389",
+  "_lng": "80.3065",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MARIYAMPUR_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-21T14:00:37+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5616,
+    "prompt_tokens": 3498,
+    "total_tokens": 9114
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime signalized divided urban arterial with amber light, mixed traffic (bus, cars, auto, many two-wheelers) and commercial encroachment on both edges.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 898,
+      "y": 712,
+      "kind": "pole_base",
+      "desc": "traffic signal pole base on median island",
+      "confidence": "high"
+    },
+    {
+      "x": 1002,
+      "y": 740,
+      "kind": "lane_marking_corner",
+      "desc": "stop line end at median nose",
+      "confidence": "high"
+    },
+    {
+      "x": 1090,
+      "y": 820,
+      "kind": "crosswalk_corner",
+      "desc": "near left corner of zebra crossing",
+      "confidence": "high"
+    },
+    {
+      "x": 1815,
+      "y": 985,
+      "kind": "crosswalk_corner",
+      "desc": "far right zebra stripe corner at frame edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 845,
+      "y": 905,
+      "kind": "kerb",
+      "desc": "median kerb near bottom end by standing pedestrian",
+      "confidence": "medium"
+    },
+    {
+      "x": 1238,
+      "y": 752,
+      "kind": "lane_marking_corner",
+      "desc": "right end of stop line before zebra",
+      "confidence": "medium"
+    },
+    {
+      "x": 1110,
+      "y": 985,
+      "kind": "lane_marking_corner",
+      "desc": "worn rectangular road marking corner bottom center",
+      "confidence": "low"
+    },
+    {
+      "x": 1052,
+      "y": 405,
+      "kind": "road_edge",
+      "desc": "solid median edge line mid-frame",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:57 ; From Nand Lal"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 9,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 1,
+      "two_wheeler": 14,
+      "cycle": 1,
+      "pedestrians": 2
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed landmarks (signal pole base, stop line, zebra corners, median kerb) well spread with good depth span and clear markings => high.",
+  "_camera_id": "cmty6iq6p003io3ficls8lgy3",
+  "_camera_name": "DEEP TAKIES TIRAHA_BOX1",
+  "_lat": "26.4415",
+  "_lng": "80.308944",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DEEP_TAKIES_TIRAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:28:14+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7522,
+    "prompt_tokens": 3498,
+    "total_tokens": 11020
+  }
+}

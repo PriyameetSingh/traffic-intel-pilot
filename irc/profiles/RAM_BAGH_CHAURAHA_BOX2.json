@@ -1,0 +1,8 @@
+{
+ "camera": "RAM_BAGH_CHAURAHA_BOX2",
+ "capture_time": "2026-10-21T12:22:16.589145+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "id (double quotes, no trailing commas).\n\nFor H3 value, I'll use a string: \"parked now: car 5, two_wheeler 4, auto_rickshaw 2, bus_or_truck 1\". Let me reconcile with traffic_snapshot totals. Parked subset: cars parked ~5 (silver sedan, white SUV, white van, red car top-right, white car top-right) =5; moving cars: WagonR, black SUV, distant white car =3 \u2192 total car 8. I earlier said car 7. Let me set traffic car = 8 (5 parked + 3 moving). And H3 parked car 5. two_wheeler parked ~4 (grey scooter center, black scooter right-mid, bike bottom-right edge, bike near clothes stall) =4; moving two_wheel"
+}

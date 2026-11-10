@@ -1,0 +1,133 @@
+{
+  "scene_summary": "Busy commercial chauraha beneath a flyover with mixed traffic of autos, two-wheelers, a car and many pedestrians, with the right footpath heavily encroached by waiting autos and vendors.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 4,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.68,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 306,
+      "y": 978,
+      "kind": "manhole",
+      "desc": "small dark oval manhole on carriageway lower-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 960,
+      "y": 783,
+      "kind": "lane_marking_corner",
+      "desc": "end of pale transverse marking across mid carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1305,
+      "y": 905,
+      "kind": "road_edge",
+      "desc": "right carriageway edge beside parked green auto",
+      "confidence": "medium"
+    },
+    {
+      "x": 1655,
+      "y": 705,
+      "kind": "kerb",
+      "desc": "right footpath kerb edge near seated vendor",
+      "confidence": "medium"
+    },
+    {
+      "x": 1842,
+      "y": 545,
+      "kind": "pole_base",
+      "desc": "base of large flyover column at right edge",
+      "confidence": "high"
+    },
+    {
+      "x": 120,
+      "y": 395,
+      "kind": "kerb",
+      "desc": "left side kerb and footpath edge by shops",
+      "confidence": "medium"
+    },
+    {
+      "x": 352,
+      "y": 205,
+      "kind": "building_corner",
+      "desc": "left background shop corner at street mouth",
+      "confidence": "medium"
+    },
+    {
+      "x": 1050,
+      "y": 160,
+      "kind": "building_corner",
+      "desc": "center background shopfront corner under flyover",
+      "confidence": "medium"
+    },
+    {
+      "x": 1418,
+      "y": 160,
+      "kind": "building_corner",
+      "desc": "right background shop sign corner under flyover",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching",
+      "bus_stop"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:19:57 ; To Manas Vihar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 13,
+      "two_wheeler": 11,
+      "cycle": 1,
+      "pedestrians": 18
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "enough fixed landmarks (flyover column, kerbs, shop corners, manhole) spread across the frame with a wide ground-plane span",
+  "_camera_id": "cmty6jl8r005ro3fiuzmlk4gg",
+  "_camera_name": "J K PRATHAM_BOX2",
+  "_lat": "26.42284",
+  "_lng": "80.396298",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "J_K_PRATHAM_BOX2.jpg",
+  "_captured_at": "2026-10-21T13:46:08+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3520,
+    "prompt_tokens": 3498,
+    "total_tokens": 7018
+  }
+}

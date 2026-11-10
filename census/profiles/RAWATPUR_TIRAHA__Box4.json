@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Busy daytime commercial chauraha with numerous parked and moving auto-rickshaws, a few two-wheelers and pedestrians crossing an unmarked undivided carriageway.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 505,
+      "y": 524,
+      "kind": "pole_base",
+      "desc": "brown utility pole base beside NCVT signboard",
+      "confidence": "high"
+    },
+    {
+      "x": 331,
+      "y": 520,
+      "kind": "other",
+      "desc": "lower corner of fixed NCVT signboard frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 176,
+      "y": 642,
+      "kind": "road_edge",
+      "desc": "masonry wall base at left road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 942,
+      "y": 383,
+      "kind": "building_corner",
+      "desc": "cream building front corner at road level",
+      "confidence": "medium"
+    },
+    {
+      "x": 1118,
+      "y": 390,
+      "kind": "building_corner",
+      "desc": "shuttered-shop building corner at road level",
+      "confidence": "medium"
+    },
+    {
+      "x": 1394,
+      "y": 270,
+      "kind": "building_corner",
+      "desc": "corner shop below red signboard",
+      "confidence": "medium"
+    },
+    {
+      "x": 1624,
+      "y": 506,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at parked-auto line",
+      "confidence": "low"
+    },
+    {
+      "x": 704,
+      "y": 1008,
+      "kind": "other",
+      "desc": "longitudinal pavement crack joint in foreground",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:22:24 | From Company Bagh"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 15,
+      "two_wheeler": 3,
+      "cycle": 1,
+      "pedestrians": 8
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "good mid-frame fixed landmarks (pole bases, building and signboard corners) span the view, but no road markings and a featureless, vehicle-cluttered foreground limit near-field ground-plane accuracy.",
+  "_camera_id": "cmty6sgpa000yo3qa14nunwmu",
+  "_camera_name": "RAWATPUR TIRAHA _Box4",
+  "_lat": "26.483536",
+  "_lng": "80.298795",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAWATPUR_TIRAHA__Box4.jpg",
+  "_captured_at": "2026-10-21T14:09:36+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7164,
+    "prompt_tokens": 3498,
+    "total_tokens": 10662
+  }
+}

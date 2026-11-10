@@ -1,0 +1,8 @@
+{
+ "camera": "MOTI_JHEEL_GATE_CHAURAHA_PTZ",
+ "capture_time": "2026-10-16T16:06:25.537064+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "{\n \"view_meta\": {\n   \"time_of_day\": \"day\",\n   \"visibility\": \"clear\",\n   \"overlay_text\": \"10-16-2026 Fri 16:09:53\",\n   \"usability_for_analytics\": \"good\",\n   \"issues\": [\"cable_occlusion\"]\n },\n \"road_view\": {\n   \"A1_junction_type\": {\"state\": \"not_visible\", \"value\": \"\", \"confidence\": \"low\"},\n   \"A2_arms_visible\": {\"state\": \"present\", \"value\": 1, \"confidence\": \"med\"},\n   \"A6_control\": {\"state\": \"not_visible\", \"value\": \"\", \"confidence\": \"low\"},\n   \"A7_channelised\": {\"state\": \"not_visible"
+}

@@ -1,0 +1,138 @@
+{
+  "scene_summary": "Daytime mid-block urban street with a fruit cart encroaching on the shoulder, garbage piled on the left footpath, and two-wheelers moving on the main carriageway.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": [
+      "overgrown",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 425,
+      "y": 600,
+      "kind": "pole_base",
+      "desc": "vertical pole base on left footpath edge",
+      "confidence": "high"
+    },
+    {
+      "x": 120,
+      "y": 1000,
+      "kind": "kerb",
+      "desc": "concrete barrier corner bottom-left foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 290,
+      "y": 720,
+      "kind": "kerb",
+      "desc": "yellow-black barrier segment joint left side",
+      "confidence": "medium"
+    },
+    {
+      "x": 1230,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "brick-paved shoulder to asphalt carriageway transition",
+      "confidence": "high"
+    },
+    {
+      "x": 1235,
+      "y": 250,
+      "kind": "manhole",
+      "desc": "dark drain patch beside fruit cart",
+      "confidence": "medium"
+    },
+    {
+      "x": 1150,
+      "y": 295,
+      "kind": "kerb",
+      "desc": "kerb corner at edge of paved vending area",
+      "confidence": "medium"
+    },
+    {
+      "x": 1700,
+      "y": 460,
+      "kind": "road_edge",
+      "desc": "right edge of asphalt carriageway meeting dirt shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 270,
+      "y": 500,
+      "kind": "building_corner",
+      "desc": "corner of painted wall with Hindi text",
+      "confidence": "medium"
+    },
+    {
+      "x": 850,
+      "y": 450,
+      "kind": "road_edge",
+      "desc": "footpath edge meeting paved shoulder mid-frame",
+      "confidence": "low"
+    },
+    {
+      "x": 700,
+      "y": 210,
+      "kind": "kerb",
+      "desc": "rear kerb line near background stalls",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "01-01-1970 Thu 08:50:33 ; From Motijheel"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed kerb, pole and barrier landmarks spread across frame but no lane markings and limited far-field span",
+  "_camera_id": "cmty6k5fp007co3fi7f96t1ao",
+  "_camera_name": "KARGIL PARK _Box4",
+  "_lat": "26.475278",
+  "_lng": "80.314444",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KARGIL_PARK__Box4.jpg",
+  "_captured_at": "2026-10-23T12:14:37+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2610,
+    "prompt_tokens": 3498,
+    "total_tokens": 6108
+  }
+}

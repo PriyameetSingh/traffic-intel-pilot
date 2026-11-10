@@ -1,0 +1,466 @@
+{
+ "camera": "SWARUP_NAGAR_CHAURAHA-1__Box4",
+ "capture_time": "2026-10-16T16:08:21.467416+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "haze",
+   "overlay_text": "10-16-2026 Fri 16:08:10 ; 2230_From_Arya_Nagar_",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "overgrown",
+    "cable_occlusion",
+    "tilted",
+    "glare"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 2,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "low"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "right arm: main road receding to top-right (only arm clearly seen)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "low"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible",
+    "value": "none, per arm",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": "present_poor",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "value": "per visible arm: no",
+    "confidence": "low"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": "zebra",
+    "confidence": "low"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": "parked_vehicles",
+    "confidence": "low"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": "present, countdown no, push_button no",
+    "confidence": "low"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": "kerbside, near_side",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": "missing, per arm",
+    "confidence": "low"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": "through which seen, condition faded",
+    "confidence": "low"
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": "STOP which seen",
+    "confidence": "low"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": "black_white, faded",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "present",
+    "value": "0 marked (informal kerbside parking only)",
+    "confidence": "low"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": "white standard ok",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 90% worn",
+    "confidence": "low"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": "no_parking which seen",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": "junction_ahead which seen",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "med"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": "0 seen; any mounting points occluded by vegetation/cables, visibility obstructed",
+    "confidence": "low"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side",
+    "confidence": "low"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car~5, two_wheeler~2 along right kerb this frame; parked vs slow-queued uncertain from single frame",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0 clearly visible; possible small vending at building sign base (uncertain)",
+    "confidence": "low"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible",
+    "value": "present, marked n, signed n",
+    "confidence": "low"
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "informal_ad_barricades",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "shared concrete utility poles with brackets, irregular spacing, heavily loaded with power/comm cables",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "med"
+   },
+   "J2_surface_defects": {
+    "state": "not_visible",
+    "value": "patches which seen",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible",
+    "value": "0 visible, flush",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, hoardings, vegetation, poles which seen",
+    "confidence": "high"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "haze",
+    "confidence": "med"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "many conductors (10+) on multiple concrete poles; in_carriageway y (cables drape over road), poles at kerb",
+    "confidence": "high"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "several (4+) commercial hoardings on building facades flanking road; large vertical sign centre-right",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "1 large foreground tree encroaching y (severe, blocks left/centre), plus background greenery",
+    "confidence": "high"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1348,
+    "y": 792,
+    "kind": "pole_base",
+    "desc": "concrete utility pole base in cable cluster, centre-right foreground",
+    "confidence": "medium"
+   },
+   {
+    "x": 1435,
+    "y": 905,
+    "kind": "pole_base",
+    "desc": "second concrete pole base in cable cluster, lower centre-right",
+    "confidence": "medium"
+   },
+   {
+    "x": 1560,
+    "y": 1010,
+    "kind": "pole_base",
+    "desc": "lower pole/pipe base at bottom edge right of centre",
+    "confidence": "low"
+   },
+   {
+    "x": 1290,
+    "y": 300,
+    "kind": "building_corner",
+    "desc": "top corner of grey commercial building with vertical sign",
+    "confidence": "medium"
+   },
+   {
+    "x": 905,
+    "y": 880,
+    "kind": "other",
+    "desc": "fixed lower corner of large black signboard structure (centre)",
+    "confidence": "low"
+   },
+   {
+    "x": 1690,
+    "y": 625,
+    "kind": "road_edge",
+    "desc": "kerb/road edge beside white hatchback, right arm",
+    "confidence": "low"
+   },
+   {
+    "x": 1810,
+    "y": 820,
+    "kind": "kerb",
+    "desc": "kerb point near parked motorcycle on right",
+    "confidence": "low"
+   },
+   {
+    "x": 620,
+    "y": 560,
+    "kind": "building_corner",
+    "desc": "rooftop parapet/AC platform corner left-centre (fixed)",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 8,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 3,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Single oblique downward view; left and centre foreground severely blocked by leafy branches and the junction box area is hidden behind a large building sign, so junction geometry, crosswalks, stop lines and any signal hardware cannot be confirmed (reported not_visible rather than absent). Dense overhead power/comm cable clutter on concrete poles drapes over the carriageway. Right-side arm is an undivided bituminous road with informal parallel kerbside parking (white hatchback, sedans, motorcycle) and no discernible painted markings. Land use is mixed: ground-floor commercial hoardings (one board reads 'Kanpur') with residential/AC units above. Parked vs slow-queued vehicle split is uncertain from one frame. No waterlogging; surface dry where seen."
+ }
+}

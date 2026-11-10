@@ -1,0 +1,484 @@
+{
+ "camera": "NAND_LAL_CHAURAHA_BOX2",
+ "capture_time": "2026-10-16T16:06:35.429474+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:06:27 | From Chawala Market | Hindi address banner top-left",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 2,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "low"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial",
+    "confidence": "high"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "main divided arterial, near-to-far through view",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "divided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 3,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "barrier",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "not_visible",
+     "value": "",
+     "confidence": "low"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "both",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "broken",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "present",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "not_visible",
+    "confidence": "low"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "one_side, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "F10_word_messages": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "F11_kerb_painting": {
+    "state": "present",
+    "value": "black_yellow, faded",
+    "confidence": "med"
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "value": 0,
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F18_object_markers": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 85% worn",
+    "confidence": "med"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "absent",
+    "value": "0",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible",
+    "confidence": "low"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car~4, auto_rickshaw~7, two_wheeler~7 (right footpath/shoulder row plus left edge)",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "footpath",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "5, on footpath",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "I4_median_fence": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "concrete/steel utility poles along median and right edge, close irregular spacing; luminaires not clearly resolved",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent",
+    "confidence": "med"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, hoardings, stalls",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "med"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "12+ poles with dense overhead cable bundles; large median pole within carriageway footprint: y",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "6+, building facades both sides, large overhead banner top-left, poster on median",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "~3, encroaching n",
+    "confidence": "low"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible",
+    "confidence": "low"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 705,
+    "y": 1005,
+    "kind": "pole_base",
+    "desc": "base/plinth of large median utility pole, black-yellow painted",
+    "confidence": "high"
+   },
+   {
+    "x": 640,
+    "y": 560,
+    "kind": "kerb",
+    "desc": "near corner where raised concrete median/kerb begins",
+    "confidence": "medium"
+   },
+   {
+    "x": 648,
+    "y": 706,
+    "kind": "other",
+    "desc": "lower frame corner of fixed median signboard (orange poster panel)",
+    "confidence": "medium"
+   },
+   {
+    "x": 1240,
+    "y": 905,
+    "kind": "kerb",
+    "desc": "right carriageway edge/kerb beside parked auto row, near black SUV front",
+    "confidence": "medium"
+   },
+   {
+    "x": 1620,
+    "y": 700,
+    "kind": "pole_base",
+    "desc": "base of vertical sign/utility pole on right footpath by green awning",
+    "confidence": "medium"
+   },
+   {
+    "x": 1810,
+    "y": 560,
+    "kind": "building_corner",
+    "desc": "right shopfront/awning corner (green-white awning edge)",
+    "confidence": "low"
+   },
+   {
+    "x": 560,
+    "y": 1075,
+    "kind": "road_edge",
+    "desc": "bottom edge where median/left carriageway line meets frame",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 18,
+    "bus_or_truck": 2,
+    "auto_rickshaw": 14,
+    "two_wheeler": 18,
+    "cycle": 2,
+    "pedestrians": 12
+   },
+   "current_density": "congested"
+  },
+  "notes": "Single fixed view looking along a divided commercial arterial (overlay 'From Chawala Market'); the actual junction/cross-street is not resolved in this frame. Heavy mixed traffic with autos and two-wheelers filtering between lanes; right footpath/shoulder is encroached by a parked auto row, hawker stalls and shopfront activity. A large utility pole sits on the raised concrete median with dense overhead cable bundles and a political/religious poster; black-yellow kerb paint at the median plinth. No signals, crosswalk, stop/give-way line or legible regulatory sign visible. Overlay date reads 2026 (future-dated stamp). Slight atmospheric haze in the far field; near/mid field clear and usable."
+ }
+}

@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Elevated camera looks along a divided multi-lane commercial arterial beside a metro viaduct, with moving mixed traffic in the through lanes and heavy two-wheeler parking plus stalls encroaching on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.68,
+    "usability_for_analytics": "good",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 248,
+      "y": 1002,
+      "kind": "kerb",
+      "desc": "red-white striped kerb barrier corner at bottom-left road edge",
+      "confidence": "high"
+    },
+    {
+      "x": 362,
+      "y": 512,
+      "kind": "other",
+      "desc": "elevated-metro pier base with black-yellow chevron on left median",
+      "confidence": "high"
+    },
+    {
+      "x": 470,
+      "y": 560,
+      "kind": "road_edge",
+      "desc": "solid white edge line meets median nose by striped drum",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 988,
+      "kind": "lane_marking_corner",
+      "desc": "end of dashed centre-lane segment near bottom centre",
+      "confidence": "medium"
+    },
+    {
+      "x": 1300,
+      "y": 700,
+      "kind": "lane_marking_corner",
+      "desc": "dashed line at boundary of through lane and right parking lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 1615,
+      "y": 470,
+      "kind": "pole_base",
+      "desc": "vertical sign pole base in front of right-side shops",
+      "confidence": "low"
+    },
+    {
+      "x": 1768,
+      "y": 470,
+      "kind": "building_corner",
+      "desc": "corner of ground-floor shop facade on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 640,
+      "y": 118,
+      "kind": "other",
+      "desc": "distant overpass fascia corner where road passes under",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:10 | From Kalyanpur"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 10,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 2,
+      "two_wheeler": 50,
+      "cycle": 3,
+      "pedestrians": 12
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Many fixed landmarks (metro piers, striped kerb barriers, lane dashes, shop corners) spread across a long road span give strong GCP coverage.",
+  "_camera_id": "cmty6jkgo005po3figgwzyld3",
+  "_camera_name": "IIT GATE TIRAHA _BOX2",
+  "_lat": "26.510842",
+  "_lng": "80.247086",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "IIT_GATE_TIRAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:36:41+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6720,
+    "prompt_tokens": 3498,
+    "total_tokens": 10218
+  }
+}

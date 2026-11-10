@@ -1,0 +1,8 @@
+{
+ "camera": "SHYAM_NAGAR_CHAURAHA__BOX1",
+ "capture_time": "2026-10-16T16:08:01.652004+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "gh\"}\n },\n \"arm_items\": [\n   {\"arm_label\": \"center/far arm (main road away from camera)\",\n    \"B1_carriageway\": {\"state\": \"present\", \"value\": \"undivided\", \"confidence\": \"high\"},\n    \"B2_lanes_per_direction\": {\"state\": \"present\", \"value\": 2, \"confidence\": \"low\"},\n    \"B4_lane_use\": {\"state\": \"present\", \"value\": \"shared\", \"confidence\": \"med\"},\n    \"B8_median\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"high\"},\n    \"B9_median_opening\": {\"state\": \"present\", \"value\": \"absent\", \"confidence\": \"med\"},\n    \"B11_service_road\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"med\"},\n    \"B12"
+}

@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Hazy daytime view of a busy undivided urban commercial street with mixed two-wheeler, pedestrian and vendor activity near Sadbhawna Chowki.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1480,
+      "y": 920,
+      "kind": "kerb",
+      "desc": "concrete platform corner bottom-right",
+      "confidence": "high"
+    },
+    {
+      "x": 1360,
+      "y": 800,
+      "kind": "road_edge",
+      "desc": "kerb line beside parked scooters",
+      "confidence": "medium"
+    },
+    {
+      "x": 1455,
+      "y": 670,
+      "kind": "pole_base",
+      "desc": "base of red signboard post",
+      "confidence": "medium"
+    },
+    {
+      "x": 1240,
+      "y": 1010,
+      "kind": "road_edge",
+      "desc": "bottom edge of carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 320,
+      "y": 560,
+      "kind": "road_edge",
+      "desc": "left road edge by parked motorcycles",
+      "confidence": "medium"
+    },
+    {
+      "x": 190,
+      "y": 455,
+      "kind": "building_corner",
+      "desc": "stall/shop front post on left",
+      "confidence": "medium"
+    },
+    {
+      "x": 595,
+      "y": 685,
+      "kind": "manhole",
+      "desc": "small fixed object mid-carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 760,
+      "y": 300,
+      "kind": "building_corner",
+      "desc": "distant building edge left of road",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "01-01-1970 Thu 00:28:50 ; From Sadbhawna Chowki"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 4,
+      "cycle": 2,
+      "pedestrians": 7
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed landmarks (signboard, kerbs, shop fronts) span the frame but no lane markings, haze and heavy cable occlusion limit precision",
+  "_camera_id": "cmty6jixc005jo3fiman9jdyc",
+  "_camera_name": "IMA TIRAHA _BOX1",
+  "_lat": "26.472905",
+  "_lng": "80.346855",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "IMA_TIRAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:37:36+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3176,
+    "prompt_tokens": 3498,
+    "total_tokens": 6674
+  }
+}

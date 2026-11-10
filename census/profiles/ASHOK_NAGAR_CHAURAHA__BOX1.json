@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime elevated view of an undivided two-lane urban street (Lenin Park, Kanpur) with a faded zebra crossing, mixed moving two-wheelers and cars parked along both kerbs, crossed by dense overhead cables.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.65,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 455,
+      "y": 895,
+      "kind": "crosswalk_corner",
+      "desc": "leftmost zebra stripe top corner",
+      "confidence": "high"
+    },
+    {
+      "x": 815,
+      "y": 742,
+      "kind": "lane_marking_corner",
+      "desc": "centre line meets transverse stop line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1245,
+      "y": 735,
+      "kind": "lane_marking_corner",
+      "desc": "right end of transverse stop line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1155,
+      "y": 845,
+      "kind": "crosswalk_corner",
+      "desc": "right zebra block upper corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1512,
+      "y": 955,
+      "kind": "pole_base",
+      "desc": "yellow sign pole base",
+      "confidence": "high"
+    },
+    {
+      "x": 1660,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "right footpath kerb edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 365,
+      "y": 910,
+      "kind": "road_edge",
+      "desc": "left carriageway edge lower",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 500,
+      "kind": "pole_base",
+      "desc": "left signboard pole base",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:01:30; From Lenin Park"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 7,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 1,
+      "two_wheeler": 14,
+      "cycle": 3,
+      "pedestrians": 2
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Crosswalk corners, stop-line and pole bases give usable fixed GCPs across a fair span, but dense overhead cables cut across the mid-frame.",
+  "_camera_id": "cmty6hnwa000go3fizo282t06",
+  "_camera_name": "ASHOK NAGAR CHAURAHA _BOX1",
+  "_lat": "26.470818",
+  "_lng": "80.319976",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "ASHOK_NAGAR_CHAURAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:10:45+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7016,
+    "prompt_tokens": 3498,
+    "total_tokens": 10514
+  }
+}

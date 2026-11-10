@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime mid-block view of a narrow undivided urban street lined with encroaching shops and parked vehicles, with light mixed traffic and pedestrians.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.65,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 288,
+      "y": 1050,
+      "kind": "pole_base",
+      "desc": "yellow-black pole base bottom-left foreground",
+      "confidence": "high"
+    },
+    {
+      "x": 420,
+      "y": 855,
+      "kind": "building_corner",
+      "desc": "pink brick wall corner on left edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 650,
+      "y": 720,
+      "kind": "road_edge",
+      "desc": "left carriageway edge near parked e-rickshaw",
+      "confidence": "medium"
+    },
+    {
+      "x": 880,
+      "y": 590,
+      "kind": "road_edge",
+      "desc": "left road edge mid-distance in tree shadow",
+      "confidence": "low"
+    },
+    {
+      "x": 1190,
+      "y": 685,
+      "kind": "kerb",
+      "desc": "right carriageway edge near parked motorcycle",
+      "confidence": "medium"
+    },
+    {
+      "x": 1430,
+      "y": 610,
+      "kind": "building_corner",
+      "desc": "shop stall corner with blue tarp on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1550,
+      "y": 580,
+      "kind": "pole_base",
+      "desc": "concrete utility pole base on right shoulder",
+      "confidence": "high"
+    },
+    {
+      "x": 1705,
+      "y": 875,
+      "kind": "road_edge",
+      "desc": "right road edge foreground near debris line",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:53; From Nawabganj Th"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 2,
+      "two_wheeler": 3,
+      "cycle": 2,
+      "pedestrians": 8
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed poles, building corners and road edges span the depth, but heavy cable occlusion and absent markings reduce reliability",
+  "_camera_id": "cmty6l8ib00a8o3fid49wna8o",
+  "_camera_name": "PAKADIYA_Box4",
+  "_lat": "26.494415",
+  "_lng": "80.313804",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PAKADIYA_Box4.jpg",
+  "_captured_at": "2026-10-21T14:01:28+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3118,
+    "prompt_tokens": 4877,
+    "total_tokens": 7995
+  }
+}

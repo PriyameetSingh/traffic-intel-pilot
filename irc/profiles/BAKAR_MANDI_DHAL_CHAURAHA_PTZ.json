@@ -1,0 +1,8 @@
+{
+ "camera": "BAKAR_MANDI_DHAL_CHAURAHA_PTZ",
+ "capture_time": "2026-10-21T12:18:21.725133+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "o bike shadow\", \"confidence\": \"low\"}\n ],\n \"traffic_snapshot\": {\n   \"vehicles_visible\": {\"car\": 1, \"bus_or_truck\": 0, \"auto_rickshaw\": 0, \"two_wheeler\": 2, \"cycle\": 0, \"pedestrians\": 0},\n   \"current_density\": \"free_flow\"\n },\n \"notes\": \"Single frame of a wide undivided bituminous carriageway; strong midday sun with a large building/tree shadow covering the lower ~third and left edge, and the white SUV (UP-78, Kanpur) is overexposed. No road markings, footpath, crosswalk, signs or signals are visible in this view; junction geometry is inferred only (near approach with two two-wheelers and a far/c"
+}

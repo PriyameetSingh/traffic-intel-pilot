@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Daytime view of an undivided urban junction with roadside shops and a large Hindi billboard, light two-wheeler and car traffic moving through.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "t_junction",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 958,
+      "y": 521,
+      "kind": "manhole",
+      "desc": "round manhole cover mid-carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 404,
+      "y": 462,
+      "kind": "crosswalk_corner",
+      "desc": "faded zebra stripe end near left approach",
+      "confidence": "medium"
+    },
+    {
+      "x": 188,
+      "y": 540,
+      "kind": "crosswalk_corner",
+      "desc": "faded crosswalk stripe at far left edge",
+      "confidence": "low"
+    },
+    {
+      "x": 612,
+      "y": 438,
+      "kind": "kerb",
+      "desc": "broken concrete slab/kerb edge at footpath start",
+      "confidence": "medium"
+    },
+    {
+      "x": 858,
+      "y": 452,
+      "kind": "kerb",
+      "desc": "corner of displaced footpath slab",
+      "confidence": "medium"
+    },
+    {
+      "x": 1052,
+      "y": 404,
+      "kind": "road_edge",
+      "desc": "end of paved apron before shop front",
+      "confidence": "medium"
+    },
+    {
+      "x": 1216,
+      "y": 449,
+      "kind": "pole_base",
+      "desc": "blue sign pole base at footpath edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1300,
+      "y": 356,
+      "kind": "building_corner",
+      "desc": "corner of shuttered shop under billboard",
+      "confidence": "medium"
+    },
+    {
+      "x": 1538,
+      "y": 408,
+      "kind": "road_edge",
+      "desc": "right carriageway edge near parked auto",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:41"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 4,
+      "cycle": 1,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear day view with multiple fixed landmarks (manhole, sign pole base, shop corners, kerb slabs) well spread across the frame.",
+  "_camera_id": "cmty6l89a00a7o3fiqcag5k3j",
+  "_camera_name": "PAC MOD  CHAURAHA_PTZ",
+  "_lat": "26.423283",
+  "_lng": "80.372333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PAC_MOD_CHAURAHA_PTZ.jpg",
+  "_captured_at": "2026-10-16T18:00:23+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2790,
+    "prompt_tokens": 3498,
+    "total_tokens": 6288
+  }
+}

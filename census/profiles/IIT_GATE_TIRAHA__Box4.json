@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Elevated view of a busy divided urban arterial under a flyover pier, with mixed traffic moving on both carriageways and commercial stalls encroaching the left service lane.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.7,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 140,
+      "y": 430,
+      "kind": "pole_base",
+      "desc": "flyover pier marked P-6 on left",
+      "confidence": "high"
+    },
+    {
+      "x": 700,
+      "y": 585,
+      "kind": "kerb",
+      "desc": "planted median kerb corner beside white truck",
+      "confidence": "high"
+    },
+    {
+      "x": 940,
+      "y": 460,
+      "kind": "kerb",
+      "desc": "far median nose kerb at planting bed",
+      "confidence": "medium"
+    },
+    {
+      "x": 1300,
+      "y": 560,
+      "kind": "crosswalk_corner",
+      "desc": "faded zebra crossing corner where pedestrians cross",
+      "confidence": "medium"
+    },
+    {
+      "x": 1515,
+      "y": 895,
+      "kind": "road_edge",
+      "desc": "right carriageway edge line lower right",
+      "confidence": "high"
+    },
+    {
+      "x": 1690,
+      "y": 650,
+      "kind": "kerb",
+      "desc": "right footpath kerb by parked motorcycles",
+      "confidence": "medium"
+    },
+    {
+      "x": 790,
+      "y": 1070,
+      "kind": "lane_marking_corner",
+      "desc": "bottom centre lane divider line end",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 300,
+      "kind": "pole_base",
+      "desc": "sign pole base in central median",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:10 ; From Mandhana"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 10,
+      "bus_or_truck": 4,
+      "auto_rickshaw": 3,
+      "two_wheeler": 14,
+      "cycle": 0,
+      "pedestrians": 14
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "enough fixed landmarks (P-6 pier, planted median kerb, sign poles, faded zebra) spread across a clear ground plane",
+  "_camera_id": "cmty6jm0n005vo3fiapcv96vl",
+  "_camera_name": "IIT GATE TIRAHA _Box4",
+  "_lat": "26.510842",
+  "_lng": "80.247086",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "IIT_GATE_TIRAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T17:37:03+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6345,
+    "prompt_tokens": 3498,
+    "total_tokens": 9843
+  }
+}

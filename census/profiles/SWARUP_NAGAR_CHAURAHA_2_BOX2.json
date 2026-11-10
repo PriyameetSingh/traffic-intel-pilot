@@ -1,0 +1,117 @@
+{
+  "scene_summary": "A fixed camera looks steeply down at a narrow paved lane where two women in saris walk away, but most of the frame is blocked by out-of-focus overgrown leaves and a thin cable.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "poor"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 1,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.25,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "overgrown",
+      "blur",
+      "cable_occlusion",
+      "tilted"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 455,
+      "y": 1075,
+      "kind": "road_edge",
+      "desc": "left edge of paved lane at bottom of frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 405,
+      "y": 950,
+      "kind": "road_edge",
+      "desc": "left edge of paved lane beside dirt shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 430,
+      "y": 800,
+      "kind": "kerb",
+      "desc": "boundary between paved lane and rocky shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 470,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "paved lane edge fading into bright glare",
+      "confidence": "low"
+    },
+    {
+      "x": 175,
+      "y": 815,
+      "kind": "pole_base",
+      "desc": "dark vertical post/trunk at edge of dirt shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 120,
+      "y": 1000,
+      "kind": "other",
+      "desc": "cluster of flat stones edging the shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 835,
+      "y": 585,
+      "kind": "road_edge",
+      "desc": "right edge of carriageway vanishing behind foliage",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "residential",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:08:02 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "heavy foliage occlusion, blur and cable leave few reliable fixed landmarks and a small usable ground plane => low",
+  "_camera_id": "cmty6sgq00011o3qaquupric0",
+  "_camera_name": "SWARUP NAGAR CHAURAHA 2_BOX2",
+  "_lat": "26.482886",
+  "_lng": "80.317332",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SWARUP_NAGAR_CHAURAHA_2_BOX2.jpg",
+  "_captured_at": "2026-10-16T18:18:48+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2004,
+    "prompt_tokens": 3498,
+    "total_tokens": 5502
+  }
+}

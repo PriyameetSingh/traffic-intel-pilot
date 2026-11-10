@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a two-lane urban road with moving autos and two-wheelers, vehicles parked along the tree-shaded right edge, pedestrians on both sides, and heavy cables crossing the frame.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 90,
+      "y": 900,
+      "kind": "building_corner",
+      "desc": "corner of light-blue roadside cabinet bottom-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 250,
+      "y": 830,
+      "kind": "kerb",
+      "desc": "left footpath kerb edge lower-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 255,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "left carriageway edge line mid-frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 765,
+      "y": 885,
+      "kind": "lane_marking_corner",
+      "desc": "white centre line lower-mid",
+      "confidence": "medium"
+    },
+    {
+      "x": 1230,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "right edge of travel lane where parking bay begins",
+      "confidence": "low"
+    },
+    {
+      "x": 1620,
+      "y": 795,
+      "kind": "kerb",
+      "desc": "kerb beside parked silver sedan",
+      "confidence": "medium"
+    },
+    {
+      "x": 1795,
+      "y": 925,
+      "kind": "pole_base",
+      "desc": "base of vertical roadside pole near standing man",
+      "confidence": "medium"
+    },
+    {
+      "x": 990,
+      "y": 180,
+      "kind": "pole_base",
+      "desc": "far kerb post/trunk base at top edge",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 2,
+      "two_wheeler": 6,
+      "cycle": 0,
+      "pedestrians": 10
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed kerb, pole and lane-line landmarks span the road, but thick cable occlusion and right-side tree cover reduce reliability.",
+  "_camera_id": "cmty6l74p00a2o3fif5agigmv",
+  "_camera_name": "PAKADIYA_BOX1",
+  "_lat": "26.494415",
+  "_lng": "80.313804",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PAKADIYA_BOX1.jpg",
+  "_captured_at": "2026-10-21T14:02:04+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6229,
+    "prompt_tokens": 4877,
+    "total_tokens": 11106
+  }
+}

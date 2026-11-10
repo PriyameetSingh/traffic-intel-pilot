@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Hazy daytime mid-block urban street with parked cars lining both shoulders, a large political billboard on the left, light two-wheeler traffic on the main carriageway, and numerous overhead cables crossing the view.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "glare",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1038,
+      "y": 782,
+      "kind": "manhole",
+      "desc": "round manhole cover center of carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 1056,
+      "y": 596,
+      "kind": "lane_marking_corner",
+      "desc": "near end of bright dashed centerline segment",
+      "confidence": "medium"
+    },
+    {
+      "x": 330,
+      "y": 880,
+      "kind": "kerb",
+      "desc": "left carriageway edge/kerb lower foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 1505,
+      "y": 805,
+      "kind": "kerb",
+      "desc": "right edge line meeting concrete shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 388,
+      "y": 490,
+      "kind": "pole_base",
+      "desc": "base of large billboard pole on left footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 620,
+      "y": 545,
+      "kind": "road_edge",
+      "desc": "left edge where parked cars meet travel lane near pedestrians",
+      "confidence": "medium"
+    },
+    {
+      "x": 1648,
+      "y": 462,
+      "kind": "building_corner",
+      "desc": "corner of right-side shop structure by parked motorcycles",
+      "confidence": "medium"
+    },
+    {
+      "x": 1812,
+      "y": 350,
+      "kind": "pole_base",
+      "desc": "tall vertical pole on far right supporting overhead lines",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:09 ; From Silverton"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 15,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 7,
+      "cycle": 0,
+      "pedestrians": 6
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "enough fixed landmarks (manhole, lane dashes, billboard pole, kerbs) spread across the frame, but heavy cable occlusion and haze lower confidence.",
+  "_camera_id": "cmty6kyyj009jo3fiw41510of",
+  "_camera_name": "MERCHANT CHAMBER TIRAHA _Box4",
+  "_lat": "26.482448",
+  "_lng": "80.34366",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MERCHANT_CHAMBER_TIRAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T17:52:04+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3376,
+    "prompt_tokens": 3498,
+    "total_tokens": 6874
+  }
+}

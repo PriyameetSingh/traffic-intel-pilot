@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a two-lane urban carriageway with a brick footpath on the far side, one white hatchback passing close to the camera, and the right portion of the frame blocked by a large fixed hoarding.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "good",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 235,
+      "y": 362,
+      "kind": "lane_marking_corner",
+      "desc": "white edge line on left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 455,
+      "y": 338,
+      "kind": "kerb",
+      "desc": "footpath kerb meets carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 805,
+      "y": 225,
+      "kind": "road_edge",
+      "desc": "white line meets far kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 1085,
+      "y": 232,
+      "kind": "manhole",
+      "desc": "circular asphalt patch",
+      "confidence": "low"
+    },
+    {
+      "x": 1345,
+      "y": 270,
+      "kind": "manhole",
+      "desc": "circular manhole on asphalt",
+      "confidence": "medium"
+    },
+    {
+      "x": 1435,
+      "y": 200,
+      "kind": "manhole",
+      "desc": "small road patch near far edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1375,
+      "y": 640,
+      "kind": "building_corner",
+      "desc": "fixed hoarding edge over road",
+      "confidence": "medium"
+    },
+    {
+      "x": 520,
+      "y": 120,
+      "kind": "other",
+      "desc": "footpath red-grey paver joint",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-23-2026 Fri 11:28:31 ; Z168_171"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 1,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "kerb, faded edge line and manholes give usable fixed spans, but the right side is occluded by a hoarding and the near field is cut by a close vehicle.",
+  "_camera_id": "cmty6s90e0003o3qa89q3zh4f",
+  "_camera_name": "SARSAIYA GHAT CHOURAHA _PTZ",
+  "_lat": "26.477018",
+  "_lng": "80.356314",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SARSAIYA_GHAT_CHOURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-23T12:24:19+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3901,
+    "prompt_tokens": 3498,
+    "total_tokens": 7399
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "scene_summary": "Daytime fixed-camera view of a mid-block zebra crossing in front of a gated building at Swarup Nagar, with faded markings, construction brick debris in the foreground, one car at the left edge and a two-wheeler standing on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 132,
+      "y": 524,
+      "kind": "pole_base",
+      "desc": "left utility pole concrete base",
+      "confidence": "high"
+    },
+    {
+      "x": 358,
+      "y": 538,
+      "kind": "other",
+      "desc": "electrical cabinet base corner on footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 604,
+      "y": 612,
+      "kind": "crosswalk_corner",
+      "desc": "farthest zebra stripe left corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 770,
+      "y": 700,
+      "kind": "crosswalk_corner",
+      "desc": "middle zebra stripe left corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 798,
+      "kind": "crosswalk_corner",
+      "desc": "nearest zebra stripe lower-left corner",
+      "confidence": "high"
+    },
+    {
+      "x": 1198,
+      "y": 746,
+      "kind": "crosswalk_corner",
+      "desc": "nearest zebra stripe right corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1158,
+      "y": 530,
+      "kind": "pole_base",
+      "desc": "central no-parking sign pole base",
+      "confidence": "high"
+    },
+    {
+      "x": 1400,
+      "y": 562,
+      "kind": "kerb",
+      "desc": "right footpath kerb at road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1678,
+      "y": 524,
+      "kind": "pole_base",
+      "desc": "right no-parking sign pole base",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "institutional",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "01-01-1970 Thu 00:04:59 | From Swarup Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Faded but usable zebra corners plus the kerb line and several pole/cabinet bases give well-spread fixed GCPs spanning the carriageway.",
+  "_camera_id": "cmty6ku330093o3fi1fq3z2mn",
+  "_camera_name": "MOTI JHEEL CHAURAHA _BOX1",
+  "_lat": "26.4668",
+  "_lng": "80.34748",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MOTI_JHEEL_CHAURAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:54:38+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7496,
+    "prompt_tokens": 3498,
+    "total_tokens": 10994
+  }
+}

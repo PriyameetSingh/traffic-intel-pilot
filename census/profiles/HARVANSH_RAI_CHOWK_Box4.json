@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a divided urban arterial road with moderate mixed traffic, a service lane, encroached footpath with coiled utility cables, and several parked vehicles along the right kerb.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 150,
+      "y": 835,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner lower-left",
+      "confidence": "high"
+    },
+    {
+      "x": 720,
+      "y": 800,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe edge near scooter",
+      "confidence": "medium"
+    },
+    {
+      "x": 615,
+      "y": 465,
+      "kind": "kerb",
+      "desc": "median barrier kerb corner mid-frame",
+      "confidence": "high"
+    },
+    {
+      "x": 575,
+      "y": 400,
+      "kind": "pole_base",
+      "desc": "yellow signboard pole base",
+      "confidence": "high"
+    },
+    {
+      "x": 1345,
+      "y": 765,
+      "kind": "kerb",
+      "desc": "right kerb near parked white SUV front wheel",
+      "confidence": "medium"
+    },
+    {
+      "x": 1725,
+      "y": 590,
+      "kind": "road_edge",
+      "desc": "right carriageway edge by parked vehicles",
+      "confidence": "medium"
+    },
+    {
+      "x": 340,
+      "y": 700,
+      "kind": "manhole",
+      "desc": "drain/manhole adjacent to cable coils on footpath",
+      "confidence": "low"
+    },
+    {
+      "x": 1090,
+      "y": 265,
+      "kind": "kerb",
+      "desc": "median barrier segment joint upper area",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:01 ; From mariyampur"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 8,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 7,
+      "cycle": 0,
+      "pedestrians": 3
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "usable fixed landmarks (crosswalk, median kerb, pole base) span the frame but diagonal cable occlusion and faded markings reduce reliability",
+  "_camera_id": "cmty6jlsq005to3fifbzhjmlr",
+  "_camera_name": "HARVANSH RAI CHOWK_Box4",
+  "_lat": "26.464306",
+  "_lng": "80.307917",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HARVANSH_RAI_CHOWK_Box4.jpg",
+  "_captured_at": "2026-10-16T17:34:50+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2347,
+    "prompt_tokens": 3498,
+    "total_tokens": 5845
+  }
+}

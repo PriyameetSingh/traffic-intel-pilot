@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime view of a busy divided commercial arterial at Fazalganj with mixed car, auto-rickshaw and two-wheeler flow, a concrete median with a U-turn opening, and heavy overhead cable occlusion.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 788,
+      "y": 470,
+      "kind": "pole_base",
+      "desc": "central utility pole base at median",
+      "confidence": "high"
+    },
+    {
+      "x": 838,
+      "y": 502,
+      "kind": "kerb",
+      "desc": "end corner of yellow-black concrete median at U-turn opening",
+      "confidence": "high"
+    },
+    {
+      "x": 1640,
+      "y": 488,
+      "kind": "pole_base",
+      "desc": "tall sign/light pole base on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1505,
+      "y": 470,
+      "kind": "manhole",
+      "desc": "rectangular manhole/patch in right lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 1432,
+      "y": 404,
+      "kind": "road_edge",
+      "desc": "carriageway edge where right parking bay begins",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "median kerb corner left of white hatchback",
+      "confidence": "medium"
+    },
+    {
+      "x": 1708,
+      "y": 452,
+      "kind": "building_corner",
+      "desc": "shopfront column base at G-5 building",
+      "confidence": "medium"
+    },
+    {
+      "x": 1810,
+      "y": 640,
+      "kind": "road_edge",
+      "desc": "right carriageway edge/kerb line lower down",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:03:21 ; From fazalganj"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 5,
+      "two_wheeler": 18,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed poles, median corners, a manhole and building edges span the frame, but dense cable occlusion across the carriageway lowers reliability.",
+  "_camera_id": "cmty6jk8p005no3fiup58x3dl",
+  "_camera_name": "HARVANSH RAI CHOWK_BOX2",
+  "_lat": "26.464306",
+  "_lng": "80.307917",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HARVANSH_RAI_CHOWK_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:38:01+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6289,
+    "prompt_tokens": 3498,
+    "total_tokens": 9787
+  }
+}

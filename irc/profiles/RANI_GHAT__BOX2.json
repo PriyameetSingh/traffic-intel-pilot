@@ -1,0 +1,8 @@
+{
+ "camera": "RANI_GHAT__BOX2",
+ "capture_time": "2026-10-16T16:07:31.124621+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "re footpath meets road (near woman but fixed kerb). confidence medium. The woman is at ~(1480,600); the kerb line continues to foreground. Pick (1620, 870) kerb (right footpath edge). \n   c. (1765, 535) other \u2014 grey utility cabinet base on right footpath (fixed). confidence high.\n   d. (1668, 700) pole_base \u2014 base of the pole with banner/sign on right (near the red-yellow band). confidence medium. The pole with the vertical banner is around x=1660, base near y=700 (behind utility box). Hmm. There's a pole at right with a red/yellow band around (1660, 430) going down; base near (1680, 720). Use"
+}

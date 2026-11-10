@@ -1,0 +1,8 @@
+{
+ "camera": "ALLENGANJ_BOX1",
+ "capture_time": "2026-10-16T16:01:28.354200+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "bstructed\",\"confidence\":\"low\"} (overhead cables and hoarding clutter). \n- G5 sign_condition: {\"state\":\"present\",\"value\":\"clear\",\"confidence\":\"low\"} (legible commercial signs; traffic signs absent). Hmm inconsistent with G1 absent. G5 is about condition of signs; if no traffic signs, maybe state \"not_visible\". I'll set G5 {\"state\":\"not_visible\"} (no traffic signs to rate). But there are signs (commercial). The parameter likely means traffic signs. I'll set G5 state \"present\" value \"clear\" low (the visible signboards are in good condition). Fine.\n\n- G6 signal_heads: I'll set {\"state\":\"present\",\""
+}

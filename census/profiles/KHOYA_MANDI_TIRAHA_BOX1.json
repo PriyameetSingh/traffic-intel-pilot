@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Daytime elevated view of a signalised chauraha with a couple of auto-rickshaws, one box truck, a pedestrian and an encroaching food cart, with the far and right arms partly hidden by trees and buildings.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 738,
+      "y": 742,
+      "kind": "pole_base",
+      "desc": "base of yellow L-shaped traffic-signal pole",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 1072,
+      "kind": "pole_base",
+      "desc": "foreground brown utility pole (shaft continues below frame)",
+      "confidence": "medium"
+    },
+    {
+      "x": 1440,
+      "y": 832,
+      "kind": "pole_base",
+      "desc": "street-light pole base at edge of blue wall",
+      "confidence": "medium"
+    },
+    {
+      "x": 1402,
+      "y": 820,
+      "kind": "building_corner",
+      "desc": "white pillar corner of Gyan dairy wall",
+      "confidence": "high"
+    },
+    {
+      "x": 1185,
+      "y": 905,
+      "kind": "kerb",
+      "desc": "edge of brick-paved footpath beside food cart",
+      "confidence": "medium"
+    },
+    {
+      "x": 1336,
+      "y": 1038,
+      "kind": "manhole",
+      "desc": "open drain/manhole at road edge bottom-right",
+      "confidence": "medium"
+    },
+    {
+      "x": 360,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "metalled road to gravel shoulder transition on left arm",
+      "confidence": "medium"
+    },
+    {
+      "x": 95,
+      "y": 1000,
+      "kind": "road_edge",
+      "desc": "bottom-left carriageway edge",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:06 ; Khoya From Rakhimandi"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 2,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed poles, wall corner and drain give usable GCPs, but foreground-pole and cable occlusion plus the right/far arms being blocked limit full junction span.",
+  "_camera_id": "cmty6k2q40074o3fido8e24z8",
+  "_camera_name": "KHOYA MANDI TIRAHA_BOX1",
+  "_lat": "26.441128",
+  "_lng": "80.322792",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KHOYA_MANDI_TIRAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:43:51+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5124,
+    "prompt_tokens": 3498,
+    "total_tokens": 8622
+  }
+}

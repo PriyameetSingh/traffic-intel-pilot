@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Daytime view from Shastri Chowk of an undivided mixed-traffic urban road with a bus/rickshaw stand on the left, partly occluded by a vertical cable and overgrown tree branches.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.74,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 120,
+      "y": 815,
+      "kind": "kerb",
+      "desc": "left kerb at stand ramp bottom",
+      "confidence": "medium"
+    },
+    {
+      "x": 360,
+      "y": 625,
+      "kind": "road_edge",
+      "desc": "service lane meets carriageway edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 250,
+      "y": 690,
+      "kind": "pole_base",
+      "desc": "bus-stand railing post base",
+      "confidence": "medium"
+    },
+    {
+      "x": 90,
+      "y": 560,
+      "kind": "other",
+      "desc": "bus-stand frame corner with advert board",
+      "confidence": "medium"
+    },
+    {
+      "x": 470,
+      "y": 340,
+      "kind": "other",
+      "desc": "far corner of fixed metal stand structure",
+      "confidence": "medium"
+    },
+    {
+      "x": 1815,
+      "y": 735,
+      "kind": "pole_base",
+      "desc": "right side pole base at tree",
+      "confidence": "low"
+    },
+    {
+      "x": 1400,
+      "y": 880,
+      "kind": "road_edge",
+      "desc": "right shoulder/road edge lower right",
+      "confidence": "low"
+    },
+    {
+      "x": 1010,
+      "y": 535,
+      "kind": "other",
+      "desc": "dark permanent road patch mid carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "bus_stop",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "01-04-1970 Sun 14:07:37 ; From Shastri Chowk"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 1,
+      "two_wheeler": 5,
+      "cycle": 0,
+      "pedestrians": 4
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed stand/railing corners, kerb line and pole bases give usable spans, but absent lane markings plus cable/tree occlusion and glare keep it medium.",
+  "_camera_id": "cmty6i8ej0023o3fi3mck5xoh",
+  "_camera_name": "C.T.I TIRAHA _BOX1",
+  "_lat": "26.448034",
+  "_lng": "80.295678",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "C.T.I_TIRAHA__BOX1.jpg",
+  "_captured_at": "2026-10-21T13:24:13+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4934,
+    "prompt_tokens": 3498,
+    "total_tokens": 8432
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "RAVE_THREE_MALL_CHAURAHA__BOX1",
+ "capture_time": "2026-10-16T16:07:32.991389+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "state\": \"present\", \"value\": \"paver\", \"confidence\": \"med\"},\n   \"D4_footpath_continuous_side_roads\": {\"state\": \"present\", \"value\": \"no\", \"confidence\": \"med\"},\n   \"D5_kerb_ramps\": {\"state\": \"not_visible\"},\n   \"D6_tactile_paving\": {\"state\": \"not_visible\"},\n   \"D7_crosswalk\": {\"state\": \"present\", \"value\": \"yes\", \"confidence\": \"med\"},\n   \"D8_crosswalk_type\": {\"state\": \"present\", \"value\": \"zebra\", \"confidence\": \"med\"},\n   \"D11_crosswalk_condition\": {\"state\": \"present\", \"value\": \"faded\", \"confidence\": \"med\"},\n   \"D12_crosswalk_obstructed\": {\"state\": \"present\", \"value\": \"no\", \"confidence\": \"med\"},\n   \""
+}

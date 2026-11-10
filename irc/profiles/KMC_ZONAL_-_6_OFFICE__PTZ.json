@@ -1,0 +1,8 @@
+{
+ "camera": "KMC_ZONAL_-_6_OFFICE__PTZ",
+ "capture_time": "2026-10-16T16:05:33.573692+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "\",\"medium\"}\n 5 {0.470,0.690,\"kerb\",\"front corner where top step meets railing stringer\",\"medium\"}\n 6 {0.805,0.920,\"kerb\",\"front edge corner of lowest visible step (right side)\",\"medium\"}\n 7 {0.210,0.430,\"road_edge\",\"point on raised kerb/plinth along building front (left)\",\"medium\"}\n 8 {0.765,0.650,\"manhole\",\"faint circular cover/mark on upper landing\",\"low\"}\n 9 {0.712,0.224,\"other\",\"railing elbow at top of staircase (fixed)\",\"medium\"}\n 10 {0.118,0.365,\"building_corner\",\"left building corner where wall meets ground\",\"low\"}\n That's 10, spread, mostly bottom half (1,2,4,5,6,7,8,10 are mid/bottom;"
+}

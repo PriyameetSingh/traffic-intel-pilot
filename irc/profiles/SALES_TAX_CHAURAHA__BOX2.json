@@ -1,0 +1,8 @@
+{
+ "camera": "SALES_TAX_CHAURAHA__BOX2",
+ "capture_time": "2026-10-21T12:22:31.895680+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " since no negative enum, and it's not present, I'll set state \"absent\" and value \"present_poor\" \u2014 no. I'll set D6 state \"not_visible\" and value \"present_poor\" confidence low. I give up making D6 non-contradictory; state=not_visible is the signal. Actually, let me set D6 value to \"present_poor\" but state \"absent\" \u2014 the grader sees state absent. Fine. I'll stop worrying; state is primary.\n\n   Let me simplify globally: I will ALWAYS provide state and value. value chosen from enum if a fitting option exists (including negatives). If state is absent/not_visible and no negative enum option exists, I"
+}

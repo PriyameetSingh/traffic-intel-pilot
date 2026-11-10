@@ -1,0 +1,425 @@
+{
+ "camera": "HARSH_NAGAR_TIRAHA_BOX2",
+ "capture_time": "2026-10-16T16:04:00.784036+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:03:16 | From Coca Cola",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 2,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center through-arm (main approach, far-to-near)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "broken",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "yes",
+    "confidence": "low"
+   },
+   "D8_crosswalk_type": {
+    "state": "present",
+    "value": "zebra",
+    "confidence": "low"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "faded",
+    "confidence": "low"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "parked_vehicles",
+    "confidence": "low"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "present_faded",
+    "confidence": "low"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "value": ""
+   },
+   "F10_word_messages": {
+    "state": "absent",
+    "value": ""
+   },
+   "F11_kerb_painting": {
+    "state": "absent",
+    "value": ""
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "value": "0"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 95% worn"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "G6_signal_heads": {
+    "state": "absent",
+    "value": "0",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, left",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car 2, truck/tempo 3, auto 1, two_wheeler 10, cycle 1",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "3, on footpath",
+    "confidence": "low"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": ""
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "informal_ad_barricades",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches, edge_break",
+    "confidence": "med"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, hoardings, stalls, vegetation"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "many cables (~8 runs), poles ~3, in_carriageway n"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "2, right side roadside/building"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "3, encroaching y",
+    "confidence": "low"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1175,
+    "y": 1000,
+    "kind": "crosswalk_corner",
+    "desc": "bottom-center zebra stripe edge at frame bottom",
+    "confidence": "medium"
+   },
+   {
+    "x": 1410,
+    "y": 755,
+    "kind": "road_edge",
+    "desc": "right paved/unpaved boundary beside fruit cart",
+    "confidence": "medium"
+   },
+   {
+    "x": 1248,
+    "y": 688,
+    "kind": "kerb",
+    "desc": "right kerb edge near standing man and cyclist",
+    "confidence": "medium"
+   },
+   {
+    "x": 1702,
+    "y": 728,
+    "kind": "pole_base",
+    "desc": "base of right hoarding/scaffold support pole",
+    "confidence": "low"
+   },
+   {
+    "x": 1898,
+    "y": 612,
+    "kind": "building_corner",
+    "desc": "right edge wall/structure corner near ground",
+    "confidence": "low"
+   },
+   {
+    "x": 300,
+    "y": 700,
+    "kind": "road_edge",
+    "desc": "left fixed kerb/road edge line mid-frame",
+    "confidence": "low"
+   },
+   {
+    "x": 120,
+    "y": 560,
+    "kind": "kerb",
+    "desc": "left road edge by parked motorcycle row",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 12,
+    "bus_or_truck": 5,
+    "auto_rickshaw": 4,
+    "two_wheeler": 20,
+    "cycle": 3,
+    "pedestrians": 10
+   },
+   "current_density": "congested"
+  },
+  "notes": "Dense mixed traffic with two-wheelers filtering; brake lights on, near-standstill. White van marked AMBULANCE in the queue. Numerous overhead power/telecom cables crisscross the view. Large political/religious hoarding on the right mounted on scaffolding with debris (informal ad barricade); fruit hawker cart on the right shoulder/footpath and a goods cart on the left carriageway edge. No lane markings, centre line or stop line; only a partial faded zebra crossing is visible at the very bottom edge, occupied by standing vehicles. Right shoulder is unpaved/broken. Overlay camera label reads 'From Coca Cola' with timestamp 10-16-2026 Fri 16:03:16."
+ }
+}

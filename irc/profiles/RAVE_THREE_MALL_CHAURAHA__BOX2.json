@@ -1,0 +1,8 @@
+{
+ "camera": "RAVE_THREE_MALL_CHAURAHA__BOX2",
+ "capture_time": "2026-10-16T16:07:36.381008+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "t carriageway); not seen on left carriageway\".\n\nOK, writing now. Also add confidence to traffic_snapshot? The template doesn't show confidence there. I'll just give the counts.\n\nLet me make sure I include all required top-level keys: view_meta, road_view, arm_items, ped_NMT_pt, markings, signs_signals, kerbside_safety, pavement_visibility, gcp_candidates, traffic_snapshot, notes.\n\nFor ped_NMT_pt keys: D1, D3, D4, D5, D6, D7, D8, D11, D12, D14, D15, D16, D17, D19, E1, E2, E3, E5, E6.\n\nFor markings: F1-F20 (excluding some? Template lists F1,F2,F3,F4,F5,F6,F7,F8,F9,F10,F11,F12,F13,F14,F15,F16,F17"
+}

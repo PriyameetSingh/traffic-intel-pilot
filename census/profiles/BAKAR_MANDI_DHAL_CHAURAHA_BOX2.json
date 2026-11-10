@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime signalised junction at Chunniganj with queued cars, parked auto-rickshaws, a two-wheeler and pedestrians near a poster-covered wall.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "overgrown",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 497,
+      "y": 818,
+      "kind": "pole_base",
+      "desc": "brown utility pole base at left island",
+      "confidence": "high"
+    },
+    {
+      "x": 684,
+      "y": 905,
+      "kind": "pole_base",
+      "desc": "green sign pole base",
+      "confidence": "high"
+    },
+    {
+      "x": 742,
+      "y": 990,
+      "kind": "kerb",
+      "desc": "corner of fenced traffic island",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 845,
+      "kind": "manhole",
+      "desc": "dark manhole in carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 884,
+      "y": 1040,
+      "kind": "road_edge",
+      "desc": "curved white edge line meets bottom kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 1418,
+      "y": 624,
+      "kind": "kerb",
+      "desc": "footpath kerb beside parked blue auto",
+      "confidence": "medium"
+    },
+    {
+      "x": 1654,
+      "y": 498,
+      "kind": "pole_base",
+      "desc": "signal pole base on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1008,
+      "y": 326,
+      "kind": "building_corner",
+      "desc": "corner pillar of graffiti wall by signal",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:18:15 | From Chunniganj"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 3,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 3,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 4
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "enough fixed landmarks (poles, island kerb, manhole, wall corner) spread across a clear ground plane spanning the junction",
+  "_camera_id": "cmty6hvmq0012o3fibkch4q6u",
+  "_camera_name": "BAKAR MANDI DHAL CHAURAHA_BOX2",
+  "_lat": "26.474944",
+  "_lng": "80.332472",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BAKAR_MANDI_DHAL_CHAURAHA_BOX2.jpg",
+  "_captured_at": "2026-10-21T12:27:23+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4815,
+    "prompt_tokens": 3498,
+    "total_tokens": 8313
+  }
+}

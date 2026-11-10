@@ -1,0 +1,121 @@
+{
+  "scene_summary": "Daytime view of a T-junction off G.T. Road with a clear zebra crossing, a cycle rickshaw with two people mid-crossing, several parked cars on the far and right carriageway, and pedestrians near the junction.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "t_junction",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 404,
+      "y": 548,
+      "kind": "crosswalk_corner",
+      "desc": "near-left end of zebra crossing",
+      "confidence": "high"
+    },
+    {
+      "x": 629,
+      "y": 480,
+      "kind": "crosswalk_corner",
+      "desc": "far-left end of zebra at far kerb",
+      "confidence": "high"
+    },
+    {
+      "x": 984,
+      "y": 604,
+      "kind": "crosswalk_corner",
+      "desc": "right end of zebra beside cycle rickshaw",
+      "confidence": "medium"
+    },
+    {
+      "x": 1697,
+      "y": 690,
+      "kind": "pole_base",
+      "desc": "concrete base of sign pole on right shoulder",
+      "confidence": "high"
+    },
+    {
+      "x": 1403,
+      "y": 361,
+      "kind": "manhole",
+      "desc": "circular manhole cover on right carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1578,
+      "y": 512,
+      "kind": "kerb",
+      "desc": "kerb/road edge by parked white hatchback",
+      "confidence": "medium"
+    },
+    {
+      "x": 1862,
+      "y": 752,
+      "kind": "road_edge",
+      "desc": "right carriageway edge meeting unpaved shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 238,
+      "y": 466,
+      "kind": "kerb",
+      "desc": "left kerb corner at start of fenced verge",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-23-2026 Fri 11:28:27 | From G. T. Road"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 1,
+      "pedestrians": 3
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear zebra crossing, pole base, manhole and kerb/road-edge points span the ground plane in good daylight.",
+  "_camera_id": "cmty6s9tg000ao3qajum3mvvw",
+  "_camera_name": "SALES TAX CHAURAHA _Box4",
+  "_lat": "26.497828",
+  "_lng": "80.279526",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SALES_TAX_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-23T12:26:05+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5599,
+    "prompt_tokens": 3498,
+    "total_tokens": 9097
+  }
+}

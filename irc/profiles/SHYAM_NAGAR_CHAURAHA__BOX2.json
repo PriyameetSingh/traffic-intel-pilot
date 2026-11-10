@@ -1,0 +1,8 @@
+{
+ "camera": "SHYAM_NAGAR_CHAURAHA__BOX2",
+ "capture_time": "2026-10-16T16:08:03.222108+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "sent\", \"confidence\": \"low\"},\n   \"G8_vms_sign\": {\"state\": \"absent\", \"confidence\": \"medium\"},\n   \"G9_enforcement_camera\": {\"state\": \"absent\", \"confidence\": \"low\"}\n },\n \"kerbside_safety\": {\n   \"H1_on_street_parking\": {\"state\": \"present\", \"value\": \"parallel, left side\", \"confidence\": \"low\"},\n   \"H3_parked_now\": {\"state\": \"present\", \"value\": \"auto_rickshaw:1, two_wheeler:1\", \"confidence\": \"medium\"},\n   \"H5_parking_illegal_zone\": {\"state\": \"present\", \"value\": \"on carriageway\", \"confidence\": \"medium\"},\n   \"H7_stalls_hawkers\": {\"state\": \"present\", \"value\": \"2, on footpath\", \"confidence\": \"medium\"},\n  "
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "IIT_GATE_TIRAHA__BOX2",
+ "capture_time": "2026-10-16T16:04:17.992350+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "anted\" (planted median with metro piers) confidence low. Hmm, the median also has the big piers. For IRC, median type: it's a planted median (with piers). value \"planted\". low. Actually the strip between the carriageway and the piers: there's a narrow planted strip (green) then the pier bases with stripes. The median proper (under the viaduct) is not fully visible. I'll set B8 = \"barrier\" (the viaduct piers act as a barrier median) \u2014 no. Let me set B8 = \"planted\" low (greenery visible). Hmm. I'll choose \"planted\" with low confidence and note piers.\n\nWait, is there really a median, or is the vi"
+}

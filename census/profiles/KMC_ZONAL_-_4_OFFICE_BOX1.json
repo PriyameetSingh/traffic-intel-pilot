@@ -1,0 +1,129 @@
+{
+  "scene_summary": "Fixed camera faces the entrance of the Kanpur Smart City ICCC building, with the forecourt/footpath filled by parked two-wheelers and no motorable carriageway in view.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "other",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.45,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "overgrown",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 878,
+      "y": 982,
+      "kind": "pole_base",
+      "desc": "base of central lamp/sign pole on forecourt",
+      "confidence": "high"
+    },
+    {
+      "x": 612,
+      "y": 632,
+      "kind": "building_corner",
+      "desc": "bottom-left corner of glass entrance door frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 988,
+      "y": 690,
+      "kind": "building_corner",
+      "desc": "bottom-right corner of entrance recess frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 1398,
+      "y": 782,
+      "kind": "building_corner",
+      "desc": "base of grey structural column right of entrance",
+      "confidence": "high"
+    },
+    {
+      "x": 706,
+      "y": 905,
+      "kind": "kerb",
+      "desc": "footpath edge/kerb corner at ramp break",
+      "confidence": "medium"
+    },
+    {
+      "x": 1130,
+      "y": 858,
+      "kind": "kerb",
+      "desc": "concrete kerb edge along raised forecourt",
+      "confidence": "medium"
+    },
+    {
+      "x": 1560,
+      "y": 650,
+      "kind": "building_corner",
+      "desc": "corner of black granite wall base on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "left edge of paved forecourt near tree pit",
+      "confidence": "low"
+    },
+    {
+      "x": 520,
+      "y": 605,
+      "kind": "building_corner",
+      "desc": "left door jamb base at threshold",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "institutional",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:22 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 12,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "View is of a building entrance/parking forecourt with no carriageway, lanes or markings, so it has little value for traffic calibration despite some fixed landmarks.",
+  "_camera_id": "cmty6kg9g0084o3fi10lovp7k",
+  "_camera_name": "KMC ZONAL - 4 OFFICE_BOX1",
+  "_lat": "26.475796",
+  "_lng": "80.316008",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KMC_ZONAL_-_4_OFFICE_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:46:13+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2683,
+    "prompt_tokens": 3498,
+    "total_tokens": 6181
+  }
+}

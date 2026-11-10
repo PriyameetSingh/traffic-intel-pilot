@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime market street (Bhatia Tirah) with shops and stalls encroaching on the left, a two-lane undivided carriageway carrying cars, autos and motorcycles, and vendors/pedestrians on the right footpath.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.65,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1560,
+      "y": 660,
+      "kind": "kerb",
+      "desc": "right carriageway edge where it meets paved footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1760,
+      "y": 770,
+      "kind": "kerb",
+      "desc": "right footpath inner edge lower-mid frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 1650,
+      "y": 880,
+      "kind": "kerb",
+      "desc": "right kerb line in lower foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 1830,
+      "y": 690,
+      "kind": "pole_base",
+      "desc": "base of red banner/sign pole on right footpath",
+      "confidence": "low"
+    },
+    {
+      "x": 1610,
+      "y": 250,
+      "kind": "pole_base",
+      "desc": "base of yellow diamond warning-sign pole, right side",
+      "confidence": "medium"
+    },
+    {
+      "x": 180,
+      "y": 500,
+      "kind": "building_corner",
+      "desc": "corner of blue shop wall on left edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 760,
+      "kind": "road_edge",
+      "desc": "left carriageway edge by parked scooters/shop front",
+      "confidence": "low"
+    },
+    {
+      "x": 520,
+      "y": 445,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at raised shop platform",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching",
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:50 ; From Bhatia Tirah"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 4,
+      "two_wheeler": 8,
+      "cycle": 2,
+      "pedestrians": 10
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed poles, kerb lines and shop corners exist and the view spans a long road stretch, but thick left cables and a foreground pole occlude both edges and there are no lane markings.",
+  "_camera_id": "cmty6lgfs00ayo3fidc05x4mr",
+  "_camera_name": "PANKI MANDIR CCTV_BOX1",
+  "_lat": "26.472204",
+  "_lng": "80.303403",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PANKI_MANDIR_CCTV_BOX1.jpg",
+  "_captured_at": "2026-10-16T18:03:15+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6482,
+    "prompt_tokens": 4877,
+    "total_tokens": 11359
+  }
+}

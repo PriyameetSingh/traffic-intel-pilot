@@ -1,0 +1,8 @@
+{
+ "camera": "HALLET_HOSPITAL_GATE_TIRAHA_PTZ",
+ "capture_time": "2026-10-23T11:26:48.379764+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "\", \"confidence\": \"high\"},\n   \"F19_colour_correct\": {\"state\": \"not_visible\", \"value\": \"\", \"confidence\": \"low\"},\n   \"F20_overall_condition\": {\"state\": \"present\", \"value\": \"missing, est ~90% worn\", \"confidence\": \"med\"}\n },\n \"signs_signals\": {\n   \"G1_regulatory_signs\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"low\"},\n   \"G2_warning_signs\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"low\"},\n   \"G3_direction_gantry\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"G4_sign_visibility\": {\"state\": \"not_visible\", \"value\": \"\", \"confidence\": \"low\"},\n   \"G5_sign_condition\": {\"state\": \"not_visible\","
+}

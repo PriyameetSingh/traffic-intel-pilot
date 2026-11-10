@@ -1,0 +1,355 @@
+{
+ "camera": "SWARUP_NAGAR_CHAURAHA_2_BOX1",
+ "capture_time": "2026-10-16T16:08:04.970667+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "glare",
+   "overlay_text": "01-01-1970 Thu 00:01:18 | 176",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "blur",
+    "glare",
+    "overgrown"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 2,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "low"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "residential",
+    "confidence": "low"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "left/upper arm (road carrying white SUV)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F12_parking_bays": {
+    "state": "present",
+    "value": 0,
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   }
+  },
+  "signs_signals": {
+   "G3_direction_gantry": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "med"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": "0 visible",
+    "confidence": "low"
+   },
+   "G8_vms_sign": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side",
+    "confidence": "low"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "two_wheeler:3",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "low"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible"
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible"
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "low"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "vegetation; parked vehicles",
+    "confidence": "high"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "glare",
+    "confidence": "med"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "0",
+    "confidence": "low"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "2+, encroaching y",
+    "confidence": "high"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 470,
+    "y": 300,
+    "kind": "road_edge",
+    "desc": "upper carriageway edge / concrete joint",
+    "confidence": "low"
+   },
+   {
+    "x": 1180,
+    "y": 205,
+    "kind": "other",
+    "desc": "concrete panel joint intersection on upper road",
+    "confidence": "low"
+   },
+   {
+    "x": 1500,
+    "y": 430,
+    "kind": "road_edge",
+    "desc": "right carriageway edge before foliage",
+    "confidence": "low"
+   },
+   {
+    "x": 360,
+    "y": 700,
+    "kind": "road_edge",
+    "desc": "lower-left carriageway edge",
+    "confidence": "medium"
+   },
+   {
+    "x": 1040,
+    "y": 560,
+    "kind": "other",
+    "desc": "concrete panel corner mid-road",
+    "confidence": "low"
+   },
+   {
+    "x": 820,
+    "y": 905,
+    "kind": "kerb",
+    "desc": "near-side edge at foreground bush line",
+    "confidence": "low"
+   },
+   {
+    "x": 1620,
+    "y": 760,
+    "kind": "kerb",
+    "desc": "right kerb adjacent parked two-wheelers",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 2,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 3,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Heavy foreground foliage occludes the entire right edge and bottom of frame (sight obstruction = vegetation). Strong glare blob top-center plus general haze/low contrast. Timestamp overlay is the default epoch (01-01-1970 00:01:18), i.e. camera clock unset; separate frame id '176' bottom-right. A dark police SUV (roof marking POLICE, red/blue light bar, pink emblem on bonnet) sits in the carriageway center; a white SUV is on the upper road; ~3 two-wheelers (scooter + motorcycles, partly cut off) are parked at the right kerb. Surface looks like pale cement concrete with oil stains/patches; no road markings, signs or signals are visible on the visible carriageway. Junction geometry, stop lines, crosswalks and footpaths are not discernible this frame (occluded/out of view), so junction type is a low-confidence placeholder only."
+ }
+}

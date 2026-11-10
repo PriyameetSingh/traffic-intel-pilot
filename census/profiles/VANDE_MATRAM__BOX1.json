@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime elevated view of an undivided urban street in Pasupati Nagar with moderate two-wheeler flow, parked vehicles on both edges, roadside shops on the right, and many overhead cables crossing the frame.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.58,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1410,
+      "y": 820,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at faded white line near parked bikes",
+      "confidence": "medium"
+    },
+    {
+      "x": 1690,
+      "y": 880,
+      "kind": "pole_base",
+      "desc": "base of red Hindi signboard post on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1860,
+      "y": 815,
+      "kind": "building_corner",
+      "desc": "corner of glass-front roadside shop, lower right",
+      "confidence": "medium"
+    },
+    {
+      "x": 940,
+      "y": 715,
+      "kind": "manhole",
+      "desc": "dark circular patch/manhole mid-carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1050,
+      "y": 540,
+      "kind": "lane_marking_corner",
+      "desc": "start of painted edge line by parked white sedan",
+      "confidence": "medium"
+    },
+    {
+      "x": 470,
+      "y": 725,
+      "kind": "road_edge",
+      "desc": "left edge where paved shoulder strip meets carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 960,
+      "kind": "road_edge",
+      "desc": "lower-left edge where paved shoulder meets road",
+      "confidence": "low"
+    },
+    {
+      "x": 1310,
+      "y": 455,
+      "kind": "building_corner",
+      "desc": "corner of roadside structure behind parked white car",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:08:23; From Pasupati Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 5,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 1,
+      "two_wheeler": 18,
+      "cycle": 1,
+      "pedestrians": 7
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Usable fixed kerbs, sign pole and shop corners with decent road span, but heavy cable occlusion and haze reduce GCP reliability.",
+  "_camera_id": "cmty6sog0001wo3qa7ok9uqm4",
+  "_camera_name": "VANDE MATRAM _BOX1",
+  "_lat": "26.417284",
+  "_lng": "80.322527",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "VANDE_MATRAM__BOX1.jpg",
+  "_captured_at": "2026-10-16T18:24:09+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5710,
+    "prompt_tokens": 3498,
+    "total_tokens": 9208
+  }
+}

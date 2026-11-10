@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime mid-block urban street with one scooter carrying two riders moving away from camera, a pedestrian on the left shoulder, parked two-wheelers, and a Hindi helmet/seat-belt sign beside a fenced debris-strewn footpath.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.82,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 300,
+      "y": 1005,
+      "kind": "road_edge",
+      "desc": "left road edge where unpaved shoulder meets carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1235,
+      "y": 820,
+      "kind": "kerb",
+      "desc": "right kerb at lower edge of carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 1695,
+      "y": 990,
+      "kind": "road_edge",
+      "desc": "bottom-right carriageway edge near frame border",
+      "confidence": "medium"
+    },
+    {
+      "x": 1530,
+      "y": 470,
+      "kind": "pole_base",
+      "desc": "base of red-blue road-safety sign pole by railing",
+      "confidence": "medium"
+    },
+    {
+      "x": 1050,
+      "y": 410,
+      "kind": "other",
+      "desc": "concrete plinth of green railing at footpath edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1150,
+      "y": 355,
+      "kind": "building_corner",
+      "desc": "junction of pink building wall and railing line",
+      "confidence": "low"
+    },
+    {
+      "x": 1860,
+      "y": 190,
+      "kind": "building_corner",
+      "desc": "right building corner beneath painted wall text",
+      "confidence": "medium"
+    },
+    {
+      "x": 600,
+      "y": 470,
+      "kind": "lane_marking_corner",
+      "desc": "faint longitudinal paint line on carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 4,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Kerb, railing plinths, sign pole and building corners give usable fixed points across the road, but heavy cable occlusion and haze cap confidence.",
+  "_camera_id": "cmty6j8ua0051o3fi5eddynzp",
+  "_camera_name": "HARJENDRA NAGAR CHAURAHA _Box4",
+  "_lat": "26.416167",
+  "_lng": "80.392278",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HARJENDRA_NAGAR_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-23T12:06:44+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4293,
+    "prompt_tokens": 3498,
+    "total_tokens": 7791
+  }
+}

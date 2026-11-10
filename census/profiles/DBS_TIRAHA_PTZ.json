@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Busy urban commercial street with mixed traffic including an SUV, e-rickshaws, multiple two-wheelers and pedestrians, viewed from an elevated pole camera with significant cable occlusion.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "tilted"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 905,
+      "y": 945,
+      "kind": "lane_marking_corner",
+      "desc": "white edge-line corner on carriageway bottom-center",
+      "confidence": "medium"
+    },
+    {
+      "x": 1180,
+      "y": 1075,
+      "kind": "pole_base",
+      "desc": "base of vertical pole crossing frame center-right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1735,
+      "y": 990,
+      "kind": "manhole",
+      "desc": "circular manhole cover on dirt shoulder bottom-right",
+      "confidence": "high"
+    },
+    {
+      "x": 1520,
+      "y": 690,
+      "kind": "kerb",
+      "desc": "kerb/road-edge transition to footpath right side",
+      "confidence": "medium"
+    },
+    {
+      "x": 1090,
+      "y": 800,
+      "kind": "road_edge",
+      "desc": "faded white line meeting road edge mid-frame",
+      "confidence": "low"
+    },
+    {
+      "x": 130,
+      "y": 195,
+      "kind": "building_corner",
+      "desc": "stall/structure corner top-left behind e-rickshaw",
+      "confidence": "low"
+    },
+    {
+      "x": 1620,
+      "y": 855,
+      "kind": "kerb",
+      "desc": "kerb segment along right footpath with debris",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 1010,
+      "kind": "road_edge",
+      "desc": "carriageway edge near red vehicle bottom-left",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:16"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 3,
+      "two_wheeler": 6,
+      "cycle": 0,
+      "pedestrians": 6
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "some fixed landmarks (kerb, manhole, pole base) available but heavy cable occlusion and encroached edges reduce reliable span",
+  "_camera_id": "cmty6idh0002jo3fizgnf2a6v",
+  "_camera_name": "DBS TIRAHA_PTZ",
+  "_lat": "26.452505",
+  "_lng": "80.309542",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DBS_TIRAHA_PTZ.jpg",
+  "_captured_at": "2026-10-16T17:25:42+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 1545,
+    "prompt_tokens": 3498,
+    "total_tokens": 5043
+  }
+}

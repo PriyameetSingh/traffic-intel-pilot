@@ -1,0 +1,8 @@
+{
+ "camera": "SARSAIYA_GHAT_CHOURAHA__BOX1",
+ "capture_time": "2026-10-23T11:28:33.859001+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " carriageway is visible; covers would show as circles. None obvious \u2192 value \"0 visible (haze)\" low. I'll write \"none clearly visible\". OK.\n- J4 drain_inlets: state-only \u2192 \"not_visible\" (kerb inlets not resolvable). \n- J5 waterlogging: state-only \u2192 \"absent\" (dry, daytime) med. It's clearly dry \u2192 absent med. Good.\n- K2 sight_obstructions: value field \u2192 state \"present\", value \"vegetation\", confidence med. (Trees on right overhang; also parked? none. hoardings? the board on left. I'll list \"vegetation\" (trees encroach on right) and maybe \"hoardings\" (the board). value enum \"parked|hoardings|stalls"
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "MOTI_JHEEL_GATE_CHAURAHA_BOX1",
+ "capture_time": "2026-10-16T16:06:23.918991+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "isible if present. I see a tall pole on the right edge (near the wall) and maybe one on the left. Not clear enough. I'll set not_visible. Actually, there might be a light pole at top-right (a vertical pole with a bracket). I'll set I6 present value \"single_arm steel pole, spacing ~30-40m (uncertain)\" low? I'm not confident. I'll set {\"state\":\"not_visible\"} to avoid fabrication. Final not_visible.\n\nHmm, but the right side has a clear vertical pole (near the gate) and the top-right has infrastructure. I'll keep not_visible (can't confirm street lighting specifically).\n\n- I7_high_mast: only state"
+}

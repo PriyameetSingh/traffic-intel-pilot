@@ -1,0 +1,448 @@
+{
+ "camera": "MERCHANT_CHAMBER_TIRAHA__BOX1",
+ "capture_time": "2026-10-16T16:06:10.541981+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:06:08 ; From Green Park",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 2,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": true,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center approach: main divided carriageway looking away from camera",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "divided",
+     "confidence": "high"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "med"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "barrier",
+     "confidence": "low"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "present",
+     "confidence": "low"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "paved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right",
+    "confidence": "med"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "no"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": "present_poor"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "near arm: yes",
+    "confidence": "high"
+   },
+   "D8_crosswalk_type": {
+    "state": "present",
+    "value": "zebra",
+    "confidence": "high"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": "present, countdown no, push_button no"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "absent"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": "kerbside, near_side"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "one_side, clear",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "present_faded, near arm",
+    "confidence": "low"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "present_clear",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "value": ""
+   },
+   "F10_word_messages": {
+    "state": "absent",
+    "value": ""
+   },
+   "F11_kerb_painting": {
+    "state": "absent",
+    "value": ""
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "value": 0
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "present"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white standard ok",
+    "confidence": "med"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "faded, est 40% worn",
+    "confidence": "med"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": "ok"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": "missing"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "2 heads on overhead arm top-right, rear view, visibility obstructed",
+    "confidence": "low"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side in distance",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car:3, bus_or_truck:1, two_wheeler:4",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "absent",
+    "value": "0"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": ""
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "present"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent",
+    "value": "formal"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "steel/utility poles at right edge, luminaires not clearly visible, wide spacing",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "absent",
+    "value": "0 visible",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, hoardings, vegetation",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "many (>=6) cables crossing frame, poles at right edge, in_carriageway n",
+    "confidence": "high"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "1 large poster-covered boundary wall on right footpath edge",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "several (>=6) both sides, encroaching n",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.302,
+    "y": 0.745,
+    "kind": "crosswalk_corner",
+    "desc": "near-arm zebra stripe left end at kerb",
+    "confidence": "high"
+   },
+   {
+    "x": 0.177,
+    "y": 0.752,
+    "kind": "crosswalk_corner",
+    "desc": "zebra stripe left termination near median kerb",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.54,
+    "y": 0.74,
+    "kind": "crosswalk_corner",
+    "desc": "zebra stripe right-side corner",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.259,
+    "y": 0.612,
+    "kind": "road_edge",
+    "desc": "left edge line start at median nose",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.948,
+    "y": 0.705,
+    "kind": "pole_base",
+    "desc": "rusted utility pole base on right footpath",
+    "confidence": "high"
+   },
+   {
+    "x": 0.99,
+    "y": 0.775,
+    "kind": "pole_base",
+    "desc": "far-right vertical pole base at frame edge",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.494,
+    "y": 0.298,
+    "kind": "pole_base",
+    "desc": "central sign/signal pole base at road edge",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.731,
+    "y": 0.219,
+    "kind": "building_corner",
+    "desc": "top corner of blue poster boundary wall on right",
+    "confidence": "medium"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 6,
+    "bus_or_truck": 1,
+    "auto_rickshaw": 0,
+    "two_wheeler": 8,
+    "cycle": 0,
+    "pedestrians": 3
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Numerous overhead cables cross the frame (main occlusion). Blue/yellow Tata truck (municipal/police-style, 'PRADESH' livery) stopped on the right carriageway beside a Hindi poster-covered boundary wall. Left separator is a narrow median with red delineator posts rather than a painted kerb. Signal hardware visible only from the rear at top-right. Overlay date reads 10-16-2026 (likely camera clock error); camera label 'From Green Park'. Junction side arms are out of frame at the bottom, so arm count and junction type are low confidence."
+ }
+}

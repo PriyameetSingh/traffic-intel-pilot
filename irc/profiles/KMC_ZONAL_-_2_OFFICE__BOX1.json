@@ -1,0 +1,384 @@
+{
+ "camera": "KMC_ZONAL_-_2_OFFICE__BOX1",
+ "capture_time": "2026-10-16T16:05:23.120023+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:05:20; Zone-2 Office Gate",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "overgrown",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": "T",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 1,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "institutional",
+    "confidence": "high"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "nearest: foreground driveway/road at office gate (bottom edge)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "low"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 0,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "low"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "absent",
+    "confidence": "med"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "high"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "high"
+   }
+  },
+  "signs_signals": {
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": "0",
+    "confidence": "low"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "two_wheeler ~20 parked informally, car 1 (white SUV at gate)",
+    "confidence": "med"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "high"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "present"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "grey utility/CCTV pole at left foreground edge; no luminaire clearly visible; spacing n/a",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "med"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "cracks, patches",
+    "confidence": "med"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1, flush",
+    "confidence": "high"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, vegetation",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "2 poles at edges, in_carriageway n; cable drop near building top",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "0",
+    "confidence": "high"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": ">=3, encroaching y (right canopy overhangs yard; left foliage at frame edge)",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 832,
+    "y": 728,
+    "kind": "manhole",
+    "desc": "circular manhole cover at centre of paved yard",
+    "confidence": "high"
+   },
+   {
+    "x": 724,
+    "y": 488,
+    "kind": "building_corner",
+    "desc": "base of portrait/memorial pedestal at staircase centre",
+    "confidence": "high"
+   },
+   {
+    "x": 318,
+    "y": 700,
+    "kind": "kerb",
+    "desc": "rim of circular brick planter on left side",
+    "confidence": "medium"
+   },
+   {
+    "x": 256,
+    "y": 1010,
+    "kind": "pole_base",
+    "desc": "grey vertical pole at left foreground edge",
+    "confidence": "medium"
+   },
+   {
+    "x": 1650,
+    "y": 665,
+    "kind": "pole_base",
+    "desc": "black support pole of right-side shelter",
+    "confidence": "medium"
+   },
+   {
+    "x": 452,
+    "y": 408,
+    "kind": "building_corner",
+    "desc": "left base where stair railing meets ground",
+    "confidence": "medium"
+   },
+   {
+    "x": 1008,
+    "y": 408,
+    "kind": "building_corner",
+    "desc": "right base of staircase / entrance column",
+    "confidence": "medium"
+   },
+   {
+    "x": 1765,
+    "y": 432,
+    "kind": "road_edge",
+    "desc": "edge where right shelter floor meets paved yard",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 20,
+    "cycle": 0,
+    "pedestrians": 6
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Frame is the 'Zone-2 Office Gate' \u2014 an institutional compound entrance/parking yard, not a public junction arm; the actual junction and its signs/signals/markings lie outside this view. Heavy informal two-wheeler parking inside the compound on both sides (~20). One white SUV at the gate in foreground. Six pedestrians: group of four men centre (one in camouflage uniform with back to camera, one checkered shirt, one white shirt, one white kurta on phone), one man in blue at the building entrance, one man at left near bikes. Memorial portrait/bust in a glass case at the staircase base. Concrete surface with cracks/patches and one flush manhole; no road markings, crosswalk, footpath, signals or legible signs visible. Trees overhang from the right and foliage intrudes at the left edge. Surface dry; visibility clear."
+ }
+}

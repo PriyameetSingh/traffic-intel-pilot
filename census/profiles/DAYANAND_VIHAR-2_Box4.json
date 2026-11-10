@@ -1,0 +1,123 @@
+{
+  "scene_summary": "A hazy daytime residential street heavily occluded by overgrown trees and a foreground twisted pole, with a parked black car on the right and no visible road markings.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 1,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.3,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "overgrown",
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1568,
+      "y": 1072,
+      "kind": "pole_base",
+      "desc": "base of twisted metal pole at right edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1815,
+      "y": 600,
+      "kind": "building_corner",
+      "desc": "corner of boundary wall and gate on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1330,
+      "y": 852,
+      "kind": "manhole",
+      "desc": "light rectangular patch on carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 760,
+      "y": 782,
+      "kind": "kerb",
+      "desc": "left road edge where paving meets asphalt",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "far left edge of carriageway at bend",
+      "confidence": "low"
+    },
+    {
+      "x": 1230,
+      "y": 985,
+      "kind": "road_edge",
+      "desc": "right edge of carriageway lower frame",
+      "confidence": "low"
+    },
+    {
+      "x": 888,
+      "y": 432,
+      "kind": "pole_base",
+      "desc": "small post base at far end of road",
+      "confidence": "low"
+    },
+    {
+      "x": 845,
+      "y": 345,
+      "kind": "other",
+      "desc": "fixed red sign board at far road end",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "residential",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:52 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "poor/occluded: heavy overgrowth and foreground pole hide most of the carriageway, leaving few reliable fixed ground landmarks.",
+  "_camera_id": "cmty6iphl003ho3fih2va35w7",
+  "_camera_name": "DAYANAND VIHAR-2_Box4",
+  "_lat": "26.510295",
+  "_lng": "80.260308",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DAYANAND_VIHAR-2_Box4.jpg",
+  "_captured_at": "2026-10-16T17:24:16+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3467,
+    "prompt_tokens": 3498,
+    "total_tokens": 6965
+  }
+}

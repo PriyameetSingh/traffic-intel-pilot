@@ -1,0 +1,522 @@
+{
+ "camera": "HALLET_HOSPITAL_GATE_TIRAHA_BOX1",
+ "capture_time": "2026-10-23T11:26:45.809092+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-23-2026 Fri 11:25:44 | From Motijheel",
+   "usability_for_analytics": "good",
+   "issues": []
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 2,
+    "confidence": "med"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center main through-road (near bottom to far top)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "med"
+    },
+    "B16_posted_speed_sign": {
+     "state": "not_visible",
+     "value": "",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "paver",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D6_tactile_paving": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "D11_crosswalk_condition": {
+    "state": "absent",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "absent",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "D15_ped_signal": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "D16_fob_subway": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "D17_ped_railing": {
+    "state": "present",
+    "value": "right_edge_green_fence",
+    "confidence": "med"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "signs",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "E2_bus_stop": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing, per arm",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F10_word_messages": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F11_kerb_painting": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "present",
+    "value": 0,
+    "confidence": "low"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "F18_object_markers": {
+    "state": "present",
+    "value": "red_white_striped_marker_left_edge_and_yellow_black_chevron_near_white_car",
+    "confidence": "med"
+   },
+   "F19_colour_correct": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 100% worn",
+    "confidence": "med"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "G2_warning_signs": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "G3_direction_gantry": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "ok",
+    "confidence": "med"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "med"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "G9_enforcement_camera": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car~5 top-right off-street, two_wheeler~45 fenced lot right, auto_rickshaw 0",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "footpath",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "present",
+    "value": "yes_right_fenced_two_wheeler_lot",
+    "confidence": "med"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "I3_bollards_delineators": {
+    "state": "present",
+    "value": "chevron_delineator_left",
+    "confidence": "low"
+   },
+   "I4_median_fence": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches, edge_break",
+    "confidence": "med"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1 visible, flush",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "value": "",
+    "confidence": "high"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, hoardings",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "1 pole left edge, in_carriageway n",
+    "confidence": "low"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "2, right side building (blood bank sign and purple advert board)",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "2, encroaching n",
+    "confidence": "low"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "value": "yes right building wall and left edge wall",
+    "confidence": "med"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1543,
+    "y": 774,
+    "kind": "manhole",
+    "desc": "round utility cover on right shoulder beside motorcycle",
+    "confidence": "medium"
+   },
+   {
+    "x": 1620,
+    "y": 660,
+    "kind": "kerb",
+    "desc": "right footpath/paver edge where pedestrians stand",
+    "confidence": "medium"
+   },
+   {
+    "x": 1765,
+    "y": 640,
+    "kind": "building_corner",
+    "desc": "white boundary wall corner by purple advert board",
+    "confidence": "medium"
+   },
+   {
+    "x": 300,
+    "y": 1430,
+    "kind": "kerb",
+    "desc": "left kerb edge near standing woman bottom-left",
+    "confidence": "medium"
+   },
+   {
+    "x": 60,
+    "y": 1300,
+    "kind": "other",
+    "desc": "red-white striped barrier base at left frame edge",
+    "confidence": "medium"
+   },
+   {
+    "x": 130,
+    "y": 1080,
+    "kind": "pole_base",
+    "desc": "yellow guard rail post base left side",
+    "confidence": "low"
+   },
+   {
+    "x": 1450,
+    "y": 470,
+    "kind": "road_edge",
+    "desc": "paved to unpaved edge on right shoulder",
+    "confidence": "low"
+   },
+   {
+    "x": 210,
+    "y": 1240,
+    "kind": "road_edge",
+    "desc": "left carriageway edge lower frame",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 8,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 5,
+    "two_wheeler": 45,
+    "cycle": 0,
+    "pedestrians": 8
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Single view of a multi-camera junction; cross-arms are out of frame (only the main through-road near/far arms seen). Large fenced off-street two-wheeler parking lot on the right with access from the carriageway; several cars parked off-street at top-right. Hindi directional sign for blood bank (\u092c\u094d\u0932\u0921 \u092c\u0948\u0902\u0915) with a '\u092a\u093e\u0932\u0940\u0935\u093e\u0932' name board and a purple advertisement board on the right boundary wall. No legible road markings, crosswalk, stop/give-way line or traffic signal; mixed undisciplined traffic of autos, cars and two-wheelers. Right shoulder is unpaved/broken with pedestrians and a motorcycle on the footpath edge. Red-white striped object marker at the left frame edge and a yellow-black chevron near the white car. Overlay date appears future-dated (10-23-2026). Bright sun with sharp shadows; analytics usability good."
+ }
+}

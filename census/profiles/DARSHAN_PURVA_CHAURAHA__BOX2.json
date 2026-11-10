@@ -1,0 +1,110 @@
+{
+  "scene_summary": "Steep downward view of an unmarked urban carriageway heavily crossed by overhead cables, with a produce vendor encroaching at the bottom edge and no traffic present.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.9,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "cable_occlusion",
+      "tilted"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 392,
+      "y": 88,
+      "kind": "manhole",
+      "desc": "oval manhole cover on upper-left carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 150,
+      "y": 845,
+      "kind": "building_corner",
+      "desc": "corner of raised concrete platform bottom-left with cup on it",
+      "confidence": "medium"
+    },
+    {
+      "x": 225,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "edge where asphalt meets broken rubble shoulder lower-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 45,
+      "y": 612,
+      "kind": "road_edge",
+      "desc": "left carriageway edge against eroded shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 600,
+      "y": 255,
+      "kind": "other",
+      "desc": "corner of dark bitumen repair/oil patch on carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1268,
+      "y": 449,
+      "kind": "other",
+      "desc": "small light patch adjacent to fixed road surface mid-right",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:43 Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "Heavy cable occlusion and no road markings; only a manhole and eroded road edges remain as fixed references.",
+  "_camera_id": "cmty6in7o0039o3finpmbe2es",
+  "_camera_name": "DARSHAN PURVA CHAURAHA _BOX2",
+  "_lat": "26.464043",
+  "_lng": "80.317158",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DARSHAN_PURVA_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:21:20+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3515,
+    "prompt_tokens": 3498,
+    "total_tokens": 7013
+  }
+}

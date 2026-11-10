@@ -1,0 +1,8 @@
+{
+ "camera": "ASHOK_NAGAR_CHAURAHA__BOX1",
+ "capture_time": "2026-10-16T16:01:33.441677+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "{\n \"view_meta\": {\n   \"time_of_day\": \"day\",\n   \"visibility\": \"clear\",\n   \"overlay_text\": \"10-16-2026 Fri 16:01:30 | From Lenin Park\",\n   \"usability_for_analytics\": \"marginal\",\n   \"issues\": [\"cable_occlusion\", \"overgrown\"]\n },\n \"road_view\": {\n   \"A1_junction_type\": {\"state\": \"not_visible\", \"value\": \"4-arm\", \"confidence\": \"low\"},\n   \"A2_arms_visible\": {\"state\": \"present\", \"value\": 1, \"confidence\": \"med\"},\n   \"A6_control\": {\"state\": \"present\", \"value\": \"uncontrolled\", \"confidence\": \"low"
+}

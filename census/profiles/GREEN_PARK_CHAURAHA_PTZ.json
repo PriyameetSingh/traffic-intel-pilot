@@ -1,0 +1,133 @@
+{
+  "scene_summary": "Daytime view of a commercial street stretch dug up for utility/metro work in front of YES Bank/HDFC, with parked two-wheelers, an open pit with a worker, and heavy overhead cable clutter.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1100,
+      "y": 615,
+      "kind": "pole_base",
+      "desc": "main central utility pole base",
+      "confidence": "high"
+    },
+    {
+      "x": 1555,
+      "y": 650,
+      "kind": "pole_base",
+      "desc": "right-side vertical pole base",
+      "confidence": "medium"
+    },
+    {
+      "x": 1135,
+      "y": 800,
+      "kind": "manhole",
+      "desc": "corner of rectangular open utility pit near worker",
+      "confidence": "high"
+    },
+    {
+      "x": 545,
+      "y": 845,
+      "kind": "manhole",
+      "desc": "circular concrete manhole ring on ground",
+      "confidence": "medium"
+    },
+    {
+      "x": 705,
+      "y": 770,
+      "kind": "road_edge",
+      "desc": "concrete slab edge at excavation",
+      "confidence": "medium"
+    },
+    {
+      "x": 800,
+      "y": 465,
+      "kind": "building_corner",
+      "desc": "red-and-white guard booth corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1305,
+      "y": 505,
+      "kind": "kerb",
+      "desc": "blood-bank railing base at kerb line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1690,
+      "y": 905,
+      "kind": "road_edge",
+      "desc": "bottom-right soil to road edge",
+      "confidence": "low"
+    },
+    {
+      "x": 965,
+      "y": 360,
+      "kind": "building_corner",
+      "desc": "U.Y. Fincorp signboard corner on building",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "metro_work"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:19:31"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 0,
+      "two_wheeler": 20,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed poles, pit corners and building corners exist, but the carriageway is excavated and glare plus dense cable occlusion reduce reliability.",
+  "_camera_id": "cmty6j3eq004do3fip3fbny6w",
+  "_camera_name": "GREEN PARK CHAURAHA_PTZ",
+  "_lat": "26.481947",
+  "_lng": "80.345147",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "GREEN_PARK_CHAURAHA_PTZ.jpg",
+  "_captured_at": "2026-10-21T13:05:34+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3638,
+    "prompt_tokens": 3498,
+    "total_tokens": 7136
+  }
+}

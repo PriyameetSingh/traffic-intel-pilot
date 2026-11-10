@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a busy undivided mixed-use street (Bansmandi) with e-rickshaws, scooters, a cycle-rickshaw and pedestrians, flanked by shops and an encroached right shoulder stacked with construction material and debris.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 138,
+      "y": 726,
+      "kind": "pole_base",
+      "desc": "green/white painted pole base on left footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 120,
+      "y": 812,
+      "kind": "kerb",
+      "desc": "left kerb corner at open-drain outlet, lower-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 296,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "left kerb corner at driveway ramp",
+      "confidence": "medium"
+    },
+    {
+      "x": 232,
+      "y": 318,
+      "kind": "building_corner",
+      "desc": "left building front corner at street edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1185,
+      "y": 540,
+      "kind": "road_edge",
+      "desc": "right carriageway edge where debris/shoulder begins",
+      "confidence": "medium"
+    },
+    {
+      "x": 1405,
+      "y": 625,
+      "kind": "other",
+      "desc": "base corner of fixed grey utility cabinet on right shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 1496,
+      "y": 300,
+      "kind": "pole_base",
+      "desc": "right-side utility pole at stall line",
+      "confidence": "low"
+    },
+    {
+      "x": 1008,
+      "y": 1042,
+      "kind": "other",
+      "desc": "light road-repair patch near bottom center",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:03:45 | From Bansmandi"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 4,
+      "two_wheeler": 5,
+      "cycle": 1,
+      "pedestrians": 6
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed landmarks (poles, kerb corners, utility cabinet) span the street, but no painted markings/crosswalk and right edge is occluded by the mounting building and encroachment.",
+  "_camera_id": "cmty6jfq10058o3fibqtvsguz",
+  "_camera_name": "HALIM COLLEGE CHAURAHA _Box4",
+  "_lat": "26.465886",
+  "_lng": "80.336454",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HALIM_COLLEGE_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T17:33:58+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4657,
+    "prompt_tokens": 3498,
+    "total_tokens": 8155
+  }
+}

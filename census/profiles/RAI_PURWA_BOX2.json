@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime urban junction with a large blurred foreground structure occluding the left side, light free-flowing traffic (bus, cargo auto-rickshaw, one moving motorcycle) and parked two-wheelers plus stalls encroaching the right shoulder.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "other",
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 905,
+      "y": 918,
+      "kind": "crosswalk_corner",
+      "desc": "faded zebra block corner at near edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1232,
+      "y": 902,
+      "kind": "crosswalk_corner",
+      "desc": "faded zebra crossing block right corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1315,
+      "y": 578,
+      "kind": "road_edge",
+      "desc": "edge where main carriageway meets right shoulder/parking",
+      "confidence": "medium"
+    },
+    {
+      "x": 1087,
+      "y": 213,
+      "kind": "pole_base",
+      "desc": "base of central utility/sign pole",
+      "confidence": "high"
+    },
+    {
+      "x": 1622,
+      "y": 706,
+      "kind": "manhole",
+      "desc": "dark circular patch on carriageway, possible manhole",
+      "confidence": "low"
+    },
+    {
+      "x": 1705,
+      "y": 542,
+      "kind": "kerb",
+      "desc": "raised stall/platform edge at right footpath",
+      "confidence": "low"
+    },
+    {
+      "x": 1452,
+      "y": 152,
+      "kind": "building_corner",
+      "desc": "corner of right-side commercial building",
+      "confidence": "medium"
+    },
+    {
+      "x": 1005,
+      "y": 705,
+      "kind": "other",
+      "desc": "asphalt repair seam/patch edge on carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 1,
+      "two_wheeler": 7,
+      "cycle": 0,
+      "pedestrians": 5
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed poles, building corner and faded crosswalk give usable GCPs on the center/right with some depth span, but a large blurred foreground structure occludes the left arm and near field, limiting full-junction calibration.",
+  "_camera_id": "cmty6ljoi00b8o3fikfiajlor",
+  "_camera_name": "RAI PURWA_BOX2",
+  "_lat": "26.459578",
+  "_lng": "80.328265",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAI_PURWA_BOX2.jpg",
+  "_captured_at": "2026-10-21T14:04:33+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6902,
+    "prompt_tokens": 3498,
+    "total_tokens": 10400
+  }
+}

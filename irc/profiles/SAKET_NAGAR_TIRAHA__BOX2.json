@@ -1,0 +1,8 @@
+{
+ "camera": "SAKET_NAGAR_TIRAHA__BOX2",
+ "capture_time": "2026-10-16T16:07:46.681047+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "  \"E3_bus_shelter\": {\"state\": \"not_visible\"},\n   \"E5_auto_taxi_stand\": {\"state\": \"not_visible\"},\n   \"E6_metro_access\": {\"state\": \"not_visible\"}\n },\n \"markings\": {\n   \"F1_centre_line\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"med\"},\n   \"F2_lane_lines\": {\"state\": \"present\", \"value\": \"missing\", \"confidence\": \"med\"},\n   \"F3_edge_lines\": {\"state\": \"present\", \"value\": \"both, faded\", \"confidence\": \"low\"},\n   \"F4_no_overtaking_double\": {\"state\": \"absent\"},\n   \"F5_stop_line\": {\"state\": \"not_visible\"},\n   \"F6_give_way_line\": {\"state\": \"not_visible\"},\n   \"F7_zebra_marking\": {\"state\": \"present"
+}

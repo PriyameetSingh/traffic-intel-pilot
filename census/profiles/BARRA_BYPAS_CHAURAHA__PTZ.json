@@ -1,0 +1,118 @@
+{
+  "scene_summary": "Steep downward view of a paved commercial footpath/road edge largely blocked by large temporary political-Diwali banners and a rainbow-umbrella vendor stall, with no moving traffic visible.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "tilted",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1268,
+      "y": 985,
+      "kind": "manhole",
+      "desc": "round manhole cover bottom-center on paved surface",
+      "confidence": "high"
+    },
+    {
+      "x": 1570,
+      "y": 218,
+      "kind": "manhole",
+      "desc": "round manhole cover upper-right on carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1778,
+      "y": 905,
+      "kind": "road_edge",
+      "desc": "white painted edge line on right carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1865,
+      "y": 1045,
+      "kind": "road_edge",
+      "desc": "white edge line exiting bottom-right frame",
+      "confidence": "low"
+    },
+    {
+      "x": 1640,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "kerb where paved footpath meets road on right",
+      "confidence": "low"
+    },
+    {
+      "x": 110,
+      "y": 120,
+      "kind": "other",
+      "desc": "base of fixed black metal railing fence top-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 1310,
+      "y": 300,
+      "kind": "pole_base",
+      "desc": "vertical support post at banner corner behind umbrella",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:11"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 1,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "carriageway largely occluded by temporary banners and stall with steep tilt, so usable fixed spans for traffic calibration are limited.",
+  "_camera_id": "cmty6i0c1001co3fib0ozmdof",
+  "_camera_name": "BARRA BYPAS CHAURAHA _PTZ",
+  "_lat": "26.427605",
+  "_lng": "80.306416",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BARRA_BYPAS_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T17:13:26+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3149,
+    "prompt_tokens": 3498,
+    "total_tokens": 6647
+  }
+}

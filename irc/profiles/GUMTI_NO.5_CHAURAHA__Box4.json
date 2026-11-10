@@ -1,0 +1,493 @@
+{
+ "camera": "GUMTI_NO.5_CHAURAHA__Box4",
+ "capture_time": "2026-10-23T11:26:51.325067+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "haze",
+   "overlay_text": "10-23-2026 Fri 11:26:39 ; From Zareeb Chowki",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "glare",
+    "cable_occlusion",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 1,
+    "confidence": "med"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center/main inbound arm (road receding from camera, railway on its right)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "low"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "not_visible",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "paved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": "present_poor",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": "zebra",
+    "confidence": "low"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D14_ped_refuge": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": "present, countdown no, push_button no",
+    "confidence": "low"
+   },
+   "D16_fob_subway": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "D17_ped_railing": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D19_furniture_obstructing": {
+    "state": "not_visible",
+    "value": "poles",
+    "confidence": "low"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": "kerbside, near_side",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "not_visible",
+    "confidence": "low"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": "missing, per arm",
+    "confidence": "low"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": "through which seen, condition",
+    "confidence": "low"
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": "SLOW which seen",
+    "confidence": "low"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": "black_white, faded",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "value": 0,
+    "confidence": "low"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F18_object_markers": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": "white standard ok",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 95% worn",
+    "confidence": "low"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": "no_parking which seen",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": "junction_ahead which seen",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "present",
+    "confidence": "med"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": "faded",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "2, overhead span, rear aspect (not facing camera), visibility obstructed",
+    "confidence": "low"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "G9_enforcement_camera": {
+    "state": "present",
+    "confidence": "low"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car:1 (SUV by right boundary wall); other vehicles are in the live queue",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "absent",
+    "value": "0, on carriageway",
+    "confidence": "low"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": "present, marked n, signed n",
+    "confidence": "low"
+   },
+   "I2_crash_barrier": {
+    "state": "present",
+    "confidence": "med"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "I4_median_fence": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent",
+    "value": "formal",
+    "confidence": "med"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "steel tubular poles plus combined signal/sign gantry span; spacing irregular",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent",
+    "confidence": "low"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "med"
+   },
+   "J2_surface_defects": {
+    "state": "not_visible",
+    "value": "patches which seen",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible",
+    "value": "0 visible, flush",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, hoardings, vegetation",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "haze",
+    "confidence": "med"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "approx 5 poles with overhead conductors on left verge and along railway; sign/signal span crosses over carriageway, supports at edge, in_carriageway n",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "3, overhead gantry board (with QR) over carriageway plus signboards on right-side buildings",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "approx 6 along right verge/railway and far left, encroaching n (mostly behind boundary wall)",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "confidence": "med"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 424,
+    "y": 733,
+    "kind": "kerb",
+    "desc": "left carriageway edge/kerb line, mid-foreground",
+    "confidence": "medium"
+   },
+   {
+    "x": 1236,
+    "y": 600,
+    "kind": "road_edge",
+    "desc": "right shoulder edge at near start of railway boundary barrier",
+    "confidence": "medium"
+   },
+   {
+    "x": 1812,
+    "y": 888,
+    "kind": "pole_base",
+    "desc": "right-side vertical lighting/signal pole base by boundary wall",
+    "confidence": "medium"
+   },
+   {
+    "x": 1886,
+    "y": 862,
+    "kind": "pole_base",
+    "desc": "small sign post at right frame edge beside wall",
+    "confidence": "low"
+   },
+   {
+    "x": 1088,
+    "y": 462,
+    "kind": "other",
+    "desc": "near end of concrete railway boundary barrier",
+    "confidence": "medium"
+   },
+   {
+    "x": 1638,
+    "y": 118,
+    "kind": "building_corner",
+    "desc": "corner of multi-storey building on right",
+    "confidence": "medium"
+   },
+   {
+    "x": 246,
+    "y": 612,
+    "kind": "pole_base",
+    "desc": "left gantry support column, base partly behind foreground dome",
+    "confidence": "low"
+   },
+   {
+    "x": 1438,
+    "y": 300,
+    "kind": "pole_base",
+    "desc": "utility/electrification pole along railway track",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 8,
+    "bus_or_truck": 2,
+    "auto_rickshaw": 4,
+    "two_wheeler": 7,
+    "cycle": 0,
+    "pedestrians": 2
+   },
+   "current_density": "congested"
+  },
+  "notes": "Large white camera dome/housing occludes the lower-left foreground (near-side kerb and any footpath there not assessable). A railway line runs parallel to the carriageway on the right, separated by a long concrete boundary wall with graffiti; no level crossing in frame. Overhead gantry carries a board with a QR code and the rear sides of signal heads (signals face the opposing approach). Strong haze/glare and a future-dated timestamp (2026) reduce legibility; virtually no road markings are discernible and the carriageway is largely filled by a queued inbound stream, so lane count/direction split is uncertain (possible one-way inbound operation). Overlay reads 'From Zareeb Chowki'."
+ }
+}

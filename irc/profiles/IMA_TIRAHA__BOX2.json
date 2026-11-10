@@ -1,0 +1,8 @@
+{
+ "camera": "IMA_TIRAHA__BOX2",
+ "capture_time": "2026-10-16T16:04:14.119055+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " \"\", \"confidence\": \"high\"},\n   \"D16_fob_subway\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"D17_ped_railing\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"D19_furniture_obstructing\": {\"state\": \"present\", \"value\": \"poles\", \"confidence\": \"low\"},\n   \"E1_cycle_track\": {\"state\": \"absent\", \"confidence\": \"high\"},\n   \"E2_bus_stop\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"med\"},\n   \"E3_bus_shelter\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"E5_auto_taxi_stand\": {\"state\": \"present\", \"confidence\": \"low\"},\n   \"E6_metro_access\": {\"state\": \"absent\", \"confidence\": \"med\"}\n },\n \"markings\": {\n  "
+}

@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Daytime view of a busy divided four-arm chauraha in a commercial area (Kanpur, near MG College) with mixed e-rickshaw/cycle-rickshaw traffic, encroached footpaths and a signal pole, partly crossed by an overhead cable.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 640,
+      "y": 995,
+      "kind": "pole_base",
+      "desc": "base of traffic-signal pole at bottom centre",
+      "confidence": "high"
+    },
+    {
+      "x": 700,
+      "y": 760,
+      "kind": "kerb",
+      "desc": "near (lower) nose corner of concrete median barrier",
+      "confidence": "medium"
+    },
+    {
+      "x": 735,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "far end corner of concrete median barrier at junction mouth",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 620,
+      "kind": "manhole",
+      "desc": "round cover in carriageway just ahead of blue e-rickshaw",
+      "confidence": "low"
+    },
+    {
+      "x": 1450,
+      "y": 495,
+      "kind": "road_edge",
+      "desc": "right kerb where carriageway meets encroached footpath at vendor cart",
+      "confidence": "medium"
+    },
+    {
+      "x": 1700,
+      "y": 590,
+      "kind": "road_edge",
+      "desc": "right edge of paved road by shop/stall shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 1090,
+      "y": 1020,
+      "kind": "road_edge",
+      "desc": "bottom carriageway edge where bitumen meets unpaved strip",
+      "confidence": "low"
+    },
+    {
+      "x": 250,
+      "y": 520,
+      "kind": "road_edge",
+      "desc": "left edge of through carriageway beside parked e-rickshaws",
+      "confidence": "low"
+    },
+    {
+      "x": 1695,
+      "y": 140,
+      "kind": "building_corner",
+      "desc": "permanent shop/building column corner on right by red umbrella",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:59 | From MG College"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 9,
+      "two_wheeler": 3,
+      "cycle": 3,
+      "pedestrians": 12
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Enough fixed landmarks (signal pole, concrete median barrier, shop corners) and the view spans the junction, but there are no lane markings/crosswalk, a cable crosses the frame, and the foreground is cluttered by movable barricades.",
+  "_camera_id": "cmty6jykj006qo3fizzfp9azd",
+  "_camera_name": "KARSET CHAURAHA (PARADE CHAURAHA)_BOX2",
+  "_lat": "26.47428",
+  "_lng": "80.3447",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KARSET_CHAURAHA_PARADE_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:43:10+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6745,
+    "prompt_tokens": 3498,
+    "total_tokens": 10243
+  }
+}

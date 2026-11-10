@@ -1,0 +1,127 @@
+{
+  "scene_summary": "Fixed camera mounted on a railway level-crossing barrier looks across the boom and tracks, with the road plane largely occluded by the mechanism and cables.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "other",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "low_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.35,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "cable_occlusion",
+      "tilted",
+      "glare",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 185,
+      "y": 705,
+      "kind": "manhole",
+      "desc": "circular ribbed inspection cover on red deck",
+      "confidence": "medium"
+    },
+    {
+      "x": 1215,
+      "y": 388,
+      "kind": "other",
+      "desc": "concrete rail sleeper corner on near track",
+      "confidence": "high"
+    },
+    {
+      "x": 1005,
+      "y": 285,
+      "kind": "road_edge",
+      "desc": "near rail edge and track bed boundary",
+      "confidence": "medium"
+    },
+    {
+      "x": 1435,
+      "y": 470,
+      "kind": "other",
+      "desc": "far rail sleeper joint on ballast",
+      "confidence": "medium"
+    },
+    {
+      "x": 720,
+      "y": 820,
+      "kind": "kerb",
+      "desc": "edge where red deck meets lower concrete apron",
+      "confidence": "medium"
+    },
+    {
+      "x": 1175,
+      "y": 905,
+      "kind": "building_corner",
+      "desc": "corner of fixed concrete plinth foreground right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1705,
+      "y": 760,
+      "kind": "pole_base",
+      "desc": "base of grey barrier pedestal column at right edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 700,
+      "kind": "other",
+      "desc": "corner of fixed red steel plate on deck",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "railway_level_crossing",
+      "overhead_cables"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:52"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "View dominated by movable level-crossing boom and cables; road plane heavily occluded with few reliable fixed GCPs, so poor/occluded => low.",
+  "_camera_id": "cmty6hysf0018o3ficc1xoaev",
+  "_camera_name": "BITHOOR ROAD TIRAHA (On VMSB Pole)_PTZ",
+  "_lat": "26.50302",
+  "_lng": "80.25307",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BITHOOR_ROAD_TIRAHA_On_VMSB_Pole__PTZ.jpg",
+  "_captured_at": "2026-10-16T17:16:37+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3967,
+    "prompt_tokens": 3498,
+    "total_tokens": 7465
+  }
+}

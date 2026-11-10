@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime signalized chauraha with mixed traffic approaching from the far arm, two-wheelers on the left arm, and stalls/parked motorcycles encroaching the right shoulder.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.82,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 488,
+      "y": 1002,
+      "kind": "pole_base",
+      "desc": "base of traffic-signal/utility pole at lower-left edge",
+      "confidence": "high"
+    },
+    {
+      "x": 438,
+      "y": 462,
+      "kind": "other",
+      "desc": "fixed traffic-signal head mounted on left pole",
+      "confidence": "high"
+    },
+    {
+      "x": 575,
+      "y": 792,
+      "kind": "road_edge",
+      "desc": "left edge/kerb line of main carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 720,
+      "y": 1008,
+      "kind": "manhole",
+      "desc": "rectangular road patch/manhole in foreground carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1240,
+      "y": 370,
+      "kind": "kerb",
+      "desc": "right carriageway edge where paving meets parked motorcycles",
+      "confidence": "medium"
+    },
+    {
+      "x": 1452,
+      "y": 358,
+      "kind": "building_corner",
+      "desc": "corner of roadside shop/shutter structure on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1670,
+      "y": 516,
+      "kind": "other",
+      "desc": "base of wrapped tree/structure at far-right edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1010,
+      "y": 296,
+      "kind": "road_edge",
+      "desc": "far junction paving/shoulder transition line",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:58 | From Saket Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 12,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 9,
+      "cycle": 0,
+      "pedestrians": 4
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed signal/utility poles and right-side building corners give spread across the junction, but lane markings are absent and overhead cables plus haze limit GCP precision.",
+  "_camera_id": "cmty6itkj003qo3fi7lpfdoud",
+  "_camera_name": "DEEP TAKIES TIRAHA_Box4",
+  "_lat": "26.4415",
+  "_lng": "80.308944",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DEEP_TAKIES_TIRAHA_Box4.jpg",
+  "_captured_at": "2026-10-16T17:28:18+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7106,
+    "prompt_tokens": 3498,
+    "total_tokens": 10604
+  }
+}

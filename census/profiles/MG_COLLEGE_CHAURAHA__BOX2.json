@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime mid-block view of a busy undivided urban road with mixed two-wheeler and auto-rickshaw traffic and active road construction along the right edge.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 100,
+      "y": 580,
+      "kind": "pole_base",
+      "desc": "left footpath lamp-post base",
+      "confidence": "high"
+    },
+    {
+      "x": 1680,
+      "y": 800,
+      "kind": "pole_base",
+      "desc": "right foreground lamp-post base",
+      "confidence": "high"
+    },
+    {
+      "x": 1316,
+      "y": 575,
+      "kind": "pole_base",
+      "desc": "black-yellow KNN pole base at right road edge",
+      "confidence": "high"
+    },
+    {
+      "x": 986,
+      "y": 326,
+      "kind": "pole_base",
+      "desc": "mid-frame sign pole base near centre",
+      "confidence": "medium"
+    },
+    {
+      "x": 118,
+      "y": 742,
+      "kind": "kerb",
+      "desc": "left kerb/road edge in lower foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 1110,
+      "y": 548,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at construction cut",
+      "confidence": "medium"
+    },
+    {
+      "x": 1570,
+      "y": 300,
+      "kind": "building_corner",
+      "desc": "orange boundary wall corner on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 64,
+      "y": 365,
+      "kind": "building_corner",
+      "desc": "white roadside booth corner on left",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:24 | From Green Park"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 5,
+      "bus_or_truck": 3,
+      "auto_rickshaw": 5,
+      "two_wheeler": 9,
+      "cycle": 0,
+      "pedestrians": 4
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed pole bases, kerb and wall corners are spread from near to far giving a good homography span despite thin overhead cables.",
+  "_camera_id": "cmty6l2fb009to3fi0aeua5vs",
+  "_camera_name": "MG COLLEGE CHAURAHA _BOX2",
+  "_lat": "26.478564",
+  "_lng": "80.345896",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MG_COLLEGE_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-21T14:00:16+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4708,
+    "prompt_tokens": 3498,
+    "total_tokens": 8206
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "ALLENGANJ_BOX2",
+ "capture_time": "2026-10-16T16:01:24.785007+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "n the left). schema only state. I'll set \"present\". confidence med. (The gate on the left is an off-street access.) \n- I1_speed_breaker: none visible. state \"absent\" (road visible, no hump). value? schema has value \"present, marked y/n, signed y/n\". Since absent, omit value or set. I'll set state \"absent\". \n- I2_crash_barrier: none. state \"absent\". \n- I3_bollards_delineators: none visible. state \"absent\". \n- I4_median_fence: no median \u2192 absent. state \"absent\". \n- I5_workzone_barricades: none. state \"absent\". (No construction.) \n- I6_street_lighting: There are poles (utility/lighting poles) \u2014 I"
+}

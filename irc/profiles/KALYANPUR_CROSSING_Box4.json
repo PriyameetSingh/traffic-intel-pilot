@@ -1,0 +1,8 @@
+{
+ "camera": "KALYANPUR_CROSSING_Box4",
+ "capture_time": "2026-10-16T16:04:59.388173+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " with stalls (not a service road). For the main arm, service road: present on the right (beyond median) \u2014 but that's the opposite side. I'll set B11 state present value \"one_way\" (right side frontage/service road) confidence low. Hmm uncertain. I'll set value \"two_way\" low? The right frontage has parked cars and some movement; could be a service road. I'll set B11 present value \"one_way\" confidence low (a frontage/service lane on the right beyond the median; direction unclear). Actually to avoid overclaim, set B11 state \"not_visible\"? We do see a frontage area on the right with parked vehicles"
+}

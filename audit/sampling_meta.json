@@ -1,0 +1,12 @@
+{
+  "seed": 20261030,
+  "window": "20261030T123154+0530",
+  "cams": [
+    "IIT_GATE_TIRAHA__BOX1__9n2gvn",
+    "IIT_GATE_TIRAHA__BOX2__wzyld3"
+  ],
+  "fps_src": 20.0,
+  "target_proc_fps": 8.0,
+  "mapping": "seg by ts containment; frame_in_seg=round((ts-wall0)*20); frame_idx=sum(prior seg frames)+frame_in_seg; crop=track-representative (median-life) record",
+  "small_frac": 0.4
+}

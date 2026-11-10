@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Busy daytime four-arm chauraha in a commercial area with mixed traffic, a central median pole, concrete barriers and heavy two-wheeler parking on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 115,
+      "y": 1040,
+      "kind": "crosswalk_corner",
+      "desc": "bottom-left zebra crossing corner",
+      "confidence": "high"
+    },
+    {
+      "x": 600,
+      "y": 1075,
+      "kind": "crosswalk_corner",
+      "desc": "bottom zebra stripe corner near e-rickshaw",
+      "confidence": "high"
+    },
+    {
+      "x": 1295,
+      "y": 885,
+      "kind": "kerb",
+      "desc": "yellow-black concrete barrier corner",
+      "confidence": "high"
+    },
+    {
+      "x": 1730,
+      "y": 985,
+      "kind": "road_edge",
+      "desc": "right concrete barrier and road edge corner",
+      "confidence": "high"
+    },
+    {
+      "x": 820,
+      "y": 760,
+      "kind": "pole_base",
+      "desc": "central utility pole base at median",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 540,
+      "kind": "kerb",
+      "desc": "raised median kerb corner by the pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 180,
+      "y": 300,
+      "kind": "building_corner",
+      "desc": "left building front corner at street edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1235,
+      "y": 795,
+      "kind": "manhole",
+      "desc": "dark manhole patch on right carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-23-2026 Fri 11:26:11; From Motijheel"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 9,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 2,
+      "two_wheeler": 18,
+      "cycle": 2,
+      "pedestrians": 12
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear day with many fixed landmarks (zebra corners, concrete barriers, pole base, building corner) well spread across a large ground plane.",
+  "_camera_id": "cmty6ih23002wo3fir9g56867",
+  "_camera_name": "COCA COLA CHAURAHA_BOX2",
+  "_lat": "26.471917",
+  "_lng": "80.313944",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "COCA_COLA_CHAURAHA_BOX2.jpg",
+  "_captured_at": "2026-10-23T11:37:22+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3564,
+    "prompt_tokens": 3498,
+    "total_tokens": 7062
+  }
+}

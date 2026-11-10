@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime divided urban arterial near Green Park with two-wheelers and a small truck moving past a zebra crossing, parked vehicles along the right fence, and overhead cables crossing the view.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.7,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 170,
+      "y": 882,
+      "kind": "crosswalk_corner",
+      "desc": "lower corner of leftmost full zebra stripe",
+      "confidence": "high"
+    },
+    {
+      "x": 586,
+      "y": 876,
+      "kind": "crosswalk_corner",
+      "desc": "lower corner of central zebra stripe",
+      "confidence": "high"
+    },
+    {
+      "x": 1046,
+      "y": 798,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner adjacent to truck lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 470,
+      "y": 800,
+      "kind": "kerb",
+      "desc": "nose of raised median with red bollards",
+      "confidence": "high"
+    },
+    {
+      "x": 1818,
+      "y": 826,
+      "kind": "pole_base",
+      "desc": "base of rusty utility pole at right edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1650,
+      "y": 704,
+      "kind": "building_corner",
+      "desc": "lower corner of blue boundary wall",
+      "confidence": "medium"
+    },
+    {
+      "x": 948,
+      "y": 326,
+      "kind": "pole_base",
+      "desc": "base of grey metal pole beside fence",
+      "confidence": "medium"
+    },
+    {
+      "x": 1398,
+      "y": 236,
+      "kind": "building_corner",
+      "desc": "upper corner of blue boundary wall",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:08; From Green Park"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 5,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 0,
+      "two_wheeler": 8,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear daytime view with multiple fixed landmarks (zebra corners, median kerb nose, pole bases, building corner) spread across the frame and a long road span.",
+  "_camera_id": "cmty6kvth009bo3fiot0nivb7",
+  "_camera_name": "MERCHANT CHAMBER TIRAHA _BOX1",
+  "_lat": "26.482448",
+  "_lng": "80.34366",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MERCHANT_CHAMBER_TIRAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:51:04+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7360,
+    "prompt_tokens": 3498,
+    "total_tokens": 10858
+  }
+}

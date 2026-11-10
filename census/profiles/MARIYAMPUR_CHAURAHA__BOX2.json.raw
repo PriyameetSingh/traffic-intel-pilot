@@ -1,0 +1,58 @@
+ far upper-right near building (~(1325,140))
+That's up to 10 but some are partial/ambiguous. I'll estimate car: 9. Hmm. Let me be a bit conservative: car: 8.
+
+I'll go with car: 8.
+
+bus_or_truck: 4 (Yash bus, yellow truck behind, green decorated truck, large vehicle top-center). I'll say 4.
+
+auto_rickshaw: 4 (blue e-rickshaw, green auto foreground, yellow auto far-right, white canopy tempo in distance). I'll say 4. Actually the white canopy vehicle in the distance (with driver, ~(970,150)) looks like a small goods tempo (3-wheeler). Count as auto_rickshaw: yes. So 4. But there might also be an auto near the top (the white vehicle at (900,140) is a truck). OK 4.
+
+two_wheeler: I'll settle on 12 (best estimate including parked clusters). 
+
+Hmm, let me reconsider whether to count parked two-wheelers. "vehicles_visible" — all visible. The left parked row: I see at least 4-5 scooters (black) lined up. Right side: ~4 motorcycles. Moving: 4. Plus red bike parked near building (1). Total ~13-14. I'll say 13. Let me just pick 12 to be moderate. Final: two_wheeler: 12.
+
+cycle: 1.
+
+pedestrians: 6.
+
+Let me reconsider pedestrians count: orange man (1), fruit-cart vendor in white (1), pink-kurta man (1), cream-burqa woman (1), striped-shirt man by yellow auto (1), and a person in light clothing at far left among bikes (1) = 6. Also possibly a person in red near the bus top (the fruit cart on left has someone). I'll keep 6.
+
+current_density: moderate.
+
+parked_vehicles_on_carriageway: true.
+
+Now assemble JSON strictly. Ensure booleans are true/false (lowercase), numbers are numbers. gcp_candidates array of objects with x,y ints.
+
+Let me refine GCP coordinates to be valid and spread. Final list (8):
+
+1. x=1240, y=990, manhole, "circular manhole cover in carriageway lower centre", high
+2. x=1520, y=560, pole_base, "base of tall utility pole beside black SUV", medium
+3. x=1882, y=640, pole_base, "vertical pole at right edge among parked motorcycles", medium
+4. x=1810, y=715, kerb, "right kerb where carriageway meets encroached footpath", medium
+5. x=1690, y=395, building_corner, "corner of roadside shop behind red-white barrier", medium
+6. x=350, y=332, road_edge, "corner where left arm joins main carriageway by brick cart", medium
+7. x=280, y=318, pole_base, "base of VAROOZ hoarding pole on left verge", low
+8. x=1160, y=470, road_edge, "paved shoulder edge behind fruit cart (fixed road corner)", low
+
+These are spread (left, center, right; upper and lower). 4 in lower half (y>540: #1,#2,#3,#4) and 4 in upper/mid. Acceptable ("prefer" bottom half, not strictly). I could swap #7 to a lower point but it's fine.
+
+Actually, let me make #2 y a bit lower if the pole base is lower. The tall utility pole (with many wires) is at x≈1520 and extends from top to ~y=560 where the SUV is. The base is likely behind the SUV around y=540-580. I'll keep (1520,560) medium.
+
+One more: there's a clear fixed feature — the traffic signal pole/gantry. The horizontal signal arm is at y≈200 extending right; the vertical support pole for it might be the same utility pole. Fine.
+
+I think the JSON is ready. Let me write it carefully with exact keys.
+
+Double-check schema keys:
+- scene_summary (string)
+- captured_conditions {time_of_day, visibility}
+- road_geometry {kind, junction_arms_visible, lanes_main_carriageway, divided, median_type, service_lane_visible, footpath_visible, footpath_condition, crosswalk_visible, crosswalk_condition, traffic_signal_visible, road_markup_quality}
+- camera_view {mount_height_hint, tilt, ground_plane_share, usability_for_analytics, issues[]}
+- gcp_candidates [{x,y,kind,desc,confidence}]
+- scene_context {land_use, notable_fixed_objects[], overlay_text_visible}
+- traffic_snapshot {vehicles_visible{car,bus_or_truck,auto_rickshaw,two_wheeler,cycle,pedestrians}, current_density, parked_vehicles_on_carriageway}
+- calibration_priority
+- calibration_priority_reason
+
+All present. Good.
+
+visibility: "clear" (it's daytime, decent visibility; maybe slight h

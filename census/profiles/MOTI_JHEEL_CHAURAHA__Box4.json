@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime view from Motijheel Gate of a divided commercial road with a planted median and large jewellers billboard, carrying free-flowing traffic of one white SUV and several two-wheelers.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "good",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 612,
+      "y": 1005,
+      "kind": "kerb",
+      "desc": "lower end of black-yellow striped median kerb at bottom edge",
+      "confidence": "high"
+    },
+    {
+      "x": 620,
+      "y": 792,
+      "kind": "kerb",
+      "desc": "striped kerb along left side of planted median",
+      "confidence": "medium"
+    },
+    {
+      "x": 658,
+      "y": 556,
+      "kind": "kerb",
+      "desc": "striped kerb where planted median meets concrete pillar",
+      "confidence": "medium"
+    },
+    {
+      "x": 704,
+      "y": 498,
+      "kind": "pole_base",
+      "desc": "left base corner of concrete billboard pillar on median",
+      "confidence": "high"
+    },
+    {
+      "x": 1102,
+      "y": 492,
+      "kind": "pole_base",
+      "desc": "right base corner of concrete billboard pillar on median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1042,
+      "y": 286,
+      "kind": "other",
+      "desc": "lower-right corner of fixed billboard frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 688,
+      "kind": "road_edge",
+      "desc": "faded white longitudinal line on left carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 30,
+      "y": 396,
+      "kind": "road_edge",
+      "desc": "far-left carriageway edge/shoulder",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:06 | From Motijheel Gate"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 4,
+      "cycle": 1,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Permanent striped median kerb, concrete pillar base and billboard frame give fixed near-to-far points, but they cluster along the median with few fixed references on the right carriageway.",
+  "_camera_id": "cmty6kwrw009co3fi1qy0mmen",
+  "_camera_name": "MOTI JHEEL CHAURAHA _Box4",
+  "_lat": "26.4668",
+  "_lng": "80.34748",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MOTI_JHEEL_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T17:55:35+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7108,
+    "prompt_tokens": 3498,
+    "total_tokens": 10606
+  }
+}

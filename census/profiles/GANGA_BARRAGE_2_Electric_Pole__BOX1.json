@@ -1,0 +1,133 @@
+{
+  "scene_summary": "Empty divided highway mid-block with a paved central median (tactile-paved strips and yellow-black kerbs) flanked by asphalt carriageways with white lane markings, captured at midday.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "good",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.97,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 506,
+      "y": 1079,
+      "kind": "road_edge",
+      "desc": "left white edge line at bottom of frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 604,
+      "y": 1079,
+      "kind": "kerb",
+      "desc": "median left kerb (yellow/black) at bottom edge",
+      "confidence": "high"
+    },
+    {
+      "x": 992,
+      "y": 1079,
+      "kind": "kerb",
+      "desc": "median right kerb (yellow/black) at bottom edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1090,
+      "y": 1079,
+      "kind": "road_edge",
+      "desc": "right white edge line at bottom of frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 642,
+      "y": 977,
+      "kind": "kerb",
+      "desc": "median left kerb at transverse slab joint",
+      "confidence": "high"
+    },
+    {
+      "x": 955,
+      "y": 977,
+      "kind": "kerb",
+      "desc": "median right kerb at transverse slab joint",
+      "confidence": "high"
+    },
+    {
+      "x": 681,
+      "y": 524,
+      "kind": "other",
+      "desc": "corner of ribbed tactile-paving slab on median",
+      "confidence": "medium"
+    },
+    {
+      "x": 927,
+      "y": 524,
+      "kind": "other",
+      "desc": "right corner of ribbed tactile-paving slab on median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1912,
+      "y": 543,
+      "kind": "lane_marking_corner",
+      "desc": "partial dashed lane marking at right frame edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1683,
+      "y": 128,
+      "kind": "lane_marking_corner",
+      "desc": "lower end of right-carriageway dashed lane line",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "open",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-21-2026 Wed 12:19:13 | From Unnao"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "many fixed landmarks (kerbs, edge lines, slab joints, lane dashes) spanning the full carriageway width give strong geometry for calibration",
+  "_camera_id": "cmty6izne0042o3fi3f058u1i",
+  "_camera_name": "GANGA BARRAGE 2 (Electric Pole)_BOX1",
+  "_lat": "26.509",
+  "_lng": "80.318",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "GANGA_BARRAGE_2_Electric_Pole__BOX1.jpg",
+  "_captured_at": "2026-10-21T12:52:00+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4119,
+    "prompt_tokens": 3498,
+    "total_tokens": 7617
+  }
+}

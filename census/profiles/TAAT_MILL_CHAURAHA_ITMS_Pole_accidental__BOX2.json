@@ -1,0 +1,125 @@
+{
+  "scene_summary": "A jammed four-arm chauraha in bright daylight with dense mixed traffic (trucks, cars, autos and many two-wheelers) queued across all approaches.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.92,
+    "usability_for_analytics": "good",
+    "issues": [
+      "glare",
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 150,
+      "y": 725,
+      "kind": "kerb",
+      "desc": "concrete median barrier corner bottom-left",
+      "confidence": "high"
+    },
+    {
+      "x": 492,
+      "y": 283,
+      "kind": "kerb",
+      "desc": "nose of striped concrete median at junction",
+      "confidence": "high"
+    },
+    {
+      "x": 398,
+      "y": 590,
+      "kind": "pole_base",
+      "desc": "stop-sign pole base on left shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 205,
+      "kind": "other",
+      "desc": "pedestrian guardrail corner by median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1168,
+      "y": 545,
+      "kind": "lane_marking_corner",
+      "desc": "transverse stop-line end on carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1598,
+      "y": 600,
+      "kind": "pole_base",
+      "desc": "large black utility pole base right side",
+      "confidence": "high"
+    },
+    {
+      "x": 1710,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "paved edge to dirt shoulder on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 686,
+      "y": 178,
+      "kind": "pole_base",
+      "desc": "traffic-signal pole base at far median",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-23-2026 Fri 11:28:38 ; Taatmill Chauraha"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 6,
+      "auto_rickshaw": 12,
+      "two_wheeler": 30,
+      "cycle": 2,
+      "pedestrians": 12
+    },
+    "current_density": "jammed",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Many fixed landmarks (poles, concrete median/barrier, signal, stop line) well spread across a wide junction span give strong GCP geometry.",
+  "_camera_id": "cmty6sofe001po3qaijybz18f",
+  "_camera_name": "TAAT MILL CHAURAHA (ITMS Pole accidental)_BOX2",
+  "_lat": "26.4485",
+  "_lng": "80.343694",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "TAAT_MILL_CHAURAHA_ITMS_Pole_accidental__BOX2.jpg",
+  "_captured_at": "2026-10-23T12:28:05+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6049,
+    "prompt_tokens": 3498,
+    "total_tokens": 9547
+  }
+}

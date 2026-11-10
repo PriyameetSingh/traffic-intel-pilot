@@ -1,0 +1,125 @@
+{
+  "scene_summary": "A sunny daytime four-arm chauraha in Sisamau with mixed traffic (cars, two-wheelers, autos, cycles) moving through while the right footpath is encroached by stalls and parked vehicles.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.7,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1495,
+      "y": 835,
+      "kind": "kerb",
+      "desc": "right footpath kerb edge near walking pedestrians",
+      "confidence": "medium"
+    },
+    {
+      "x": 1705,
+      "y": 650,
+      "kind": "kerb",
+      "desc": "right verge/footpath edge by clothing stalls",
+      "confidence": "medium"
+    },
+    {
+      "x": 1845,
+      "y": 560,
+      "kind": "building_corner",
+      "desc": "corner of roadside stall structure on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1870,
+      "y": 330,
+      "kind": "pole_base",
+      "desc": "tall utility pole base on far right verge",
+      "confidence": "low"
+    },
+    {
+      "x": 1180,
+      "y": 345,
+      "kind": "kerb",
+      "desc": "kerb of right-side parking bay by white SUV",
+      "confidence": "medium"
+    },
+    {
+      "x": 845,
+      "y": 240,
+      "kind": "building_corner",
+      "desc": "corner of central roadside kiosk/shrine",
+      "confidence": "medium"
+    },
+    {
+      "x": 410,
+      "y": 215,
+      "kind": "road_edge",
+      "desc": "far-side left carriageway edge at junction",
+      "confidence": "low"
+    },
+    {
+      "x": 1355,
+      "y": 450,
+      "kind": "manhole",
+      "desc": "dark manhole/patch on right carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:22:09 ; From Sisamau"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 7,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 3,
+      "two_wheeler": 9,
+      "cycle": 2,
+      "pedestrians": 8
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear elevated view spanning the junction with several fixed kerbs, poles and building corners, though no lane markings.",
+  "_camera_id": "cmty6ljg100b7o3fi3iis53ah",
+  "_camera_name": "RAM BAGH CHAURAHA_BOX2",
+  "_lat": "26.472627",
+  "_lng": "80.330416",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAM_BAGH_CHAURAHA_BOX2.jpg",
+  "_captured_at": "2026-10-21T14:05:55+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4997,
+    "prompt_tokens": 3498,
+    "total_tokens": 8495
+  }
+}

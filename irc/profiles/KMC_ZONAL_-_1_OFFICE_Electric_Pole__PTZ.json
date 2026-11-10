@@ -1,0 +1,380 @@
+{
+ "camera": "KMC_ZONAL_-_1_OFFICE_Electric_Pole__PTZ",
+ "capture_time": "2026-10-21T12:20:48.317664+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "haze",
+   "overlay_text": "10-21-2026 Wed 12:20:46",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "glare",
+    "cable_occlusion",
+    "overgrown",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": null,
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "not_visible",
+    "value": 0
+   },
+   "A6_control": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A7_channelised": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A8_grade_separated": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "institutional"
+   }
+  },
+  "arm_items": [],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F2_lane_lines": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F3_edge_lines": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F12_parking_bays": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F20_overall_condition": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H3_parked_now": {
+    "state": "absent",
+    "value": "0"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "absent",
+    "value": "none"
+   },
+   "H7_stalls_hawkers": {
+    "state": "absent",
+    "value": "0"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "paver"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "cracks"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1 visible, flush"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "vegetation"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "haze"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "~5 overhead cables, 2 poles, in_carriageway n"
+   },
+   "M2_billboards": {
+    "state": "absent",
+    "value": "0"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "2 (palm fronds right, shrub left), encroaching y"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.059,
+    "y": 0.924,
+    "kind": "manhole",
+    "desc": "round white utility cover on paving, lower-left",
+    "confidence": "low"
+   },
+   {
+    "x": 0.302,
+    "y": 0.815,
+    "kind": "other",
+    "desc": "left foot of staircase where steps meet ground",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.455,
+    "y": 0.935,
+    "kind": "other",
+    "desc": "lower end of metal access ramp at ground",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.668,
+    "y": 0.862,
+    "kind": "other",
+    "desc": "right base of staircase stringer at ground",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.685,
+    "y": 0.995,
+    "kind": "pole_base",
+    "desc": "foreground sign/pole base at right edge",
+    "confidence": "low"
+   },
+   {
+    "x": 0.744,
+    "y": 0.704,
+    "kind": "building_corner",
+    "desc": "base corner of right painted boundary wall",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.8,
+    "y": 0.553,
+    "kind": "other",
+    "desc": "red painted flower motif on right wall",
+    "confidence": "high"
+   },
+   {
+    "x": 0.918,
+    "y": 0.556,
+    "kind": "other",
+    "desc": "blue painted butterfly motif on right wall",
+    "confidence": "high"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 0,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 0,
+    "cycle": 0,
+    "pedestrians": 6
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "This frame is aimed at a building entrance/forecourt, not at the carriageway or junction: a concrete staircase with a central metal access ramp rises to an arched doorway. No road arms, markings, signals, kerbs or vehicles are visible, so junction/arm parameters are not_visible rather than absent. Pedestrians: ~3 seated on a raised side platform (left) and ~3 on the stairs (two adults, one small child). Painted red-flower and blue-butterfly motifs on the right wall plus a Hindi notice on the foreground pole suggest an institutional/school-type building. Multiple overhead cables cross the top; palm fronds (right) and a shrub (left) encroach into view. Strong sun glare/overexposure lower-left and general haze reduce contrast. Overlay date reads 10-21-2026 (appears future/incorrect). Small white fixture high on the right wall may be a lamp or camera but is not identifiable as an enforcement camera."
+ }
+}

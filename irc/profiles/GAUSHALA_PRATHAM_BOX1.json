@@ -1,0 +1,8 @@
+{
+ "camera": "GAUSHALA_PRATHAM_BOX1",
+ "capture_time": "2026-10-16T16:03:21.469002+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "s_signals\": {\n   \"G1_regulatory_signs\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"G2_warning_signs\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"G3_direction_gantry\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"G4_sign_visibility\": {\"state\": \"present\", \"value\": \"obstructed\", \"confidence\": \"low\"},\n   \"G5_sign_condition\": {\"state\": \"present\", \"value\": \"faded\", \"confidence\": \"low\"},\n   \"G6_signal_heads\": {\"state\": \"present\", \"value\": \"0, no signal heads visible\", \"confidence\": \"med\"},\n   \"G8_vms_sign\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"G9_enforcement_camera\": {\"state\": \"absent"
+}

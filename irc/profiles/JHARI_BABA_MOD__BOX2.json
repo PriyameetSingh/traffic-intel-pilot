@@ -1,0 +1,8 @@
+{
+ "camera": "JHARI_BABA_MOD__BOX2",
+ "capture_time": "2026-10-21T12:20:24.444674+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": ", (620,825). Good. I'll use (150,775) high, (470,812) high, (620,825) med. (Avoid the one near scooter.)\n- lane_marking_corner: a center dash in the road going up. There's a dash around (600,180) (the broken line). And the transverse line near (560,565) (a faint line across the road \u2014 could be a stop/give-way or just a seam). Actually there's a faint transverse line across the road around y=560-575 (from left to right) \u2014 that might be a stop line or a road seam. I earlier said no stop line. There's a faint line across at y~560 (the shadow edge?). Hmm. There's a horizontal (in image) faint line"
+}

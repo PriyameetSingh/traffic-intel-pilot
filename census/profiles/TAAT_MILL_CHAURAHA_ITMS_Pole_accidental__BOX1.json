@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a congested divided urban commercial arterial packed with auto-rickshaws, two-wheelers, cars and trucks, with shops and encroached footpath on the left and a concrete barrier on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 596,
+      "y": 1078,
+      "kind": "pole_base",
+      "desc": "large foreground utility pole at bottom edge",
+      "confidence": "high"
+    },
+    {
+      "x": 718,
+      "y": 704,
+      "kind": "pole_base",
+      "desc": "red advertisement board pole base on median edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1698,
+      "y": 812,
+      "kind": "road_edge",
+      "desc": "yellow topped concrete barrier corner on right carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 1848,
+      "y": 690,
+      "kind": "kerb",
+      "desc": "right concrete barrier kerb taper start",
+      "confidence": "medium"
+    },
+    {
+      "x": 318,
+      "y": 642,
+      "kind": "kerb",
+      "desc": "left footpath kerb edge along service lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 232,
+      "y": 486,
+      "kind": "building_corner",
+      "desc": "left commercial building front corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 912,
+      "y": 636,
+      "kind": "kerb",
+      "desc": "central median kerb corner among poles",
+      "confidence": "low"
+    },
+    {
+      "x": 1052,
+      "y": 452,
+      "kind": "pole_base",
+      "desc": "median street-light pole base in mid-distance",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-23-2026 Fri 11:28:36 ; From Ghantaghar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 7,
+      "bus_or_truck": 6,
+      "auto_rickshaw": 22,
+      "two_wheeler": 18,
+      "cycle": 1,
+      "pedestrians": 6
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "clear day view spanning a long road stretch with multiple fixed poles, kerbs, building corners and a concrete barrier for stable GCPs.",
+  "_camera_id": "cmty6sofa001mo3qabjtxu2be",
+  "_camera_name": "TAAT MILL CHAURAHA (ITMS Pole accidental)_BOX1",
+  "_lat": "26.4485",
+  "_lng": "80.343694",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "TAAT_MILL_CHAURAHA_ITMS_Pole_accidental__BOX1.jpg",
+  "_captured_at": "2026-10-23T12:27:04+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3950,
+    "prompt_tokens": 3498,
+    "total_tokens": 7448
+  }
+}

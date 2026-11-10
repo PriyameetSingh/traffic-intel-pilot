@@ -1,0 +1,419 @@
+{
+ "camera": "BAKAR_MANDI_DHAL_CHAURAHA_BOX2",
+ "capture_time": "2026-10-21T12:18:19.834054+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-21-2026 Wed 12:18:15 ; From Chunniganj",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion",
+    "overgrown"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "T",
+    "confidence": "med"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3,
+    "confidence": "med"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal",
+    "confidence": "high"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": true,
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "main cross road (left-right across frame)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "high"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    }
+   },
+   {
+    "arm_label": "near approach bottom (From Chunniganj)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "present",
+    "confidence": "med"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles|signs",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "present",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "one_side, faded",
+    "confidence": "low"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F11_kerb_painting": {
+    "state": "present",
+    "value": "black_yellow, clear",
+    "confidence": "med"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white|yellow standard ok",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 90% worn",
+    "confidence": "med"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "present",
+    "value": "no_parking",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "med"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "3 heads, pole-mounted at junction corners, rear aspect seen from this approach, visibility ok",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "auto_rickshaw 2",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "I2_crash_barrier": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "I4_median_fence": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "informal_ad_barricades",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "shared utility/signal poles, luminaire not clearly visible",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent",
+    "confidence": "low"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1 visible, flush",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "vegetation, parked autos, signal poles/heads",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "poles ~4, overhead cables across top, in_carriageway n",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "2 small kerbside signs left; far wall posters/graffiti (non-billboard)",
+    "confidence": "low"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "4+, encroaching y (left foreground and right edge)",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "confidence": "high"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 492,
+    "y": 805,
+    "kind": "pole_base",
+    "desc": "base of large brown utility/signal pole, left-center",
+    "confidence": "high"
+   },
+   {
+    "x": 684,
+    "y": 835,
+    "kind": "pole_base",
+    "desc": "green pole base of pink cubic sign",
+    "confidence": "medium"
+   },
+   {
+    "x": 700,
+    "y": 1005,
+    "kind": "kerb",
+    "desc": "black/yellow painted corner island kerb, bottom center",
+    "confidence": "medium"
+   },
+   {
+    "x": 883,
+    "y": 990,
+    "kind": "road_edge",
+    "desc": "white curved edge line on near approach",
+    "confidence": "medium"
+   },
+   {
+    "x": 905,
+    "y": 525,
+    "kind": "manhole",
+    "desc": "dark flush utility cover mid-carriageway",
+    "confidence": "low"
+   },
+   {
+    "x": 560,
+    "y": 1015,
+    "kind": "road_edge",
+    "desc": "left bottom kerb/edge by green railing",
+    "confidence": "low"
+   },
+   {
+    "x": 1415,
+    "y": 605,
+    "kind": "kerb",
+    "desc": "right-side kerb near blue auto front wheel",
+    "confidence": "low"
+   },
+   {
+    "x": 1658,
+    "y": 470,
+    "kind": "pole_base",
+    "desc": "right signal/lighting pole base by tree",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 2,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 3,
+    "two_wheeler": 2,
+    "cycle": 0,
+    "pedestrians": 3
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Signalised T-junction; approach labelled 'From Chunniganj'. Vehicle signal heads are seen from the rear for this approach. Pink cubic non-standard sign on green pole (institutional/smart-city type). Yellow tape strung on the corner guard-railing appears informal. Far arm is fronted by a long masonry boundary wall with posters/graffiti. Despite signal control, no stop line or zebra marking is discernible; carriageway largely unmarked. Overlay date reads 2026 (future-dated stamp). Partial dark vehicle at extreme right edge likely another auto-rickshaw (counted)."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "PAKADIYA_BOX1",
+ "capture_time": "2026-10-21T12:21:57.696461+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "t on left\", \"confidence\": \"low\"}\n },\n \"gcp_candidates\": [\n   {\"x\": 973, \"y\": 1530, \"kind\": \"road_edge\", \"desc\": \"painted left carriageway edge line at frame bottom\", \"confidence\": \"medium\"},\n   {\"x\": 250, \"y\": 1180, \"kind\": \"kerb\", \"desc\": \"kerb between left footpath and carriageway\", \"confidence\": \"medium\"},\n   {\"x\": 120, \"y\": 1290, \"kind\": \"building_corner\", \"desc\": \"corner of light-blue roadside structure bottom-left\", \"confidence\": \"medium\"},\n   {\"x\": 760, \"y\": 900, \"kind\": \"road_edge\", \"desc\": \"point on painted left edge line mid-frame\", \"confidence\": \"medium\"},\n   {\"x\": 1390, \"y\": 560, \""
+}

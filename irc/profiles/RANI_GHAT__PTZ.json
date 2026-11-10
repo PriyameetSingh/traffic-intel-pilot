@@ -1,0 +1,542 @@
+{
+ "camera": "RANI_GHAT__PTZ",
+ "capture_time": "2026-10-16T16:07:31.571067+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:07:29",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion",
+    "overgrown"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "T",
+    "confidence": "med"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3,
+    "confidence": "med"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "high"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": true,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "near arm (bottom of frame, toward camera)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "high"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "high"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    }
+   },
+   {
+    "arm_label": "far/center arm (away from camera, top of frame)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "high"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "barrier",
+     "confidence": "low"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "present",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    }
+   },
+   {
+    "arm_label": "right arm (side road/gate where grey EcoSport is turning)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent",
+     "confidence": "low"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "broken",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D5_kerb_ramps": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "high"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "high"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "D15_ped_signal": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "D16_fob_subway": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "D17_ped_railing": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "E2_bus_stop": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "absent",
+    "confidence": "med"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "high"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "high"
+   },
+   "F6_give_way_line": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "high"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F11_kerb_painting": {
+    "state": "present",
+    "value": "black_yellow, faded",
+    "confidence": "med"
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F18_object_markers": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "high"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible"
+   },
+   "G3_direction_gantry": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "med"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "faded",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "absent",
+    "value": "0",
+    "confidence": "high"
+   },
+   "G8_vms_sign": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "G9_enforcement_camera": {
+    "state": "absent",
+    "confidence": "med"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car 4, two_wheeler 1",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "1, on footpath",
+    "confidence": "low"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "present",
+    "confidence": "low"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I3_bollards_delineators": {
+    "state": "present",
+    "confidence": "med"
+   },
+   "I4_median_fence": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "informal_ad_barricades",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "utility poles at kerb, no dedicated luminaire clearly seen, spacing irregular",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent",
+    "confidence": "med"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "cracks, patches",
+    "confidence": "med"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, vegetation, hoardings",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "multiple overhead cables (>5) crossing carriageway; poles on both kerbs; in_carriageway n",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "2 (red Hindi board on right wall; pink banner on left pole)",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "many (>6), canopy over carriageway encroaching y",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "confidence": "high"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 120,
+    "y": 705,
+    "kind": "kerb",
+    "desc": "black-yellow painted kerb corner, lower-left",
+    "confidence": "medium"
+   },
+   {
+    "x": 300,
+    "y": 820,
+    "kind": "road_edge",
+    "desc": "left road edge/kerb line lower foreground",
+    "confidence": "medium"
+   },
+   {
+    "x": 1290,
+    "y": 655,
+    "kind": "road_edge",
+    "desc": "right road edge at side-arm mouth near EcoSport rear wheel",
+    "confidence": "medium"
+   },
+   {
+    "x": 1348,
+    "y": 505,
+    "kind": "pole_base",
+    "desc": "sign pole base by red Hindi board, right footpath",
+    "confidence": "medium"
+   },
+   {
+    "x": 1455,
+    "y": 360,
+    "kind": "building_corner",
+    "desc": "white boundary wall corner / gate pillar right",
+    "confidence": "low"
+   },
+   {
+    "x": 838,
+    "y": 395,
+    "kind": "other",
+    "desc": "base of red delineator-post median nose (fixed row)",
+    "confidence": "low"
+   },
+   {
+    "x": 1640,
+    "y": 720,
+    "kind": "kerb",
+    "desc": "right side-arm kerb corner foreground",
+    "confidence": "low"
+   },
+   {
+    "x": 1120,
+    "y": 455,
+    "kind": "road_edge",
+    "desc": "right road edge near walking pedestrians",
+    "confidence": "medium"
+   },
+   {
+    "x": 760,
+    "y": 560,
+    "kind": "manhole",
+    "desc": "dark rectangular utility patch centre carriageway",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 6,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 4,
+    "cycle": 0,
+    "pedestrians": 4
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Single fixed view of what appears to be a T/minor-arm junction: main undivided road runs near-to-far with a side arm (possibly an institutional gate/driveway) entering from the right where the grey EcoSport is turning. No road markings at all (no centre/lane/edge lines, no zebra, no stop/give-way line); only black-yellow kerb painting on the lower-left kerb. A short row of red delineator posts forms an informal median nose/channeliser mid-frame (reported as I3 and as far-arm B8 barrier, low confidence). Right side has a white boundary wall with a red Hindi signboard, a gate, and construction material (coiled pipes/cables) on the broken footpath strip; pedestrians walk on the carriageway edge. Left side is a grass verge with a bench, a small box/kiosk-like structure and seated men. Heavy tree canopy shades the road and numerous overhead cables cross the carriageway. Several cars are parked parallel along the right carriageway edge (unmarked). Overlay date reads 10-16-2026 (future-dated) Fri 16:07:29. Circular sign faces at the far-left frame edge are cut off/illegible, so regulatory/warning sign types are not reported."
+ }
+}

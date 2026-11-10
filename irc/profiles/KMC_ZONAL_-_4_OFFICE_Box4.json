@@ -1,0 +1,410 @@
+{
+ "camera": "KMC_ZONAL_-_4_OFFICE_Box4",
+ "capture_time": "2026-10-16T16:05:26.939032+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "glare",
+   "overlay_text": "10-16-2026 Fri 16:05:24; Camera 01; SMART CITY KANPUR (round logo on glass)",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "glare",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": null,
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 1
+   },
+   "A6_control": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A7_channelised": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "far opening arm (overexposed bright end)",
+    "B1_carriageway": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B2_lanes_per_direction": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B4_lane_use": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B8_median": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B9_median_opening": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B11_service_road": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B12_shoulder": {
+     "state": "not_visible",
+     "value": null
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_left"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "paver"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "absent",
+    "value": null
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F2_lane_lines": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F3_edge_lines": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F12_parking_bays": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F20_overall_condition": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "cycle 1; car 0; two_wheeler 0; auto_rickshaw 0; bus/truck 0"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "footpath"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "paver"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "0 visible"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "hoardings, piers"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "glare"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "not_visible",
+    "value": null
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "3, far background across the bright opening (red/white MAPI ad panels)"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "0, encroaching n"
+   },
+   "M4_boundary_walls": {
+    "state": "absent"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 764,
+    "y": 588,
+    "kind": "building_corner",
+    "desc": "base of central glass partition where it meets paver floor",
+    "confidence": "high"
+   },
+   {
+    "x": 1332,
+    "y": 553,
+    "kind": "pole_base",
+    "desc": "base of maroon structural column on right footpath",
+    "confidence": "high"
+   },
+   {
+    "x": 1501,
+    "y": 563,
+    "kind": "building_corner",
+    "desc": "left edge of closed rolling shutter at floor line",
+    "confidence": "medium"
+   },
+   {
+    "x": 106,
+    "y": 931,
+    "kind": "building_corner",
+    "desc": "corner of textured stone/concrete block at bottom-left foreground",
+    "confidence": "medium"
+   },
+   {
+    "x": 518,
+    "y": 553,
+    "kind": "building_corner",
+    "desc": "corner where recessed left doorway/glass frame meets floor",
+    "confidence": "medium"
+   },
+   {
+    "x": 1221,
+    "y": 272,
+    "kind": "road_edge",
+    "desc": "far edge where paved arcade meets overexposed carriageway opening near bicycle wheel",
+    "confidence": "low"
+   },
+   {
+    "x": 315,
+    "y": 365,
+    "kind": "other",
+    "desc": "fixed stainless pull-handle base on left glass door",
+    "confidence": "medium"
+   },
+   {
+    "x": 1897,
+    "y": 845,
+    "kind": "building_corner",
+    "desc": "bottom-right corner of rolling shutter at frame edge",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 0,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 0,
+    "cycle": 1,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Camera 01 is aimed along a covered commercial arcade/footpath (Smart City Kanpur) rather than at the junction carriageway. Foreground: reddish paver footpath, blue 3-seat waiting bench on the left, glass office doors/facade on the left, closed rolling shop shutter with metal grill and a maroon structural column on the right. The only glimpse of the street is a heavily overexposed opening at the far end where one bicycle is parked and red/white MAPI advertisement panels with white up-arrows are visible across the opening (these are ads, not IRC traffic signs). No motor vehicles, pedestrians, road markings, signals or regulatory/warning signs are discernible; hence most carriageway/marking/signal parameters are not_visible. Minor soiled/patched spots and a small damaged patch near the column base on the pavers; surface dry. A bicycle on the footpath edge is the only parked unit this instant."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "SALES_TAX_CHAURAHA__BOX1",
+ "capture_time": "2026-10-21T12:22:32.402355+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " (white car / pedestrians)\",\n    \"B1_carriageway\": {\"state\": \"present\", \"value\": \"undivided\", \"confidence\": \"med\"},\n    \"B2_lanes_per_direction\": {\"state\": \"present\", \"value\": 1, \"confidence\": \"low\"},\n    \"B4_lane_use\": {\"state\": \"present\", \"value\": \"shared\", \"confidence\": \"low\"},\n    \"B8_median\": {\"state\": \"present\", \"value\": \"none\"},\n    \"B9_median_opening\": {\"state\": \"present\", \"value\": \"absent\"},\n    \"B11_service_road\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"low\"},\n    \"B12_shoulder\": {\"state\": \"present\", \"value\": \"unpaved, condition poor\", \"confidence\": \"low\"}\n   }\n ],\n \"ped"
+}

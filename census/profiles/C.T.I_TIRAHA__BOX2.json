@@ -1,0 +1,136 @@
+{
+  "scene_summary": "Daytime elevated view of a busy urban chauraha with mixed traffic (cars, autos, two-wheelers, pedestrians), roadside stalls, and a tilted metal guardrail structure on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 4,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.85,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 150,
+      "y": 730,
+      "kind": "building_corner",
+      "desc": "top corner of green roadside booth/sign structure",
+      "confidence": "high"
+    },
+    {
+      "x": 500,
+      "y": 1060,
+      "kind": "building_corner",
+      "desc": "bottom corner of green sign structure at frame edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 330,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "left shoulder edge where footpath meets carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1240,
+      "y": 380,
+      "kind": "pole_base",
+      "desc": "upper base corner of tilted metal guardrail structure",
+      "confidence": "medium"
+    },
+    {
+      "x": 1660,
+      "y": 900,
+      "kind": "pole_base",
+      "desc": "lower base post of guardrail structure bottom right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1450,
+      "y": 970,
+      "kind": "road_edge",
+      "desc": "road edge bottom right of frame",
+      "confidence": "low"
+    },
+    {
+      "x": 950,
+      "y": 850,
+      "kind": "manhole",
+      "desc": "dark circular patch/manhole on carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1560,
+      "y": 260,
+      "kind": "kerb",
+      "desc": "kerb edge near parked auto-rickshaws on right arm",
+      "confidence": "medium"
+    },
+    {
+      "x": 1300,
+      "y": 120,
+      "kind": "building_corner",
+      "desc": "corner of permanent roadside shops top right",
+      "confidence": "medium"
+    },
+    {
+      "x": 700,
+      "y": 1040,
+      "kind": "road_edge",
+      "desc": "bottom center road edge at frame boundary",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching",
+      "billboard"
+    ],
+    "overlay_text_visible": "01-04-1970 Sun 14:07:34 ; From Vijay Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 6,
+      "two_wheeler": 11,
+      "cycle": 0,
+      "pedestrians": 7
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear elevated view with multiple fixed landmarks (booth, guardrail bases, kerbs, shop corners) well spread across the frame.",
+  "_camera_id": "cmty6i9q40028o3fim4079q0q",
+  "_camera_name": "C.T.I TIRAHA _BOX2",
+  "_lat": "26.448034",
+  "_lng": "80.295678",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "C.T.I_TIRAHA__BOX2.jpg",
+  "_captured_at": "2026-10-21T12:32:29+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3284,
+    "prompt_tokens": 3498,
+    "total_tokens": 6782
+  }
+}

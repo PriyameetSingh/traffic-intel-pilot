@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Daytime view down a paved market street passing under an orange ornamental gateway, with dense overhead power cables, a closed shop shutter and stacked cartons on the right, two pedestrians and a white SUV on the carriageway.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.5,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 600,
+      "y": 390,
+      "kind": "building_corner",
+      "desc": "left underside corner of fixed orange gateway lintel at support",
+      "confidence": "medium"
+    },
+    {
+      "x": 1300,
+      "y": 390,
+      "kind": "building_corner",
+      "desc": "right underside of orange gateway lintel at support column",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 462,
+      "kind": "road_edge",
+      "desc": "far left edge where boundary wall meets carriageway under gateway",
+      "confidence": "medium"
+    },
+    {
+      "x": 700,
+      "y": 545,
+      "kind": "kerb",
+      "desc": "left kerb line of paved street receding toward gate",
+      "confidence": "medium"
+    },
+    {
+      "x": 455,
+      "y": 745,
+      "kind": "road_edge",
+      "desc": "left edge where interlocking pavers end at unpaved strip",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 905,
+      "kind": "kerb",
+      "desc": "lower-left paving edge adjacent to dirt and vegetation",
+      "confidence": "medium"
+    },
+    {
+      "x": 1130,
+      "y": 768,
+      "kind": "manhole",
+      "desc": "small round cover on pavers beside walking man's shadow",
+      "confidence": "low"
+    },
+    {
+      "x": 1415,
+      "y": 795,
+      "kind": "kerb",
+      "desc": "right carriageway edge at raised platform holding cardboard cartons",
+      "confidence": "medium"
+    },
+    {
+      "x": 1768,
+      "y": 548,
+      "kind": "building_corner",
+      "desc": "front corner of closed shop with blue-white striped roller shutter",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:58 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 0,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed gateway corners and kerb lines give usable GCPs, but dense cable occlusion and the overhead beam cut the far carriageway, limiting reliable spans.",
+  "_camera_id": "cmty6lju300bdo3fikyazr31b",
+  "_camera_name": "PATHAMAI MANDIR_BOX2",
+  "_lat": "26.475833",
+  "_lng": "80.2725",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PATHAMAI_MANDIR_BOX2.jpg",
+  "_captured_at": "2026-10-21T14:03:40+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7146,
+    "prompt_tokens": 3498,
+    "total_tokens": 10644
+  }
+}

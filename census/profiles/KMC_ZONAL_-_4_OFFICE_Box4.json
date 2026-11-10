@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Fixed camera looks down a covered commercial footpath/entrance (Smart City Kanpur office) past waiting chairs toward a bright back street with shops and a parked bicycle; no carriageway is meaningfully visible.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "other",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "glare",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 315,
+      "y": 568,
+      "kind": "building_corner",
+      "desc": "base of left glass entrance frame at floor",
+      "confidence": "medium"
+    },
+    {
+      "x": 705,
+      "y": 585,
+      "kind": "building_corner",
+      "desc": "fixed door threshold/frame base at open doorway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1333,
+      "y": 562,
+      "kind": "pole_base",
+      "desc": "base of vertical drainpipe on right column",
+      "confidence": "medium"
+    },
+    {
+      "x": 1492,
+      "y": 604,
+      "kind": "building_corner",
+      "desc": "bottom of rolling-shutter guide rail at plinth",
+      "confidence": "medium"
+    },
+    {
+      "x": 1276,
+      "y": 588,
+      "kind": "kerb",
+      "desc": "step edge between walkway and raised shutter plinth",
+      "confidence": "medium"
+    },
+    {
+      "x": 1136,
+      "y": 470,
+      "kind": "other",
+      "desc": "corner of tactile paving strip on footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1188,
+      "y": 700,
+      "kind": "other",
+      "desc": "end of tactile paving strip in foreground",
+      "confidence": "low"
+    },
+    {
+      "x": 1228,
+      "y": 258,
+      "kind": "road_edge",
+      "desc": "far footpath edge where it meets street by parked cycle",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:24 | Camera 01 | SMART CITY KANPUR (round logo on glass)"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 1,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed floor landmarks (door thresholds, pipe/column base, shutter rail, tactile-paving corners) give a ground-plane span, but they cluster along a narrow footpath, the far street is overexposed, and no carriageway is visible.",
+  "_camera_id": "cmty6kjdg008co3fiaq8vhqpy",
+  "_camera_name": "KMC ZONAL - 4 OFFICE_Box4",
+  "_lat": "26.475796",
+  "_lng": "80.316008",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KMC_ZONAL_-_4_OFFICE_Box4.jpg",
+  "_captured_at": "2026-10-16T17:47:35+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6274,
+    "prompt_tokens": 3498,
+    "total_tokens": 9772
+  }
+}

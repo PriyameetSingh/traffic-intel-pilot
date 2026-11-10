@@ -1,0 +1,8 @@
+{
+ "camera": "DEEP_TAKIES_TIRAHA_PTZ",
+ "capture_time": "2026-10-16T16:03:02.638348+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "issues: [] and visibility clear. If I set usability good and issues [], consistent. OK.\n\nWait, the image does look a bit hazy/low contrast (typical CCTV). I'll set visibility \"clear\" (no rain/glare) and issues [] . Fine.\n\nA2_arms_visible: I'll set state present, value 2, confidence low (near approach in foreground/mid and far approach at top; cross arms out of frame). Actually, reconsider: the foreground (bottom) is the near arm (road coming toward camera), the motorcycle is in the junction or near arm, and the top shows the far arm. So we see 2 arms (the two ends of the same road) \u2014 but for a"
+}

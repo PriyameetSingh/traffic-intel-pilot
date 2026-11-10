@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Elevated pole camera overlooks a busy divided commercial street in Gwaltoli with mixed auto-rickshaw, two-wheeler, car and pedestrian traffic, partly masked by a foreground political banner and cables.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 934,
+      "y": 575,
+      "kind": "kerb",
+      "desc": "black-yellow striped median nose at central pole",
+      "confidence": "high"
+    },
+    {
+      "x": 896,
+      "y": 300,
+      "kind": "kerb",
+      "desc": "median kerb line farther up the road",
+      "confidence": "medium"
+    },
+    {
+      "x": 575,
+      "y": 1055,
+      "kind": "pole_base",
+      "desc": "foreground utility pole base at bottom edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 60,
+      "y": 725,
+      "kind": "building_corner",
+      "desc": "left shop plinth corner near parked jeep",
+      "confidence": "medium"
+    },
+    {
+      "x": 1705,
+      "y": 540,
+      "kind": "road_edge",
+      "desc": "right carriageway edge beside parked white SUV",
+      "confidence": "medium"
+    },
+    {
+      "x": 1565,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "right footpath kerb edge near pedestrian group",
+      "confidence": "low"
+    },
+    {
+      "x": 1455,
+      "y": 155,
+      "kind": "building_corner",
+      "desc": "right commercial building corner above shops",
+      "confidence": "medium"
+    },
+    {
+      "x": 330,
+      "y": 455,
+      "kind": "road_edge",
+      "desc": "left service-lane edge by parked white cars",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:37 ; From Gwaltoli"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 10,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 9,
+      "two_wheeler": 20,
+      "cycle": 0,
+      "pedestrians": 14
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed median kerb, poles and building corners give usable GCPs across depth, but the foreground banner, pole and cables occlude the near-left carriageway.",
+  "_camera_id": "cmty6i91g0025o3fi9lrw1ciy",
+  "_camera_name": "COLONEL GANJ TIRAHA _BOX1",
+  "_lat": "26.477667",
+  "_lng": "80.335778",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "COLONEL_GANJ_TIRAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:19:44+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4960,
+    "prompt_tokens": 3498,
+    "total_tokens": 8458
+  }
+}

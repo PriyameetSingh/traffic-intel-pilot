@@ -1,0 +1,8 @@
+{
+ "camera": "MG_COLLEGE_CHAURAHA__BOX2",
+ "capture_time": "2026-10-21T12:21:27.099079+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " 1. Midground: two-wheelers further: a scooter with two riders (center, white shirt) 1, a motorcycle (left-center) 1, and several in far distance (3-4). Count two_wheeler vehicles: foreground 4 (bottom-left solo, bottom-center with pillion [1 vehicle], mid-left black rider, center white-shirt rider) = 4; midground ~3 (the scooter with two in white, a bike near the autos, one more); far ~4. Total ~10. I'll estimate two_wheeler: 10. Let me count more carefully from description: \n   * bottom-left: helmeted rider on scooter (going away) \u2014 1\n   * bottom-center: scooter with driver (black shirt) + p"
+}

@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Hazy daytime elevated view of a busy undivided urban chauraha with a faded zebra crossing, mixed moving traffic and heavy roadside parking/encroachment.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.68,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "cable_occlusion",
+      "overgrown",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1006,
+      "y": 560,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner mid-crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 1420,
+      "y": 618,
+      "kind": "crosswalk_corner",
+      "desc": "east end of zebra at right kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 244,
+      "y": 556,
+      "kind": "crosswalk_corner",
+      "desc": "west end of zebra crossing",
+      "confidence": "low"
+    },
+    {
+      "x": 1048,
+      "y": 505,
+      "kind": "lane_marking_corner",
+      "desc": "near transverse road marking joint",
+      "confidence": "low"
+    },
+    {
+      "x": 1536,
+      "y": 726,
+      "kind": "kerb",
+      "desc": "right footpath kerb edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1686,
+      "y": 584,
+      "kind": "pole_base",
+      "desc": "utility pole base on right verge",
+      "confidence": "low"
+    },
+    {
+      "x": 1596,
+      "y": 1008,
+      "kind": "road_edge",
+      "desc": "bottom-right road edge at boundary wall",
+      "confidence": "low"
+    },
+    {
+      "x": 724,
+      "y": 286,
+      "kind": "building_corner",
+      "desc": "fixed shop building corner left background",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:08:18 | From Rave3"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 11,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 12,
+      "cycle": 0,
+      "pedestrians": 5
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "zebra crossing, kerbs, poles and building corners give usable spread GCPs, but haze/glare and dense cable occlusion lower confidence.",
+  "_camera_id": "cmty6sofn001uo3qahpdu8cmv",
+  "_camera_name": "TAFCO PARMAT CHAURAHA _Box4",
+  "_lat": "26.486289",
+  "_lng": "80.339333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "TAFCO_PARMAT_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T18:23:37+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5814,
+    "prompt_tokens": 3498,
+    "total_tokens": 9312
+  }
+}

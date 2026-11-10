@@ -1,0 +1,122 @@
+{
+  "scene_summary": "Daytime elevated view of a congested undivided urban chauraha with a traffic constable directing mixed two-wheeler, car, bus and cart traffic past encroached commercial edges.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.82,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 548,
+      "y": 338,
+      "kind": "manhole",
+      "desc": "circular manhole cover just right of traffic constable",
+      "confidence": "medium"
+    },
+    {
+      "x": 1455,
+      "y": 250,
+      "kind": "pole_base",
+      "desc": "billboard support pole base at right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1628,
+      "y": 330,
+      "kind": "pole_base",
+      "desc": "vertical signpost base at shop edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1855,
+      "y": 455,
+      "kind": "building_corner",
+      "desc": "shop wall corner behind banana cart",
+      "confidence": "medium"
+    },
+    {
+      "x": 1340,
+      "y": 122,
+      "kind": "kerb",
+      "desc": "footpath kerb at top-right road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1505,
+      "y": 500,
+      "kind": "road_edge",
+      "desc": "right carriageway edge where paving meets cart strip",
+      "confidence": "low"
+    },
+    {
+      "x": 1185,
+      "y": 60,
+      "kind": "building_corner",
+      "desc": "concrete shrine/structure base top-right",
+      "confidence": "low"
+    },
+    {
+      "x": 60,
+      "y": 205,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at frame border",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:31"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 3,
+      "auto_rickshaw": 1,
+      "two_wheeler": 8,
+      "cycle": 1,
+      "pedestrians": 4
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "usable fixed landmarks (poles, manhole, shop corners) exist but no lane markings and a large foreground bus occludes the near field",
+  "_camera_id": "cmty6l64p00a0o3fi6nwvb6bh",
+  "_camera_name": "NAND LAL CHAURAHA_PTZ",
+  "_lat": "26.447417",
+  "_lng": "80.309333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "NAND_LAL_CHAURAHA_PTZ.jpg",
+  "_captured_at": "2026-10-16T17:58:30+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5631,
+    "prompt_tokens": 3498,
+    "total_tokens": 9129
+  }
+}

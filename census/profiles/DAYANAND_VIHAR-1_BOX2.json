@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Daytime elevated view along a planted-median divided urban road with light two-wheeler traffic on the left carriageway and parked vehicles near a fuel-station canopy in the distance.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "glare"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "overgrown",
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 150,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "left carriageway outer solid edge line",
+      "confidence": "high"
+    },
+    {
+      "x": 400,
+      "y": 755,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane line lower-left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 510,
+      "y": 548,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane line mid-left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 355,
+      "y": 845,
+      "kind": "manhole",
+      "desc": "dark patch/manhole on left lane",
+      "confidence": "low"
+    },
+    {
+      "x": 1365,
+      "y": 505,
+      "kind": "road_edge",
+      "desc": "right service lane inner edge line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1765,
+      "y": 740,
+      "kind": "road_edge",
+      "desc": "right service lane edge line lower",
+      "confidence": "medium"
+    },
+    {
+      "x": 1450,
+      "y": 432,
+      "kind": "kerb",
+      "desc": "right footpath kerb corner by tree",
+      "confidence": "low"
+    },
+    {
+      "x": 955,
+      "y": 180,
+      "kind": "pole_base",
+      "desc": "utility pole at median, base partly occluded",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "petrol_pump"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:49 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 0,
+      "two_wheeler": 3,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "fixed lane markings and road edges give a usable span on the left carriageway, but the overgrown median occludes the near centre and a glare streak plus overhead cables reduce reliability.",
+  "_camera_id": "cmty6in94003ao3fiof6fp3og",
+  "_camera_name": "DAYANAND VIHAR-1_BOX2",
+  "_lat": "26.510872",
+  "_lng": "80.260925",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DAYANAND_VIHAR-1_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:23:10+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5526,
+    "prompt_tokens": 3498,
+    "total_tokens": 9024
+  }
+}

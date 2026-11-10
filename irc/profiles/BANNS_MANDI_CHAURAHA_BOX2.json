@@ -1,0 +1,8 @@
+{
+ "camera": "BANNS_MANDI_CHAURAHA_BOX2",
+ "capture_time": "2026-10-16T16:02:09.090575+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "nt\", \"value\": \"absent\", \"confidence\": \"high\"},\n    \"B11_service_road\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"med\"},\n    \"B12_shoulder\": {\"state\": \"present\", \"value\": \"none, condition poor\", \"confidence\": \"med\"}\n   }\n ],\n \"ped_NMT_pt\": {\n   \"D1_footpath\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"med\"},\n   \"D3_footpath_surface\": {\"state\": \"present\", \"value\": \"absent\", \"confidence\": \"med\"},\n   \"D4_footpath_continuous_side_roads\": {\"state\": \"present\", \"value\": \"no\", \"confidence\": \"med\"},\n   \"D5_kerb_ramps\": {\"state\": \"not_visible\"},\n   \"D6_tactile_paving\": {\"state\": \"abs"
+}

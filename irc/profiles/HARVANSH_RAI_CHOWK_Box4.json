@@ -1,0 +1,8 @@
+{
+ "camera": "HARVANSH_RAI_CHOWK_Box4",
+ "capture_time": "2026-10-16T16:04:04.250370+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "onfidence\": \"low\"},\n   \"I3_bollards_delineators\": {\"state\": \"present\", \"confidence\": \"low\"},\n   \"I4_median_fence\": {\"state\": \"present\", \"confidence\": \"high\"},\n   \"I5_workzone_barricades\": {\"state\": \"present\", \"value\": \"informal_ad_barricades\", \"confidence\": \"low\"},\n   \"I6_street_lighting\": {\"state\": \"present\", \"value\": \"poles at edges, luminaires not clearly distinguishable, spacing irregular\", \"confidence\": \"low\"},\n   \"I7_high_mast\": {\"state\": \"not_visible\", \"confidence\": \"low\"}\n },\n \"pavement_visibility\": {\n   \"J1_surface_type\": {\"state\": \"present\", \"value\": \"bituminous\", \"confidence\": \"high"
+}

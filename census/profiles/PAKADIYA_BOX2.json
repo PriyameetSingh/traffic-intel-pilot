@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime view along a tree-lined urban carriageway with a green auto-rickshaw moving away, a signal/gantry pole on the right, parked vehicles by right-side buildings and one pedestrian on the left footpath.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 1,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 455,
+      "y": 905,
+      "kind": "kerb",
+      "desc": "kerb corner where paved footpath meets carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 985,
+      "kind": "kerb",
+      "desc": "left kerb line at carriageway edge foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 875,
+      "y": 730,
+      "kind": "other",
+      "desc": "grey electrical cabinet base at footpath edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 985,
+      "y": 560,
+      "kind": "other",
+      "desc": "base of roadside signboard near footpath",
+      "confidence": "low"
+    },
+    {
+      "x": 990,
+      "y": 705,
+      "kind": "pole_base",
+      "desc": "short white bollard base by road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1115,
+      "y": 805,
+      "kind": "lane_marking_corner",
+      "desc": "point on white lane separator line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1290,
+      "y": 650,
+      "kind": "manhole",
+      "desc": "circular manhole cover in carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 1705,
+      "y": 1055,
+      "kind": "pole_base",
+      "desc": "base of right signal/gantry pole",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "bus_stop"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:59 ; From Company Bagh"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 2,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "usable fixed landmarks (manhole, pole bases, kerb) with decent depth span, but right-pole and cable occlusion plus heavy left tree cover keep it from high.",
+  "_camera_id": "cmty6l75a00a3o3filhzidajp",
+  "_camera_name": "PAKADIYA_BOX2",
+  "_lat": "26.494415",
+  "_lng": "80.313804",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PAKADIYA_BOX2.jpg",
+  "_captured_at": "2026-10-21T14:02:36+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7569,
+    "prompt_tokens": 4877,
+    "total_tokens": 12446
+  }
+}

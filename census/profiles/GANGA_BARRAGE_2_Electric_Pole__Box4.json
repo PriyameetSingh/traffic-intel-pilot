@@ -1,0 +1,121 @@
+{
+  "scene_summary": "Daytime fixed-camera view looking steeply down a divided urban road at Atal Ghat, with a worn tactile-paved central median/footpath between two empty asphalt carriageways and no vehicles or pedestrians present.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.98,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 496,
+      "y": 744,
+      "kind": "kerb",
+      "desc": "left end of transverse paving joint across median at left kerb",
+      "confidence": "high"
+    },
+    {
+      "x": 940,
+      "y": 742,
+      "kind": "kerb",
+      "desc": "right end of transverse paving joint across median at right kerb",
+      "confidence": "high"
+    },
+    {
+      "x": 918,
+      "y": 607,
+      "kind": "kerb",
+      "desc": "right median kerb yellow-to-black paint transition (upper edge of yellow block)",
+      "confidence": "medium"
+    },
+    {
+      "x": 932,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "right median kerb yellow-to-black paint transition (lower edge of yellow block)",
+      "confidence": "medium"
+    },
+    {
+      "x": 475,
+      "y": 802,
+      "kind": "kerb",
+      "desc": "left median kerb yellow/black paint transition",
+      "confidence": "medium"
+    },
+    {
+      "x": 464,
+      "y": 888,
+      "kind": "kerb",
+      "desc": "left median kerb yellow/black paint transition, lower segment",
+      "confidence": "medium"
+    },
+    {
+      "x": 735,
+      "y": 985,
+      "kind": "manhole",
+      "desc": "small square utility cover grid on lower central median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1110,
+      "y": 1068,
+      "kind": "road_edge",
+      "desc": "right carriageway white edge line near bottom of frame",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "open",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-21-2026 Wed 12:19:15 ; From Atal Ghat 1"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed kerb/joint/cover landmarks give left-center-right and near-far spread, but they cluster on the median and the steep top-down view leaves the unmarked travel lanes at the frame edges with a short far-field.",
+  "_camera_id": "cmty6j2ru004bo3fibvvrgoyd",
+  "_camera_name": "GANGA BARRAGE 2 (Electric Pole)_Box4",
+  "_lat": "26.509",
+  "_lng": "80.318",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "GANGA_BARRAGE_2_Electric_Pole__Box4.jpg",
+  "_captured_at": "2026-10-21T12:57:05+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5728,
+    "prompt_tokens": 3498,
+    "total_tokens": 9226
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Elevated fixed camera overlooks a busy undivided market street lined with encroaching stalls, with autos, two-wheelers and pedestrians mixing in daytime.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.88,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1498,
+      "y": 118,
+      "kind": "building_corner",
+      "desc": "top-left corner of closed metal shutter on right-side permanent shop",
+      "confidence": "high"
+    },
+    {
+      "x": 1626,
+      "y": 292,
+      "kind": "building_corner",
+      "desc": "lower corner of same shutter/shop frame on right side",
+      "confidence": "medium"
+    },
+    {
+      "x": 1118,
+      "y": 164,
+      "kind": "building_corner",
+      "desc": "corner of green metal gate/fence structure at top-right behind blue tempo",
+      "confidence": "medium"
+    },
+    {
+      "x": 1690,
+      "y": 455,
+      "kind": "building_corner",
+      "desc": "base corner of right-side permanent shop front behind hanging garments",
+      "confidence": "medium"
+    },
+    {
+      "x": 1548,
+      "y": 560,
+      "kind": "kerb",
+      "desc": "right carriageway edge where parked scooters meet the road",
+      "confidence": "medium"
+    },
+    {
+      "x": 1452,
+      "y": 612,
+      "kind": "manhole",
+      "desc": "dark circular patch on carriageway right of black auto (possible manhole/oil stain)",
+      "confidence": "low"
+    },
+    {
+      "x": 236,
+      "y": 1000,
+      "kind": "road_edge",
+      "desc": "bottom-left boundary between carriageway and stall/footpath strip",
+      "confidence": "medium"
+    },
+    {
+      "x": 58,
+      "y": 512,
+      "kind": "kerb",
+      "desc": "left edge of carriageway along the row of vendor stalls",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 4,
+      "two_wheeler": 6,
+      "cycle": 1,
+      "pedestrians": 20
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed shutter/shop corners and both road edges give usable spans, but no lane markings or crosswalk and right-side cable plus stall encroachment limit accuracy => medium",
+  "_camera_id": "cmty6jkhc005qo3fi2530i0xp",
+  "_camera_name": "IMA TIRAHA _BOX2",
+  "_lat": "26.472905",
+  "_lng": "80.346855",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "IMA_TIRAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:38:29+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5609,
+    "prompt_tokens": 3498,
+    "total_tokens": 9107
+  }
+}

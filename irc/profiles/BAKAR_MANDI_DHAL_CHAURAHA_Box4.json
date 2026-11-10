@@ -1,0 +1,8 @@
+{
+ "camera": "BAKAR_MANDI_DHAL_CHAURAHA_Box4",
+ "capture_time": "2026-10-21T12:18:20.874172+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "_left|yes_right|both|none, per arm\": set present value \"none\". Good (has none token). D4 value yes|no: present \"no\". D7 value per arm yes|no: present \"no\". D12 value parked_vehicles|stalls|no: since no crosswalk, set present value \"no\"? That would mean crosswalk not obstructed (true, there's no crosswalk). I'll set D12 present value \"no\" (no obstruction, because no crosswalk). Eh, that's weird. I'll OMIT D12 (since no crosswalk). But it's in schema... I'll set D12 {\"state\":\"not_visible\"}? No. Decision: omit D12 entirely? The schema lists it; better to include. I'll set D12 present value \"no\" ("
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "CHAWLA_MARKET_CHAURAHA__BOX2",
+ "capture_time": "2026-10-16T16:02:37.232233+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": ", \"confidence\": \"low\"},\n   \"G2_warning_signs\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"low\"},\n   \"G3_direction_gantry\": {\"state\": \"absent\"},\n   \"G4_sign_visibility\": {\"state\": \"present\", \"value\": \"obstructed\", \"confidence\": \"low\"},\n   \"G5_sign_condition\": {\"state\": \"not_visible\"},\n   \"G6_signal_heads\": {\"state\": \"absent\", \"value\": \"0, none in frame\", \"confidence\": \"med\"},\n   \"G8_vms_sign\": {\"state\": \"absent\"},\n   \"G9_enforcement_camera\": {\"state\": \"not_visible\"}\n },\n \"kerbside_safety\": {\n   \"H1_on_street_parking\": {\"state\": \"present\", \"value\": \"parallel, both sides\", \"confidence\":"
+}

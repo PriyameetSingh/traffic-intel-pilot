@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime elevated view down a busy undivided commercial mid-block street with mixed two-wheeler, auto-rickshaw and pedestrian traffic and shop-front encroachment on both sides.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 372,
+      "y": 992,
+      "kind": "building_corner",
+      "desc": "Mishthi Fast Food signboard lower corner",
+      "confidence": "high"
+    },
+    {
+      "x": 548,
+      "y": 828,
+      "kind": "road_edge",
+      "desc": "left paved-road edge meets dirt shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 636,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "left shop plinth kerb near standing cow",
+      "confidence": "medium"
+    },
+    {
+      "x": 1246,
+      "y": 452,
+      "kind": "kerb",
+      "desc": "right shop-front plinth by parked scooters",
+      "confidence": "medium"
+    },
+    {
+      "x": 1438,
+      "y": 596,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at parked scooter row",
+      "confidence": "medium"
+    },
+    {
+      "x": 1698,
+      "y": 792,
+      "kind": "kerb",
+      "desc": "right kerb at bicycle parking cluster",
+      "confidence": "low"
+    },
+    {
+      "x": 1848,
+      "y": 1008,
+      "kind": "building_corner",
+      "desc": "bottom-right masonry wall corner",
+      "confidence": "low"
+    },
+    {
+      "x": 1148,
+      "y": 176,
+      "kind": "building_corner",
+      "desc": "OPPO shop front corner at blue roof start",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:58 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 1,
+      "two_wheeler": 18,
+      "cycle": 4,
+      "pedestrians": 5
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed building/kerb landmarks and a long road span exist, but no painted markings and heavy cable clutter reduce GCP precision.",
+  "_camera_id": "cmty6lgku00b3o3fi3r8jx41a",
+  "_camera_name": "PATHAMAI MANDIR_BOX1",
+  "_lat": "26.475833",
+  "_lng": "80.2725",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PATHAMAI_MANDIR_BOX1.jpg",
+  "_captured_at": "2026-10-21T14:02:21+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4177,
+    "prompt_tokens": 3498,
+    "total_tokens": 7675
+  }
+}

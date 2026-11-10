@@ -1,0 +1,521 @@
+{
+ "camera": "GREEN_PARK_CHAURAHA_BOX2",
+ "capture_time": "2026-10-23T11:26:44.038054+05:30",
+ "model": "kimi-k3",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "med"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 4,
+    "confidence": "med"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": true,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial",
+    "confidence": "high"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "near arm (camera side, foreground bottom)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "divided",
+     "confidence": "low"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "barrier",
+     "confidence": "low"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "present",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none, condition good",
+     "confidence": "low"
+    }
+   },
+   {
+    "arm_label": "cross road left-right (main junction road)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none, condition good",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_left, per near arm",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "near arm: yes; other arms not_visible",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "present",
+    "value": "zebra",
+    "confidence": "med"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles, signs (and food carts) on left footpath",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "broken",
+    "confidence": "low"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "present_faded",
+    "confidence": "low"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "present_faded, near/cross arm (single transverse white line mid-junction)",
+    "confidence": "low"
+   },
+   "F6_give_way_line": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "present_clear",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "F10_word_messages": {
+    "state": "absent",
+    "value": "",
+    "confidence": "low"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "value": 0,
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F18_object_markers": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white standard ok",
+    "confidence": "med"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "faded, est 50% worn",
+    "confidence": "low"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": ""
+   },
+   "G2_warning_signs": {
+    "state": "present",
+    "value": "one yellow sign centre-far, type illegible",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "faded",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "2 three-aspect heads seen from rear, far-side pole/horizontal arm, visibility ok",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side; informal cart/bike parking left edge",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car/SUV 4 (white Bolero SUV with door open, white sedan, dark sedan, white hatch by DHL); LCV/truck 1 (yellow DHL); two_wheeler ~7 (left edge + 2 bottom-right); cycle 1 (bottom-right)",
+    "confidence": "med"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway (right edge); carts/bikes on left road edge/footpath",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "3 food carts, on footpath/road edge left",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I3_bollards_delineators": {
+    "state": "present",
+    "value": "~15 orange delineator posts forming median on near-arm approach",
+    "confidence": "high"
+   },
+   "I4_median_fence": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "formal (blue construction hoarding with scaffolding across far arm background)",
+    "confidence": "med"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "steel tubular poles at junction, one horizontal arm over carriageway (shared signal/light), spacing not determinable",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent",
+    "confidence": "med"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "2 visible, flush",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, stalls, hoardings",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": ">15 cables crisscrossing upper frame, poles at edges, in_carriageway n",
+    "confidence": "high"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "4 shop hoardings/signboards, left building frontage (Hindi), plus yellow DHL truck branding right",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "several in far background top, encroaching n",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "confidence": "low"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 130,
+    "y": 1005,
+    "kind": "crosswalk_corner",
+    "desc": "zebra stripe corner bottom-left",
+    "confidence": "medium"
+   },
+   {
+    "x": 905,
+    "y": 1015,
+    "kind": "crosswalk_corner",
+    "desc": "zebra stripe bottom-center",
+    "confidence": "medium"
+   },
+   {
+    "x": 1085,
+    "y": 492,
+    "kind": "lane_marking_corner",
+    "desc": "junction of transverse white line and centre line mid-road",
+    "confidence": "medium"
+   },
+   {
+    "x": 960,
+    "y": 490,
+    "kind": "manhole",
+    "desc": "dark rectangular utility cover/patch mid-road",
+    "confidence": "low"
+   },
+   {
+    "x": 350,
+    "y": 560,
+    "kind": "road_edge",
+    "desc": "left road edge at food-cart line",
+    "confidence": "low"
+   },
+   {
+    "x": 1620,
+    "y": 705,
+    "kind": "kerb",
+    "desc": "right kerb/road edge by parked white sedan",
+    "confidence": "low"
+   },
+   {
+    "x": 255,
+    "y": 408,
+    "kind": "building_corner",
+    "desc": "corner of left shop building (stationery)",
+    "confidence": "medium"
+   },
+   {
+    "x": 760,
+    "y": 352,
+    "kind": "pole_base",
+    "desc": "base of fixed yellow signboard centre-far",
+    "confidence": "low"
+   },
+   {
+    "x": 1190,
+    "y": 300,
+    "kind": "other",
+    "desc": "far-side signal pole below signal heads",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 4,
+    "bus_or_truck": 1,
+    "auto_rickshaw": 2,
+    "two_wheeler": 7,
+    "cycle": 1,
+    "pedestrians": 1
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Right edge of frame is partially occluded by a nearby vertical pole/wall (grey band). Dense overhead power/telecom cables cross the upper half. Far arm is fronted by blue construction hoarding with scaffolding (building under construction), narrowing the far approach. Two traffic-signal heads are visible only from the rear on a far-side pole/horizontal arm; signal aspect/colour not determinable. Orange delineator posts form an informal median on the near-arm approach with an opening at the junction; a movable yellow police barricade lies bottom-centre (not used as GCP). Zebra crossing of the near arm is only partly in frame at the very bottom. Several food carts and parked two-wheelers occupy the left road edge/footpath; right edge has parallel-parked vehicles including a yellow DHL LCV and a white Bolero SUV with its driver door open in the carriageway."
+ }
+}

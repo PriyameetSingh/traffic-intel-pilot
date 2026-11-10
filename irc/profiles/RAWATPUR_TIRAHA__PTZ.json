@@ -1,0 +1,8 @@
+{
+ "camera": "RAWATPUR_TIRAHA__PTZ",
+ "capture_time": "2026-10-21T12:22:28.928144+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " Jeeto, the headlamps are on the front (left and right) and there's a grille between. The right lamp in the image (near the Hindi text) is vertical with red and clear sections \u2014 that looks more like a TAIL lamp, suggesting we're seeing the REAR of the vehicle, not the front! If it's the rear, then the vehicle faces away (to the right?), and the grille... no, the grille is at the front. \n\nLet me re-examine: The vehicle has a blue tarp over the cargo area (top). Below the tarp on the left is a vertical lamp cluster (could be rear-left tail lamp) and a grille-like panel in the center with a logo,"
+}

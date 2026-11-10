@@ -1,0 +1,423 @@
+{
+ "camera": "PAC_MOD_CHAURAHA_Box4",
+ "capture_time": "2026-10-21T12:21:48.718963+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "",
+   "usability_for_analytics": "good",
+   "issues": [
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "med"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "nearest arm (foreground, traffic facing camera)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 3
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor"
+    }
+   },
+   {
+    "arm_label": "left arm receding upper-left (with signal/gantry)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "divided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "planted"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "present"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "paved, condition poor"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "broken"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "absent"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "absent"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "absent"
+   },
+   "E3_bus_shelter": {
+    "state": "absent"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "present"
+   },
+   "E6_metro_access": {
+    "state": "absent"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing, per arm"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "present",
+    "value": "none"
+   },
+   "F10_word_messages": {
+    "state": "present",
+    "value": "none"
+   },
+   "F11_kerb_painting": {
+    "state": "present",
+    "value": "none"
+   },
+   "F12_parking_bays": {
+    "state": "present",
+    "value": 0
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 100% worn"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "present",
+    "value": "none"
+   },
+   "G2_warning_signs": {
+    "state": "present",
+    "value": "none"
+   },
+   "G3_direction_gantry": {
+    "state": "present"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "clear"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "1 head visible, near-side left pole showing red, visibility ok"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "present"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "two_wheeler ~8 along right shopfront, auto_rickshaw ~3 at right kerb, van/car 1 on left arm"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "steel/utility poles at kerb edge, irregular spacing, some combined with power lines"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches, edge_break"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1 visible, flush"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "hoardings, parked, vegetation"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "many (>10) cables crossing view, poles at kerb/edge, in_carriageway n"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "5+, large blue THE Labon top-right, red/white top-center, multiple shopfront hoardings right"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "3-5, encroaching n"
+   },
+   "M4_boundary_walls": {
+    "state": "absent"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 216,
+    "y": 624,
+    "kind": "pole_base",
+    "desc": "traffic signal pole base on left island",
+    "confidence": "high"
+   },
+   {
+    "x": 236,
+    "y": 742,
+    "kind": "kerb",
+    "desc": "corner of small concrete median/island by signal",
+    "confidence": "medium"
+   },
+   {
+    "x": 292,
+    "y": 948,
+    "kind": "manhole",
+    "desc": "dark rectangular utility cover/patch on near carriageway",
+    "confidence": "low"
+   },
+   {
+    "x": 1088,
+    "y": 566,
+    "kind": "building_corner",
+    "desc": "first shop/awning corner of right retail row",
+    "confidence": "low"
+   },
+   {
+    "x": 1246,
+    "y": 612,
+    "kind": "kerb",
+    "desc": "raised footpath/kerb corner at right shop line",
+    "confidence": "medium"
+   },
+   {
+    "x": 1338,
+    "y": 706,
+    "kind": "road_edge",
+    "desc": "paved-to-dirt edge on right shoulder",
+    "confidence": "medium"
+   },
+   {
+    "x": 1502,
+    "y": 462,
+    "kind": "building_corner",
+    "desc": "yellow WHEELS shop front corner pillar",
+    "confidence": "medium"
+   },
+   {
+    "x": 1586,
+    "y": 838,
+    "kind": "pole_base",
+    "desc": "vertical sign/flag pole base in front of tyre shop",
+    "confidence": "medium"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 11,
+    "bus_or_truck": 2,
+    "auto_rickshaw": 10,
+    "two_wheeler": 22,
+    "cycle": 0,
+    "pedestrians": 5
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Near/through approach is stopped at a red signal (left pole head red) with a mixed queue (cars incl. a white MG EV on green plate, autos, many two-wheelers) on a wide unmarked undivided carriageway; no lane lines, stop line or zebra anywhere. Right side has a raised but broken/dug-up footpath and unpaved shoulder in front of commercial showrooms (tyre/WHEELS shop) with autos and bikes parked on it; left-receding arm carries an overhead Hindi direction gantry and a narrow planted median. Numerous overhead power/telecom cables cross the view and large advertising hoardings (top-right 'THE Labon') clutter sight lines. Junction reads as a signalised 4-arm, but the far arm is partly masked by the queue and right-side buildup, so only 3 arms are clearly readable."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "SILVERTON_TIRAHA__BOX1",
+ "capture_time": "2026-10-23T11:28:38.849113+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " top-center shows the road opening up and vehicles; it's hard to tell if the road continues away or if that's the crossroad. Given the camera is \"From MG College\" looking at the junction, and we see activity across the top, I'll lean to \"4-arm\" but low confidence. If forced, \"4-arm\" low. OK final.\n\nActually, wait. Let me reconsider: the divided road in the foreground \u2014 the median runs down the middle and the two carriageways go toward the junction. At the junction (top), the left carriageway (away from camera) would continue into the far arm or turn; the right carriageway (toward camera) comes"
+}

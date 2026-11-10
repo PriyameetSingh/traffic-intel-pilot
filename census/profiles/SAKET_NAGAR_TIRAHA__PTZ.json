@@ -1,0 +1,117 @@
+{
+  "scene_summary": "A mis-aimed traffic camera on a signal pole looks past the backs of signal heads and a rusty bracket onto a divided urban road with a yellow-black kerb median, a faded zebra crossing and a pink ad sign, with no vehicles present.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 430,
+      "y": 575,
+      "kind": "pole_base",
+      "desc": "base of leaning sign pole at median kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "yellow-black median kerb corner near signboard",
+      "confidence": "low"
+    },
+    {
+      "x": 600,
+      "y": 705,
+      "kind": "road_edge",
+      "desc": "near carriageway white edge line meeting median kerb",
+      "confidence": "low"
+    },
+    {
+      "x": 725,
+      "y": 858,
+      "kind": "other",
+      "desc": "base of small delineator bollard on median",
+      "confidence": "medium"
+    },
+    {
+      "x": 395,
+      "y": 905,
+      "kind": "crosswalk_corner",
+      "desc": "corner of faded zebra stripe at bottom left",
+      "confidence": "medium"
+    },
+    {
+      "x": 880,
+      "y": 1000,
+      "kind": "kerb",
+      "desc": "yellow-black median kerb corner at bottom centre",
+      "confidence": "medium"
+    },
+    {
+      "x": 1190,
+      "y": 885,
+      "kind": "other",
+      "desc": "top corner of fixed signal controller cabinet by pole",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:42 | 171"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "Foreground is dominated by signal heads, pole and hanging cables with the right half occluded; although kerb, crosswalk and pole-base points exist, the limited usable span makes calibration low value.",
+  "_camera_id": "cmty6sgoz000ko3qam76z2958",
+  "_camera_name": "SAKET NAGAR  TIRAHA _PTZ",
+  "_lat": "26.434058",
+  "_lng": "80.308537",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SAKET_NAGAR_TIRAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T18:16:43+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4954,
+    "prompt_tokens": 3498,
+    "total_tokens": 8452
+  }
+}

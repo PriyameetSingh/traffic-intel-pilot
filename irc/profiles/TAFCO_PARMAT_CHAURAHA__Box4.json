@@ -1,0 +1,8 @@
+{
+ "camera": "TAFCO_PARMAT_CHAURAHA__Box4",
+ "capture_time": "2026-10-16T16:08:20.556108+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "ent\", \"value\": \"none\", \"confidence\": \"med\"},\n   \"E2_bus_stop\": {\"state\": \"absent\", \"value\": \"none\", \"confidence\": \"low\"},\n   \"E3_bus_shelter\": {\"state\": \"absent\", \"value\": \"none\", \"confidence\": \"low\"},\n   \"E5_auto_taxi_stand\": {\"state\": \"absent\", \"value\": \"none (autos present but no marked stand)\", \"confidence\": \"low\"},\n   \"E6_metro_access\": {\"state\": \"absent\", \"value\": \"none\", \"confidence\": \"low\"}\n },\n \"markings\": {\n   \"F1_centre_line\": {\"state\": \"absent\", \"value\": \"none\", \"confidence\": \"low\"},\n   \"F2_lane_lines\": {\"state\": \"absent\", \"value\": \"missing\", \"confidence\": \"low\"},\n   \"F3_edge_lines"
+}

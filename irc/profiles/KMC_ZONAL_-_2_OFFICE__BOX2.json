@@ -1,0 +1,8 @@
+{
+ "camera": "KMC_ZONAL_-_2_OFFICE__BOX2",
+ "capture_time": "2026-10-16T16:05:23.864525+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": ". medium. (It's at left edge; the board is cut off but its lower frame corner ~ (108,168).)\n- g7 black median-railing post base: black railing on median, a post at (1300, 235) base. kind \"pole_base\". low.\n- g8 road_edge right (paver/asphalt) near maroon car but on fixed boundary: (1620, 540). kind \"road_edge\". low. (bottom half)\n\nGood, 8 GCPs.\n\ntraffic_snapshot (this instant):\n- car: white hatchback (1) + maroon partial (1) = 2. Are both \"visible\"? yes. Count car=2. (The maroon is partially visible but it's a car.) \n- bus_or_truck: In the background top-center there's a red vehicle (could be a"
+}

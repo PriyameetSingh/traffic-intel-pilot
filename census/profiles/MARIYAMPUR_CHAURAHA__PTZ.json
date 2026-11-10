@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a busy undivided urban commercial street with mixed traffic (cars, autos, two-wheelers) and shop/stall encroachment on the left footpath.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 758,
+      "y": 443,
+      "kind": "pole_base",
+      "desc": "yellow-black striped sign pole base at footpath edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1214,
+      "y": 350,
+      "kind": "manhole",
+      "desc": "circular manhole cover in carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 612,
+      "y": 506,
+      "kind": "kerb",
+      "desc": "left kerb where footpath meets carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 1602,
+      "y": 388,
+      "kind": "pole_base",
+      "desc": "right-side banner/stall pole base at road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1548,
+      "y": 492,
+      "kind": "road_edge",
+      "desc": "right asphalt edge meeting earthen shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 902,
+      "y": 446,
+      "kind": "lane_marking_corner",
+      "desc": "end of faded dashed white lane marking",
+      "confidence": "low"
+    },
+    {
+      "x": 326,
+      "y": 575,
+      "kind": "kerb",
+      "desc": "lower-left kerb/road edge segment",
+      "confidence": "medium"
+    },
+    {
+      "x": 818,
+      "y": 250,
+      "kind": "building_corner",
+      "desc": "corner of left shop signboard structure",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:06"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 3,
+      "two_wheeler": 6,
+      "cycle": 0,
+      "pedestrians": 5
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "clear day view with several fixed landmarks (striped sign pole, kerb line, manhole, right-edge poles) spanning the carriageway.",
+  "_camera_id": "cmty6kmk9008jo3filpsuabxw",
+  "_camera_name": "MARIYAMPUR CHAURAHA _PTZ",
+  "_lat": "26.465389",
+  "_lng": "80.3065",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MARIYAMPUR_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T17:50:05+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7077,
+    "prompt_tokens": 3498,
+    "total_tokens": 10575
+  }
+}

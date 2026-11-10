@@ -1,0 +1,448 @@
+{
+ "camera": "NAND_LAL_CHAURAHA_BOX1",
+ "capture_time": "2026-10-16T16:06:32.090677+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "haze",
+   "overlay_text": "10-16-2026 Fri 16:06:26 | From CTI",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "cable_occlusion",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "high"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial",
+    "confidence": "high"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center through-arm, near edge to far side toward Havells hoarding",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "high"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "high"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "med"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "absent"
+   },
+   "D6_tactile_paving": {
+    "state": "absent"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "absent"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "absent"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "E2_bus_stop": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent"
+   },
+   "F10_word_messages": {
+    "state": "absent"
+   },
+   "F11_kerb_painting": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "present",
+    "value": 0,
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 100% worn",
+    "confidence": "med"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "absent",
+    "confidence": "low"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, left side; informal parallel two-wheeler parking on right shoulder",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car 1 (dark, left edge), truck/tempo 1 (red, left edge), two_wheeler 3 (right shoulder by debris)",
+    "confidence": "med"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "informal_ad_barricades",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible"
+   },
+   "I7_high_mast": {
+    "state": "absent",
+    "confidence": "low"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "edge_break, patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "0 visible",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, hoardings",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "haze",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "cable bundle (~4-6 lines) across top-right over carriageway; 1 concrete utility pole at right kerb; in_carriageway n",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "1 large (Havells) spanning far side/left; partial dark hoarding back top-right",
+    "confidence": "high"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "0, encroaching n",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "absent",
+    "confidence": "low"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1790,
+    "y": 800,
+    "kind": "pole_base",
+    "desc": "concrete utility pole with posters at right kerb",
+    "confidence": "high"
+   },
+   {
+    "x": 232,
+    "y": 272,
+    "kind": "building_corner",
+    "desc": "lower-left corner of Havells hoarding",
+    "confidence": "medium"
+   },
+   {
+    "x": 1565,
+    "y": 985,
+    "kind": "road_edge",
+    "desc": "right carriageway edge beside green truck",
+    "confidence": "medium"
+   },
+   {
+    "x": 430,
+    "y": 740,
+    "kind": "road_edge",
+    "desc": "left carriageway edge near the two cyclists",
+    "confidence": "low"
+   },
+   {
+    "x": 1695,
+    "y": 605,
+    "kind": "road_edge",
+    "desc": "paved/unpaved boundary on right shoulder by parked scooter",
+    "confidence": "medium"
+   },
+   {
+    "x": 8,
+    "y": 195,
+    "kind": "building_corner",
+    "desc": "far-left shop/hoarding corner",
+    "confidence": "low"
+   },
+   {
+    "x": 705,
+    "y": 268,
+    "kind": "road_edge",
+    "desc": "far-side road edge at hoarding base (center)",
+    "confidence": "low"
+   },
+   {
+    "x": 1810,
+    "y": 560,
+    "kind": "pole_base",
+    "desc": "base of vertical board/pole at debris pile on right",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 3,
+    "bus_or_truck": 2,
+    "auto_rickshaw": 1,
+    "two_wheeler": 5,
+    "cycle": 2,
+    "pedestrians": 0
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Single fixed view of a multi-camera junction. Undivided bituminous through-arm with no visible road markings, crosswalk, footpath or signal; mixed traffic (2 cyclists, yellow auto, green box-truck, silver SUV, motorcycle) shares the carriageway. Large commercial Havells hoarding spans the far side; partial dark hoarding and an overhead cable bundle cross the top-right. Right shoulder is unpaved and occupied by dumped construction/demolition debris, makeshift boarding and parked two-wheelers (treated as informal barricading); left edge has a standing red tempo/truck and a dark car on the carriageway. Possible person beside the green truck (loading) not counted as pedestrian due to occlusion. Overlay date reads 2026; hazy, slightly soft image."
+ }
+}

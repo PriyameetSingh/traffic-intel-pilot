@@ -1,0 +1,133 @@
+{
+  "scene_summary": "Elevated fixed camera overlooks a quiet two-lane residential street that curves in the distance, with a zebra crossing, speed breaker, footpaths and parked two-wheelers, in clear afternoon light.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.7,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 662,
+      "y": 452,
+      "kind": "crosswalk_corner",
+      "desc": "near-left corner of zebra crossing",
+      "confidence": "high"
+    },
+    {
+      "x": 935,
+      "y": 438,
+      "kind": "crosswalk_corner",
+      "desc": "right end of zebra crossing",
+      "confidence": "high"
+    },
+    {
+      "x": 627,
+      "y": 895,
+      "kind": "kerb",
+      "desc": "left kerb at speed breaker",
+      "confidence": "high"
+    },
+    {
+      "x": 1346,
+      "y": 894,
+      "kind": "kerb",
+      "desc": "right kerb at speed breaker",
+      "confidence": "high"
+    },
+    {
+      "x": 1052,
+      "y": 962,
+      "kind": "lane_marking_corner",
+      "desc": "centre dashed lane line, foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 841,
+      "y": 537,
+      "kind": "lane_marking_corner",
+      "desc": "centre dashed lane line, mid-road",
+      "confidence": "medium"
+    },
+    {
+      "x": 1167,
+      "y": 508,
+      "kind": "pole_base",
+      "desc": "black-white bollard base on right kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 408,
+      "y": 802,
+      "kind": "other",
+      "desc": "corner of drainage grate on left footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 479,
+      "y": 940,
+      "kind": "pole_base",
+      "desc": "small white bollard on left footpath edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1519,
+      "y": 876,
+      "kind": "pole_base",
+      "desc": "black-yellow bollard by right kerb",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "residential",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:53 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 3,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 5,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "enough fixed landmarks (zebra, kerbs, speed breaker, bollards) spread across a large ground plane with good depth span => high",
+  "_camera_id": "cmty6inxg003bo3fi1r1rc2ew",
+  "_camera_name": "DAYANAND VIHAR-2_BOX2",
+  "_lat": "26.510295",
+  "_lng": "80.260308",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DAYANAND_VIHAR-2_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:26:51+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4940,
+    "prompt_tokens": 3498,
+    "total_tokens": 8438
+  }
+}

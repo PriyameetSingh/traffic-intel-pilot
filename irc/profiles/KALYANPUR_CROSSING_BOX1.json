@@ -1,0 +1,8 @@
+{
+ "camera": "KALYANPUR_CROSSING_BOX1",
+ "capture_time": "2026-10-16T16:04:56.787538+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "nty but railings are visible.)\nI5: {\"state\":\"present\",\"value\":\"informal_ad_barricades\",\"confidence\":\"low\"} (large leaning ad/political banner structures encroaching)\nI6: {\"state\":\"present\",\"value\":\"steel poles (lighting/utility), irregular spacing; luminaires not resolvable\",\"confidence\":\"low\"}\nI7: {\"state\":\"absent\"}\n\npavement:\nJ1: {\"state\":\"present\",\"value\":\"bituminous\",\"confidence\":\"high\"}\nJ2: {\"state\":\"present\",\"value\":\"patches, edge_break, debris\",\"confidence\":\"low\"}  (value enum: potholes|cracks|ruts|patches|edge_break which seen) -> \"patches, edge_break\". I'll set \"patches, edge_break\".\n"
+}

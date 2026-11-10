@@ -1,0 +1,453 @@
+{
+ "camera": "ATAL_GHAT_Box4",
+ "capture_time": "2026-10-21T12:18:03.772984+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "glare",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": "T",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 0,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "not_visible",
+    "value": "uncontrolled",
+    "confidence": "low"
+   },
+   "A7_channelised": {
+    "state": "not_visible",
+    "value": false,
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "residential",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_left",
+    "confidence": "med"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "paver",
+    "confidence": "high"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "D6_tactile_paving": {
+    "state": "absent",
+    "value": "present_poor",
+    "confidence": "med"
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": "zebra",
+    "confidence": "low"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": "no",
+    "confidence": "low"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": "present, countdown no, push_button no",
+    "confidence": "low"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D17_ped_railing": {
+    "state": "absent",
+    "confidence": "low"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": "kerbside, near_side",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "not_visible",
+    "confidence": "low"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible",
+    "value": "none",
+    "confidence": "low"
+   },
+   "F2_lane_lines": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F3_edge_lines": {
+    "state": "not_visible",
+    "value": "none, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": "through",
+    "confidence": "low"
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": "STOP",
+    "confidence": "low"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": "black_yellow, faded",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "not_visible",
+    "value": "0",
+    "confidence": "low"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F18_object_markers": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": "nonstandard",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "not_visible",
+    "value": "missing, est % worn",
+    "confidence": "low"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": "no_entry",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": "junction_ahead",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": "0",
+    "confidence": "low"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible",
+    "confidence": "low"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "not_visible",
+    "value": "none",
+    "confidence": "low"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "two_wheeler=4 (off-street, inside gate), car=0, bus_or_truck=0, auto_rickshaw=0, cycle=0",
+    "confidence": "med"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "present",
+    "confidence": "high"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible",
+    "value": "present, marked n, signed n",
+    "confidence": "low"
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I4_median_fence": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent",
+    "value": "formal",
+    "confidence": "med"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": "none in frame",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "not_visible",
+    "confidence": "low"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "paver",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "absent",
+    "value": "patches",
+    "confidence": "med"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "2 visible, flush",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "J5_waterlogging": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "absent",
+    "value": "0, in_carriageway n",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "absent",
+    "value": "0",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "absent",
+    "value": "0, encroaching n",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "confidence": "high"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.045,
+    "y": 0.512,
+    "kind": "kerb",
+    "desc": "left end of lowest step/kerb at paver edge",
+    "confidence": "high"
+   },
+   {
+    "x": 0.459,
+    "y": 0.612,
+    "kind": "kerb",
+    "desc": "inner corner of green step at open gate",
+    "confidence": "high"
+   },
+   {
+    "x": 0.408,
+    "y": 0.744,
+    "kind": "manhole",
+    "desc": "small flush metal plate on paver foreground",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.123,
+    "y": 0.862,
+    "kind": "road_edge",
+    "desc": "paver tile joint intersection, foreground",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.82,
+    "y": 0.835,
+    "kind": "kerb",
+    "desc": "right end of step tread meeting paver",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.523,
+    "y": 0.419,
+    "kind": "building_corner",
+    "desc": "base of central decorative gate pillar",
+    "confidence": "high"
+   },
+   {
+    "x": 0.156,
+    "y": 0.338,
+    "kind": "pole_base",
+    "desc": "left gate post base at top of steps",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.984,
+    "y": 0.575,
+    "kind": "pole_base",
+    "desc": "right gate post base at frame edge",
+    "confidence": "medium"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 0,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 4,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Frame is aimed at a private gated entrance (decorative pillars with painted wheat motif; Hindi nameplate on the gate) reached by coloured steps from a paver forecourt/footpath. Several two-wheelers (about 4-5) are parked inside the premises behind the gate; two more two-wheelers are only partially visible at the top-right frame edge. No carriageway, junction arms, road markings, signs or signals are visible in this view, so most IRC junction parameters are not assessable here. The red/green/blue paint on the step treads is decorative, not a standard road marking. Bright sun with crisp shadows; slight glare/washout. A potted plant sits at the left step edge and minor weeds at the bottom-right, neither obstructing."
+ }
+}

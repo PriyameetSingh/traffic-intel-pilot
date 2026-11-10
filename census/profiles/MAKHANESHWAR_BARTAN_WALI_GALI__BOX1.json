@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Elevated view of a narrow commercial mid-block street lined with snack shops and stacked crates, heavily masked by foreground tree foliage and crossing cables, with a pedestrian walking and a two-wheeler passing.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "glare"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 1,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.45,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "overgrown",
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1292,
+      "y": 948,
+      "kind": "building_corner",
+      "desc": "base of brown door frame at shop front",
+      "confidence": "high"
+    },
+    {
+      "x": 1510,
+      "y": 1005,
+      "kind": "building_corner",
+      "desc": "lower corner of closed roller shutter",
+      "confidence": "medium"
+    },
+    {
+      "x": 1138,
+      "y": 742,
+      "kind": "kerb",
+      "desc": "footpath kerb edge beside stacked crates",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 726,
+      "kind": "building_corner",
+      "desc": "corner of shop counter plinth",
+      "confidence": "medium"
+    },
+    {
+      "x": 1240,
+      "y": 560,
+      "kind": "building_corner",
+      "desc": "junction of shop wall and hanging-goods facade",
+      "confidence": "medium"
+    },
+    {
+      "x": 628,
+      "y": 585,
+      "kind": "pole_base",
+      "desc": "vertical pole/downpipe base at shop edge",
+      "confidence": "low"
+    },
+    {
+      "x": 455,
+      "y": 842,
+      "kind": "road_edge",
+      "desc": "left carriageway edge/kerb line",
+      "confidence": "medium"
+    },
+    {
+      "x": 338,
+      "y": 1008,
+      "kind": "road_edge",
+      "desc": "bottom-left road edge at frame",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:22 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 4,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "poor/occluded: heavy foliage and cable occlusion over the carriageway; fixed shop/building corners exist but the road plane is only partly visible.",
+  "_camera_id": "cmty6kvsx009ao3figqgu7vmd",
+  "_camera_name": "MAKHANESHWAR (BARTAN WALI GALI)_BOX1",
+  "_lat": "26.47548",
+  "_lng": "80.27512",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MAKHANESHWAR_BARTAN_WALI_GALI__BOX1.jpg",
+  "_captured_at": "2026-10-21T13:58:01+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3061,
+    "prompt_tokens": 3498,
+    "total_tokens": 6559
+  }
+}

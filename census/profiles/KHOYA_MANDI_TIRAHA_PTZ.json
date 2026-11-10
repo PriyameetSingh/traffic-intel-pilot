@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Elevated daytime view of an undivided market-street mid-block with a small truck, an auto-rickshaw, two two-wheelers and several pedestrians, while vegetable stalls heavily encroach the right shoulder and an overgrown leaf occludes the upper-right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1008,
+      "y": 548,
+      "kind": "road_edge",
+      "desc": "asphalt edge meets unpaved shoulder by stalls",
+      "confidence": "high"
+    },
+    {
+      "x": 1128,
+      "y": 742,
+      "kind": "kerb",
+      "desc": "shoulder/kerb edge directly below vegetable stall",
+      "confidence": "medium"
+    },
+    {
+      "x": 1090,
+      "y": 795,
+      "kind": "manhole",
+      "desc": "rectangular drain/manhole frame set in shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 805,
+      "y": 1008,
+      "kind": "road_edge",
+      "desc": "left corner of concrete slab/culvert at bottom edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1335,
+      "y": 1058,
+      "kind": "road_edge",
+      "desc": "right corner of concrete slab at bottom edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1738,
+      "y": 905,
+      "kind": "building_corner",
+      "desc": "permanent wall/structure corner in lower right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1038,
+      "y": 232,
+      "kind": "building_corner",
+      "desc": "fixed corner post of built market kiosk",
+      "confidence": "medium"
+    },
+    {
+      "x": 1412,
+      "y": 245,
+      "kind": "building_corner",
+      "desc": "right corner post of built market kiosk",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:07"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 1,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 6
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed road/shoulder edges, a drain frame and permanent kiosk/building corners span the frame, but there are no painted markings and an overgrown leaf occludes the upper right.",
+  "_camera_id": "cmty6k1he0071o3fis10q3m8v",
+  "_camera_name": "KHOYA MANDI TIRAHA_PTZ",
+  "_lat": "26.441128",
+  "_lng": "80.322792",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KHOYA_MANDI_TIRAHA_PTZ.jpg",
+  "_captured_at": "2026-10-16T17:45:25+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5883,
+    "prompt_tokens": 3498,
+    "total_tokens": 9381
+  }
+}

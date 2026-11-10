@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Hazy daytime view of a congested commercial street (captioned From Halim College) with mixed cars, trucks, autos, two-wheelers and pedestrians amid encroaching shops and crossing cables.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 548,
+      "y": 235,
+      "kind": "building_corner",
+      "desc": "Beauty Zone signboard building corner",
+      "confidence": "high"
+    },
+    {
+      "x": 996,
+      "y": 398,
+      "kind": "pole_base",
+      "desc": "central utility pole base at road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1246,
+      "y": 372,
+      "kind": "building_corner",
+      "desc": "white colonnade pillar base",
+      "confidence": "medium"
+    },
+    {
+      "x": 1770,
+      "y": 748,
+      "kind": "pole_base",
+      "desc": "yellow sign pole base on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 642,
+      "y": 620,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at shop parking line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1510,
+      "y": 470,
+      "kind": "road_edge",
+      "desc": "right road edge by parked autos",
+      "confidence": "low"
+    },
+    {
+      "x": 360,
+      "y": 900,
+      "kind": "building_corner",
+      "desc": "lower-left permanent shop plinth corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1185,
+      "y": 655,
+      "kind": "manhole",
+      "desc": "dark road patch/manhole mid carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching",
+      "billboard"
+    ],
+    "overlay_text_visible": "10-13-2026 Tue 15:15:27 ; From Halim College"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 5,
+      "bus_or_truck": 4,
+      "auto_rickshaw": 6,
+      "two_wheeler": 11,
+      "cycle": 0,
+      "pedestrians": 14
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed building corners and poles span the view, but haze, crossing cables and heavy foreground vehicle occlusion of the ground plane prevent high confidence.",
+  "_camera_id": "cmty6i8vu0024o3fikafmdhxd",
+  "_camera_name": "CHANDRIKA DEVI MANDIR_BOX2",
+  "_lat": "26.46252",
+  "_lng": "80.33418",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "CHANDRIKA_DEVI_MANDIR_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:17:27+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5212,
+    "prompt_tokens": 3498,
+    "total_tokens": 8710
+  }
+}

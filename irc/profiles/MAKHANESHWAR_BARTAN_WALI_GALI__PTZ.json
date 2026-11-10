@@ -1,0 +1,365 @@
+{
+ "camera": "MAKHANESHWAR_BARTAN_WALI_GALI__PTZ",
+ "capture_time": "2026-10-21T12:21:24.770585+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-21-2026 Wed 12:21:27 ; bottom-right '1' (camera id)",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "overgrown",
+    "glare",
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": null,
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "not_visible",
+    "value": 0
+   },
+   "A6_control": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A7_channelised": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A8_grade_separated": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed"
+   }
+  },
+  "arm_items": [],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F2_lane_lines": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F3_edge_lines": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F12_parking_bays": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F20_overall_condition": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H3_parked_now": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H5_parking_illegal_zone": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H7_stalls_hawkers": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "not_visible",
+    "value": null
+   },
+   "J2_surface_defects": {
+    "state": "not_visible",
+    "value": null
+   },
+   "J3_utility_covers": {
+    "state": "not_visible",
+    "value": null
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "not_visible"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "vegetation (dense foreground canopy severely blocks the junction); commercial hoarding in background"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "several (>=4) wires/cables crossing upper-mid frame; pole shafts not clearly resolved; in_carriageway not_visible"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "1 large red hoarding left-mid background (Hindi 'bhavya udghatan' / 'Panchratna & Sons Jewellers'); 1 partial blue sign far-left edge"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "dense tree canopy across foreground, encroaching y (dominant occlusion); additional greenery on building behind"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.098,
+    "y": 0.388,
+    "kind": "other",
+    "desc": "top-left corner of red Panchratna billboard (background; only fixed features available, foreground is foliage)",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.28,
+    "y": 0.47,
+    "kind": "other",
+    "desc": "bottom-right corner of red billboard",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.47,
+    "y": 0.172,
+    "kind": "building_corner",
+    "desc": "small barred window on weathered white building, center background",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.196,
+    "y": 0.14,
+    "kind": "building_corner",
+    "desc": "barred window on left background building (partly leaf-occluded)",
+    "confidence": "low"
+   },
+   {
+    "x": 0.398,
+    "y": 0.06,
+    "kind": "building_corner",
+    "desc": "junction of two building facades near top-center",
+    "confidence": "low"
+   },
+   {
+    "x": 0.066,
+    "y": 0.485,
+    "kind": "other",
+    "desc": "edge of partial blue/white sign at far-left frame",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 0,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 0,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Frame is dominated by out-of-focus tree branches/leaves; the carriageway and junction are essentially hidden, so almost all IRC road parameters are not_visible rather than absent. Only background structures are usable: mixed-use buildings (residential facades plus a jeweller's 'grand opening' hoarding), several overhead wires, and bright sunlit gaps that may be road/roof but cannot be confirmed. No road-level fixed GCPs exist in the lower half (all vegetation); listed GCPs are on background buildings/hoarding and are low value for calibration. Density set to free_flow only because no vehicles are discernible in the few visible gaps; treat as unreliable. Recommend trimming vegetation and re-aiming the camera before analytics."
+ }
+}

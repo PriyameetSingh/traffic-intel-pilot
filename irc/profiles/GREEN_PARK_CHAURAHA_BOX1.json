@@ -1,0 +1,8 @@
+{
+ "camera": "GREEN_PARK_CHAURAHA_BOX1",
+ "capture_time": "2026-10-23T11:26:41.215019+05:30",
+ "model": "kimi-k3",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "he junction (i.e., the junction IS visible in the distance!). If the far zebra (y~100) is across the same road (this arm), then it's just another crossing on the same arm (maybe the junction is there). The presence of vehicles and a pedestrian at that far location, plus what might be a side road, suggests the junction could be at the far end (top of frame). But it's too far/small to determine arms. So A1 still not clearly determinable (the far area is small). I'll keep A1 not_visible low, but note a distant crosswalk. Hmm, if the junction is at the far end and visible (even if small), maybe A1"
+}

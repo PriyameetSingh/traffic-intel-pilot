@@ -1,0 +1,130 @@
+{
+  "scene_summary": "Daytime hazy view along an undivided urban road with a few moving cars, a parked white hatchback on the right verge, roadside shops/stalls and several pedestrians.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "good",
+    "issues": [
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 337,
+      "y": 704,
+      "kind": "pole_base",
+      "desc": "base of sign/utility pole at left kerb",
+      "confidence": "high"
+    },
+    {
+      "x": 196,
+      "y": 742,
+      "kind": "kerb",
+      "desc": "black-yellow striped kerb corner on left edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 82,
+      "y": 612,
+      "kind": "kerb",
+      "desc": "left footpath kerb beside warning sign",
+      "confidence": "medium"
+    },
+    {
+      "x": 1082,
+      "y": 421,
+      "kind": "manhole",
+      "desc": "rectangular manhole/patch mid carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1408,
+      "y": 388,
+      "kind": "manhole",
+      "desc": "circular manhole on right shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 1548,
+      "y": 575,
+      "kind": "road_edge",
+      "desc": "right carriageway edge transition to shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 1643,
+      "y": 424,
+      "kind": "pole_base",
+      "desc": "utility pole base on right verge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1862,
+      "y": 486,
+      "kind": "building_corner",
+      "desc": "corner of roadside cabinet/building far right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1246,
+      "y": 196,
+      "kind": "building_corner",
+      "desc": "corner of green roadside shop",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:09; from allenganj"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 3,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 3,
+      "cycle": 1,
+      "pedestrians": 6
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed poles, kerbs, manholes and building corners are spread across a large usable ground-plane span.",
+  "_camera_id": "cmty6ljot00bao3fijbf3ho9o",
+  "_camera_name": "RAJEEV PETROL PUMP CHAURAHA_Box4",
+  "_lat": "26.487107",
+  "_lng": "80.322412",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAJEEV_PETROL_PUMP_CHAURAHA_Box4.jpg",
+  "_captured_at": "2026-10-16T18:07:32+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4687,
+    "prompt_tokens": 3498,
+    "total_tokens": 8185
+  }
+}

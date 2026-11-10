@@ -1,0 +1,122 @@
+{
+  "scene_summary": "Daytime view of a busy divided urban carriageway with a poster-covered median pole, mixed auto-rickshaw/car/two-wheeler traffic and pedestrians crossing near the median.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 858,
+      "y": 604,
+      "kind": "pole_base",
+      "desc": "base of central advertisement pole on median island",
+      "confidence": "high"
+    },
+    {
+      "x": 716,
+      "y": 568,
+      "kind": "kerb",
+      "desc": "left nose corner of raised concrete median",
+      "confidence": "high"
+    },
+    {
+      "x": 1008,
+      "y": 588,
+      "kind": "kerb",
+      "desc": "right base corner of median island with yellow-black paint",
+      "confidence": "high"
+    },
+    {
+      "x": 1086,
+      "y": 612,
+      "kind": "lane_marking_corner",
+      "desc": "solid white edge line leaving the median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1118,
+      "y": 798,
+      "kind": "lane_marking_corner",
+      "desc": "lower end of dashed lane line on right carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 424,
+      "y": 724,
+      "kind": "manhole",
+      "desc": "dark rectangular patch/manhole on left carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1855,
+      "y": 455,
+      "kind": "road_edge",
+      "desc": "right carriageway edge beside parked rickshaws",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 985,
+      "kind": "road_edge",
+      "desc": "bottom-left road edge/kerb line",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:03:17 ; FROM NAUBASTA"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 5,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 12,
+      "two_wheeler": 6,
+      "cycle": 2,
+      "pedestrians": 6
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Raised median island, pole base and faded lane lines give multiple fixed GCPs spread across a wide, well-lit ground plane.",
+  "_camera_id": "cmty6sogi0021o3qafcrcj1tg",
+  "_camera_name": "GAUSHALA PRATHAM_BOX2",
+  "_lat": "",
+  "_lng": "",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "GAUSHALA_PRATHAM_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:31:50+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5410,
+    "prompt_tokens": 3498,
+    "total_tokens": 8908
+  }
+}

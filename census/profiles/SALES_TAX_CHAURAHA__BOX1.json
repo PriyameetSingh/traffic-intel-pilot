@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Daytime elevated view of a four-arm chauraha at Vikas Nagar with a planted central island, faded zebra crossing, parked two-wheelers and cars on the edges, and very light moving traffic.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 560,
+      "y": 300,
+      "kind": "crosswalk_corner",
+      "desc": "near left start of zebra crossing at intersection",
+      "confidence": "high"
+    },
+    {
+      "x": 1300,
+      "y": 285,
+      "kind": "crosswalk_corner",
+      "desc": "right end of zebra crossing by central island",
+      "confidence": "medium"
+    },
+    {
+      "x": 820,
+      "y": 270,
+      "kind": "kerb",
+      "desc": "near corner of central planted island with yellow-black kerb",
+      "confidence": "high"
+    },
+    {
+      "x": 1280,
+      "y": 240,
+      "kind": "kerb",
+      "desc": "far right corner of central island kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 945,
+      "y": 205,
+      "kind": "pole_base",
+      "desc": "base of signboard pole at island fence",
+      "confidence": "medium"
+    },
+    {
+      "x": 228,
+      "y": 540,
+      "kind": "pole_base",
+      "desc": "base of white sign pole on left footpath among parked two-wheelers",
+      "confidence": "medium"
+    },
+    {
+      "x": 1548,
+      "y": 690,
+      "kind": "pole_base",
+      "desc": "base of concrete utility pole on right verge",
+      "confidence": "high"
+    },
+    {
+      "x": 1690,
+      "y": 810,
+      "kind": "pole_base",
+      "desc": "base of foreground concrete pole bottom-right",
+      "confidence": "high"
+    },
+    {
+      "x": 1272,
+      "y": 350,
+      "kind": "manhole",
+      "desc": "small dark circular feature on carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:22:28 | From Vikas Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 3,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 7,
+      "cycle": 1,
+      "pedestrians": 4
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "enough fixed landmarks (island kerb, crosswalk corners, multiple pole bases) spread across the frame and spanning the junction => high",
+  "_camera_id": "cmty6s9ta0008o3qavd76d2bw",
+  "_camera_name": "SALES TAX CHAURAHA _BOX1",
+  "_lat": "26.497828",
+  "_lng": "80.279526",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SALES_TAX_CHAURAHA__BOX1.jpg",
+  "_captured_at": "2026-10-21T14:08:59+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4258,
+    "prompt_tokens": 3498,
+    "total_tokens": 7756
+  }
+}

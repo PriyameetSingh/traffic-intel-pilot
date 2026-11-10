@@ -1,0 +1,140 @@
+{
+  "scene_summary": "Daytime divided urban commercial street with auto-rickshaws moving on the near carriageway and shops plus parked vehicles on the far side, partly occluded by overhanging leaves and roadside cables.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "overgrown",
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 330,
+      "y": 945,
+      "kind": "crosswalk_corner",
+      "desc": "left start of zebra crossing at bottom",
+      "confidence": "high"
+    },
+    {
+      "x": 885,
+      "y": 1070,
+      "kind": "crosswalk_corner",
+      "desc": "lower right edge of crosswalk stripes",
+      "confidence": "medium"
+    },
+    {
+      "x": 120,
+      "y": 1015,
+      "kind": "kerb",
+      "desc": "concrete median base at bottom left",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 560,
+      "kind": "road_edge",
+      "desc": "far end of concrete median where it meets road",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 760,
+      "kind": "other",
+      "desc": "vertical joint/crack in concrete barrier",
+      "confidence": "medium"
+    },
+    {
+      "x": 800,
+      "y": 985,
+      "kind": "lane_marking_corner",
+      "desc": "tip of white lane arrow on near carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 410,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "far-side road edge by parked white sedan",
+      "confidence": "medium"
+    },
+    {
+      "x": 315,
+      "y": 300,
+      "kind": "building_corner",
+      "desc": "corner of shopfront with metal shutter",
+      "confidence": "medium"
+    },
+    {
+      "x": 1435,
+      "y": 545,
+      "kind": "road_edge",
+      "desc": "right edge of carriageway near parked autos",
+      "confidence": "low"
+    },
+    {
+      "x": 1765,
+      "y": 1055,
+      "kind": "pole_base",
+      "desc": "base of red utility pole at right edge",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 6,
+      "two_wheeler": 3,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Concrete median, faded crosswalk and shopfront corners give several fixed landmarks across the frame, but heavy leaf occlusion on top, right-side cables and haze limit reliability to medium.",
+  "_camera_id": "cmty6k5s8007do3fiv7cmegys",
+  "_camera_name": "KHOYA MANDI TIRAHA_Box4",
+  "_lat": "26.441128",
+  "_lng": "80.322792",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KHOYA_MANDI_TIRAHA_Box4.jpg",
+  "_captured_at": "2026-10-16T17:44:30+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3473,
+    "prompt_tokens": 3498,
+    "total_tokens": 6971
+  }
+}

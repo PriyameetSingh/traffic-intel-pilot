@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime signalized urban crossing on a tree-lined undivided arterial with a large event billboard on the right and light traffic.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "overgrown",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1005,
+      "y": 862,
+      "kind": "crosswalk_corner",
+      "desc": "near-left zebra stripe corner",
+      "confidence": "high"
+    },
+    {
+      "x": 1238,
+      "y": 803,
+      "kind": "crosswalk_corner",
+      "desc": "near-right zebra stripe corner by edge line",
+      "confidence": "high"
+    },
+    {
+      "x": 1388,
+      "y": 736,
+      "kind": "pole_base",
+      "desc": "yellow base of signal pole",
+      "confidence": "high"
+    },
+    {
+      "x": 1290,
+      "y": 700,
+      "kind": "lane_marking_corner",
+      "desc": "right edge line meets crosswalk",
+      "confidence": "medium"
+    },
+    {
+      "x": 880,
+      "y": 800,
+      "kind": "lane_marking_corner",
+      "desc": "left end of stop line",
+      "confidence": "medium"
+    },
+    {
+      "x": 415,
+      "y": 588,
+      "kind": "kerb",
+      "desc": "left kerb at parked motorcycle",
+      "confidence": "medium"
+    },
+    {
+      "x": 1560,
+      "y": 820,
+      "kind": "road_edge",
+      "desc": "right carriageway edge by billboard footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1495,
+      "y": 965,
+      "kind": "kerb",
+      "desc": "brick footpath front edge bottom-right",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:54"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 2,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear zebra crossing, signal-pole base and kerb/edge lines provide multiple fixed GCPs spread across the road plane.",
+  "_camera_id": "cmty6l5km009zo3fiv7pbzg2j",
+  "_camera_name": "PAKADIYA_PTZ",
+  "_lat": "26.494415",
+  "_lng": "80.313804",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PAKADIYA_PTZ.jpg",
+  "_captured_at": "2026-10-21T14:05:43+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7788,
+    "prompt_tokens": 3498,
+    "total_tokens": 11286
+  }
+}

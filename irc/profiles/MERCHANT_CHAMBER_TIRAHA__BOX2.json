@@ -1,0 +1,8 @@
+{
+ "camera": "MERCHANT_CHAMBER_TIRAHA__BOX2",
+ "capture_time": "2026-10-16T16:06:10.537030+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "\": \"present\", \"value\": \"present_faded\", \"confidence\": \"low\"},\n   \"F3_edge_lines\": {\"state\": \"present\", \"value\": \"both, clear\", \"confidence\": \"med\"},\n   \"F4_no_overtaking_double\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"F5_stop_line\": {\"state\": \"not_visible\", \"value\": \"\", \"confidence\": \"high\"},\n   \"F6_give_way_line\": {\"state\": \"not_visible\", \"confidence\": \"high\"},\n   \"F7_zebra_marking\": {\"state\": \"present\", \"value\": \"missing\", \"confidence\": \"med\"},\n   \"F8_hatch_chevron\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"F9_direction_arrows\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"low"
+}

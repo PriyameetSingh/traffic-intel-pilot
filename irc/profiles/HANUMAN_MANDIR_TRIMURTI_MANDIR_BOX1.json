@@ -1,0 +1,8 @@
+{
+ "camera": "HANUMAN_MANDIR_TRIMURTI_MANDIR_BOX1",
+ "capture_time": "2026-10-21T12:19:44.065674+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "\": [\n   {\"x\": 272, \"y\": 838, \"kind\": \"pole_base\", \"desc\": \"base of sign/hoarding pole on left kerb\", \"confidence\": \"medium\"},\n   {\"x\": 286, \"y\": 700, \"kind\": \"kerb\", \"desc\": \"start of concrete kerb on near-left arm\", \"confidence\": \"medium\"},\n   {\"x\": 410, \"y\": 1010, \"kind\": \"kerb\", \"desc\": \"foreground concrete kerb corner, bottom-left\", \"confidence\": \"medium\"},\n   {\"x\": 988, \"y\": 694, \"kind\": \"manhole\", \"desc\": \"rectangular utility patch/cover mid-carriageway\", \"confidence\": \"low\"},\n   {\"x\": 1118, \"y\": 512, \"kind\": \"building_corner\", \"desc\": \"near corner of Polaroid shop plinth\", \"confidence\":"
+}

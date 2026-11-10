@@ -1,0 +1,8 @@
+{
+ "camera": "MOTI_JHEEL_CHAURAHA__BOX1",
+ "capture_time": "2026-10-16T16:06:22.146518+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "ood\". Maybe \"marginal\" because the near arm is partly out of frame and markings faded. But overall good for inventory. I'll say \"good\".\n\nNow assemble JSON strictly. Ensure no markdown. Use the exact keys. For items I decided to omit (unknown), I won't include. But the schema lists many; I should include those I can assess and omit truly unknown. I've assessed most. I'll include all the keys shown in the schema that I have a state for, and omit only ones that are undecidable. I think I can provide a state for almost all (present/absent/not_visible). I'll include them all for completeness, using"
+}

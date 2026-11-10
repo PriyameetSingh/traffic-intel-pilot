@@ -1,0 +1,346 @@
+{
+ "camera": "BITHOOR_ROAD_TIRAHA_On_VMSB_Pole__PTZ",
+ "capture_time": "2026-10-16T16:02:19.252493+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:04:52",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "cable_occlusion",
+    "tilted",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible"
+   },
+   "A2_arms_visible": {
+    "state": "not_visible"
+   },
+   "A6_control": {
+    "state": "not_visible"
+   },
+   "A7_channelised": {
+    "state": "not_visible"
+   },
+   "A8_grade_separated": {
+    "state": "not_visible"
+   },
+   "A11_land_use": {
+    "state": "not_visible"
+   }
+  },
+  "arm_items": [],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible"
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible"
+   },
+   "D7_crosswalk": {
+    "state": "not_visible"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "not_visible"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible"
+   },
+   "F2_lane_lines": {
+    "state": "not_visible"
+   },
+   "F3_edge_lines": {
+    "state": "not_visible"
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible"
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible"
+   },
+   "F10_word_messages": {
+    "state": "not_visible"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible"
+   },
+   "F12_parking_bays": {
+    "state": "not_visible"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible"
+   },
+   "F20_overall_condition": {
+    "state": "not_visible"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible"
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "not_visible"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car 0, bus_or_truck 0, auto_rickshaw 0, two_wheeler 0, cycle 0 (only fixed rail/maintenance plant in view)",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "not_visible"
+   },
+   "H7_stalls_hawkers": {
+    "state": "not_visible"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible"
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible"
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "low"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1 visible, raised",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "present",
+    "value": "none",
+    "confidence": "low"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "piers",
+    "confidence": "high"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "approx 4 cables across upper frame, in_carriageway n (carriageway occluded)",
+    "confidence": "low"
+   },
+   "M2_billboards": {
+    "state": "not_visible"
+   },
+   "M3_trees": {
+    "state": "not_visible"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.115,
+    "y": 0.69,
+    "kind": "manhole",
+    "desc": "large circular ribbed metal cover on red surface, far left",
+    "confidence": "low"
+   },
+   {
+    "x": 0.612,
+    "y": 0.875,
+    "kind": "building_corner",
+    "desc": "front corner of large concrete block/platform bottom centre-right",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.66,
+    "y": 0.305,
+    "kind": "other",
+    "desc": "rail-to-sleeper junction on nearest railway track",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.805,
+    "y": 0.255,
+    "kind": "other",
+    "desc": "rail joint on far track upper right",
+    "confidence": "low"
+   },
+   {
+    "x": 0.36,
+    "y": 0.6,
+    "kind": "road_edge",
+    "desc": "edge where red paved surface meets track bed",
+    "confidence": "low"
+   },
+   {
+    "x": 0.485,
+    "y": 0.64,
+    "kind": "other",
+    "desc": "fixed metal rod/rail lying on red surface centre",
+    "confidence": "low"
+   },
+   {
+    "x": 0.56,
+    "y": 0.455,
+    "kind": "kerb",
+    "desc": "concrete/rusty retaining edge of track bed",
+    "confidence": "low"
+   },
+   {
+    "x": 0.835,
+    "y": 0.54,
+    "kind": "pole_base",
+    "desc": "base of vertical pipe/pole at right near arm pivot",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 0,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 0,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Frame is dominated by foreground mechanical plant (cream-coloured articulated arm with 'MAX 6kg' plate, plus the camera housing) and several black cables, so the actual road junction/carriageway is essentially not observable; usability is poor. Background shows at-grade railway tracks (ballast, concrete sleepers, multiple rails) upper right and a red-coloured paved surface (possibly a platform or coloured carriageway strip) with litter and a large circular ribbed cover at left. A dark partial shape at the extreme left edge may be a person but is not countable. No road markings, signs, signals or junction arms can be assessed from this view; camera appears mis-aimed/tilted toward trackside equipment rather than the junction. Density set to free_flow only because no vehicles are visible; true junction density is not observable."
+ }
+}

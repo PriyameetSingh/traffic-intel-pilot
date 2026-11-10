@@ -1,0 +1,121 @@
+{
+  "scene_summary": "Busy divided urban commercial street with a central traffic-signal pole and concrete median barriers, dense auto-rickshaw and two-wheeler traffic, and encroached shopfronts on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 948,
+      "y": 912,
+      "kind": "pole_base",
+      "desc": "traffic signal pole base plate and foundation",
+      "confidence": "high"
+    },
+    {
+      "x": 883,
+      "y": 748,
+      "kind": "kerb",
+      "desc": "near end of concrete median barrier run, lower center",
+      "confidence": "high"
+    },
+    {
+      "x": 820,
+      "y": 462,
+      "kind": "kerb",
+      "desc": "corner of a concrete median barrier block mid-frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 760,
+      "y": 905,
+      "kind": "lane_marking_corner",
+      "desc": "faded white lane/edge line joint lower center",
+      "confidence": "medium"
+    },
+    {
+      "x": 1135,
+      "y": 975,
+      "kind": "road_edge",
+      "desc": "paved carriageway edge meeting unpaved shoulder lower right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1580,
+      "y": 405,
+      "kind": "pole_base",
+      "desc": "vertical sign pole base on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1765,
+      "y": 470,
+      "kind": "building_corner",
+      "desc": "shop front corner beneath awning on right side",
+      "confidence": "low"
+    },
+    {
+      "x": 165,
+      "y": 820,
+      "kind": "road_edge",
+      "desc": "left carriageway edge line near pedestrians lower left",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:58; From Sadbhawana"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 15,
+      "two_wheeler": 9,
+      "cycle": 1,
+      "pedestrians": 18
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed landmarks (signal pole base, concrete median barrier corners, road edges, shop corners) spread across the frame give good span for calibration.",
+  "_camera_id": "cmty6jwx3006ko3fih88yumfq",
+  "_camera_name": "KARSET CHAURAHA (PARADE CHAURAHA)_BOX1",
+  "_lat": "26.47428",
+  "_lng": "80.3447",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KARSET_CHAURAHA_PARADE_CHAURAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:42:11+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4966,
+    "prompt_tokens": 3498,
+    "total_tokens": 8464
+  }
+}

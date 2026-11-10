@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Busy divided urban commercial street in daylight with dense mixed traffic (cars, trucks, autos, two-wheelers, cycles) and a central signal pole on a narrow kerb median.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 958,
+      "y": 1005,
+      "kind": "pole_base",
+      "desc": "base of central yellow signal pole on median",
+      "confidence": "high"
+    },
+    {
+      "x": 896,
+      "y": 900,
+      "kind": "kerb",
+      "desc": "median kerb edge lower centre",
+      "confidence": "medium"
+    },
+    {
+      "x": 430,
+      "y": 1068,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner bottom-left",
+      "confidence": "medium"
+    },
+    {
+      "x": 1568,
+      "y": 1002,
+      "kind": "lane_marking_corner",
+      "desc": "white lane arrow on right carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1580,
+      "y": 466,
+      "kind": "manhole",
+      "desc": "rectangular utility cover in right lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 888,
+      "y": 742,
+      "kind": "kerb",
+      "desc": "median kerb beside blue e-rickshaw",
+      "confidence": "medium"
+    },
+    {
+      "x": 238,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "left road edge by cycle-rickshaw stand",
+      "confidence": "low"
+    },
+    {
+      "x": 1698,
+      "y": 402,
+      "kind": "kerb",
+      "desc": "right footpath kerb at parked bicycles",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 10,
+      "bus_or_truck": 4,
+      "auto_rickshaw": 5,
+      "two_wheeler": 12,
+      "cycle": 5,
+      "pedestrians": 6
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear day view with pole base, zebra crossing, median kerb and utility covers well spread across the frame => high.",
+  "_camera_id": "cmty6jz0n006so3fix9ms6sn3",
+  "_camera_name": "KABADI CHAURAHA_BOX2",
+  "_lat": "26.464519",
+  "_lng": "80.311614",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KABADI_CHAURAHA_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:39:23+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5633,
+    "prompt_tokens": 3498,
+    "total_tokens": 9131
+  }
+}

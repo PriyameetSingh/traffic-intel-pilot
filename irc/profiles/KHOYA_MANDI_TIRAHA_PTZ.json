@@ -1,0 +1,8 @@
+{
+ "camera": "KHOYA_MANDI_TIRAHA_PTZ",
+ "capture_time": "2026-10-16T16:05:12.172107+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "pied by hawkers). Good. Pedestrians still walk on carriageway because footpath is occupied. Note that.\n\nNow write the JSON. Ensure strict JSON, no markdown. Use null? I decided not_visible => state only (no value). But the envelope says (state, value, confidence?). To be safe, for not_visible I'll include \"value\": null? I earlier decided to omit value for not_visible. But \"EXACTLY the key names ... with its (state, value, confidence?) envelope\" \u2014 this might mean each item object should have state and value (confidence optional). If I omit value, the object lacks a key. Risk. \n\nCompromise final"
+}

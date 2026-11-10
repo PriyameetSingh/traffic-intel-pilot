@@ -1,0 +1,8 @@
+{
+ "camera": "EIDGAH_CHAURAHA__BOX2",
+ "capture_time": "2026-10-16T16:03:09.371584+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " respect \"absent is a strong claim,\" and given haze, I'll downgrade some marking absences to not_visible where the relevant spot is far/hazy. But the near junction (right arm crosswalk/stop line area) is fairly visible. Speed hump (F16) would be on an approach; the approaches are visible enough (no hump). Keep absent. Rumble bars (F15) absent. Hatch (F8) absent. Keep-clear (F17) absent. Bus/cycle lane markings absent. OK, keep absent but I'll not over-add confidence; I'll add confidence \"med\" to F20 and a few.\n\nI think the JSON is shaping up. Let me also set G6 carefully and H3.\n\nFor H3 parked"
+}

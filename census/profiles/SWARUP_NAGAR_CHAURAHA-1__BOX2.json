@@ -1,0 +1,122 @@
+{
+  "scene_summary": "Daytime elevated view of an undivided urban street with mixed two-wheeler and car traffic, roadside parking, and foreground cable plus foliage occlusion.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.7,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 362,
+      "y": 793,
+      "kind": "other",
+      "desc": "storm drain grate at left kerb",
+      "confidence": "high"
+    },
+    {
+      "x": 204,
+      "y": 838,
+      "kind": "kerb",
+      "desc": "kerb corner at bottom-left ramp",
+      "confidence": "medium"
+    },
+    {
+      "x": 826,
+      "y": 433,
+      "kind": "pole_base",
+      "desc": "concrete collar of central utility pole",
+      "confidence": "high"
+    },
+    {
+      "x": 350,
+      "y": 690,
+      "kind": "pole_base",
+      "desc": "red signboard pole base on footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 612,
+      "y": 556,
+      "kind": "kerb",
+      "desc": "footpath kerb beside debris pile",
+      "confidence": "medium"
+    },
+    {
+      "x": 1166,
+      "y": 219,
+      "kind": "manhole",
+      "desc": "round manhole patch in carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 558,
+      "y": 296,
+      "kind": "building_corner",
+      "desc": "building plinth corner at road bend",
+      "confidence": "medium"
+    },
+    {
+      "x": 88,
+      "y": 704,
+      "kind": "pole_base",
+      "desc": "poster-board pole base at left edge",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:08:11; from madhuraj"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 6,
+      "cycle": 0,
+      "pedestrians": 3
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed poles, kerbs and building corners exist, but no lane markings and mid-frame cable/foliage occlusion limit span quality.",
+  "_camera_id": "cmty6sjo5001do3qame8ll0r3",
+  "_camera_name": "SWARUP NAGAR CHAURAHA-1 _BOX2",
+  "_lat": "26.481149",
+  "_lng": "80.31102",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SWARUP_NAGAR_CHAURAHA-1__BOX2.jpg",
+  "_captured_at": "2026-10-16T18:21:37+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3915,
+    "prompt_tokens": 3498,
+    "total_tokens": 7413
+  }
+}

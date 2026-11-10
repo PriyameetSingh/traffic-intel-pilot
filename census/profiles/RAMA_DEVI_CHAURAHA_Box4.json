@@ -1,0 +1,115 @@
+{
+  "scene_summary": "Busy un-signalised four-arm chauraha in a commercial area with dense mixed traffic (cars, a bus, trucks/tempos, autos, two-wheelers) and pedestrians crossing, under bright daylight.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 4,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 150,
+      "y": 760,
+      "kind": "road_edge",
+      "desc": "left carriageway edge alongside the bus",
+      "confidence": "medium"
+    },
+    {
+      "x": 1765,
+      "y": 585,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at queued vehicles",
+      "confidence": "medium"
+    },
+    {
+      "x": 748,
+      "y": 600,
+      "kind": "manhole",
+      "desc": "small dark circular feature mid-carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 360,
+      "y": 128,
+      "kind": "building_corner",
+      "desc": "corner of white building at head of junction",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 22,
+      "kind": "building_corner",
+      "desc": "corner of brown commercial block",
+      "confidence": "medium"
+    },
+    {
+      "x": 1235,
+      "y": 150,
+      "kind": "pole_base",
+      "desc": "signpost/stall upright among shops",
+      "confidence": "low"
+    },
+    {
+      "x": 1665,
+      "y": 300,
+      "kind": "building_corner",
+      "desc": "corner of right-hand row of shops",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:22:17 ; To Lucknow"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 7,
+      "bus_or_truck": 5,
+      "auto_rickshaw": 6,
+      "two_wheeler": 5,
+      "cycle": 0,
+      "pedestrians": 14
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "clear elevated view spanning the whole junction with several fixed kerb/road-edge and building-corner landmarks, though no lane markings or crosswalk are present.",
+  "_camera_id": "cmty6lpcm00bro3finst1o7h2",
+  "_camera_name": "RAMA DEVI CHAURAHA_Box4",
+  "_lat": "26.411556",
+  "_lng": "80.38675",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAMA_DEVI_CHAURAHA_Box4.jpg",
+  "_captured_at": "2026-10-21T14:07:45+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6017,
+    "prompt_tokens": 3498,
+    "total_tokens": 9515
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "scene_summary": "A sunlit, tree-lined undivided mid-block road with a scooter rider on the right edge, one distant pedestrian, a far car, and a foreground utility pole with heavy cable bundles occluding the right side.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "glare",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1418,
+      "y": 1060,
+      "kind": "pole_base",
+      "desc": "base of foreground utility pole with cable bundle",
+      "confidence": "high"
+    },
+    {
+      "x": 1308,
+      "y": 1018,
+      "kind": "other",
+      "desc": "corner of electrical junction box at pole base",
+      "confidence": "medium"
+    },
+    {
+      "x": 255,
+      "y": 815,
+      "kind": "road_edge",
+      "desc": "left carriageway edge where hedge meets paved shoulder",
+      "confidence": "high"
+    },
+    {
+      "x": 455,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "left carriageway edge along concrete kerb line",
+      "confidence": "medium"
+    },
+    {
+      "x": 925,
+      "y": 990,
+      "kind": "manhole",
+      "desc": "small dark circular cover on carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1505,
+      "y": 455,
+      "kind": "kerb",
+      "desc": "right kerb where carriageway meets grass verge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1695,
+      "y": 405,
+      "kind": "road_edge",
+      "desc": "right edge at side path/driveway mouth",
+      "confidence": "medium"
+    },
+    {
+      "x": 640,
+      "y": 485,
+      "kind": "other",
+      "desc": "corner of rectangular road repair patch",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "residential",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed pole base and road edges give usable GCPs over a long span, but right-side cable/pole occlusion and absent lane markings cap precision.",
+  "_camera_id": "cmty6s9te0009o3qaj5i2tn96",
+  "_camera_name": "SALES TAX CHAURAHA _BOX2",
+  "_lat": "26.497828",
+  "_lng": "80.279526",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SALES_TAX_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-21T14:08:52+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3684,
+    "prompt_tokens": 3498,
+    "total_tokens": 7182
+  }
+}

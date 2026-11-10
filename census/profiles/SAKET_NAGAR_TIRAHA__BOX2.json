@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Steep downward view of a divided urban road mid-block with a central utility pole, painted kerb median, hotel billboard, and no traffic present.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.9,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 565,
+      "y": 815,
+      "kind": "pole_base",
+      "desc": "base of central utility pole at median",
+      "confidence": "high"
+    },
+    {
+      "x": 620,
+      "y": 1050,
+      "kind": "kerb",
+      "desc": "bottom edge of yellow-black median kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 690,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "yellow/black paint boundary on median kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 720,
+      "y": 340,
+      "kind": "kerb",
+      "desc": "top corner of median kerb near billboard",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 785,
+      "kind": "lane_marking_corner",
+      "desc": "faded white lane patch edge on right carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 965,
+      "y": 875,
+      "kind": "lane_marking_corner",
+      "desc": "lower faded white marking fragment",
+      "confidence": "low"
+    },
+    {
+      "x": 880,
+      "y": 430,
+      "kind": "road_edge",
+      "desc": "right carriageway edge beside dirt strip",
+      "confidence": "medium"
+    },
+    {
+      "x": 345,
+      "y": 890,
+      "kind": "road_edge",
+      "desc": "left white edge line of far carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 795,
+      "y": 300,
+      "kind": "building_corner",
+      "desc": "lower corner of fixed pink hotel billboard frame",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:42 ; From Sachan Guest Hou"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed landmarks (pole base, median kerb, billboard corner) but steep tilt, central pole occlusion and no junction span limit calibration value",
+  "_camera_id": "cmty6sgp6000uo3qa79bsszdn",
+  "_camera_name": "SAKET NAGAR  TIRAHA _BOX2",
+  "_lat": "26.434058",
+  "_lng": "80.308537",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SAKET_NAGAR_TIRAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T18:14:40+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2153,
+    "prompt_tokens": 3498,
+    "total_tokens": 5651
+  }
+}

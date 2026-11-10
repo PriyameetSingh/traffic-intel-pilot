@@ -1,0 +1,8 @@
+{
+ "camera": "MOTI_JHEEL_CHAURAHA__PTZ",
+ "capture_time": "2026-10-16T16:06:23.840366+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "rossing above the carriageway (the diagonal one goes over the road). value \"poles 2 (signal pole at corner, utility pole far left); overhead cables present, crossing over carriageway: y\". \n\n- M2 billboards: The large building has signage (\"Royal ...\" on the left building, and the glass facade). Are there billboards (advertising hoardings)? The left building has a sign \"Royal ...\" (building name, not a billboard). The bottom-right police board is a sign/barricade (not a billboard ad, though it has a 2025 message). I don't see commercial billboards/hoardings. State: present (area visible), value"
+}

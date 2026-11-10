@@ -1,0 +1,127 @@
+{
+  "scene_summary": "Steep building-mounted view of a commercial street in Anwarganj, heavily occluded by a large temporary Shri Ramleela Committee banner and crossing cables, with a white Hyundai car and a scooter parked at the roadside.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "steep",
+    "ground_plane_share": 0.4,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "cable_occlusion",
+      "glare",
+      "tilted",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 70,
+      "y": 1005,
+      "kind": "pole_base",
+      "desc": "base of left vertical awning support pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 1310,
+      "y": 985,
+      "kind": "road_edge",
+      "desc": "nearside road edge by parked scooter",
+      "confidence": "low"
+    },
+    {
+      "x": 1560,
+      "y": 900,
+      "kind": "kerb",
+      "desc": "fixed kerb line just ahead of car front wheel",
+      "confidence": "low"
+    },
+    {
+      "x": 1505,
+      "y": 180,
+      "kind": "manhole",
+      "desc": "round cover near debris by rear wall",
+      "confidence": "low"
+    },
+    {
+      "x": 1390,
+      "y": 85,
+      "kind": "building_corner",
+      "desc": "corner of yellow fixed roadside booth",
+      "confidence": "medium"
+    },
+    {
+      "x": 1695,
+      "y": 225,
+      "kind": "building_corner",
+      "desc": "lower corner of rear shop wall/sign frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 1885,
+      "y": 205,
+      "kind": "building_corner",
+      "desc": "right edge of fixed advertisement board",
+      "confidence": "low"
+    },
+    {
+      "x": 1620,
+      "y": 150,
+      "kind": "road_edge",
+      "desc": "far road/footpath edge along rear wall",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:28 ; From Anwerganj"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "poor/occluded: temporary banner and cables dominate the frame, steep tilt, few reliable fixed landmarks and no visible lane spans.",
+  "_camera_id": "cmty6i7k9001zo3fiqhl7iij8",
+  "_camera_name": "CHANDRIKA DEVI MANDIR_BOX1",
+  "_lat": "26.46252",
+  "_lng": "80.33418",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "CHANDRIKA_DEVI_MANDIR_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:16:43+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3354,
+    "prompt_tokens": 3498,
+    "total_tokens": 6852
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "KARSET_CHAURAHA_PARADE_CHAURAHA__BOX1",
+ "capture_time": "2026-10-16T16:05:04.337983+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "state \"present\"+value \"missing\"? \n\nThe vocabulary: \"present\": visible in frame (or clearly empty spot). \"absent\": ONLY if camera covers the spot and it's empty. So for a marking that should be there but isn't: the spot is covered and empty \u2192 state could be \"absent\" OR \"present\" with value \"missing\". The schema examples (F2 value \"missing\", F5 value \"missing\", F7 value \"missing\", F20 value \"missing\") suggest using state \"present\" + value \"missing\" for markings that are not there. I'll adopt: for items with a \"missing\"/\"none\" value option, use state \"present\" + value \"missing\"/\"none\" (meaning we"
+}

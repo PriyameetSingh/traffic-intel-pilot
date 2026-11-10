@@ -1,0 +1,8 @@
+{
+ "camera": "PAKADIYA_BOX2",
+ "capture_time": "2026-10-21T12:21:56.934122+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " \"0\" or absent. I'll set H7 present value \"0\" (no stalls/hawkers seen) \u2014 but is the footpath covered enough to claim 0? The left footpath is partly under trees. There's one standing person (could be a hawker without a stall, or a pedestrian). I'll say H7 present value \"0 on footpath\" low (no stall structures). Hmm. The schema value \"count, on carriageway|footpath|service_road\". I'll set value \"0\". state present (the kerbside is visible enough; no stalls). confidence low. OK. Actually, to be safe (trees occlude), set H7 not_visible? The left footpath under trees could hide stalls. But I see the"
+}

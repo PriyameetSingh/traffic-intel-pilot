@@ -1,0 +1,409 @@
+{
+ "camera": "GREEN_PARK_CHAURAHA_PTZ",
+ "capture_time": "2026-10-21T12:19:34.156032+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "glare",
+   "overlay_text": "10-21-2026 Wed 12:19:31",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "glare",
+    "cable_occlusion",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 2,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "low"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial",
+    "confidence": "high"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "left/center arm toward DHL; near arm is an active excavation",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "not_visible",
+     "value": 0
+    },
+    "B4_lane_use": {
+     "state": "not_visible",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible",
+    "value": "none, per arm"
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible",
+    "value": "absent"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "no"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": "present_poor"
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "value": "per visible arm: no"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": "zebra"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": "missing"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": "no"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": "present, countdown no, push_button no"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "present"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": "kerbside, near_side"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "absent"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible",
+    "value": "none"
+   },
+   "F2_lane_lines": {
+    "state": "not_visible",
+    "value": "missing"
+   },
+   "F3_edge_lines": {
+    "state": "not_visible",
+    "value": "none, faded"
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": "missing, per arm"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "value": "missing"
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": "through which seen, missing"
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": "STOP which seen"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": "black_white, faded"
+   },
+   "F12_parking_bays": {
+    "state": "not_visible",
+    "value": "0"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": "white standard ok"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 100% worn"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": "no_parking which seen"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": "junction_ahead which seen"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": "obstructed"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": "missing"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": "0, position n/a, visibility obstructed"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, which side left"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "two_wheeler ~20, car 1"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway"
+   },
+   "H7_stalls_hawkers": {
+    "state": "absent",
+    "value": "0, on carriageway"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "present"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible",
+    "value": "present, marked n, signed n"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "informal_ad_barricades"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": "pole type, spacing hint"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "potholes patches edge_break which seen"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "3 visible, raised"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked hoardings piers which seen"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "glare"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "many (>10) cables, 2 poles, in_carriageway y"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "4, position building fascia (YES Bank/HDFC/DHL/Blood Bank)"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "2, encroaching n"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1108,
+    "y": 588,
+    "kind": "pole_base",
+    "desc": "base of large central utility pole at edge of excavation",
+    "confidence": "medium"
+   },
+   {
+    "x": 1555,
+    "y": 642,
+    "kind": "pole_base",
+    "desc": "base of right utility pole in front of YES Bank",
+    "confidence": "medium"
+   },
+   {
+    "x": 1002,
+    "y": 802,
+    "kind": "other",
+    "desc": "near corner of cast-in-situ concrete utility chamber",
+    "confidence": "high"
+   },
+   {
+    "x": 1298,
+    "y": 724,
+    "kind": "other",
+    "desc": "far corner of concrete utility chamber opening",
+    "confidence": "medium"
+   },
+   {
+    "x": 562,
+    "y": 722,
+    "kind": "road_edge",
+    "desc": "left corner of concrete slab at work zone",
+    "confidence": "medium"
+   },
+   {
+    "x": 760,
+    "y": 838,
+    "kind": "kerb",
+    "desc": "lower edge where concrete slab meets excavated earth",
+    "confidence": "low"
+   },
+   {
+    "x": 818,
+    "y": 520,
+    "kind": "building_corner",
+    "desc": "base corner of red-and-white booth/small structure",
+    "confidence": "medium"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 20,
+    "cycle": 0,
+    "pedestrians": 2
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Foreground and junction box are an active road/utility excavation: open rectangular concrete chamber, loose concrete manhole rings, pipes and green debris netting used as informal barricading; one worker in red at the chamber and one person bending on the left. Finished carriageway, lanes and all markings are obliterated by the work zone, so most marking/crosswalk items are not_visible rather than confirmed absent. Strong sun glare washes out the right third; numerous overhead cables and two poles cross the frame. Commercial frontage: YES Bank and HDFC (right), DHL (left), Maya Blood Bank sign. About 20 two-wheelers parked in rows on the left carriageway/shoulder and one white car by the bank; no moving traffic, signals, crosswalk or footpath discernible. Overlay date reads 2026 (future-dated). Small red-and-white booth mid-frame may be a guard/police kiosk."
+ }
+}

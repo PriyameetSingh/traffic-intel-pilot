@@ -1,0 +1,107 @@
+{
+  "scene_summary": "Bright daytime mid-block carriageway with a close dark SUV filling the foreground, a white-and-blue three-wheeled tempo ahead and a motorcycle at the right edge.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.5,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 8,
+      "y": 402,
+      "kind": "road_edge",
+      "desc": "left edge of paved carriageway at unpaved shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 132,
+      "y": 488,
+      "kind": "road_edge",
+      "desc": "left pavement edge continuing toward foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 1648,
+      "y": 24,
+      "kind": "lane_marking_corner",
+      "desc": "faint longitudinal road line entering from top-right",
+      "confidence": "low"
+    },
+    {
+      "x": 1388,
+      "y": 192,
+      "kind": "lane_marking_corner",
+      "desc": "same faded line across the far lane",
+      "confidence": "low"
+    },
+    {
+      "x": 1784,
+      "y": 496,
+      "kind": "other",
+      "desc": "small bright circular spot or stud on right-lane asphalt",
+      "confidence": "low"
+    },
+    {
+      "x": 1888,
+      "y": 438,
+      "kind": "road_edge",
+      "desc": "right edge of visible carriageway beside motorcycle",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-21-2026 Wed 12:22:26"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "foreground half is blocked by a close SUV and only a faint road edge and one faded line remain as fixed references",
+  "_camera_id": "cmty6sgox000io3qad3r8eohy",
+  "_camera_name": "RAWATPUR TIRAHA _PTZ",
+  "_lat": "26.483536",
+  "_lng": "80.298795",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAWATPUR_TIRAHA__PTZ.jpg",
+  "_captured_at": "2026-10-21T14:09:10+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5567,
+    "prompt_tokens": 3498,
+    "total_tokens": 9065
+  }
+}

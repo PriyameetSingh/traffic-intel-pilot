@@ -1,0 +1,8 @@
+{
+ "camera": "MAHILA_THANA_TIRAHA__BOX2",
+ "capture_time": "2026-10-23T11:27:50.912920+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "38, \"y\": 318, \"kind\": \"road_edge\", \"desc\": \"left edge where informal parking meets carriageway\", \"confidence\": \"low\"},\n   {\"x\": 1885, \"y\": 1075, \"kind\": \"pole_base\", \"desc\": \"utility pole base at extreme bottom-right, partly in frame\", \"confidence\": \"low\"},\n   {\"x\": 905, \"y\": 255, \"kind\": \"building_corner\", \"desc\": \"hoarding support/building corner behind far arm\", \"confidence\": \"low\"}\n ],\n \"traffic_snapshot\": {\n   \"vehicles_visible\": {\"car\": 5, \"bus_or_truck\": 0, \"auto_rickshaw\": 0, \"two_wheeler\": 80, \"cycle\": 0, \"pedestrians\": 10},\n   \"current_density\": \"moderate\"\n },\n \"notes\": \"Single fixed"
+}

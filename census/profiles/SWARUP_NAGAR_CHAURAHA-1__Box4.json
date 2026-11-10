@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Daytime elevated view into a dense commercial market street (Arya Nagar) with the right-side carriageway partly visible but the frame heavily occluded by foreground tree foliage and overhead cable bundles.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.25,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "overgrown",
+      "cable_occlusion",
+      "tilted"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1278,
+      "y": 792,
+      "kind": "building_corner",
+      "desc": "lower corner of grey commercial structure/sign column",
+      "confidence": "high"
+    },
+    {
+      "x": 1398,
+      "y": 688,
+      "kind": "other",
+      "desc": "fixed 'Kanpur' stair/entrance sign edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1360,
+      "y": 812,
+      "kind": "pole_base",
+      "desc": "utility pole with white transformer and cable cluster",
+      "confidence": "medium"
+    },
+    {
+      "x": 1508,
+      "y": 968,
+      "kind": "pole_base",
+      "desc": "base of right-side utility pole carrying dense wire bundle",
+      "confidence": "medium"
+    },
+    {
+      "x": 1128,
+      "y": 770,
+      "kind": "building_corner",
+      "desc": "lower corner of red/white fixed advertisement board",
+      "confidence": "medium"
+    },
+    {
+      "x": 1008,
+      "y": 806,
+      "kind": "other",
+      "desc": "corner of fixed black shop signboard with white lettering",
+      "confidence": "medium"
+    },
+    {
+      "x": 776,
+      "y": 688,
+      "kind": "other",
+      "desc": "mounted outdoor AC unit corner on building facade",
+      "confidence": "low"
+    },
+    {
+      "x": 1762,
+      "y": 636,
+      "kind": "road_edge",
+      "desc": "kerb/road edge along right carriageway beside parked vehicles",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:08:10 ; 2230_From_Arya_Nagar_"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 7,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "poor/occluded: foreground foliage and dense cable bundles block most of the carriageway, limiting reliable spans despite some fixed landmarks.",
+  "_camera_id": "cmty6sjo7001eo3qa36yrdtuw",
+  "_camera_name": "SWARUP NAGAR CHAURAHA-1 _Box4",
+  "_lat": "26.481149",
+  "_lng": "80.31102",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SWARUP_NAGAR_CHAURAHA-1__Box4.jpg",
+  "_captured_at": "2026-10-16T18:22:24+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2684,
+    "prompt_tokens": 3498,
+    "total_tokens": 6182
+  }
+}

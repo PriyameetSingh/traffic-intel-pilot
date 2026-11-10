@@ -1,0 +1,139 @@
+{
+  "scene_summary": "Daytime elevated view of a four-arm urban chauraha with a small planted central island, light traffic, and heavy overhead cable clutter plus a foreground metal tower occluding the left side.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.65,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 435,
+      "y": 900,
+      "kind": "pole_base",
+      "desc": "foreground metal tower base, left",
+      "confidence": "high"
+    },
+    {
+      "x": 620,
+      "y": 705,
+      "kind": "other",
+      "desc": "pink signboard post base",
+      "confidence": "medium"
+    },
+    {
+      "x": 1165,
+      "y": 480,
+      "kind": "pole_base",
+      "desc": "utility pole base, right of island",
+      "confidence": "high"
+    },
+    {
+      "x": 1300,
+      "y": 505,
+      "kind": "pole_base",
+      "desc": "second utility pole base, right side",
+      "confidence": "high"
+    },
+    {
+      "x": 1435,
+      "y": 495,
+      "kind": "pole_base",
+      "desc": "third pole base near right vegetation",
+      "confidence": "medium"
+    },
+    {
+      "x": 985,
+      "y": 300,
+      "kind": "kerb",
+      "desc": "central island kerb corner, right",
+      "confidence": "medium"
+    },
+    {
+      "x": 770,
+      "y": 310,
+      "kind": "kerb",
+      "desc": "central island kerb corner, left",
+      "confidence": "medium"
+    },
+    {
+      "x": 815,
+      "y": 305,
+      "kind": "crosswalk_corner",
+      "desc": "zebra crossing near corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1400,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "right-side painted kerb along road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 880,
+      "y": 870,
+      "kind": "manhole",
+      "desc": "dark circular feature on carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-23-2026 Fri 11:28:27"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed landmarks (pole bases, island kerb, crosswalk) span the frame, but dense cable occlusion and the foreground tower reduce clean usable area.",
+  "_camera_id": "cmty6s9t00007o3qahcwm4mj4",
+  "_camera_name": "SALES TAX CHAURAHA _PTZ",
+  "_lat": "26.497828",
+  "_lng": "80.279526",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SALES_TAX_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-23T12:25:01+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3031,
+    "prompt_tokens": 3498,
+    "total_tokens": 6529
+  }
+}

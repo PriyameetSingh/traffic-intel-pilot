@@ -1,0 +1,117 @@
+{
+  "scene_summary": "Daytime fixed-camera view down an undivided urban street at Gopala Tiraha with parked cars on both verges, a seated cycle-rickshaw puller at lower left, and heavy leaf plus cable occlusion across the frame.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "overgrown",
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 388,
+      "y": 815,
+      "kind": "pole_base",
+      "desc": "base of signboard pole on left verge",
+      "confidence": "high"
+    },
+    {
+      "x": 565,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "left carriageway edge beside parked white SUV",
+      "confidence": "medium"
+    },
+    {
+      "x": 1500,
+      "y": 760,
+      "kind": "road_edge",
+      "desc": "right edge where asphalt meets dirt shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 1625,
+      "y": 1000,
+      "kind": "kerb",
+      "desc": "bottom-right road and shoulder boundary",
+      "confidence": "medium"
+    },
+    {
+      "x": 95,
+      "y": 900,
+      "kind": "building_corner",
+      "desc": "left building wall corner at frame edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1345,
+      "y": 140,
+      "kind": "building_corner",
+      "desc": "right shop shutter corner, fixed structure",
+      "confidence": "medium"
+    },
+    {
+      "x": 610,
+      "y": 350,
+      "kind": "other",
+      "desc": "dark asphalt patch or possible manhole mid-left carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:49; From Gopala Tiraha"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 1,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed poles, kerbs and building corners exist, but heavy leaf and cable occlusion plus absent lane markings limit reliable spans.",
+  "_camera_id": "cmty6la3v00aeo3fihjttv3k5",
+  "_camera_name": "PANDU NAGAR CHAURAHA _BOX1",
+  "_lat": "26.41313",
+  "_lng": "80.32536",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PANDU_NAGAR_CHAURAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T18:01:32+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3969,
+    "prompt_tokens": 3498,
+    "total_tokens": 7467
+  }
+}

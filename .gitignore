@@ -1,0 +1,31 @@
+# Local runtime configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Camera captures and generated visual evidence (retain locally)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.ts
+*.mp4
+*.mkv
+*.mov
+*.avi
+
+# Downloaded models and compiled inference engines
+*.pt
+*.onnx
+*.engine
+*.trt
+
+.DS_Store

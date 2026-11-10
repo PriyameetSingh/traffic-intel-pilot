@@ -1,0 +1,108 @@
+{
+  "scene_summary": "Daytime rear view of a turquoise e-rickshaw and a motorcycle (plate UP78H H0860, brake light on) sharing an unmarked undivided asphalt carriageway beside a red police barricade.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.85,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 1690,
+      "y": 612,
+      "kind": "other",
+      "desc": "vertical police sign post where it meets the red barrier rail",
+      "confidence": "medium"
+    },
+    {
+      "x": 1718,
+      "y": 1078,
+      "kind": "other",
+      "desc": "lower corner of red police barrier at the right frame edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1910,
+      "y": 120,
+      "kind": "road_edge",
+      "desc": "right asphalt edge meeting rough shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 1918,
+      "y": 300,
+      "kind": "road_edge",
+      "desc": "right carriageway edge with scattered debris",
+      "confidence": "low"
+    },
+    {
+      "x": 6,
+      "y": 330,
+      "kind": "building_corner",
+      "desc": "left roadside structure edge partly occluded by the rickshaw",
+      "confidence": "low"
+    },
+    {
+      "x": 980,
+      "y": 1078,
+      "kind": "other",
+      "desc": "faint asphalt patch seam on the carriageway at frame bottom",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "police_barricade",
+      "roadside_shop"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:02"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "clear usable view with a readable plate, but almost no permanent road markings; only the red police barrier and vague road edges serve as GCPs",
+  "_camera_id": "cmty6jvny006do3fi4glhzlld",
+  "_camera_name": "KARSET CHAURAHA (PARADE CHAURAHA)_PTZ",
+  "_lat": "26.47428",
+  "_lng": "80.3447",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KARSET_CHAURAHA_PARADE_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T17:42:52+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4867,
+    "prompt_tokens": 3498,
+    "total_tokens": 8365
+  }
+}

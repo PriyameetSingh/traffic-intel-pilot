@@ -1,0 +1,140 @@
+{
+  "scene_summary": "Elevated fixed camera looks down a busy undivided commercial street with many two-wheelers, an auto-rickshaw in the foreground, pedestrians on an encroached right shoulder, and heavy cable occlusion across the frame.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "glare",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 70,
+      "y": 512,
+      "kind": "building_corner",
+      "desc": "corner of fixed white roadside structure lower-left",
+      "confidence": "high"
+    },
+    {
+      "x": 1136,
+      "y": 300,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at debris and kerb line",
+      "confidence": "high"
+    },
+    {
+      "x": 688,
+      "y": 252,
+      "kind": "crosswalk_corner",
+      "desc": "corner of faded zebra-crossing bar mid-road",
+      "confidence": "medium"
+    },
+    {
+      "x": 1008,
+      "y": 232,
+      "kind": "pole_base",
+      "desc": "utility pole base beside advocate signboard",
+      "confidence": "medium"
+    },
+    {
+      "x": 628,
+      "y": 388,
+      "kind": "manhole",
+      "desc": "dark rectangular road patch edge in lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 286,
+      "y": 540,
+      "kind": "road_edge",
+      "desc": "left carriageway edge along parked scooters",
+      "confidence": "medium"
+    },
+    {
+      "x": 1492,
+      "y": 512,
+      "kind": "kerb",
+      "desc": "kerb at parked covered auto on right shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 1648,
+      "y": 820,
+      "kind": "building_corner",
+      "desc": "corner of red-fronted shop lower-right",
+      "confidence": "medium"
+    },
+    {
+      "x": 612,
+      "y": 268,
+      "kind": "lane_marking_corner",
+      "desc": "end of dashed lane line segment mid-road",
+      "confidence": "low"
+    },
+    {
+      "x": 900,
+      "y": 700,
+      "kind": "other",
+      "desc": "distinctive road-surface repair patch in near lane",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:53 | From Harwansh Rai Cho"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 2,
+      "two_wheeler": 12,
+      "cycle": 1,
+      "pedestrians": 10
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed kerb, pole and road-marking GCPs span the frame, but heavy cable occlusion and a large right-edge foreground structure reduce reliability.",
+  "_camera_id": "cmty6k0kk006yo3fi58j93nh7",
+  "_camera_name": "KABADI CHAURAHA_Box4",
+  "_lat": "26.464519",
+  "_lng": "80.311614",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KABADI_CHAURAHA_Box4.jpg",
+  "_captured_at": "2026-10-16T17:41:27+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3493,
+    "prompt_tokens": 3498,
+    "total_tokens": 6991
+  }
+}

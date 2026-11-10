@@ -1,0 +1,8 @@
+{
+ "camera": "HANUMAN_MANDIR_TRIMURTI_MANDIR_BOX2",
+ "capture_time": "2026-10-21T12:19:46.875059+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "er in frame), cars seem in 3 lanes. I'll compromise B2 = 3, confidence low. Hmm, if the near section clearly shows only 2 lanes (two buses fill the width), maybe it's 2 lanes and the \"3 across\" ahead is just staggered. I'll set B2 = 2, confidence med? But the carriageway looks wider than 2 lanes. Ugh. Decision: B2 value 3, confidence \"low\". I'll note uncertainty. Final: 3 low.\n\nWait, I want to reduce risk. The clearest statement: the toward-camera carriageway has at least 2 lanes (two buses abreast) and likely 3. I'll put value 3, confidence low. OK.\n\nFor the arm_items, should I include one or"
+}

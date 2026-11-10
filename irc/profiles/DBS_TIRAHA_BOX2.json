@@ -1,0 +1,329 @@
+{
+ "camera": "DBS_TIRAHA_BOX2",
+ "capture_time": "2026-10-16T16:02:59.349916+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "haze",
+   "overlay_text": "10-14-2026 Wed 23:23:22 | From Chawala",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "tilted",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible"
+   },
+   "A2_arms_visible": {
+    "state": "not_visible",
+    "value": 0
+   },
+   "A6_control": {
+    "state": "not_visible"
+   },
+   "A7_channelised": {
+    "state": "not_visible"
+   },
+   "A8_grade_separated": {
+    "state": "not_visible"
+   },
+   "A11_land_use": {
+    "state": "not_visible"
+   }
+  },
+  "arm_items": [],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible"
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible"
+   },
+   "D7_crosswalk": {
+    "state": "not_visible"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "not_visible"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible"
+   },
+   "F2_lane_lines": {
+    "state": "not_visible"
+   },
+   "F3_edge_lines": {
+    "state": "not_visible"
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible"
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible"
+   },
+   "F10_word_messages": {
+    "state": "not_visible"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible"
+   },
+   "F12_parking_bays": {
+    "state": "not_visible"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible"
+   },
+   "F20_overall_condition": {
+    "state": "not_visible"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible"
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "not_visible"
+   },
+   "H3_parked_now": {
+    "state": "not_visible"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "not_visible"
+   },
+   "H7_stalls_hawkers": {
+    "state": "not_visible"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible"
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "single curved-arm steel lamp pole at lower-left edge; spacing not determinable (only one pole in frame)",
+    "confidence": "med"
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "not_visible"
+   },
+   "J2_surface_defects": {
+    "state": "not_visible"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "not_visible"
+   },
+   "K2_sight_obstructions": {
+    "state": "not_visible"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "haze",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "multiple conductors on a utility pole with transformers/insulators at the right edge; in_carriageway n (carriageway not in frame)",
+    "confidence": "low"
+   },
+   "M2_billboards": {
+    "state": "not_visible"
+   },
+   "M3_trees": {
+    "state": "not_visible"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.091,
+    "y": 0.812,
+    "kind": "other",
+    "desc": "street-lamp head lower-left (bird perched on it)",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.152,
+    "y": 0.997,
+    "kind": "pole_base",
+    "desc": "lamp pole meets bottom frame edge",
+    "confidence": "low"
+   },
+   {
+    "x": 0.936,
+    "y": 0.498,
+    "kind": "other",
+    "desc": "utility pole top / conductor junction, right structure",
+    "confidence": "low"
+   },
+   {
+    "x": 0.859,
+    "y": 0.626,
+    "kind": "other",
+    "desc": "insulator on pole crossarm (right)",
+    "confidence": "low"
+   },
+   {
+    "x": 0.864,
+    "y": 0.708,
+    "kind": "other",
+    "desc": "spherical fixture/tank mounted on building (right)",
+    "confidence": "low"
+   },
+   {
+    "x": 0.997,
+    "y": 0.535,
+    "kind": "building_corner",
+    "desc": "building roof top-right corner",
+    "confidence": "low"
+   },
+   {
+    "x": 0.792,
+    "y": 0.995,
+    "kind": "building_corner",
+    "desc": "building eave at bottom-right frame edge",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 0,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 0,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Camera is aimed almost straight up at the sky; the carriageway and junction are entirely out of frame, so no IRC road parameters can be measured from this view. Frame is dominated by uniform grey haze. Only fixed features are a curved-arm street lamp at the lower-left (with a bird perched on the head) and, at the right edge, a building roof corner carrying a utility pole with transformers, insulators and multiple overhead conductors. Overlay clock reads 23:23 (night) but the scene is clearly daylight-bright, so the camera clock is likely wrong; location text reads 'From Chawala'. Zero vehicles/pedestrians are visible only because the road is not in view \u2014 density is not genuinely assessable. Re-aim the camera downward to the junction before any inventory analytics."
+ }
+}

@@ -1,0 +1,127 @@
+{
+  "scene_summary": "Daytime view of an unmarked brick-paved commercial street passing under a large orange ceremonial gate, with heavy overhead cable clutter, one white car, parked two-wheelers and a few pedestrians.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.5,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "glare",
+      "overgrown",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 868,
+      "y": 628,
+      "kind": "kerb",
+      "desc": "concrete step corner by purple wall",
+      "confidence": "high"
+    },
+    {
+      "x": 438,
+      "y": 1005,
+      "kind": "other",
+      "desc": "chain-link fence post base lower left",
+      "confidence": "medium"
+    },
+    {
+      "x": 250,
+      "y": 700,
+      "kind": "pole_base",
+      "desc": "black tiled fixed gate column left edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1340,
+      "y": 352,
+      "kind": "pole_base",
+      "desc": "base of right orange gate pillar",
+      "confidence": "medium"
+    },
+    {
+      "x": 1010,
+      "y": 525,
+      "kind": "road_edge",
+      "desc": "far edge of paved carriageway under arch",
+      "confidence": "medium"
+    },
+    {
+      "x": 1510,
+      "y": 890,
+      "kind": "road_edge",
+      "desc": "brick-paved road edge near standing man",
+      "confidence": "high"
+    },
+    {
+      "x": 1640,
+      "y": 720,
+      "kind": "kerb",
+      "desc": "raised shop-front platform corner right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1860,
+      "y": 610,
+      "kind": "building_corner",
+      "desc": "shop sign post corner far right",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:58"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 4,
+      "cycle": 0,
+      "pedestrians": 3
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Distinct fixed gate pillars, steps and shop corners give usable GCPs, but dense cable occlusion, the arch blocking the far carriageway and unmarked brick paving cap it at medium.",
+  "_camera_id": "cmty6ldin00aro3fida8846dt",
+  "_camera_name": "PATHAMAI MANDIR_PTZ",
+  "_lat": "26.475833",
+  "_lng": "80.2725",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PATHAMAI_MANDIR_PTZ.jpg",
+  "_captured_at": "2026-10-21T14:04:19+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7142,
+    "prompt_tokens": 3498,
+    "total_tokens": 10640
+  }
+}

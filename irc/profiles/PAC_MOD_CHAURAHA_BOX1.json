@@ -1,0 +1,463 @@
+{
+ "camera": "PAC_MOD_CHAURAHA_BOX1",
+ "capture_time": "2026-10-16T16:06:41.825539+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:06:39 | From Ramadevi",
+   "usability_for_analytics": "good",
+   "issues": [
+    "overgrown"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "4-arm",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3,
+    "confidence": "med"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center main arm (far approach)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 3,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor"
+    },
+    "B16_posted_speed_sign": {
+     "state": "present",
+     "value": "40",
+     "confidence": "high"
+    }
+   },
+   {
+    "arm_label": "right side arm",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "low"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "both"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "broken",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "yes"
+   },
+   "D8_crosswalk_type": {
+    "state": "present",
+    "value": "zebra"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "faded"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "absent"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "absent"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "present_faded"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent"
+   },
+   "F10_word_messages": {
+    "state": "absent"
+   },
+   "F11_kerb_painting": {
+    "state": "absent"
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "value": 0
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "present"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "faded, est 70% worn"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "present",
+    "value": "speed_limit"
+   },
+   "G2_warning_signs": {
+    "state": "absent"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "ok"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "clear"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "1, left kerb near side showing green, visibility ok",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side",
+    "confidence": "low"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": {
+     "car": 1,
+     "bus_or_truck": 1,
+     "auto_rickshaw": 2,
+     "two_wheeler": 0,
+     "cycle": 0
+    },
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "footpath",
+    "confidence": "low"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "3, on footpath"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "informal_ad_barricades",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "hoardings, stalls, vegetation"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "2, in_carriageway n"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "3, right side footpath/wall"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "6, encroaching y"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 338,
+    "y": 902,
+    "kind": "crosswalk_corner",
+    "desc": "leftmost faded zebra stripe near left kerb",
+    "confidence": "medium"
+   },
+   {
+    "x": 706,
+    "y": 838,
+    "kind": "crosswalk_corner",
+    "desc": "zebra stripe corner mid crossing",
+    "confidence": "high"
+   },
+   {
+    "x": 1085,
+    "y": 792,
+    "kind": "crosswalk_corner",
+    "desc": "zebra stripe corner center-right",
+    "confidence": "high"
+   },
+   {
+    "x": 1440,
+    "y": 726,
+    "kind": "crosswalk_corner",
+    "desc": "right zebra stripe by crossing pedestrian",
+    "confidence": "medium"
+   },
+   {
+    "x": 62,
+    "y": 612,
+    "kind": "pole_base",
+    "desc": "traffic signal pole base on left kerb",
+    "confidence": "medium"
+   },
+   {
+    "x": 292,
+    "y": 352,
+    "kind": "road_edge",
+    "desc": "left kerb road edge fixed point",
+    "confidence": "medium"
+   },
+   {
+    "x": 1695,
+    "y": 565,
+    "kind": "kerb",
+    "desc": "right kerb where carriageway meets shoulder",
+    "confidence": "low"
+   },
+   {
+    "x": 1835,
+    "y": 300,
+    "kind": "building_corner",
+    "desc": "right boundary wall corner with painted advert",
+    "confidence": "medium"
+   },
+   {
+    "x": 1245,
+    "y": 205,
+    "kind": "building_corner",
+    "desc": "shop hoarding corner on right side",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 14,
+    "bus_or_truck": 2,
+    "auto_rickshaw": 5,
+    "two_wheeler": 12,
+    "cycle": 0,
+    "pedestrians": 6
+   },
+   "current_density": "congested"
+  },
+  "notes": "Signalised approach showing green on the left near-side head; heavy mixed undivided traffic with no lane/centre markings and a faded zebra crossing in the foreground. Speed limit 40 sign legible top-left. Right side has commercial hoardings (red WELCOME banner), stacked-goods stalls, a blue tarp/informal barricade and informal parallel parking on the footpath/shoulder; left footpath is narrow and overgrown with vegetation around the signal pole. A black-white striped object marker and a yellow-black caution drum sit on the left kerb. Overlay reads '10-16-2026 Fri 16:06:39' and 'From Ramadevi'. Single view only; far-side and left arms not covered."
+ }
+}

@@ -1,0 +1,454 @@
+{
+ "camera": "RAJEEV_PETROL_PUMP_CHAURAHA_PTZ",
+ "capture_time": "2026-10-16T16:07:15.217291+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-16-2026 Fri 16:07:10",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "tilted"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 1,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "uncontrolled",
+    "confidence": "low"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "A11_land_use": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center/through arm (carriageway filling frame)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "not_visible",
+     "value": "",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "unpaved, condition poor",
+     "confidence": "low"
+    },
+    "B16_posted_speed_sign": {
+     "state": "not_visible",
+     "value": "",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "high"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "none, faded",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing, per arm",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "present",
+    "value": "none seen",
+    "confidence": "med"
+   },
+   "F10_word_messages": {
+    "state": "present",
+    "value": "none seen",
+    "confidence": "med"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "missing, est 100% worn",
+    "confidence": "high"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "0 parked (in motion: 1 auto_rickshaw, 1 two_wheeler, 1 car partial)",
+    "confidence": "med"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "0",
+    "confidence": "med"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "potholes, cracks, patches, edge_break/raveling",
+    "confidence": "high"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1 visible at right edge, flush",
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "absent",
+    "value": "",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "high"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "1 loose cable lying on carriageway, in_carriageway y; poles not visible",
+    "confidence": "med"
+   },
+   "M2_billboards": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "M3_trees": {
+    "state": "not_visible",
+    "value": "",
+    "confidence": "low"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1885,
+    "y": 284,
+    "kind": "manhole",
+    "desc": "circular cover at right edge of carriageway",
+    "confidence": "low"
+   },
+   {
+    "x": 38,
+    "y": 26,
+    "kind": "building_corner",
+    "desc": "masonry wall corner top-left",
+    "confidence": "low"
+   },
+   {
+    "x": 1538,
+    "y": 176,
+    "kind": "road_edge",
+    "desc": "paved to broken/unpaved edge upper right",
+    "confidence": "low"
+   },
+   {
+    "x": 1710,
+    "y": 905,
+    "kind": "road_edge",
+    "desc": "edge of intact pavement lower right",
+    "confidence": "low"
+   },
+   {
+    "x": 958,
+    "y": 352,
+    "kind": "other",
+    "desc": "corner of large central repair patch",
+    "confidence": "low"
+   },
+   {
+    "x": 1075,
+    "y": 820,
+    "kind": "other",
+    "desc": "corner of gravel patch near folded-paper debris",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 1,
+    "two_wheeler": 1,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Steep downward-angled view dominated by deteriorated bituminous pavement (severe raveling, patches, potholes, edge break). A loose black cable/wire lies snaking across the carriageway (fallen/loose, in-carriageway hazard). Folded-paper debris on road lower-right of center. No lane markings, centre line, crosswalk, stop line, signs, signals, footpath or median are visible in this frame. Overlay shows only a timestamp (future-dated 10-16-2026), no camera ID/location text. Vehicles are in motion; nothing parked. Single car only partially visible at top edge."
+ }
+}

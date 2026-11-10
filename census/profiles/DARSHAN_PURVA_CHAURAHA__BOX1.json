@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Hazy daytime elevated view of an undivided mixed-use commercial street with heavy overhead cabling, foreground fabric occlusion on the left, scattered pedestrians and parked vehicles, and free-flowing traffic.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.5,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "glare",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 905,
+      "y": 1078,
+      "kind": "pole_base",
+      "desc": "main utility pole base at bottom edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 688,
+      "y": 900,
+      "kind": "building_corner",
+      "desc": "white-red roadside booth lower corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1112,
+      "y": 838,
+      "kind": "road_edge",
+      "desc": "white carriageway edge line mid-frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 1215,
+      "y": 1005,
+      "kind": "road_edge",
+      "desc": "carriageway edge line near bottom",
+      "confidence": "low"
+    },
+    {
+      "x": 1432,
+      "y": 640,
+      "kind": "kerb",
+      "desc": "right footpath kerb by parked scooter",
+      "confidence": "medium"
+    },
+    {
+      "x": 1678,
+      "y": 626,
+      "kind": "manhole",
+      "desc": "rectangular drain grate on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1648,
+      "y": 560,
+      "kind": "building_corner",
+      "desc": "shuttered shop front corner right side",
+      "confidence": "medium"
+    },
+    {
+      "x": 1180,
+      "y": 600,
+      "kind": "other",
+      "desc": "fixed footpath signboard leg near repairing centre",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:42; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 3,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 8,
+      "cycle": 0,
+      "pedestrians": 7
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "adequate fixed landmarks spanning near-to-far, but heavy cable occlusion, left foreground fabric blockage and haze limit reliability",
+  "_camera_id": "cmty6ilnr0035o3fi7grtbhpn",
+  "_camera_name": "DARSHAN PURVA CHAURAHA _BOX1",
+  "_lat": "26.464043",
+  "_lng": "80.317158",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DARSHAN_PURVA_CHAURAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:21:39+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5461,
+    "prompt_tokens": 3498,
+    "total_tokens": 8959
+  }
+}

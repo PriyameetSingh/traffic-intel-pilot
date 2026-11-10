@@ -1,0 +1,116 @@
+{
+  "scene_summary": "Blurry midday view from an elevated concrete carriageway (likely flyover) with the left portion occluded by a close parapet/wall and no vehicles present.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "flyover",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.82,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "blur",
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 404,
+      "y": 1075,
+      "kind": "road_edge",
+      "desc": "bottom of left parapet/kerb edge",
+      "confidence": "low"
+    },
+    {
+      "x": 372,
+      "y": 540,
+      "kind": "kerb",
+      "desc": "where left parapet meets carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 330,
+      "y": 120,
+      "kind": "building_corner",
+      "desc": "top corner of left parapet wall",
+      "confidence": "low"
+    },
+    {
+      "x": 560,
+      "y": 540,
+      "kind": "manhole",
+      "desc": "small dark road patch near seam",
+      "confidence": "low"
+    },
+    {
+      "x": 1420,
+      "y": 565,
+      "kind": "other",
+      "desc": "faint fixed spot mid-right carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1560,
+      "y": 318,
+      "kind": "other",
+      "desc": "dark stain/patch upper-right road",
+      "confidence": "low"
+    },
+    {
+      "x": 1510,
+      "y": 100,
+      "kind": "other",
+      "desc": "small dark stain near top edge",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "open",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-21-2026 Wed 12:20:06"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "Blurry, left-occluded, steeply tilted view of mostly featureless carriageway with no reliable fixed landmarks or spans => low.",
+  "_camera_id": "cmty6jk6c005lo3fi978urqyf",
+  "_camera_name": "JAGAI PURWA CHOWK  LAL BANGLA_PTZ",
+  "_lat": "26.429056",
+  "_lng": "80.382361",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "JAGAI_PURWA_CHOWK_LAL_BANGLA_PTZ.jpg",
+  "_captured_at": "2026-10-21T13:43:36+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 2312,
+    "prompt_tokens": 3498,
+    "total_tokens": 5810
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "scene_summary": "Hazy daytime view from Kargil Park of an undivided commercial street with several two-wheelers moving past a green KNN storefront and a tilted billboard.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 320,
+      "y": 1040,
+      "kind": "kerb",
+      "desc": "near footpath kerb at bottom-left gate",
+      "confidence": "medium"
+    },
+    {
+      "x": 298,
+      "y": 905,
+      "kind": "other",
+      "desc": "iron boundary fence post base",
+      "confidence": "medium"
+    },
+    {
+      "x": 1175,
+      "y": 640,
+      "kind": "manhole",
+      "desc": "dark manhole/patch on carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1408,
+      "y": 500,
+      "kind": "building_corner",
+      "desc": "front corner base of green KNN building",
+      "confidence": "medium"
+    },
+    {
+      "x": 1688,
+      "y": 512,
+      "kind": "building_corner",
+      "desc": "right building wall/fence corner",
+      "confidence": "low"
+    },
+    {
+      "x": 1158,
+      "y": 412,
+      "kind": "pole_base",
+      "desc": "base of tilted billboard pole",
+      "confidence": "high"
+    },
+    {
+      "x": 665,
+      "y": 252,
+      "kind": "other",
+      "desc": "far footpath railing post base",
+      "confidence": "low"
+    },
+    {
+      "x": 470,
+      "y": 245,
+      "kind": "road_edge",
+      "desc": "far-side kerb/road edge by railing",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "From Kargil Park"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 6,
+      "cycle": 1,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed ground-plane landmarks (billboard pole base, building corners, boundary fence posts, kerbs, manhole) are spread near-to-far with no occlusion, giving enough points and span for a stable homography despite haze and absent paint.",
+  "_camera_id": "cmty6kvev0098o3fibdk8tmol",
+  "_camera_name": "MOTI JHEEL CHAURAHA _BOX2",
+  "_lat": "26.4668",
+  "_lng": "80.34748",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MOTI_JHEEL_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:55:19+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6819,
+    "prompt_tokens": 3498,
+    "total_tokens": 10317
+  }
+}

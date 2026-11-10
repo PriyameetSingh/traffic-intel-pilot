@@ -1,0 +1,117 @@
+{
+  "scene_summary": "Extreme close-up of the traffic camera's own housing, pole and cables with only a small patch of asphalt road and paver footpath visible at the lower right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.3,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "cable_occlusion",
+      "overgrown",
+      "tilted",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 190,
+      "y": 760,
+      "kind": "pole_base",
+      "desc": "rusted camera pole shaft left edge",
+      "confidence": "high"
+    },
+    {
+      "x": 250,
+      "y": 1030,
+      "kind": "pole_base",
+      "desc": "rusted pole base bottom-left",
+      "confidence": "high"
+    },
+    {
+      "x": 940,
+      "y": 930,
+      "kind": "pole_base",
+      "desc": "concrete and stone footing at pole bottom",
+      "confidence": "medium"
+    },
+    {
+      "x": 1305,
+      "y": 660,
+      "kind": "road_edge",
+      "desc": "asphalt edge at white fixed platform on right",
+      "confidence": "low"
+    },
+    {
+      "x": 1430,
+      "y": 1075,
+      "kind": "kerb",
+      "desc": "asphalt to paver-footpath kerb at bottom",
+      "confidence": "medium"
+    },
+    {
+      "x": 1660,
+      "y": 965,
+      "kind": "kerb",
+      "desc": "kerb line between road and paver footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1885,
+      "y": 870,
+      "kind": "kerb",
+      "desc": "paver footpath inner edge right side",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "Partial 'HIKV' (Hikvision) printed on camera housing; partial circular 'SMART CITY' logo at bottom edge"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 1,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "poor/occluded: frame dominated by camera housing, pole and cables with minimal usable road and few reliable landmarks",
+  "_camera_id": "cmty6keph0080o3fiulls4s7a",
+  "_camera_name": "KMC ZONAL - 4 OFFICE_PTZ",
+  "_lat": "26.475796",
+  "_lng": "80.316008",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KMC_ZONAL_-_4_OFFICE_PTZ.jpg",
+  "_captured_at": "2026-10-16T17:46:35+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3453,
+    "prompt_tokens": 3498,
+    "total_tokens": 6951
+  }
+}

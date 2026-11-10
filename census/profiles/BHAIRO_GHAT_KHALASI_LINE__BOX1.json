@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Hazy afternoon view from Khalasi Line toward a signalized chauraha, with a large utility pole and signal cabinet occluding the center, parked two-wheelers and a vendor stall on the left, a silver car and tarp-covered vehicle on the right, and two stray animals standing in the distant carriageway.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 840,
+      "y": 1050,
+      "kind": "kerb",
+      "desc": "red-white painted kerb corner at signal-pole plinth",
+      "confidence": "high"
+    },
+    {
+      "x": 1008,
+      "y": 1035,
+      "kind": "pole_base",
+      "desc": "base of central utility pole at concrete plinth",
+      "confidence": "medium"
+    },
+    {
+      "x": 1292,
+      "y": 1072,
+      "kind": "pole_base",
+      "desc": "bottom corner of white signal controller cabinet",
+      "confidence": "high"
+    },
+    {
+      "x": 1280,
+      "y": 588,
+      "kind": "pole_base",
+      "desc": "base of vertical traffic-signal pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 820,
+      "y": 982,
+      "kind": "other",
+      "desc": "front top corner of fixed orange electrical cabinet",
+      "confidence": "high"
+    },
+    {
+      "x": 1628,
+      "y": 462,
+      "kind": "road_edge",
+      "desc": "right carriageway edge beside parked silver car",
+      "confidence": "medium"
+    },
+    {
+      "x": 548,
+      "y": 302,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at start of encroached shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 1848,
+      "y": 512,
+      "kind": "building_corner",
+      "desc": "corner of boundary wall on right behind covered vehicle",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:11 | From Khalasi Line"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 5,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed pole/cabinet/kerb GCPs span the junction, but central-pole occlusion and haze limit the usable calibration area.",
+  "_camera_id": "cmty6i18p001fo3fianaq2n24",
+  "_camera_name": "BHAIRO GHAT (KHALASI LINE) _BOX1",
+  "_lat": "26.489751",
+  "_lng": "80.330733",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BHAIRO_GHAT_KHALASI_LINE__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:14:32+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4540,
+    "prompt_tokens": 3498,
+    "total_tokens": 8038
+  }
+}

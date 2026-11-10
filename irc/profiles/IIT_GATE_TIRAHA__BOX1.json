@@ -1,0 +1,8 @@
+{
+ "camera": "IIT_GATE_TIRAHA__BOX1",
+ "capture_time": "2026-10-16T16:04:10.624955+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "sent\", \"value\": \"\", \"confidence\": \"low\"},\n   \"F16_speed_hump_marking\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"low\"},\n   \"F17_keep_clear_box\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"low\"},\n   \"F18_object_markers\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"low\"},\n   \"F19_colour_correct\": {\"state\": \"present\", \"value\": \"white standard ok\", \"confidence\": \"med\"},\n   \"F20_overall_condition\": {\"state\": \"present\", \"value\": \"faded, est 35% worn\", \"confidence\": \"low\"}\n },\n \"signs_signals\": {\n   \"G1_regulatory_signs\": {\"state\": \"not_visible\", \"value\": \"\", \"confidence\": \"low\"},\n   \""
+}

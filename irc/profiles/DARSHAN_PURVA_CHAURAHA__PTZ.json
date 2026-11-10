@@ -1,0 +1,428 @@
+{
+ "camera": "DARSHAN_PURVA_CHAURAHA__PTZ",
+ "capture_time": "2026-10-16T16:02:49.467956+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "poor",
+   "overlay_text": "10-16-2026 Fri 16:02:44",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "blur",
+    "cable_occlusion",
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A2_arms_visible": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A6_control": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A7_channelised": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A8_grade_separated": {
+    "state": "not_visible",
+    "value": null
+   },
+   "A11_land_use": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "nearest/center arm (indistinct due to motion blur)",
+    "B1_carriageway": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B2_lanes_per_direction": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B4_lane_use": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B8_median": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B9_median_opening": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B11_service_road": {
+     "state": "not_visible",
+     "value": null
+    },
+    "B12_shoulder": {
+     "state": "not_visible",
+     "value": null
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D16_fob_subway": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D17_ped_railing": {
+    "state": "not_visible",
+    "value": null
+   },
+   "D19_furniture_obstructing": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E1_cycle_track": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible",
+    "value": null
+   },
+   "E6_metro_access": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F2_lane_lines": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F3_edge_lines": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F6_give_way_line": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F10_word_messages": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F12_parking_bays": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F18_object_markers": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F19_colour_correct": {
+    "state": "not_visible",
+    "value": null
+   },
+   "F20_overall_condition": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G5_sign_condition": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G8_vms_sign": {
+    "state": "not_visible",
+    "value": null
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H3_parked_now": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H5_parking_illegal_zone": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H7_stalls_hawkers": {
+    "state": "not_visible",
+    "value": null
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I4_median_fence": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I6_street_lighting": {
+    "state": "not_visible",
+    "value": null
+   },
+   "I7_high_mast": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "low"
+   },
+   "J2_surface_defects": {
+    "state": "not_visible",
+    "value": null
+   },
+   "J3_utility_covers": {
+    "state": "not_visible",
+    "value": null
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible",
+    "value": null
+   },
+   "J5_waterlogging": {
+    "state": "not_visible",
+    "value": null
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "piers",
+    "confidence": "low"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "low"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "approx 4-6 horizontal cables across frame, in_carriageway n",
+    "confidence": "low"
+   },
+   "M2_billboards": {
+    "state": "not_visible",
+    "value": null
+   },
+   "M3_trees": {
+    "state": "not_visible",
+    "value": null
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible",
+    "value": null
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1055,
+    "y": 120,
+    "kind": "building_corner",
+    "desc": "blurred vertical column/beam corner top-center (rigid structure)",
+    "confidence": "low"
+   },
+   {
+    "x": 560,
+    "y": 75,
+    "kind": "building_corner",
+    "desc": "blurred slab/beam corner upper-left",
+    "confidence": "low"
+   },
+   {
+    "x": 250,
+    "y": 900,
+    "kind": "road_edge",
+    "desc": "blurred near carriageway/shoulder edge lower-left",
+    "confidence": "low"
+   },
+   {
+    "x": 1620,
+    "y": 735,
+    "kind": "road_edge",
+    "desc": "blurred far carriageway edge right side",
+    "confidence": "low"
+   },
+   {
+    "x": 1180,
+    "y": 300,
+    "kind": "other",
+    "desc": " convergence of overhead cable lines (fixed at poles, poles off-frame)",
+    "confidence": "low"
+   },
+   {
+    "x": 820,
+    "y": 620,
+    "kind": "kerb",
+    "desc": "blurred longitudinal edge/kerb line mid-frame",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 0,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Frame is dominated by severe horizontal motion blur (likely camera shake/rapid pan or a transition between presets), so the junction geometry, markings, signs and signals cannot be inventoried reliably from this single frame. Timestamp reads 16:02 (daylight); scene is atmospherically clear but analytically poor. Multiple overhead cables cross the view. One blurred yellow vehicle mass is seen lower center-right (class uncertain; counted as car). Dark beam/slab and a column at the top edge hint at an overhead structure (possible flyover/viaduct) but cannot be confirmed. Recommend re-capturing with a stable frame before assigning IRC parameters."
+ }
+}

@@ -1,0 +1,124 @@
+{
+  "scene_summary": "A fixed traffic camera looks through dense overgrown foliage toward mixed-use buildings and a red 'Panchratna & Sons Jewellers' billboard, with the carriageway almost entirely hidden.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "other",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "unclear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.08,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "overgrown",
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 184,
+      "y": 402,
+      "kind": "other",
+      "desc": "top-left corner of red Panchratna billboard hoarding",
+      "confidence": "medium"
+    },
+    {
+      "x": 537,
+      "y": 362,
+      "kind": "other",
+      "desc": "top-right corner of red billboard hoarding",
+      "confidence": "medium"
+    },
+    {
+      "x": 528,
+      "y": 512,
+      "kind": "other",
+      "desc": "lower-right edge of red billboard frame",
+      "confidence": "low"
+    },
+    {
+      "x": 906,
+      "y": 184,
+      "kind": "other",
+      "desc": "small barred window on grey concrete building",
+      "confidence": "medium"
+    },
+    {
+      "x": 636,
+      "y": 122,
+      "kind": "building_corner",
+      "desc": "grilled window corner on white building facade",
+      "confidence": "low"
+    },
+    {
+      "x": 372,
+      "y": 132,
+      "kind": "building_corner",
+      "desc": "barred window on left white building",
+      "confidence": "low"
+    },
+    {
+      "x": 772,
+      "y": 46,
+      "kind": "building_corner",
+      "desc": "parapet/roof corner of weathered grey building",
+      "confidence": "low"
+    },
+    {
+      "x": 742,
+      "y": 560,
+      "kind": "other",
+      "desc": "vertical dark pole/trunk behind foliage mid-frame",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:27 ; camera id '1' bottom-right"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "View is heavily occluded by overgrown branches with no visible carriageway, markings or kerbs; only billboard/building features remain, giving weak spans => low.",
+  "_camera_id": "cmty6ku8w0095o3fiythsz560",
+  "_camera_name": "MAKHANESHWAR (BARTAN WALI GALI)_PTZ",
+  "_lat": "26.47548",
+  "_lng": "80.27512",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MAKHANESHWAR_BARTAN_WALI_GALI__PTZ.jpg",
+  "_captured_at": "2026-10-21T13:54:15+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3053,
+    "prompt_tokens": 3498,
+    "total_tokens": 6551
+  }
+}

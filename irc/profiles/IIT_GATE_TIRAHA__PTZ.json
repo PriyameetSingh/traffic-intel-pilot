@@ -1,0 +1,8 @@
+{
+ "camera": "IIT_GATE_TIRAHA__PTZ",
+ "capture_time": "2026-10-16T16:04:17.133746+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "e\": \"med\"},\n   \"F6_give_way_line\": {\"state\": \"not_visible\", \"confidence\": \"med\"},\n   \"F7_zebra_marking\": {\"state\": \"present\", \"value\": \"missing\", \"confidence\": \"med\"},\n   \"F8_hatch_chevron\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"F9_direction_arrows\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"F10_word_messages\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"F11_kerb_painting\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"F12_parking_bays\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"F13_bus_stop_lane_marking\": {\"state\": \"absent\", \"confidence\": \"med\"},\n   \"F14_cycle_lane_marking\":"
+}

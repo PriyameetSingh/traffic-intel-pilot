@@ -1,0 +1,8 @@
+{
+ "camera": "BARRA_BYPAS_CHAURAHA__BOX1",
+ "capture_time": "2026-10-16T16:02:12.560438+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " \"present\", \"value\": \"4, left footpath poles and right roadside\", \"confidence\": \"med\"},\n   \"M3_trees\": {\"state\": \"present\", \"value\": \"6+ left side, encroaching y\", \"confidence\": \"med\"},\n   \"M4_boundary_walls\": {\"state\": \"not_visible\"}\n },\n \"gcp_candidates\": [\n   {\"x\": 0.190, \"y\": 0.990, \"kind\": \"kerb\", \"desc\": \"median nose at bottom edge\", \"confidence\": \"high\"},\n   {\"x\": 0.360, \"y\": 0.880, \"kind\": \"kerb\", \"desc\": \"black-yellow median barrier stripe corner\", \"confidence\": \"high\"},\n   {\"x\": 0.459, \"y\": 0.625, \"kind\": \"pole_base\", \"desc\": \"red-white delineator post at median gap\", \"confidence\": \""
+}

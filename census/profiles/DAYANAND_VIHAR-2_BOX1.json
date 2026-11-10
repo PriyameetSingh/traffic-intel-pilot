@@ -1,0 +1,130 @@
+{
+  "scene_summary": "Fixed traffic camera looks through heavy foreground tree foliage onto a mid-block urban carriageway with one white SUV moving away, a sedan parked on the left edge, and grilled residential/commercial buildings on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "good",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.35,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "overgrown",
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 948,
+      "y": 358,
+      "kind": "pole_base",
+      "desc": "black-red striped pole base at footpath edge",
+      "confidence": "high"
+    },
+    {
+      "x": 936,
+      "y": 283,
+      "kind": "other",
+      "desc": "metal tree-guard base on footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 548,
+      "y": 176,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane-line segment on main carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 806,
+      "y": 224,
+      "kind": "kerb",
+      "desc": "right carriageway kerb at footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1458,
+      "y": 264,
+      "kind": "building_corner",
+      "desc": "turquoise building corner with window grill",
+      "confidence": "medium"
+    },
+    {
+      "x": 1298,
+      "y": 421,
+      "kind": "manhole",
+      "desc": "drain grate at edge of green paved strip",
+      "confidence": "low"
+    },
+    {
+      "x": 352,
+      "y": 318,
+      "kind": "road_edge",
+      "desc": "left road edge just above parked sedan",
+      "confidence": "low"
+    },
+    {
+      "x": 1240,
+      "y": 612,
+      "kind": "kerb",
+      "desc": "lower-right footpath kerb glimpsed through leaves",
+      "confidence": "low"
+    },
+    {
+      "x": 724,
+      "y": 118,
+      "kind": "road_edge",
+      "desc": "far road edge near top of frame",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:55 ; 2222_179"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "poor/occluded: overgrown foliage hides most of the near ground plane, leaving only a few upper-frame fixed landmarks usable.",
+  "_camera_id": "cmty6imd90037o3fi5onh4axz",
+  "_camera_name": "DAYANAND VIHAR-2_BOX1",
+  "_lat": "26.510295",
+  "_lng": "80.260308",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DAYANAND_VIHAR-2_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:23:18+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4393,
+    "prompt_tokens": 3498,
+    "total_tokens": 7891
+  }
+}

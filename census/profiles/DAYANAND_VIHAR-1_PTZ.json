@@ -1,0 +1,137 @@
+{
+  "scene_summary": "Daytime fixed-camera view along a two-lane undivided road with a foreground zebra crossing, police barricades and an overhead Rama University banner, in an institutional area of Kanpur.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 215,
+      "y": 840,
+      "kind": "crosswalk_corner",
+      "desc": "far corner of zebra stripe, left side",
+      "confidence": "high"
+    },
+    {
+      "x": 600,
+      "y": 825,
+      "kind": "crosswalk_corner",
+      "desc": "far corner of zebra stripe, mid-left",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 800,
+      "kind": "crosswalk_corner",
+      "desc": "far corner of central zebra stripe",
+      "confidence": "high"
+    },
+    {
+      "x": 1215,
+      "y": 790,
+      "kind": "crosswalk_corner",
+      "desc": "far corner of zebra stripe, mid-right",
+      "confidence": "high"
+    },
+    {
+      "x": 1605,
+      "y": 800,
+      "kind": "crosswalk_corner",
+      "desc": "far corner of zebra stripe, right side",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 722,
+      "kind": "lane_marking_corner",
+      "desc": "apex of triangular lane marking at stop line",
+      "confidence": "medium"
+    },
+    {
+      "x": 416,
+      "y": 535,
+      "kind": "pole_base",
+      "desc": "base of left overhead-banner pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 1122,
+      "y": 508,
+      "kind": "pole_base",
+      "desc": "base of right overhead-banner pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 1300,
+      "y": 575,
+      "kind": "pole_base",
+      "desc": "base of black-white striped sign pole on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1832,
+      "y": 788,
+      "kind": "manhole",
+      "desc": "round manhole cover on right paved shoulder",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "institutional",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:52"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear view with many fixed landmarks (zebra corners, banner-pole bases, striped pole, manhole) spanning near to far, enabling reliable calibration.",
+  "_camera_id": "cmty6ik540031o3fiyemtaws8",
+  "_camera_name": "DAYANAND VIHAR-1_PTZ",
+  "_lat": "26.510872",
+  "_lng": "80.260925",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DAYANAND_VIHAR-1_PTZ.jpg",
+  "_captured_at": "2026-10-16T17:24:00+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6853,
+    "prompt_tokens": 3498,
+    "total_tokens": 10351
+  }
+}

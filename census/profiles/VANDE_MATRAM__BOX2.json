@@ -1,0 +1,133 @@
+{
+  "scene_summary": "Elevated fixed camera looks along a multi-lane highway mid-block with parked vehicles and stalls on both shoulders, dense overhead cables, and an empty carriageway at this instant.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.75,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1128,
+      "y": 1000,
+      "kind": "kerb",
+      "desc": "yellow-black painted kerb end at bottom edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1088,
+      "y": 735,
+      "kind": "road_edge",
+      "desc": "solid white edge line meets right shoulder",
+      "confidence": "high"
+    },
+    {
+      "x": 1236,
+      "y": 604,
+      "kind": "kerb",
+      "desc": "kerb corner at footpath edge by parked taxi front",
+      "confidence": "medium"
+    },
+    {
+      "x": 562,
+      "y": 540,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane line segment lower mid-road",
+      "confidence": "medium"
+    },
+    {
+      "x": 604,
+      "y": 404,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane line segment mid-distance",
+      "confidence": "low"
+    },
+    {
+      "x": 1344,
+      "y": 352,
+      "kind": "pole_base",
+      "desc": "signboard pole base among parked bikes",
+      "confidence": "medium"
+    },
+    {
+      "x": 1050,
+      "y": 318,
+      "kind": "pole_base",
+      "desc": "small sign pole base near distant motorcycle",
+      "confidence": "low"
+    },
+    {
+      "x": 278,
+      "y": 262,
+      "kind": "road_edge",
+      "desc": "left edge of main carriageway in distance",
+      "confidence": "low"
+    },
+    {
+      "x": 1620,
+      "y": 770,
+      "kind": "building_corner",
+      "desc": "corner of paved premises edge on right footpath",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "stalls_encroaching",
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:08:26 | From Yashoda Highway"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 8,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed kerbs, lane markings and pole bases span the road, but dense cable occlusion and right-side tree cover prevent a high rating.",
+  "_camera_id": "cmty6sog4001xo3qao5s323n4",
+  "_camera_name": "VANDE MATRAM _BOX2",
+  "_lat": "26.417284",
+  "_lng": "80.322527",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "VANDE_MATRAM__BOX2.jpg",
+  "_captured_at": "2026-10-16T18:24:11+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5539,
+    "prompt_tokens": 3498,
+    "total_tokens": 9037
+  }
+}

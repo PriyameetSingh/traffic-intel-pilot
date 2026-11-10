@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Hazy daytime elevated view of a narrow paved colony road with a poster-covered building and stacked bicycle wheels on the left, a parked scooter mid-frame, a moving two-wheeler and parked jeep on the right, and autos visible in the far distance.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "tilted",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 338,
+      "y": 705,
+      "kind": "building_corner",
+      "desc": "base corner of poster-covered masonry wall",
+      "confidence": "medium"
+    },
+    {
+      "x": 705,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "left carriageway edge where paver road meets building line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1004,
+      "y": 392,
+      "kind": "pole_base",
+      "desc": "base of sign/utility pole by yellow board",
+      "confidence": "medium"
+    },
+    {
+      "x": 1183,
+      "y": 470,
+      "kind": "building_corner",
+      "desc": "corner of green-door structure at road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1448,
+      "y": 553,
+      "kind": "manhole",
+      "desc": "rectangular manhole/drain cover on paver road",
+      "confidence": "low"
+    },
+    {
+      "x": 1090,
+      "y": 512,
+      "kind": "kerb",
+      "desc": "kerb at metal gate and fence base",
+      "confidence": "low"
+    },
+    {
+      "x": 560,
+      "y": 1005,
+      "kind": "building_corner",
+      "desc": "lower-left fixed structure corner near frame edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1690,
+      "y": 300,
+      "kind": "pole_base",
+      "desc": "base of right-side utility pole near parked jeep",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "01-01-1970 Thu 00:58:54 ; From Colony"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 2,
+      "two_wheeler": 3,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed landmarks and a usable road span exist, but heavy cable occlusion, haze and unmarked pavers lower confidence.",
+  "_camera_id": "cmty6iepv002no3fi9t4vkulc",
+  "_camera_name": "DBS TIRAHA_BOX1",
+  "_lat": "26.452505",
+  "_lng": "80.309542",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "DBS_TIRAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:25:03+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3387,
+    "prompt_tokens": 3498,
+    "total_tokens": 6885
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "VANDE_MATRAM__BOX1",
+ "capture_time": "2026-10-16T16:08:30.655062+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "dence\": \"med\"},\n   \"A8_grade_separated\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"high\"},\n   \"A11_land_use\": {\"state\": \"present\", \"value\": \"mixed\", \"confidence\": \"med\"}\n },\n \"arm_items\": [\n   {\"arm_label\": \"far/center arm (Pasupati Nagar road, away from camera)\",\n    \"B1_carriageway\": {\"state\": \"present\", \"value\": \"undivided\", \"confidence\": \"high\"},\n    \"B2_lanes_per_direction\": {\"state\": \"present\", \"value\": 1, \"confidence\": \"low\"},\n    \"B4_lane_use\": {\"state\": \"present\", \"value\": \"shared\", \"confidence\": \"med\"},\n    \"B8_median\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \""
+}

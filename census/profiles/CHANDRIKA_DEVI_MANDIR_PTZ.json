@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a busy undivided commercial street with a white sedan, several two-wheelers, a goods carrier, pedestrians, and a large religious banner occluding the left edge.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "steep",
+    "ground_plane_share": 0.75,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 318,
+      "y": 22,
+      "kind": "building_corner",
+      "desc": "top-left building signboard corner with Hindi text",
+      "confidence": "medium"
+    },
+    {
+      "x": 742,
+      "y": 150,
+      "kind": "pole_base",
+      "desc": "base of yellow support pole near top centre",
+      "confidence": "low"
+    },
+    {
+      "x": 1818,
+      "y": 24,
+      "kind": "building_corner",
+      "desc": "top-right red shop structure corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1438,
+      "y": 284,
+      "kind": "other",
+      "desc": "corner of dark asphalt repair patch on carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1188,
+      "y": 628,
+      "kind": "road_edge",
+      "desc": "right carriageway edge beside parked goods carrier",
+      "confidence": "low"
+    },
+    {
+      "x": 70,
+      "y": 196,
+      "kind": "building_corner",
+      "desc": "left edge where fixed wall meets banner frame",
+      "confidence": "low"
+    },
+    {
+      "x": 560,
+      "y": 1000,
+      "kind": "road_edge",
+      "desc": "bottom-centre road edge and debris line",
+      "confidence": "low"
+    },
+    {
+      "x": 892,
+      "y": 1002,
+      "kind": "other",
+      "desc": "small dark road feature near bottom centre",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:36 ; 2036_171"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 6,
+      "cycle": 0,
+      "pedestrians": 3
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Some fixed building corners and road edges give span, but foreground is unmarked road and the left side is occluded by a large banner.",
+  "_camera_id": "cmty6i68p001xo3fisobyzmnn",
+  "_camera_name": "CHANDRIKA DEVI MANDIR_PTZ",
+  "_lat": "26.46252",
+  "_lng": "80.33418",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "CHANDRIKA_DEVI_MANDIR_PTZ.jpg",
+  "_captured_at": "2026-10-16T17:18:38+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6789,
+    "prompt_tokens": 3498,
+    "total_tokens": 10287
+  }
+}

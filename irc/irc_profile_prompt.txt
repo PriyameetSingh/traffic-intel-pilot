@@ -1,0 +1,136 @@
+You are profiling ONE fixed traffic camera view at a road junction in Kanpur, India,
+as part of a junction inventory built on Indian Roads Congress parameters.
+This camera is ONE VIEW of a multi-camera junction. Report only what THIS FRAME shows.
+
+STATE VOCABULARY (mandatory, per item):
+- "present": visible in frame (or clearly empty spot — see rule for "absent")
+- "absent": ONLY if this camera clearly covers the spot where the item would be,
+  and it is empty. Never guess absence for coverage you can't see.
+- "not_visible": the relevant spot is outside this view / occluded / too far.
+- Omit items whose state would be "unknown" (undecidable from the frame).
+- Occluded/low-quality: still report, but confidence "low".
+
+Reply with STRICT JSON ONLY — no markdown fences, no prose outside the JSON:
+{
+ "view_meta": {
+   "time_of_day": "day|night|dusk", "visibility": "clear|haze|rain|glare|poor",
+   "overlay_text": "transcribed camera-name/location text on frame, or ''",
+   "usability_for_analytics": "good|marginal|poor",
+   "issues": ["blur","night_ir","glare","cable_occlusion","overgrown","tilted","fisheye","other"]
+ },
+ "road_view": {
+   "A1_junction_type": {"state": "...", "value": "T|Y|4-arm|staggered|multi-arm|roundabout|slip-merge|interchange", "confidence": "high|med|low"},
+   "A2_arms_visible": {"state": "...", "value": 0},
+   "A6_control": {"state": "...", "value": "uncontrolled|priority_give_way|priority_stop|signal|roundabout|police"},
+   "A7_channelised": {"state": "...", "value": true},
+   "A8_grade_separated": {"state": "...", "value": "flyover|underpass|metro_viaduct|none"},
+   "A11_land_use": {"state": "...", "value": "commercial|residential|institutional|mixed|industrial|open"}
+ },
+ "arm_items": [
+   {"arm_label": "short: nearest/center/left/right arm in view",
+    "B1_carriageway": {"state": "...", "value": "undivided|divided|one_way"},
+    "B2_lanes_per_direction": {"state": "...", "value": 0},
+    "B4_lane_use": {"state": "...", "value": "through|left|right|shared|bus|parking lanes visible"},
+    "B8_median": {"state": "...", "value": "none|painted|planted|barrier"},
+    "B9_median_opening": {"state": "...", "value": "present, u_turn_allowed|present|absent"},
+    "B11_service_road": {"state": "...", "value": "none|one_way|two_way"},
+    "B12_shoulder": {"state": "...", "value": "paved|unpaved|none, condition good|poor"},
+    "B16_posted_speed_sign": {"state": "...", "value": "km/h number if a sign is legible, else omit item"}
+   }
+ ],
+ "ped_NMT_pt": {
+   "D1_footpath": {"state": "...", "value": "yes_left|yes_right|both|none, per arm"},
+   "D3_footpath_surface": {"state": "...", "value": "paver|concrete|broken|absent"},
+   "D4_footpath_continuous_side_roads": {"state": "...", "value": "yes|no"},
+   "D5_kerb_ramps": {"state": "..."},
+   "D6_tactile_paving": {"state": "...", "value": "present_good|present_poor"},
+   "D7_crosswalk": {"state": "...", "value": "per visible arm: yes|no"},
+   "D8_crosswalk_type": {"state": "...", "value": "zebra|signalised|raised|mid_block|grade_separated"},
+   "D11_crosswalk_condition": {"state": "...", "value": "clear|faded|missing"},
+   "D12_crosswalk_obstructed": {"state": "...", "value": "parked_vehicles|stalls|no"},
+   "D14_ped_refuge": {"state": "..."},
+   "D15_ped_signal": {"state": "...", "value": "present, countdown yes|no, push_button yes|no"},
+   "D16_fob_subway": {"state": "..."},
+   "D17_ped_railing": {"state": "..."},
+   "D19_furniture_obstructing": {"state": "...", "value": "poles|signs|bins|none"},
+   "E1_cycle_track": {"state": "..."},
+   "E2_bus_stop": {"state": "...", "value": "bay|kerbside, near_side|far_side"},
+   "E3_bus_shelter": {"state": "..."},
+   "E5_auto_taxi_stand": {"state": "..."},
+   "E6_metro_access": {"state": "..."}
+ },
+ "markings": {
+   "F1_centre_line": {"state": "...", "value": "broken|continuous|double_continuous|none"},
+   "F2_lane_lines": {"state": "...", "value": "present_clear|present_faded|missing"},
+   "F3_edge_lines": {"state": "...", "value": "both|one_side|none, clear|faded"},
+   "F4_no_overtaking_double": {"state": "..."},
+   "F5_stop_line": {"state": "...", "value": "present_clear|present_faded|missing, per arm"},
+   "F6_give_way_line": {"state": "..."},
+   "F7_zebra_marking": {"state": "...", "value": "present_clear|present_faded|missing"},
+   "F8_hatch_chevron": {"state": "..."},
+   "F9_direction_arrows": {"state": "...", "value": "left|through|right which seen, condition"},
+   "F10_word_messages": {"state": "...", "value": "SLOW|STOP|BUS which seen"},
+   "F11_kerb_painting": {"state": "...", "value": "black_white|black_yellow, clear|faded"},
+   "F12_parking_bays": {"state": "...", "value": "count if marked"},
+   "F13_bus_stop_lane_marking": {"state": "..."},
+   "F14_cycle_lane_marking": {"state": "..."},
+   "F15_rumble_transverse_bars": {"state": "..."},
+   "F16_speed_hump_marking": {"state": "..."},
+   "F17_keep_clear_box": {"state": "..."},
+   "F18_object_markers": {"state": "..."},
+   "F19_colour_correct": {"state": "...", "value": "white|yellow standard ok|nonstandard"},
+   "F20_overall_condition": {"state": "...", "value": "clear|faded|missing, est % worn"}
+ },
+ "signs_signals": {
+   "G1_regulatory_signs": {"state": "...", "value": "stop|give_way|speed_limit|no_parking|no_entry|one_way|no_right_turn|no_u_turn which seen"},
+   "G2_warning_signs": {"state": "...", "value": "junction_ahead|ped_crossing|school|speed_breaker which seen"},
+   "G3_direction_gantry": {"state": "..."},
+   "G4_sign_visibility": {"state": "...", "value": "ok|obstructed"},
+   "G5_sign_condition": {"state": "...", "value": "clear|faded|damaged|missing"},
+   "G6_signal_heads": {"state": "...", "value": "count, position, visibility ok|obstructed"},
+   "G8_vms_sign": {"state": "..."},
+   "G9_enforcement_camera": {"state": "..."}
+ },
+ "kerbside_safety": {
+   "H1_on_street_parking": {"state": "...", "value": "none|parallel|angled|perpendicular, which side"},
+   "H3_parked_now": {"state": "...", "value": "instant count by class, this frame only"},
+   "H5_parking_illegal_zone": {"state": "...", "value": "on carriageway|footpath|crosswalk|none"},
+   "H7_stalls_hawkers": {"state": "...", "value": "count, on carriageway|footpath|service_road"},
+   "H9_offstreet_parking_access": {"state": "..."},
+   "I1_speed_breaker": {"state": "...", "value": "present, marked y/n, signed y/n"},
+   "I2_crash_barrier": {"state": "..."},
+   "I3_bollards_delineators": {"state": "..."},
+   "I4_median_fence": {"state": "..."},
+   "I5_workzone_barricades": {"state": "...", "value": "formal|informal_ad_barricades"},
+   "I6_street_lighting": {"state": "...", "value": "pole type, spacing hint"},
+   "I7_high_mast": {"state": "..."}
+ },
+ "pavement_visibility": {
+   "J1_surface_type": {"state": "...", "value": "bituminous|concrete|paver"},
+   "J2_surface_defects": {"state": "...", "value": "potholes|cracks|ruts|patches|edge_break which seen"},
+   "J3_utility_covers": {"state": "...", "value": "count visible, flush|raised"},
+   "J4_drain_inlets": {"state": "..."},
+   "J5_waterlogging": {"state": "..."},
+   "K2_sight_obstructions": {"state": "...", "value": "parked|hoardings|stalls|vegetation|piers which seen"},
+   "K5_visibility_condition": {"state": "...", "value": "haze|glare|night|clear"},
+   "M1_overhead_cables_poles": {"state": "...", "value": "count, in_carriageway y/n"},
+   "M2_billboards": {"state": "...", "value": "count, position"},
+   "M3_trees": {"state": "...", "value": "count, encroaching y/n"},
+   "M4_boundary_walls": {"state": "..."}
+ },
+ "gcp_candidates": [{"x": 0, "y": 0, "kind": "lane_marking_corner|crosswalk_corner|road_edge|kerb|pole_base|building_corner|manhole|other", "desc": "short", "confidence": "high|medium|low"}],
+ "traffic_snapshot": {
+   "vehicles_visible": {"car": 0, "bus_or_truck": 0, "auto_rickshaw": 0, "two_wheeler": 0, "cycle": 0, "pedestrians": 0},
+   "current_density": "free_flow|moderate|congested|jammed"
+ },
+ "notes": "free text: anything frame-specific that parameters miss (construction, processions, flooding)"
+}
+
+Rules:
+- Every exported item uses EXACTLY the key names above with its (state, value, confidence?) envelope.
+- 6-10 gcp_candidates, well spread, only FIXED permanent features (never vehicles/people),
+  prefer the bottom half of frame. Pixel coords relative to THIS image's actual width/height.
+- traffic_snapshot describes ONLY this instant.
+- "absent" is a strong claim: only when the camera plainly covers that spot and it is empty.
+  When in doubt between absent and not_visible -> not_visible.
+- JSON only. Start with '{' and end with '}'.

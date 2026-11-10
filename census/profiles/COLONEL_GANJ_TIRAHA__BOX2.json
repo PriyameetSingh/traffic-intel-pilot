@@ -1,0 +1,130 @@
+{
+  "scene_summary": "Hazy daytime view of a divided commercial street with a planted median, service lane, zebra crossing and mixed traffic including a car, auto-rickshaw, motorcycles and a cycle rickshaw.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 255,
+      "y": 1000,
+      "kind": "crosswalk_corner",
+      "desc": "near-left zebra crossing edge at bottom of frame",
+      "confidence": "high"
+    },
+    {
+      "x": 800,
+      "y": 905,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner beside white car stop line",
+      "confidence": "high"
+    },
+    {
+      "x": 1110,
+      "y": 940,
+      "kind": "crosswalk_corner",
+      "desc": "mid zebra stripe corner on crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 1450,
+      "y": 1000,
+      "kind": "crosswalk_corner",
+      "desc": "right-side zebra stripe corner near bottom",
+      "confidence": "medium"
+    },
+    {
+      "x": 545,
+      "y": 560,
+      "kind": "kerb",
+      "desc": "planted median kerb corner by parked white SUV",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 465,
+      "kind": "kerb",
+      "desc": "median nose kerb adjacent to auto-rickshaw",
+      "confidence": "medium"
+    },
+    {
+      "x": 1760,
+      "y": 595,
+      "kind": "pole_base",
+      "desc": "pole/tree base on right footpath edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 185,
+      "y": 200,
+      "kind": "building_corner",
+      "desc": "pharmacy building corner on left service lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 1180,
+      "y": 285,
+      "kind": "road_edge",
+      "desc": "far median/road edge near distant white car",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:37 ; From Bakarmandi"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 4,
+      "cycle": 2,
+      "pedestrians": 4
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed landmarks (zebra corners, planted median kerb, pole and building bases) are well spread across the frame, though haze slightly softens far-field points.",
+  "_camera_id": "cmty6iaa9002ao3fizsvsrxdt",
+  "_camera_name": "COLONEL GANJ TIRAHA _BOX2",
+  "_lat": "26.477667",
+  "_lng": "80.335778",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "COLONEL_GANJ_TIRAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:20:06+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4126,
+    "prompt_tokens": 3498,
+    "total_tokens": 7624
+  }
+}

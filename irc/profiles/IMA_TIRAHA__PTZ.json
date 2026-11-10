@@ -1,0 +1,362 @@
+{
+ "camera": "IMA_TIRAHA__PTZ",
+ "capture_time": "2026-10-23T11:27:17.577062+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-23-2026 Fri 11:29:57",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "other"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 1,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "not_visible"
+   },
+   "A7_channelised": {
+    "state": "not_visible"
+   },
+   "A8_grade_separated": {
+    "state": "not_visible"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "commercial",
+    "confidence": "low"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "single road segment visible only as a strip along top of frame",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "low"
+    },
+    "B2_lanes_per_direction": {
+     "state": "not_visible"
+    },
+    "B4_lane_use": {
+     "state": "not_visible"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    },
+    "B9_median_opening": {
+     "state": "not_visible"
+    },
+    "B11_service_road": {
+     "state": "not_visible"
+    },
+    "B12_shoulder": {
+     "state": "not_visible"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "not_visible"
+   },
+   "D3_footpath_surface": {
+    "state": "not_visible"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible"
+   },
+   "D7_crosswalk": {
+    "state": "not_visible"
+   },
+   "D8_crosswalk_type": {
+    "state": "not_visible"
+   },
+   "D11_crosswalk_condition": {
+    "state": "not_visible"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "not_visible"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible"
+   },
+   "D17_ped_railing": {
+    "state": "not_visible"
+   },
+   "D19_furniture_obstructing": {
+    "state": "not_visible"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible"
+   },
+   "E6_metro_access": {
+    "state": "not_visible"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "not_visible"
+   },
+   "F2_lane_lines": {
+    "state": "not_visible"
+   },
+   "F3_edge_lines": {
+    "state": "not_visible"
+   },
+   "F4_no_overtaking_double": {
+    "state": "not_visible"
+   },
+   "F5_stop_line": {
+    "state": "not_visible"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible"
+   },
+   "F8_hatch_chevron": {
+    "state": "not_visible"
+   },
+   "F9_direction_arrows": {
+    "state": "not_visible"
+   },
+   "F10_word_messages": {
+    "state": "not_visible"
+   },
+   "F11_kerb_painting": {
+    "state": "not_visible"
+   },
+   "F12_parking_bays": {
+    "state": "not_visible"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "not_visible"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "not_visible"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "not_visible"
+   },
+   "F16_speed_hump_marking": {
+    "state": "not_visible"
+   },
+   "F17_keep_clear_box": {
+    "state": "not_visible"
+   },
+   "F18_object_markers": {
+    "state": "not_visible"
+   },
+   "F19_colour_correct": {
+    "state": "not_visible"
+   },
+   "F20_overall_condition": {
+    "state": "not_visible"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible"
+   },
+   "G3_direction_gantry": {
+    "state": "not_visible"
+   },
+   "G4_sign_visibility": {
+    "state": "not_visible"
+   },
+   "G5_sign_condition": {
+    "state": "not_visible"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible"
+   },
+   "G8_vms_sign": {
+    "state": "not_visible"
+   },
+   "G9_enforcement_camera": {
+    "state": "not_visible"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, far edge of visible strip",
+    "confidence": "low"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "two_wheeler:2, car:1",
+    "confidence": "low"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "not_visible"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "1, on footpath",
+    "confidence": "low"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "not_visible"
+   },
+   "I2_crash_barrier": {
+    "state": "not_visible"
+   },
+   "I3_bollards_delineators": {
+    "state": "not_visible"
+   },
+   "I4_median_fence": {
+    "state": "not_visible"
+   },
+   "I5_workzone_barricades": {
+    "state": "not_visible"
+   },
+   "I6_street_lighting": {
+    "state": "not_visible"
+   },
+   "I7_high_mast": {
+    "state": "not_visible"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "med"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches",
+    "confidence": "low"
+   },
+   "J3_utility_covers": {
+    "state": "not_visible"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "not_visible"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked",
+    "confidence": "low"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "med"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "not_visible"
+   },
+   "M2_billboards": {
+    "state": "not_visible"
+   },
+   "M3_trees": {
+    "state": "not_visible"
+   },
+   "M4_boundary_walls": {
+    "state": "not_visible"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.018,
+    "y": 0.1,
+    "kind": "building_corner",
+    "desc": "shop/structure corner at top-left edge of frame",
+    "confidence": "low"
+   },
+   {
+    "x": 0.246,
+    "y": 0.172,
+    "kind": "other",
+    "desc": "dark pothole/repair spot on carriageway",
+    "confidence": "low"
+   },
+   {
+    "x": 0.505,
+    "y": 0.11,
+    "kind": "other",
+    "desc": "edge of large dark oil/wet patch on road",
+    "confidence": "low"
+   },
+   {
+    "x": 0.682,
+    "y": 0.06,
+    "kind": "other",
+    "desc": "dark stain on road beside parked two-wheelers",
+    "confidence": "low"
+   },
+   {
+    "x": 0.168,
+    "y": 0.158,
+    "kind": "other",
+    "desc": "white mark/debris on ground near blue barrels",
+    "confidence": "low"
+   },
+   {
+    "x": 0.372,
+    "y": 0.163,
+    "kind": "other",
+    "desc": "small dark spot on carriageway surface",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 2,
+    "cycle": 0,
+    "pedestrians": 3
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Frame is largely unusable: lower ~75% is blocked by a foreground occlusion (vertical grey/beige/coloured panels \u2014 ambiguous whether a close wall/hoarding or a digital privacy mask/corruption; flagged as issue 'other'). Only a narrow strip of bituminous carriageway is visible along the top. Visible: two parked two-wheelers and a partial light-coloured vehicle at top edge, a pedestrian in pink bending near blue water barrels at left (possible informal water-vending activity), legs of two more pedestrians at top edge, dark oil/wet patches and patch repairs on the surface, and a loose black cable/wire lying on the ground near the pedestrian. Junction geometry, markings, signs, signals and footpaths cannot be assessed from this frame."
+ }
+}

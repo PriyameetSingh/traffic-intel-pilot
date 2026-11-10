@@ -1,0 +1,121 @@
+{
+  "scene_summary": "Daytime fixed-camera view of an office gate parking apron with many parked two-wheelers, one white SUV in the foreground and several people standing near a stair core.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "other",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "good",
+    "issues": [
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 835,
+      "y": 730,
+      "kind": "manhole",
+      "desc": "circular manhole cover mid-apron",
+      "confidence": "high"
+    },
+    {
+      "x": 266,
+      "y": 1018,
+      "kind": "pole_base",
+      "desc": "foreground grey pole base at left edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 326,
+      "y": 712,
+      "kind": "kerb",
+      "desc": "circular brick planter kerb on left",
+      "confidence": "medium"
+    },
+    {
+      "x": 704,
+      "y": 486,
+      "kind": "building_corner",
+      "desc": "base of portrait pillar at stair core",
+      "confidence": "medium"
+    },
+    {
+      "x": 884,
+      "y": 398,
+      "kind": "building_corner",
+      "desc": "staircase lower landing corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1654,
+      "y": 674,
+      "kind": "pole_base",
+      "desc": "right shelter support post base",
+      "confidence": "medium"
+    },
+    {
+      "x": 1818,
+      "y": 392,
+      "kind": "building_corner",
+      "desc": "right block wall corner by tree",
+      "confidence": "low"
+    },
+    {
+      "x": 58,
+      "y": 706,
+      "kind": "other",
+      "desc": "yellow gate fence corner far left",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "institutional",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:20 ; Zone-2 Office Gate"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 15,
+      "cycle": 0,
+      "pedestrians": 6
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed landmarks (manhole, pole bases, stair/planter corners) exist but there are no lane markings and a large foreground vehicle limits usable road-plane span.",
+  "_camera_id": "cmty6kbeu007ro3fi3mujzcwn",
+  "_camera_name": "KMC ZONAL - 2 OFFICE _BOX1",
+  "_lat": "26.420326",
+  "_lng": "80.374943",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KMC_ZONAL_-_2_OFFICE__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:45:15+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3591,
+    "prompt_tokens": 3498,
+    "total_tokens": 7089
+  }
+}

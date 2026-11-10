@@ -1,0 +1,8 @@
+{
+ "camera": "SARSAIYA_GHAT_CHOURAHA__BOX2",
+ "capture_time": "2026-10-23T11:28:36.711756+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "ures? The rule says omit unknown (undecidable). Many of my \"absent\" calls are decidable (the spot is visible and empty). Tactile paving is specifically hard to see even when present (small tiles), so it's \"unknown\" \u2192 omit. OK, omit D6.\n\nD15 ped_signal: no ped signal. state \"absent\", value \"none\" (using none since enum lacks negative). Actually D15 value enum: \"present, countdown yes|no, push_button yes|no\". If absent, value \"none\". I'll set value \"none\". Fine.\n\nE2 bus_stop: absent, value \"none\". E3 state absent. E5 absent. E6 absent.\n\nF9 direction arrows: absent, value \"none\". F10 absent value"
+}

@@ -1,0 +1,119 @@
+{
+  "scene_summary": "Elevated view of a divided urban arterial with a concrete median barrier and a zebra crossing, showing auto-rickshaws and motorcycles in daytime traffic.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "steep",
+    "ground_plane_share": 0.92,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 712,
+      "y": 1055,
+      "kind": "kerb",
+      "desc": "median barrier base at bottom edge",
+      "confidence": "high"
+    },
+    {
+      "x": 742,
+      "y": 815,
+      "kind": "kerb",
+      "desc": "median barrier segment joint",
+      "confidence": "high"
+    },
+    {
+      "x": 762,
+      "y": 585,
+      "kind": "kerb",
+      "desc": "median barrier segment joint",
+      "confidence": "high"
+    },
+    {
+      "x": 782,
+      "y": 360,
+      "kind": "kerb",
+      "desc": "median barrier segment joint",
+      "confidence": "medium"
+    },
+    {
+      "x": 798,
+      "y": 165,
+      "kind": "kerb",
+      "desc": "median barrier nose near crosswalk",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 92,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner left side",
+      "confidence": "medium"
+    },
+    {
+      "x": 1295,
+      "y": 98,
+      "kind": "crosswalk_corner",
+      "desc": "zebra stripe corner right side",
+      "confidence": "medium"
+    },
+    {
+      "x": 250,
+      "y": 585,
+      "kind": "manhole",
+      "desc": "dark circular patch on left carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-23-2026 Fri 11:26:40"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 2,
+      "two_wheeler": 5,
+      "cycle": 0,
+      "pedestrians": 1
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "concrete median barrier and zebra crossing give multiple fixed GCPs spanning the frame",
+  "_camera_id": "cmty6j3fe004eo3firp74ljuq",
+  "_camera_name": "GUMTI NO.5 CHAURAHA _PTZ",
+  "_lat": "26.468944",
+  "_lng": "80.316833",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "GUMTI_NO.5_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-23T12:06:42+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3924,
+    "prompt_tokens": 3498,
+    "total_tokens": 7422
+  }
+}

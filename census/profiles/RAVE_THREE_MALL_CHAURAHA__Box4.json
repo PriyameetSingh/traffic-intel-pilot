@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Elevated fixed camera looks down a sunlit, tree-lined divided urban road with light free-flowing traffic, parked two-wheelers on both edges, political billboards left and stalls right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 905,
+      "y": 1072,
+      "kind": "lane_marking_corner",
+      "desc": "bottom center white lane line end",
+      "confidence": "high"
+    },
+    {
+      "x": 1418,
+      "y": 888,
+      "kind": "lane_marking_corner",
+      "desc": "right lane dashed line segment",
+      "confidence": "medium"
+    },
+    {
+      "x": 1726,
+      "y": 940,
+      "kind": "pole_base",
+      "desc": "tall right pole base at footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 296,
+      "y": 992,
+      "kind": "pole_base",
+      "desc": "left billboard pole base",
+      "confidence": "medium"
+    },
+    {
+      "x": 372,
+      "y": 828,
+      "kind": "kerb",
+      "desc": "left kerb footpath-road junction",
+      "confidence": "medium"
+    },
+    {
+      "x": 1450,
+      "y": 742,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 620,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "left parking bay edge line",
+      "confidence": "low"
+    },
+    {
+      "x": 838,
+      "y": 548,
+      "kind": "building_corner",
+      "desc": "left building corner behind trees",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:22:22 ; From Allenganj"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 5,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 8,
+      "cycle": 0,
+      "pedestrians": 4
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed poles, kerbs, lane markings and a building corner span near-to-far ground plane => high, despite cable occlusion.",
+  "_camera_id": "cmty6lqog00buo3fin2znypzq",
+  "_camera_name": "RAVE THREE MALL CHAURAHA _Box4",
+  "_lat": "26.490528",
+  "_lng": "80.327722",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAVE_THREE_MALL_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-21T14:07:22+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3813,
+    "prompt_tokens": 3498,
+    "total_tokens": 7311
+  }
+}

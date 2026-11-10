@@ -1,0 +1,8 @@
+{
+ "camera": "GUTAIYA_CROSSING_TIRAHA__BOX1",
+ "capture_time": "2026-10-23T11:26:47.530748+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "\n\n- I4_median_fence: state only. YES \u2014 there's a chain-link fence on the median (left side, separating median from left carriageway). state \"present\" confidence high/med. This is clearly visible (the chain-link fence with orange posts running along the left). I'll say present med-high. Set confidence \"high\"? The fence is clearly visible. But is it a \"median fence\"? It's on the edge of the median/verge. I'll say present confidence \"med\" (it appears to be a median/verge fence). Actually it's quite clearly a fence along the median. confidence high. I'll use \"med\" to be safe (function inferred). H"
+}

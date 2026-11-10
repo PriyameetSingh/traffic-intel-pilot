@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Busy divided urban commercial arterial with mixed traffic (cars, autos, two-wheelers, trucks) and an overloaded truck stopped on the near carriageway, viewed from a pole-mounted camera.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.7,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 883,
+      "y": 678,
+      "kind": "other",
+      "desc": "red-white delineator bollard base at median nose",
+      "confidence": "high"
+    },
+    {
+      "x": 968,
+      "y": 655,
+      "kind": "pole_base",
+      "desc": "central utility pole base on median (Kanta sign)",
+      "confidence": "high"
+    },
+    {
+      "x": 1008,
+      "y": 1075,
+      "kind": "kerb",
+      "desc": "right edge of striped concrete median at frame bottom",
+      "confidence": "medium"
+    },
+    {
+      "x": 360,
+      "y": 1075,
+      "kind": "kerb",
+      "desc": "left edge of striped concrete median at frame bottom",
+      "confidence": "medium"
+    },
+    {
+      "x": 595,
+      "y": 840,
+      "kind": "road_edge",
+      "desc": "white edge line along median on near carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1235,
+      "y": 700,
+      "kind": "lane_marking_corner",
+      "desc": "end of faint white lane divider beside white sedan",
+      "confidence": "low"
+    },
+    {
+      "x": 1415,
+      "y": 628,
+      "kind": "road_edge",
+      "desc": "right carriageway paved edge meeting dirt shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 170,
+      "y": 600,
+      "kind": "pole_base",
+      "desc": "left-side utility pole base behind stalls",
+      "confidence": "low"
+    },
+    {
+      "x": 1878,
+      "y": 352,
+      "kind": "building_corner",
+      "desc": "fixed roadside poster board corner on right edge",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:08 | From Govind Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 14,
+      "bus_or_truck": 7,
+      "auto_rickshaw": 6,
+      "two_wheeler": 10,
+      "cycle": 3,
+      "pedestrians": 10
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Many fixed landmarks (striped concrete median, pole bases, delineator, road edges) span near-to-far giving strong GCP coverage.",
+  "_camera_id": "cmty6i2gg001ho3fiozoue5pd",
+  "_camera_name": "BARRA BYPAS CHAURAHA _BOX1",
+  "_lat": "26.427605",
+  "_lng": "80.306416",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BARRA_BYPAS_CHAURAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:15:58+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7483,
+    "prompt_tokens": 3498,
+    "total_tokens": 10981
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "camera": "BHAIRO_GHAT_KHALASI_LINE__BOX1",
+ "capture_time": "2026-10-16T16:02:13.813022+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " stained patch/shoulder (fixed edge). low-medium. The right edge is where the road meets the dirt/wall; around (1500, 800) there's the edge near the dark patch. kind \"road_edge\". low.\n  g5: (1690, 470) building_corner \u2014 base of right boundary wall where it meets ground (fixed). medium. (y=470 is mid, not bottom half, but it's a good fixed corner.) The instruction prefers bottom half but allows others. \n  g6: (1010, 300) pole_base? No, that's mid-pole. Use the signal-head pole: the vertical signal pole (right) at x\u22481280; a fixed point where the signal head bracket meets the pole ~ (1280, 320) \u2014"
+}

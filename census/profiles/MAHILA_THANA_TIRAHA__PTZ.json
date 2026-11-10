@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Elevated pole camera looks along a sunlit urban carriageway with a cyclist mid-road, parked vehicles on the right, a zebra crossing and police stop barricades ahead, while the left side is heavily screened by trees and a bannered fence.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1548,
+      "y": 350,
+      "kind": "crosswalk_corner",
+      "desc": "near-left corner of zebra crossing",
+      "confidence": "medium"
+    },
+    {
+      "x": 1885,
+      "y": 402,
+      "kind": "crosswalk_corner",
+      "desc": "far-right end of zebra crossing",
+      "confidence": "low"
+    },
+    {
+      "x": 985,
+      "y": 352,
+      "kind": "road_edge",
+      "desc": "carriageway edge at yellow bollard line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1128,
+      "y": 706,
+      "kind": "kerb",
+      "desc": "footpath kerb corner beside barricade",
+      "confidence": "medium"
+    },
+    {
+      "x": 1430,
+      "y": 770,
+      "kind": "road_edge",
+      "desc": "right carriageway edge line in shadow",
+      "confidence": "low"
+    },
+    {
+      "x": 835,
+      "y": 985,
+      "kind": "pole_base",
+      "desc": "concrete utility pole base behind wires",
+      "confidence": "low"
+    },
+    {
+      "x": 255,
+      "y": 575,
+      "kind": "other",
+      "desc": "fixed metal fence corner carrying banner",
+      "confidence": "medium"
+    },
+    {
+      "x": 365,
+      "y": 285,
+      "kind": "building_corner",
+      "desc": "painted wall corner glimpsed through trees",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:4?:12"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 7,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 1,
+      "two_wheeler": 2,
+      "cycle": 1,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed crosswalk, kerb, bollard line and pole give usable landmarks across the frame, but dense cable occlusion and tree cover on the left cap reliability.",
+  "_camera_id": "cmty6kfil0083o3firl1nhhsq",
+  "_camera_name": "MAHILA THANA TIRAHA _PTZ",
+  "_lat": "26.478526",
+  "_lng": "80.352453",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MAHILA_THANA_TIRAHA__PTZ.jpg",
+  "_captured_at": "2026-10-21T14:00:55+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6488,
+    "prompt_tokens": 3498,
+    "total_tokens": 9986
+  }
+}

@@ -1,0 +1,454 @@
+{
+ "camera": "DAV_COLLEGE_BOX2",
+ "capture_time": "2026-10-23T11:26:21.152749+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "haze",
+   "overlay_text": "From MG College",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "glare",
+    "cable_occlusion",
+    "overgrown"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "T",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 2,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal",
+    "confidence": "high"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false,
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "med"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "main arm receding to upper-right (near edge at bottom)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "med"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "med"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B9_median_opening": {
+     "state": "present",
+     "value": "absent",
+     "confidence": "med"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none",
+     "confidence": "med"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "none",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_left",
+    "confidence": "med"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "med"
+   },
+   "D6_tactile_paving": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "med"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "yes (right/main arm)",
+    "confidence": "med"
+   },
+   "D8_crosswalk_type": {
+    "state": "present",
+    "value": "zebra",
+    "confidence": "med"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "faded",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "present"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles",
+    "confidence": "high"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "absent"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "absent"
+   },
+   "E6_metro_access": {
+    "state": "absent"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "present_faded",
+    "confidence": "low"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "one_side, faded",
+    "confidence": "low"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "present_faded",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "F10_word_messages": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "F11_kerb_painting": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "value": 0,
+    "confidence": "low"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white",
+    "confidence": "med"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "faded, est 60% worn",
+    "confidence": "low"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "obstructed",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "missing",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "1 vehicular 3-aspect head, pole-mounted at junction, amber lit, visibility ok",
+    "confidence": "high"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "absent"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side; also motorcycle on left footpath",
+    "confidence": "med"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car 1 (white SUV); two_wheeler 3 stationary",
+    "confidence": "med"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "footpath",
+    "confidence": "med"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "1 cart with blue drum, on carriageway edge",
+    "confidence": "med"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "value": "absent",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "present"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "formal",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "concrete/steel utility poles, luminaires not clearly distinguishable, spacing irregular",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "cracks, patches, edge_break",
+    "confidence": "med"
+   },
+   "J3_utility_covers": {
+    "state": "absent",
+    "value": 0,
+    "confidence": "low"
+   },
+   "J4_drain_inlets": {
+    "state": "absent"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, hoardings, vegetation",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "glare",
+    "confidence": "med"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "numerous cables (>15) on ~5 poles, in_carriageway n",
+    "confidence": "high"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "2-3 posters/hoardings on right boundary wall",
+    "confidence": "med"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "~5 trees, encroaching y over wires/road edge",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 0.148,
+    "y": 0.705,
+    "kind": "pole_base",
+    "desc": "left tall concrete utility pole base",
+    "confidence": "high"
+   },
+   {
+    "x": 0.256,
+    "y": 0.775,
+    "kind": "pole_base",
+    "desc": "second utility pole concrete footing",
+    "confidence": "high"
+   },
+   {
+    "x": 0.313,
+    "y": 0.808,
+    "kind": "pole_base",
+    "desc": "junction pole base with concrete block",
+    "confidence": "high"
+   },
+   {
+    "x": 0.496,
+    "y": 0.685,
+    "kind": "pole_base",
+    "desc": "traffic signal pole base at road edge",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.56,
+    "y": 0.76,
+    "kind": "road_edge",
+    "desc": "white edge line meets kerb centre",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.835,
+    "y": 0.7,
+    "kind": "crosswalk_corner",
+    "desc": "near corner of faded zebra stripes right arm",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.13,
+    "y": 0.72,
+    "kind": "building_corner",
+    "desc": "red boundary wall base corner left",
+    "confidence": "medium"
+   },
+   {
+    "x": 0.66,
+    "y": 0.985,
+    "kind": "kerb",
+    "desc": "near-side kerb/road edge bottom of frame",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 6,
+    "cycle": 1,
+    "pedestrians": 8
+   },
+   "current_density": "moderate"
+  },
+  "notes": "Timestamp is future-dated (10-23-2026 Fri 11:26:18). A thick horizontal cable/pipe crosses the mid-frame and heavy aerial cable clutter plus strong lower-right sun glare reduce usability. Signal shows amber. A uniformed (likely police) rider sits on a motorcycle parked on the left footpath; a vendor cart with a blue drum stands at the carriageway edge by the white SUV. Orange bollards and red/white barricades line the right edge. Faded zebra stripes on the right arm; no legible regulatory/warning signs; walls carry posters/hoardings; vegetation overhangs wires."
+ }
+}

@@ -1,0 +1,126 @@
+{
+  "scene_summary": "Busy undivided commercial arterial in front of a UPMRC metro station with mixed traffic (buses, cars, autos, two-wheelers, cyclists, pedestrians) and a stall-encroached right footpath under hazy midday sun.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "glare",
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1008,
+      "y": 390,
+      "kind": "building_corner",
+      "desc": "base corner of UPMRC metro station stair block",
+      "confidence": "high"
+    },
+    {
+      "x": 923,
+      "y": 295,
+      "kind": "building_corner",
+      "desc": "UPMRC station structural column base",
+      "confidence": "medium"
+    },
+    {
+      "x": 989,
+      "y": 253,
+      "kind": "pole_base",
+      "desc": "sign pole base at metro entrance",
+      "confidence": "medium"
+    },
+    {
+      "x": 342,
+      "y": 692,
+      "kind": "road_edge",
+      "desc": "left carriageway edge / paved shoulder line",
+      "confidence": "medium"
+    },
+    {
+      "x": 216,
+      "y": 1020,
+      "kind": "building_corner",
+      "desc": "left building/pillar base at frame edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1556,
+      "y": 492,
+      "kind": "building_corner",
+      "desc": "permanent shopfront corner on right above stalls",
+      "confidence": "medium"
+    },
+    {
+      "x": 1406,
+      "y": 577,
+      "kind": "kerb",
+      "desc": "right-side kerb at edge of stall/auto area",
+      "confidence": "low"
+    },
+    {
+      "x": 1809,
+      "y": 534,
+      "kind": "pole_base",
+      "desc": "utility pole base on right footpath",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "metro_work",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 WED 12:22:22 ; bottom-right partially occluded: 'From ... Chauraha'"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 4,
+      "auto_rickshaw": 2,
+      "two_wheeler": 6,
+      "cycle": 2,
+      "pedestrians": 8
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple permanent landmarks (UPMRC station, poles, building corners) are spread across a near-to-far span, though painted road markings are absent.",
+  "_camera_id": "cmty6sgp1000no3qahf1qv6me",
+  "_camera_name": "RAWATPUR TIRAHA _BOX1",
+  "_lat": "26.483536",
+  "_lng": "80.298795",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAWATPUR_TIRAHA__BOX1.jpg",
+  "_captured_at": "2026-10-21T14:08:54+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 7763,
+    "prompt_tokens": 4877,
+    "total_tokens": 12640
+  }
+}

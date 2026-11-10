@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Hazy late-afternoon view over Rupam Chauraha, a busy undivided commercial junction with mixed auto-rickshaw, two-wheeler, car and pedestrian traffic and shop-front encroachment on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 612,
+      "y": 1052,
+      "kind": "crosswalk_corner",
+      "desc": "faded zebra block bottom-center-left",
+      "confidence": "low"
+    },
+    {
+      "x": 1216,
+      "y": 1004,
+      "kind": "crosswalk_corner",
+      "desc": "faded zebra/stop-line block bottom-center",
+      "confidence": "medium"
+    },
+    {
+      "x": 1438,
+      "y": 982,
+      "kind": "lane_marking_corner",
+      "desc": "white road marking bottom-right",
+      "confidence": "low"
+    },
+    {
+      "x": 1602,
+      "y": 828,
+      "kind": "pole_base",
+      "desc": "sign pole base by Sartaj store board",
+      "confidence": "medium"
+    },
+    {
+      "x": 1348,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "right carriageway edge by parked silver SUV",
+      "confidence": "medium"
+    },
+    {
+      "x": 1268,
+      "y": 548,
+      "kind": "building_corner",
+      "desc": "corner of Hill Academy notice wall",
+      "confidence": "medium"
+    },
+    {
+      "x": 846,
+      "y": 176,
+      "kind": "building_corner",
+      "desc": "brick pillar/building corner top-center",
+      "confidence": "medium"
+    },
+    {
+      "x": 902,
+      "y": 452,
+      "kind": "manhole",
+      "desc": "dark rectangular patch/manhole mid-road",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:03:45 ; From Rupam Chauraha"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 4,
+      "two_wheeler": 12,
+      "cycle": 3,
+      "pedestrians": 12
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed landmarks (poles, building corners, kerb) with good near-to-far span, but faded road markings and hazy low contrast keep it below high.",
+  "_camera_id": "cmty6jcrn0055o3fig8x6h71y",
+  "_camera_name": "HALIM COLLEGE CHAURAHA _BOX1",
+  "_lat": "26.465886",
+  "_lng": "80.336454",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HALIM_COLLEGE_CHAURAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:33:24+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5616,
+    "prompt_tokens": 3498,
+    "total_tokens": 9114
+  }
+}

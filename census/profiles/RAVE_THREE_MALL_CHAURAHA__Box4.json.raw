@@ -1,0 +1,28 @@
+ose "high" with reason noting fixed landmarks + span. Let me reconsider: The bottom half (most important for calibration) is relatively clean (road, vehicles, edge lines, median posts). There are good fixed points (right pole base, kerbs, edge lines). So high is justified. Final: high.
+
+Wait — reconsider mount height and tilt for ground_plane_share. The image: top ~0-30% is trees/sky and far road; the road surface (ground plane) occupies from about y=250 (far) to y=1080 (bottom), but the near ground (road+footpath) is roughly y=450 to 1080 = ~58% of frame. Including footpaths, ground plane share ~0.6. I'll set 0.6.
+
+Let me also reconsider "kind": It's a straight road section with no junction — "mid_block". junction_arms_visible: 0. Good.
+
+lanes_main_carriageway: I'll set 4 (two each direction, divided). But is each direction 2 lanes? The near side (right of median, toward camera) fits the white Renault + scooter side by side = 2 lanes. The far side (left of median, away) fits black SUV + more = 2 lanes. So 4 total. Set 4.
+
+divided: true. median_type: I'll finalize as "kerb"? The red bollards — I think the best enum is actually "kerb" is wrong; these are delineator posts on a painted median. Given the enum lacks "bollards", and there IS a physical separation (posts), the closest physical category that isn't concrete is "kerb". But honestly a row of plastic bollards is closer to "paint" (since they sit on paint and are flexible). I'll make a decision and stop: median_type = "kerb". No — I'll go with "paint" because the actual median is just a painted center line with removable delineator posts; there's no raised kerb or barrier. Hmm but divided=true with median_type paint is a bit contradictory but acceptable (paint-divided). Many divided roads in India are just paint + bollards. I'll set median_type: "paint"? The bollards are quite prominent though. 
+
+Final decision: median_type = "kerb". Rationale: the bollard row functions as a low physical median; among given choices "kerb" best denotes a physical (non-planted, non-concrete-barrier) separator. I'll commit. (If wrong, it's a minor enum mismatch.)
+
+Hmm, I realize I keep flip-flopping. Let me think about what a traffic engineer would call a row of red flexible bollards separating directions: that's a "channelizer" / delineator, not a kerb. If forced into {none, paint, kerb, concrete_barrier, planted}, the most accurate is arguably "paint" (the legal separation is the painted line; bollards are adjunct). But the presence of physical posts means it's more than paint. I'll choose "kerb" as the least-bad physical separator. COMMIT: "kerb".
+
+road_markup_quality: I'll set "faded" (markings present but worn). Actually the visible white lines (edge line right, lane dashes) look reasonably clear in the foreground. I'll set "clear"? The center line under the bollards and lane markings are visible. I'll go "faded" to be safe/honest since Indian road markings are typically worn and here they look moderate. Final: "faded". Hmm, the bottom white transverse line and edge lines look fairly bright. I'll say "clear" for the foreground but overall "faded". Choose "faded".
+
+captured_conditions: time_of_day "day" (16:07, bright). visibility: "clear" (maybe slight haze but generally clear). I'll set "clear". There's some overcast/haze but visibility is good. "clear".
+
+camera_view issues: ["cable_occlusion"]. Also maybe "overgrown" (trees) but they don't block the carriageway. I'll keep ["cable_occlusion"]. Could add "other" for the large temporary banner occluding left footpath, but banner doesn't block road. Keep ["cable_occlusion"].
+
+usability_for_analytics: "good".
+
+Now assemble JSON strictly. Ensure numbers are numbers, booleans booleans. gcp x,y integers.
+
+Let me finalize vehicle counts to be consistent and defensible:
+- car: 12
+- bus_or_truck: 1 (I'll count the green covered vehicle as a small goods carrier? It's ambiguous. Safer: bus_or_truck: 0, auto_rickshaw: 1.) I'll set bus_or_truck: 0.
+ 

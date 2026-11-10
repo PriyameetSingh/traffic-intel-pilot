@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of a busy divided urban chauraha approach at Lal Imli with a planted median, an amber traffic signal, moving cars and many two-wheelers, and a heavily parked/encroached commercial edge on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": [
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 958,
+      "y": 705,
+      "kind": "pole_base",
+      "desc": "traffic signal pole concrete footing at median nose",
+      "confidence": "high"
+    },
+    {
+      "x": 905,
+      "y": 815,
+      "kind": "kerb",
+      "desc": "concrete median nose/kerb at bottom center",
+      "confidence": "high"
+    },
+    {
+      "x": 760,
+      "y": 470,
+      "kind": "kerb",
+      "desc": "black-yellow striped planted median kerb mid-frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 300,
+      "kind": "kerb",
+      "desc": "median kerb farther up the left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1185,
+      "y": 735,
+      "kind": "crosswalk_corner",
+      "desc": "faded zebra/stop-line corner near right lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 1430,
+      "y": 800,
+      "kind": "road_edge",
+      "desc": "right carriageway edge by service lane",
+      "confidence": "low"
+    },
+    {
+      "x": 300,
+      "y": 985,
+      "kind": "road_edge",
+      "desc": "bottom-left main carriageway edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1815,
+      "y": 270,
+      "kind": "building_corner",
+      "desc": "shopfront building corner on right side",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:39 ; From Lal Imli"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 1,
+      "two_wheeler": 16,
+      "cycle": 1,
+      "pedestrians": 8
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Enough fixed landmarks (signal pole base, planted median kerb, faded crosswalk, building corners) well spread across a clear ground plane give good span for homography.",
+  "_camera_id": "cmty6ibud002fo3fic7t3yrja",
+  "_camera_name": "COLONEL GANJ TIRAHA _Box4",
+  "_lat": "26.477667",
+  "_lng": "80.335778",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "COLONEL_GANJ_TIRAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T17:20:52+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5161,
+    "prompt_tokens": 3498,
+    "total_tokens": 8659
+  }
+}

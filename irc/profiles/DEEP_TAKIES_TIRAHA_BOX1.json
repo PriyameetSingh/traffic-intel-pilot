@@ -1,0 +1,8 @@
+{
+ "camera": "DEEP_TAKIES_TIRAHA_BOX1",
+ "capture_time": "2026-10-16T16:03:03.797243+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "d_view\": {\n   \"A1_junction_type\": {\"state\": \"present\", \"value\": \"4-arm\", \"confidence\": \"low\"},\n   \"A2_arms_visible\": {\"state\": \"present\", \"value\": 3, \"confidence\": \"med\"},\n   \"A6_control\": {\"state\": \"present\", \"value\": \"signal\", \"confidence\": \"high\"},\n   \"A7_channelised\": {\"state\": \"present\", \"value\": true, \"confidence\": \"med\"},\n   \"A8_grade_separated\": {\"state\": \"present\", \"value\": \"none\", \"confidence\": \"high\"},\n   \"A11_land_use\": {\"state\": \"present\", \"value\": \"commercial\", \"confidence\": \"med\"}\n },\n \"arm_items\": [\n   {\"arm_label\": \"main divided road (left carriageway away/stopped, right carri"
+}

@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime elevated view of an undivided urban commercial street with a parked blue car, two two-wheelers and several pedestrians near the far side.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.85,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1511,
+      "y": 1072,
+      "kind": "pole_base",
+      "desc": "signboard pole base at bottom-right",
+      "confidence": "high"
+    },
+    {
+      "x": 688,
+      "y": 1058,
+      "kind": "kerb",
+      "desc": "concrete kerb/road-edge corner bottom-center",
+      "confidence": "medium"
+    },
+    {
+      "x": 1175,
+      "y": 925,
+      "kind": "road_edge",
+      "desc": "right carriageway edge mid-lower",
+      "confidence": "medium"
+    },
+    {
+      "x": 1545,
+      "y": 650,
+      "kind": "road_edge",
+      "desc": "right footpath kerb line mid-frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 1835,
+      "y": 300,
+      "kind": "kerb",
+      "desc": "right footpath edge upper frame",
+      "confidence": "low"
+    },
+    {
+      "x": 604,
+      "y": 152,
+      "kind": "pole_base",
+      "desc": "vertical street pole base near top-center",
+      "confidence": "medium"
+    },
+    {
+      "x": 462,
+      "y": 168,
+      "kind": "kerb",
+      "desc": "left raised platform/footpath edge by parked car",
+      "confidence": "medium"
+    },
+    {
+      "x": 238,
+      "y": 118,
+      "kind": "building_corner",
+      "desc": "shopfront corner top-left",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:22:15 | To Taatmill"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 7
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Clear view with several fixed poles, kerbs and a signboard spanning the frame, but no painted lane markings so GCPs rely on kerb edges.",
+  "_camera_id": "cmty6lmjj00bjo3fipz1riifx",
+  "_camera_name": "RAMA DEVI CHAURAHA_BOX1",
+  "_lat": "26.411556",
+  "_lng": "80.38675",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAMA_DEVI_CHAURAHA_BOX1.jpg",
+  "_captured_at": "2026-10-21T14:07:14+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4958,
+    "prompt_tokens": 3498,
+    "total_tokens": 8456
+  }
+}

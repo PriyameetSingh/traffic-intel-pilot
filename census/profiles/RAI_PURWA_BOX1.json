@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime commercial street with a blue truck passing, several parked two-wheelers and encroaching roadside stalls on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.9,
+    "usability_for_analytics": "good",
+    "issues": [
+      "glare",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1422,
+      "y": 905,
+      "kind": "pole_base",
+      "desc": "concrete base of sign/utility pole on right",
+      "confidence": "high"
+    },
+    {
+      "x": 1405,
+      "y": 985,
+      "kind": "kerb",
+      "desc": "edge of raised concrete platform around pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 1765,
+      "y": 835,
+      "kind": "building_corner",
+      "desc": "base of permanent shop post at right edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1180,
+      "y": 770,
+      "kind": "road_edge",
+      "desc": "right carriageway edge where scooter parking begins",
+      "confidence": "low"
+    },
+    {
+      "x": 620,
+      "y": 1010,
+      "kind": "road_edge",
+      "desc": "bottom edge of carriageway in tree shadow",
+      "confidence": "low"
+    },
+    {
+      "x": 365,
+      "y": 185,
+      "kind": "building_corner",
+      "desc": "corner of left roadside shop structure",
+      "confidence": "medium"
+    },
+    {
+      "x": 1835,
+      "y": 255,
+      "kind": "building_corner",
+      "desc": "right shop front corner under yellow tarp",
+      "confidence": "medium"
+    },
+    {
+      "x": 1075,
+      "y": 300,
+      "kind": "road_edge",
+      "desc": "left edge of paved carriageway near truck path",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:22:04; From Sangeet Talkies"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 0,
+      "two_wheeler": 6,
+      "cycle": 0,
+      "pedestrians": 4
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Usable elevated view with pole bases and building corners, but no lane markings and right side heavily encroached/occluded.",
+  "_camera_id": "cmty6lghd00azo3fi84jln7e8",
+  "_camera_name": "RAI PURWA_BOX1",
+  "_lat": "26.459578",
+  "_lng": "80.328265",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAI_PURWA_BOX1.jpg",
+  "_captured_at": "2026-10-21T14:06:00+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3358,
+    "prompt_tokens": 3498,
+    "total_tokens": 6856
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "scene_summary": "Daytime elevated view of a busy undivided commercial arterial with two-wheeler/auto traffic flowing and a temporary red-and-cream event pandal encroaching the right edge where a crowd is gathered.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 4,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.7,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 706,
+      "y": 392,
+      "kind": "pole_base",
+      "desc": "utility pole with transformer/electrical box at right edge of carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 204,
+      "y": 282,
+      "kind": "pole_base",
+      "desc": "CEAT shop signboard pole base on left verge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1188,
+      "y": 214,
+      "kind": "building_corner",
+      "desc": "permanent shop building corner behind tent under Shri signboard",
+      "confidence": "medium"
+    },
+    {
+      "x": 905,
+      "y": 713,
+      "kind": "manhole",
+      "desc": "small round manhole cover mid-right carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 648,
+      "y": 1008,
+      "kind": "other",
+      "desc": "dark rectangular asphalt patch/pothole bottom centre of lane",
+      "confidence": "low"
+    },
+    {
+      "x": 424,
+      "y": 376,
+      "kind": "lane_marking_corner",
+      "desc": "intersection of dashed centre line and lane line mid-road",
+      "confidence": "medium"
+    },
+    {
+      "x": 814,
+      "y": 358,
+      "kind": "kerb",
+      "desc": "kerb/road edge at start of right side parking bay",
+      "confidence": "medium"
+    },
+    {
+      "x": 1578,
+      "y": 652,
+      "kind": "road_edge",
+      "desc": "right carriageway edge where footpath meets asphalt near tent line",
+      "confidence": "low"
+    },
+    {
+      "x": 338,
+      "y": 548,
+      "kind": "lane_marking_corner",
+      "desc": "worn lane marking edge just left of foreground auto-rickshaw",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:54 ; 2040_171"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 2,
+      "two_wheeler": 14,
+      "cycle": 2,
+      "pedestrians": 9
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear elevated view with multiple permanent GCPs (pole bases, building corner, manholes, road edges) spanning near-to-far road; only minor cable occlusion and a temporary tent on the right.",
+  "_camera_id": "cmty6jvrc006eo3fiwkk8xgmx",
+  "_camera_name": "KABADI CHAURAHA_PTZ",
+  "_lat": "26.464519",
+  "_lng": "80.311614",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "KABADI_CHAURAHA_PTZ.jpg",
+  "_captured_at": "2026-10-16T17:40:08+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6597,
+    "prompt_tokens": 3498,
+    "total_tokens": 10095
+  }
+}

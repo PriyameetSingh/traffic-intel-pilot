@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Busy four-arm chauraha beneath the overhead '1857 KANHPUR / GREEN PARK' sign, with mixed traffic, vendor-encroached footpaths and clear daylight.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 4,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1452,
+      "y": 740,
+      "kind": "pole_base",
+      "desc": "black pole base at right footpath edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1812,
+      "y": 1008,
+      "kind": "building_corner",
+      "desc": "bottom corner of shop rolling shutter, far right",
+      "confidence": "high"
+    },
+    {
+      "x": 1568,
+      "y": 880,
+      "kind": "building_corner",
+      "desc": "concrete gate pillar with pasted posters",
+      "confidence": "medium"
+    },
+    {
+      "x": 1088,
+      "y": 548,
+      "kind": "pole_base",
+      "desc": "tall street-light pole base mid-junction",
+      "confidence": "low"
+    },
+    {
+      "x": 286,
+      "y": 604,
+      "kind": "kerb",
+      "desc": "corner of raised left footpath platform",
+      "confidence": "medium"
+    },
+    {
+      "x": 40,
+      "y": 706,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at frame border",
+      "confidence": "low"
+    },
+    {
+      "x": 1338,
+      "y": 726,
+      "kind": "kerb",
+      "desc": "right footpath kerb where it meets carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1240,
+      "y": 418,
+      "kind": "building_corner",
+      "desc": "base of overhead sign gantry column right side",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "1857 KANHPUR; GREEN PARK; Hindi signboards; camera channel '6'"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 4,
+      "two_wheeler": 4,
+      "cycle": 1,
+      "pedestrians": 20
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear elevated view spanning the junction with several fixed landmarks (gantry columns, poles, shop and shutter corners, kerbs) => high.",
+  "_camera_id": "cmty6lla000bho3fizhzjb7dh",
+  "_camera_name": "RAMA DEVI CHAURAHA_PTZ",
+  "_lat": "26.411556",
+  "_lng": "80.38675",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAMA_DEVI_CHAURAHA_PTZ.jpg",
+  "_captured_at": "2026-10-21T14:07:41+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5262,
+    "prompt_tokens": 3498,
+    "total_tokens": 8760
+  }
+}

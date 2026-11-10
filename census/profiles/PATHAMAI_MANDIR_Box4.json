@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime view of a busy commercial chauraha approach with a large Ramlila/Dussehra banner overhead, a poster-covered pillar occluding the center, shops on the left and a few two-wheelers and pedestrians on an unmarked undivided road.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.5,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1178,
+      "y": 590,
+      "kind": "pole_base",
+      "desc": "brown utility pole base at road edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1040,
+      "y": 768,
+      "kind": "other",
+      "desc": "base of fixed optician signboard",
+      "confidence": "medium"
+    },
+    {
+      "x": 575,
+      "y": 838,
+      "kind": "kerb",
+      "desc": "green shop platform front corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 862,
+      "kind": "building_corner",
+      "desc": "left shop front corner at pavement",
+      "confidence": "medium"
+    },
+    {
+      "x": 470,
+      "y": 905,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at gravel shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 250,
+      "y": 985,
+      "kind": "kerb",
+      "desc": "concrete slab edge at bottom-left pavement",
+      "confidence": "medium"
+    },
+    {
+      "x": 1330,
+      "y": 415,
+      "kind": "building_corner",
+      "desc": "grey roadside booth corner under banner",
+      "confidence": "low"
+    },
+    {
+      "x": 1565,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at shadow line",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-21-2026 Wed 12:21:59 ; Camera 01"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 3,
+      "cycle": 1,
+      "pedestrians": 3
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "usable fixed landmarks (utility pole base, shop corners, signboard) and some span exist, but the central poster pillar, overhead banner and multiple cables occlude much of the junction, so not high.",
+  "_camera_id": "cmty6lmtb00blo3fi9ip6xotd",
+  "_camera_name": "PATHAMAI MANDIR_Box4",
+  "_lat": "26.475833",
+  "_lng": "80.2725",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PATHAMAI_MANDIR_Box4.jpg",
+  "_captured_at": "2026-10-21T14:06:09+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5000,
+    "prompt_tokens": 3498,
+    "total_tokens": 8498
+  }
+}

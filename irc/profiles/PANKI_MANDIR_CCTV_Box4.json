@@ -1,0 +1,8 @@
+{
+ "camera": "PANKI_MANDIR_CCTV_Box4",
+ "capture_time": "2026-10-16T16:07:05.440254+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "onfidence\": \"med\"},\n   \"H5_parking_illegal_zone\": {\"state\": \"present\", \"value\": \"footpath\", \"confidence\": \"med\"},\n   \"H7_stalls_hawkers\": {\"state\": \"present\", \"value\": \"5, on footpath\", \"confidence\": \"med\"},\n   \"H9_offstreet_parking_access\": {\"state\": \"not_visible\"},\n   \"I1_speed_breaker\": {\"state\": \"absent\", \"value\": \"\", \"confidence\": \"med\"},\n   \"I2_crash_barrier\": {\"state\": \"absent\"},\n   \"I3_bollards_delineators\": {\"state\": \"absent\"},\n   \"I4_median_fence\": {\"state\": \"absent\"},\n   \"I5_workzone_barricades\": {\"state\": \"absent\", \"value\": \"\"},\n   \"I6_street_lighting\": {\"state\": \"absent\", \"value\":"
+}

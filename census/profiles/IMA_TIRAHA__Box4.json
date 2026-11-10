@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Elevated fixed camera looks down a busy undivided commercial street arm from Kotwali Chauraha, with mixed auto-rickshaw/two-wheeler traffic, roadside parking and heavy stall encroachment on the left.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 112,
+      "y": 938,
+      "kind": "pole_base",
+      "desc": "large utility pole base at left frame edge",
+      "confidence": "high"
+    },
+    {
+      "x": 585,
+      "y": 985,
+      "kind": "road_edge",
+      "desc": "left carriageway edge in near foreground",
+      "confidence": "medium"
+    },
+    {
+      "x": 1338,
+      "y": 905,
+      "kind": "kerb",
+      "desc": "right kerb/road edge before parked two-wheelers",
+      "confidence": "medium"
+    },
+    {
+      "x": 1452,
+      "y": 690,
+      "kind": "kerb",
+      "desc": "right footpath edge alongside scooter parking",
+      "confidence": "medium"
+    },
+    {
+      "x": 742,
+      "y": 560,
+      "kind": "road_edge",
+      "desc": "left carriageway edge along the stall line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1268,
+      "y": 220,
+      "kind": "building_corner",
+      "desc": "corner of roadside utility cabinet on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1785,
+      "y": 255,
+      "kind": "building_corner",
+      "desc": "corner of right-side shop building with awning",
+      "confidence": "medium"
+    },
+    {
+      "x": 1532,
+      "y": 120,
+      "kind": "building_corner",
+      "desc": "red signboard shop corner on right side",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "From Kotwali Chauraha; 01-01-1970 Thu 00:28:51"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 6,
+      "two_wheeler": 15,
+      "cycle": 2,
+      "pedestrians": 14
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Long in-depth span with permanent pole bases, kerb lines and building corners on both sides gives enough fixed landmarks despite absent lane paint.",
+  "_camera_id": "cmty6jm1r005wo3fi8kna12y1",
+  "_camera_name": "IMA TIRAHA _Box4",
+  "_lat": "26.472905",
+  "_lng": "80.346855",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "IMA_TIRAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T17:38:54+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5334,
+    "prompt_tokens": 3498,
+    "total_tokens": 8832
+  }
+}

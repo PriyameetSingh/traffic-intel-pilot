@@ -1,0 +1,8 @@
+{
+ "camera": "MOTI_JHEEL_CHAURAHA__Box4",
+ "capture_time": "2026-10-16T16:06:23.519590+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "ier shaft x~0.358, y~0.30 (where pier meets median). kind \"building_corner\"/\"other\". med. Actually pier base is better (already #3). Use the pier's front-left vertical edge at a fixed point x~0.36, y~0.28. kind \"other\" desc \"pier corner\". med.\n8. A manhole/utility? none clear. Skip.\n9. The kerb painting stripe boundary (fixed) on the left median kerb: a specific black-yellow stripe corner near x~0.335, y~0.62. kind \"kerb\". med.\n10. Right carriageway edge at frame right? out of frame. \n\nLet me pick 7 solid GCPs, mostly bottom half, fixed:\n- g1: x 0.344, y 0.987, kerb, \"bottom tip of median kerb"
+}

@@ -1,0 +1,118 @@
+{
+  "scene_summary": "Hazy daytime view of a busy undivided commercial street with mixed traffic (cycles, auto-rickshaws, a car and a loaded truck) passing a large Havells billboard, with the right shoulder encroached by debris and parked scooters.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1803,
+      "y": 789,
+      "kind": "pole_base",
+      "desc": "utility pole with posters at right road edge",
+      "confidence": "high"
+    },
+    {
+      "x": 1572,
+      "y": 605,
+      "kind": "road_edge",
+      "desc": "right carriageway edge meeting debris shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 1862,
+      "y": 884,
+      "kind": "kerb",
+      "desc": "lower right paved edge near parked motorcycle",
+      "confidence": "medium"
+    },
+    {
+      "x": 214,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "left carriageway edge by parked auto-rickshaw",
+      "confidence": "medium"
+    },
+    {
+      "x": 1078,
+      "y": 270,
+      "kind": "building_corner",
+      "desc": "lower right corner of fixed Havells billboard",
+      "confidence": "high"
+    },
+    {
+      "x": 232,
+      "y": 270,
+      "kind": "building_corner",
+      "desc": "lower left corner of billboard/shop fascia",
+      "confidence": "medium"
+    },
+    {
+      "x": 1690,
+      "y": 262,
+      "kind": "road_edge",
+      "desc": "top of right debris shoulder at hoarding edge",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:26 | From CTI"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 3,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 2,
+      "two_wheeler": 4,
+      "cycle": 2,
+      "pedestrians": 0
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed billboard corners and a pole base give some landmarks, but there are no lane markings and the right carriageway is heavily occluded by a truck and debris.",
+  "_camera_id": "cmty6l7t900a4o3fiyrpdznbu",
+  "_camera_name": "NAND LAL CHAURAHA_BOX1",
+  "_lat": "26.447417",
+  "_lng": "80.309333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "NAND_LAL_CHAURAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T18:00:34+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5283,
+    "prompt_tokens": 3498,
+    "total_tokens": 8781
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "scene_summary": "Daytime fixed-camera view of a multi-lane carriageway edge where a woman and a crouching child in red stand by the solid edge line as a white hatchback passes on the left.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "poor",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "clear"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.88,
+    "usability_for_analytics": "good",
+    "issues": [
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 350,
+      "y": 545,
+      "kind": "lane_marking_corner",
+      "desc": "near end of foreground dashed lane line",
+      "confidence": "high"
+    },
+    {
+      "x": 788,
+      "y": 322,
+      "kind": "lane_marking_corner",
+      "desc": "far end of same dashed lane line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1136,
+      "y": 158,
+      "kind": "lane_marking_corner",
+      "desc": "end of distant lane dash",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 905,
+      "kind": "road_edge",
+      "desc": "solid white edge line on lower carriageway",
+      "confidence": "high"
+    },
+    {
+      "x": 1015,
+      "y": 690,
+      "kind": "road_edge",
+      "desc": "edge line at eroded asphalt-to-dirt break",
+      "confidence": "high"
+    },
+    {
+      "x": 1235,
+      "y": 540,
+      "kind": "kerb",
+      "desc": "carriageway edge against dirt shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 1435,
+      "y": 395,
+      "kind": "road_edge",
+      "desc": "edge line entering shadowed shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 1640,
+      "y": 1005,
+      "kind": "kerb",
+      "desc": "inner corner of interlocking-paver footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 935,
+      "y": 950,
+      "kind": "manhole",
+      "desc": "small dark road fixture near curb line",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:11"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 0,
+      "cycle": 0,
+      "pedestrians": 3
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear dashed lane lines plus a long solid edge line and footpath corners give well-spread fixed landmarks across the frame in daylight.",
+  "_camera_id": "cmty6jhcp005co3fiukm8cjsc",
+  "_camera_name": "IIT GATE TIRAHA _PTZ",
+  "_lat": "26.510842",
+  "_lng": "80.247086",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "IIT_GATE_TIRAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T17:37:40+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4955,
+    "prompt_tokens": 3498,
+    "total_tokens": 8453
+  }
+}

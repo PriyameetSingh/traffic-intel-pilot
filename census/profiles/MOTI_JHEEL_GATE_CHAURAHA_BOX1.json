@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Elevated view of a divided urban arterial at mid-block with a large central billboard pillar, free-flowing lanes on the left and a congested, parking-lined carriageway on the right.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 6,
+    "divided": true,
+    "median_type": "planted",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "high_mast",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 963,
+      "y": 1005,
+      "kind": "pole_base",
+      "desc": "concrete base of central billboard pillar",
+      "confidence": "high"
+    },
+    {
+      "x": 1188,
+      "y": 1018,
+      "kind": "other",
+      "desc": "front lower edge of billboard footing on median",
+      "confidence": "high"
+    },
+    {
+      "x": 792,
+      "y": 888,
+      "kind": "kerb",
+      "desc": "kerb of planted strip on left side of median",
+      "confidence": "medium"
+    },
+    {
+      "x": 704,
+      "y": 742,
+      "kind": "kerb",
+      "desc": "kerb where median planting meets left carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 1416,
+      "y": 568,
+      "kind": "road_edge",
+      "desc": "yellow edge line beside the auto-rickshaw lane",
+      "confidence": "medium"
+    },
+    {
+      "x": 1838,
+      "y": 350,
+      "kind": "building_corner",
+      "desc": "corner of black metal gate on right boundary",
+      "confidence": "medium"
+    },
+    {
+      "x": 1692,
+      "y": 132,
+      "kind": "building_corner",
+      "desc": "corner where boundary wall meets green signboard",
+      "confidence": "low"
+    },
+    {
+      "x": 540,
+      "y": 462,
+      "kind": "lane_marking_corner",
+      "desc": "end of a dashed lane line on left carriageway",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:00 ; bottom-right 'From \u2026let' partly occluded by a vehicle"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 30,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 6,
+      "cycle": 0,
+      "pedestrians": 7
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed landmarks (billboard pillar base, boundary wall/gate, kerbs) span both carriageways, but the large central billboard occludes the median and parked vehicles hide many kerbs.",
+  "_camera_id": "cmty6l3be009vo3fik065qa3f",
+  "_camera_name": "MOTI JHEEL GATE CHAURAHA_BOX1",
+  "_lat": "26.479118",
+  "_lng": "80.315267",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MOTI_JHEEL_GATE_CHAURAHA_BOX1.jpg",
+  "_captured_at": "2026-10-16T17:56:10+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6299,
+    "prompt_tokens": 3498,
+    "total_tokens": 9797
+  }
+}

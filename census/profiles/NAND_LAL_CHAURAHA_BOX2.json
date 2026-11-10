@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Elevated fixed camera captures a busy divided commercial market street with dense mixed traffic and encroached footpaths.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.62,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 706,
+      "y": 1018,
+      "kind": "pole_base",
+      "desc": "concrete base of central utility pole with yellow-black paint",
+      "confidence": "high"
+    },
+    {
+      "x": 668,
+      "y": 838,
+      "kind": "kerb",
+      "desc": "lower median kerb edge beside pole base",
+      "confidence": "medium"
+    },
+    {
+      "x": 656,
+      "y": 706,
+      "kind": "pole_base",
+      "desc": "cluster of small signposts on median below poster",
+      "confidence": "medium"
+    },
+    {
+      "x": 600,
+      "y": 300,
+      "kind": "pole_base",
+      "desc": "large vertical pole rising from median in mid-frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 1768,
+      "y": 690,
+      "kind": "building_corner",
+      "desc": "right-side shop corner at footpath edge near seated person",
+      "confidence": "medium"
+    },
+    {
+      "x": 1588,
+      "y": 560,
+      "kind": "kerb",
+      "desc": "right footpath kerb beside parked autos and yellow cart",
+      "confidence": "medium"
+    },
+    {
+      "x": 1860,
+      "y": 1008,
+      "kind": "road_edge",
+      "desc": "bottom-right carriageway edge at frame cut-off",
+      "confidence": "low"
+    },
+    {
+      "x": 352,
+      "y": 990,
+      "kind": "road_edge",
+      "desc": "bottom-left carriageway edge near approaching motorcycle",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:06:27; From Chawala Market"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 15,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 10,
+      "two_wheeler": 16,
+      "cycle": 2,
+      "pedestrians": 12
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Multiple fixed poles, median kerb and building corners span near-to-far depths for a stable homography.",
+  "_camera_id": "cmty6l9dy00aao3firnzyu734",
+  "_camera_name": "NAND LAL CHAURAHA_BOX2",
+  "_lat": "26.447417",
+  "_lng": "80.309333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "NAND_LAL_CHAURAHA_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:57:41+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5283,
+    "prompt_tokens": 3498,
+    "total_tokens": 8781
+  }
+}

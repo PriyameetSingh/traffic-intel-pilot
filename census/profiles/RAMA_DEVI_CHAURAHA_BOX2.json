@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime view of a busy undivided commercial street with moving traffic on the main carriageway and auto-rickshaws plus stalls encroaching on the right edge.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 270,
+      "y": 750,
+      "kind": "other",
+      "desc": "fixed yellow guard-rail corner at footpath ramp",
+      "confidence": "medium"
+    },
+    {
+      "x": 355,
+      "y": 705,
+      "kind": "kerb",
+      "desc": "left carriageway edge where footpath meets road",
+      "confidence": "medium"
+    },
+    {
+      "x": 700,
+      "y": 720,
+      "kind": "manhole",
+      "desc": "dark rectangular manhole/road patch mid-carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1180,
+      "y": 468,
+      "kind": "road_edge",
+      "desc": "right edge of main carriageway at parked-auto apron",
+      "confidence": "medium"
+    },
+    {
+      "x": 1405,
+      "y": 545,
+      "kind": "kerb",
+      "desc": "right kerb line at permanent shop front behind stalls",
+      "confidence": "medium"
+    },
+    {
+      "x": 1695,
+      "y": 560,
+      "kind": "building_corner",
+      "desc": "permanent shop-front corner behind pink umbrella",
+      "confidence": "low"
+    },
+    {
+      "x": 1445,
+      "y": 170,
+      "kind": "building_corner",
+      "desc": "column base of blue bank building on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 480,
+      "y": 382,
+      "kind": "road_edge",
+      "desc": "left road edge at start of paved shoulder mid-distance",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 3,
+      "auto_rickshaw": 10,
+      "two_wheeler": 5,
+      "cycle": 1,
+      "pedestrians": 12
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed building corners, kerb line and guard-rail give a usable span, but no lane markings, left cable occlusion and right-side stall encroachment limit precision.",
+  "_camera_id": "cmty6lo3q00bqo3fisghaf3oy",
+  "_camera_name": "RAMA DEVI CHAURAHA_BOX2",
+  "_lat": "26.411556",
+  "_lng": "80.38675",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "RAMA_DEVI_CHAURAHA_BOX2.jpg",
+  "_captured_at": "2026-10-21T14:07:32+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5845,
+    "prompt_tokens": 3498,
+    "total_tokens": 9343
+  }
+}

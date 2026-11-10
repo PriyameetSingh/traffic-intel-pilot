@@ -1,0 +1,123 @@
+{
+  "scene_summary": "Daytime elevated view of an undivided urban road with light two-wheeler traffic, two pedestrians crossing the near edge, and vendor stalls plus a petrol/lube station encroaching the right shoulder.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 492,
+      "y": 661,
+      "kind": "manhole",
+      "desc": "circular manhole cover mid-carriageway lower-left",
+      "confidence": "high"
+    },
+    {
+      "x": 1290,
+      "y": 800,
+      "kind": "road_edge",
+      "desc": "right carriageway edge at shoulder near parked motorcycle",
+      "confidence": "medium"
+    },
+    {
+      "x": 1445,
+      "y": 500,
+      "kind": "kerb",
+      "desc": "right edge where vendor-stall apron meets the road",
+      "confidence": "medium"
+    },
+    {
+      "x": 1490,
+      "y": 190,
+      "kind": "pole_base",
+      "desc": "utility pole base beside shop awning on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1908,
+      "y": 438,
+      "kind": "other",
+      "desc": "lower corner of fixed hoarding frame on right",
+      "confidence": "low"
+    },
+    {
+      "x": 388,
+      "y": 300,
+      "kind": "pole_base",
+      "desc": "concrete fence-post base on left boundary wall",
+      "confidence": "medium"
+    },
+    {
+      "x": 250,
+      "y": 520,
+      "kind": "road_edge",
+      "desc": "left road edge at end of red-painted boundary wall",
+      "confidence": "medium"
+    },
+    {
+      "x": 705,
+      "y": 160,
+      "kind": "road_edge",
+      "desc": "left road edge far up the carriageway",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "petrol_pump",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:59 ; From PAC Mode"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 5,
+      "cycle": 1,
+      "pedestrians": 2
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Clear day view with a manhole, both road edges/kerbs, pole bases and a building corner spanning near-to-far gives enough fixed landmarks for a solid homography.",
+  "_camera_id": "cmty6shjl001ao3qauk1bt3lf",
+  "_camera_name": "SHYAM NAGAR CHAURAHA _Box4",
+  "_lat": "26.415083",
+  "_lng": "80.363667",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SHYAM_NAGAR_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T18:19:10+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5864,
+    "prompt_tokens": 3498,
+    "total_tokens": 9362
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime view of a busy commercial chauraha with a signalised arm, encroaching food stalls, an auto-rickshaw, a motorcycle with two riders and several pedestrians crossing/standing.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "blur"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 1112,
+      "y": 650,
+      "kind": "pole_base",
+      "desc": "traffic signal pole base at junction corner",
+      "confidence": "high"
+    },
+    {
+      "x": 1288,
+      "y": 802,
+      "kind": "pole_base",
+      "desc": "concrete utility pole base with wire bundle",
+      "confidence": "high"
+    },
+    {
+      "x": 1368,
+      "y": 748,
+      "kind": "other",
+      "desc": "green street litter bin beside pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 1138,
+      "y": 600,
+      "kind": "building_corner",
+      "desc": "red-topped food stall counter corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1620,
+      "y": 742,
+      "kind": "building_corner",
+      "desc": "right open-shop structural post base",
+      "confidence": "medium"
+    },
+    {
+      "x": 995,
+      "y": 540,
+      "kind": "kerb",
+      "desc": "paved footpath corner by signal pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 560,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "left carriageway edge near walking pedestrians",
+      "confidence": "low"
+    },
+    {
+      "x": 300,
+      "y": 690,
+      "kind": "road_edge",
+      "desc": "far-left road edge beside auto-rickshaw",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "01-01-1970 Thu 04:51:56 | From KD Palace"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 3,
+      "cycle": 0,
+      "pedestrians": 8
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed landmarks (signal/utility poles, stall and shop corners) span the junction, but heavy cable occlusion and haze lower reliability.",
+  "_camera_id": "cmty6io8e003co3fisthehlhl",
+  "_camera_name": "EIDGAH CHAURAHA _Box4",
+  "_lat": "26.475722",
+  "_lng": "80.326444",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "EIDGAH_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-16T17:32:37+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5600,
+    "prompt_tokens": 3498,
+    "total_tokens": 9098
+  }
+}

@@ -1,0 +1,447 @@
+{
+ "camera": "DAV_COLLEGE_PTZ",
+ "capture_time": "2026-10-23T11:26:21.686082+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "10-23-2026 Fri 11:26:18 | DAV Collge | channel 2",
+   "usability_for_analytics": "good",
+   "issues": [
+    "glare",
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "present",
+    "value": "T",
+    "confidence": "med"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 3
+   },
+   "A6_control": {
+    "state": "present",
+    "value": "signal",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "present",
+    "value": false
+   },
+   "A8_grade_separated": {
+    "state": "present",
+    "value": "none"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "near arm (foreground, camera side)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 2,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "paved, condition poor",
+     "confidence": "low"
+    }
+   },
+   {
+    "arm_label": "far arm (toward DAV College, uphill right)",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided"
+    },
+    "B2_lanes_per_direction": {
+     "state": "present",
+     "value": 1,
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared"
+    },
+    "B8_median": {
+     "state": "present",
+     "value": "none"
+    },
+    "B9_median_opening": {
+     "state": "absent",
+     "value": "absent"
+    },
+    "B11_service_road": {
+     "state": "present",
+     "value": "none"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "paved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "both"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "concrete",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "present",
+    "value": "no"
+   },
+   "D5_kerb_ramps": {
+    "state": "absent"
+   },
+   "D6_tactile_paving": {
+    "state": "absent"
+   },
+   "D7_crosswalk": {
+    "state": "present",
+    "value": "far/main arm: yes; near arm: no"
+   },
+   "D8_crosswalk_type": {
+    "state": "present",
+    "value": "zebra"
+   },
+   "D11_crosswalk_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "med"
+   },
+   "D12_crosswalk_obstructed": {
+    "state": "present",
+    "value": "no"
+   },
+   "D14_ped_refuge": {
+    "state": "absent"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible"
+   },
+   "D16_fob_subway": {
+    "state": "absent"
+   },
+   "D17_ped_railing": {
+    "state": "absent"
+   },
+   "D19_furniture_obstructing": {
+    "state": "present",
+    "value": "poles"
+   },
+   "E1_cycle_track": {
+    "state": "absent"
+   },
+   "E2_bus_stop": {
+    "state": "absent"
+   },
+   "E3_bus_shelter": {
+    "state": "absent"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "present",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "absent"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "none"
+   },
+   "F2_lane_lines": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "one_side, clear",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent"
+   },
+   "F5_stop_line": {
+    "state": "present",
+    "value": "missing"
+   },
+   "F6_give_way_line": {
+    "state": "absent"
+   },
+   "F7_zebra_marking": {
+    "state": "present",
+    "value": "present_clear"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent"
+   },
+   "F9_direction_arrows": {
+    "state": "absent"
+   },
+   "F10_word_messages": {
+    "state": "absent"
+   },
+   "F11_kerb_painting": {
+    "state": "absent"
+   },
+   "F12_parking_bays": {
+    "state": "absent"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent"
+   },
+   "F18_object_markers": {
+    "state": "absent"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "faded, est 60% worn"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "absent"
+   },
+   "G2_warning_signs": {
+    "state": "absent"
+   },
+   "G3_direction_gantry": {
+    "state": "absent"
+   },
+   "G4_sign_visibility": {
+    "state": "present",
+    "value": "ok",
+    "confidence": "low"
+   },
+   "G5_sign_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "low"
+   },
+   "G6_signal_heads": {
+    "state": "present",
+    "value": "1 vehicle head on pole at far-side/left of crossing, visibility ok (backlit)",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent"
+   },
+   "G9_enforcement_camera": {
+    "state": "absent"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, right side of far arm and left edge of near arm"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "car 1 (white SUV far arm), two_wheeler ~3 (near signal, left footpath), auto_rickshaw ~2 (right edge), cycle_rickshaw 1"
+   },
+   "H5_parking_illegal_zone": {
+    "state": "present",
+    "value": "on carriageway"
+   },
+   "H7_stalls_hawkers": {
+    "state": "present",
+    "value": "2-3, on footpath (right side shops)",
+    "confidence": "low"
+   },
+   "H9_offstreet_parking_access": {
+    "state": "not_visible"
+   },
+   "I1_speed_breaker": {
+    "state": "absent"
+   },
+   "I2_crash_barrier": {
+    "state": "absent"
+   },
+   "I3_bollards_delineators": {
+    "state": "present",
+    "confidence": "low"
+   },
+   "I4_median_fence": {
+    "state": "absent"
+   },
+   "I5_workzone_barricades": {
+    "state": "present",
+    "value": "informal_ad_barricades",
+    "confidence": "low"
+   },
+   "I6_street_lighting": {
+    "state": "present",
+    "value": "shared utility poles along left/edge, spacing irregular; luminaires not clearly discernible in day",
+    "confidence": "low"
+   },
+   "I7_high_mast": {
+    "state": "absent"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "patches"
+   },
+   "J3_utility_covers": {
+    "state": "present",
+    "value": "1 visible, flush"
+   },
+   "J4_drain_inlets": {
+    "state": "not_visible"
+   },
+   "J5_waterlogging": {
+    "state": "absent"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, stalls, vegetation"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "glare"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "~4 poles on edges (not in carriageway); dense overhead cable bundle crossing above carriageway"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "2-3 (Little Chef sign on left footpath; shop boards on right), footpath/shopfront"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "many (>6) along far arm/background; encroaching y over far carriageway"
+   },
+   "M4_boundary_walls": {
+    "state": "present"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 1410,
+    "y": 560,
+    "kind": "crosswalk_corner",
+    "desc": "zebra stripe end, right side of far arm",
+    "confidence": "high"
+   },
+   {
+    "x": 1295,
+    "y": 535,
+    "kind": "crosswalk_corner",
+    "desc": "zebra stripe end, left side of far arm",
+    "confidence": "medium"
+   },
+   {
+    "x": 1505,
+    "y": 905,
+    "kind": "manhole",
+    "desc": "round utility cover on lower-right carriageway",
+    "confidence": "high"
+   },
+   {
+    "x": 560,
+    "y": 650,
+    "kind": "pole_base",
+    "desc": "white utility pole base on left footpath",
+    "confidence": "high"
+   },
+   {
+    "x": 935,
+    "y": 590,
+    "kind": "pole_base",
+    "desc": "signal pole base near crossing",
+    "confidence": "medium"
+   },
+   {
+    "x": 705,
+    "y": 605,
+    "kind": "building_corner",
+    "desc": "boundary wall / fence base corner on left",
+    "confidence": "medium"
+   },
+   {
+    "x": 1710,
+    "y": 705,
+    "kind": "kerb",
+    "desc": "right kerb at barricade/shop edge",
+    "confidence": "medium"
+   },
+   {
+    "x": 905,
+    "y": 645,
+    "kind": "road_edge",
+    "desc": "near-arm left edge-line curve point",
+    "confidence": "medium"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 1,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 3,
+    "two_wheeler": 4,
+    "cycle": 1,
+    "pedestrians": 8
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "Overlay date reads 2026 (likely camera clock ahead). Strong sun glare on right half with deep shadows; dense overhead cable bundle crosses the view. Zebra crossing on the far/main arm is the only clear marking; centre/lane/stop lines absent. Signal head present near crossing but no legible regulatory/warning sign. Right footpath has shop stalls, gathered pedestrians and informal metal barricades; left footpath interrupted by poles and a parked scooter. Pedestrian with umbrella (sunshade) crossing near arm. Possible large parked vehicle/shop structure at far-right edge not counted. Junction read as a T (near arm + left arm + far arm to DAV College) from this single view."
+ }
+}

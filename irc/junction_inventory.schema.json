@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pilot.local/irc/junction_inventory.schema.json",
+  "title": "IRC junction inventory (pilot)",
+  "description": "One document per junction. 4 levels: junction -> arms[] -> camera_views[] -> elements[]. Every observed field is an Observation envelope. Clause numbers unverified (see IRC-FRAMEWORK.md).",
+  "type": "object",
+  "required": ["junction_id", "version", "arms", "camera_views", "groups", "completeness"],
+  "properties": {
+    "junction_id": {"type": "string"},
+    "version": {"type": "string"},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "arms": {"type": "array", "items": {"$ref": "#/$defs/arm"}},
+    "camera_views": {"type": "array", "items": {"$ref": "#/$defs/camera_view"}},
+    "groups": {
+      "type": "object",
+      "description": "Junction-level observations keyed by item id (A1..N). Each value is an Observation.",
+      "additionalProperties": {"$ref": "#/$defs/observation"}
+    },
+    "completeness": {
+      "type": "object",
+      "description": "N-group derived: share of fields at present/absent vs unknown.",
+      "properties": {
+        "resolved_frac": {"type": "number"},
+        "n_resolved": {"type": "integer"},
+        "n_total": {"type": "integer"}
+      }
+    }
+  },
+  "$defs": {
+    "observation": {
+      "type": "object",
+      "required": ["state"],
+      "properties": {
+        "item_id": {"type": "string"},
+        "state": {"enum": ["present", "absent", "not_visible", "unknown"]},
+        "value": {},
+        "confidence": {"enum": ["high", "med", "low"]},
+        "source": {"enum": ["vlm_frame", "homography", "tracks", "survey", "lookup", "derived"]},
+        "source_camera": {"type": "string"},
+        "capture_time": {"type": "string", "format": "date-time"},
+        "evidence_frame": {"type": "string", "description": "path or key of the frame backing this obs"},
+        "note": {"type": "string"}
+      }
+    },
+    "arm": {
+      "type": "object",
+      "required": ["arm_id", "groups"],
+      "properties": {
+        "arm_id": {"type": "string"},
+        "bearing_deg": {"type": "number"},
+        "osm_way_id": {"type": "string"},
+        "direction": {"enum": ["fwd", "rev", "both", "unknown"]},
+        "groups": {
+          "type": "object",
+          "description": "Arm-level observations (B-group, arm-scoped C/D/E/F/G/H/I/K items).",
+          "additionalProperties": {"$ref": "#/$defs/observation"}
+        }
+      }
+    },
+    "camera_view": {
+      "type": "object",
+      "required": ["vms_id", "observations"],
+      "properties": {
+        "vms_id": {"type": "string"},
+        "covers_arms": {"type": "array", "items": {"type": "string"}},
+        "calibration_state": {"enum": ["verified", "marginal", "needs_operator", "none"]},
+        "observations": {
+          "type": "object",
+          "description": "Raw per-camera extraction output keyed by item id, before rollup merge.",
+          "additionalProperties": {"$ref": "#/$defs/observation"}
+        }
+      }
+    }
+  },
+  "$params_registry": {
+    "description": "Reference registry of item IDs, units and source classes. NOT part of document validation. F=frame, C=calibrated geometry, V=video/tracking, S=survey, L=lookup.",
+    "A": {"_code": "SP:41/92", "A1": ["T|Y|4-arm|staggered|multi-arm|roundabout|slip-merge|interchange", "F+S"], "A2": ["int", "F+S"], "A3": ["deg", "C+S"], "A4": ["text,deg", "L"], "A5": ["bool per arm", "V+L"], "A6": ["uncontrolled|priority|signal|roundabout|police", "F+L"], "A7": ["flag", "F"], "A8": ["flyover|underpass|metro_viaduct|none", "F+S"], "A9": ["diamond|trumpet|cloverleaf|partial|other", "S"], "A10": ["m", "S"], "A11": ["commercial|residential|institutional|mixed", "F+L"]},
+    "B": {"_code": "IRC:86/SP:41", "B1": ["undivided|divided|one-way", "F"], "B2": ["int", "F"], "B3": ["m", "C"], "B4": ["through|left|right|shared|bus|parking", "F"], "B5": ["count,len_m", "C+V"], "B6": ["left|right + storage/taper m", "F+C"], "B7": ["flag,len_m", "F+C"], "B8": ["none|painted|planted|barrier,width_m", "F+C"], "B9": ["flag,pos,width_m,u_turn", "F+C"], "B10": ["shape,offset_m", "F+C"], "B11": ["flag,width_m,one_two_way,separation", "F+C"], "B12": ["flag,width_m,paved,condition", "F"], "B13": ["%", "S"], "B14": ["%", "S"], "B15": ["radius_m", "S"], "B16": ["km/h", "F+L"], "B17": ["m", "derived"]},
+    "C": {"_code": "SP:41/92", "C1": ["m", "C+S"], "C2": ["flag,width_m,len_m,radius_m", "F+C"], "C3": ["flag,shape,area_m2,count", "F+C"], "C4": ["flag", "F"], "C5": ["flag,condition", "F"], "C6": ["flag,size_m2", "F+C"], "C7": ["m2", "C"], "C8": ["m", "C+S"], "C9": ["roundabout dims", "S"], "C10": ["m", "C+V"]},
+    "D": {"_code": "IRC:103/SP:117", "D1": ["yes/no per side per arm", "F"], "D2": ["width_m,effective_m", "C"], "D3": ["paver|concrete|broken|absent", "F"], "D4": ["yes/no", "F"], "D5": ["kerb_height_m,ramps", "F+S"], "D6": ["flag,condition", "F"], "D7": ["yes/no per arm", "F"], "D8": ["zebra|signalised|raised|mid-block|grade-separated", "F"], "D9": ["width_m,crossing_len_m", "C"], "D10": ["setback_m", "C"], "D11": ["clear|faded|missing", "F"], "D12": ["parked|stalls", "F+V"], "D13": ["m", "C"], "D14": ["flag,width_m", "F+C"], "D15": ["flag,countdown,push_button", "F"], "D16": ["flag,access,condition,usage", "F+V"], "D17": ["flag,continuity", "F"], "D18": ["location,count", "V"], "D19": ["poles|signs|bins", "F"]},
+    "E": {"_code": "SP:118/IRC:92", "E1": ["flag,width_m,segregation", "F+C"], "E2": ["flag,bay|kerbside,near|far,dist_m", "F+C"], "E3": ["flag,obstructing", "F"], "E4": ["flag,marking,intrusion", "F+V"], "E5": ["flag,location", "F"], "E6": ["flag", "F+L"]},
+    "F": {"_code": "IRC:35", "F1": ["broken|continuous|double|none", "F"], "F2": ["flag,pattern,condition", "F+C"], "F3": ["flag,both_sides,condition", "F"], "F4": ["flag,extent", "F"], "F5": ["flag,position,condition", "F"], "F6": ["flag,condition", "F"], "F7": ["flag,condition", "F"], "F8": ["flag", "F"], "F9": ["l|t|r,condition", "F"], "F10": ["words[]", "F"], "F11": ["flag,condition", "F"], "F12": ["flag,bay_count,type", "F"], "F13": ["flag", "F"], "F14": ["flag", "F"], "F15": ["flag", "F"], "F16": ["flag,condition", "F"], "F17": ["flag", "F"], "F18": ["flag", "F"], "F19": ["white|yellow ok?", "F"], "F20": ["clear|faded|missing,%worn", "F"], "F21": ["flag", "F+L night"]},
+    "G": {"_code": "IRC:67/93", "G1": ["sub types list", "F"], "G2": ["sub types list", "F"], "G3": ["flag,gantry", "F"], "G4": ["pos,height_m,ok|obstructed", "F+C"], "G5": ["clear|faded|damaged|missing", "F"], "G6": ["count,position,visibility", "F"], "G7": ["phases,cycle_s", "L"], "G8": ["flag", "F"], "G9": ["flag", "F+L"]},
+    "H": {"_code": "SP:12/43", "H1": ["none|parallel|angled|perp,both_sides", "F"], "H2": ["designated|informal", "F+L"], "H3": ["count by class", "F+V"], "H4": ["dist_m vs limit", "C"], "H5": ["carriageway|footpath|crosswalk", "F+V"], "H6": ["m", "C"], "H7": ["count,location", "F"], "H8": ["flag,duration", "V"], "H9": ["count", "F"]},
+    "I": {"_code": "IRC:99/55,SP:118,IS:1944", "I1": ["flag,marked,signed", "F"], "I2": ["flag,continuity", "F"], "I3": ["flag", "F"], "I4": ["flag", "F"], "I5": ["flag,informal", "F"], "I6": ["pole_type,spacing,working", "F+night"], "I7": ["flag", "F"]},
+    "J": {"_code": "IRC:86,SP:19/42/50,IRC:98", "J1": ["bituminous|concrete|paver", "F"], "J2": ["potholes|cracks|ruts|patches|edge_break", "F qualitative"], "J3": ["count,flush|raised", "F"], "J4": ["flag", "F"], "J5": ["flag", "F+V"], "J6": ["flag", "F"]},
+    "K": {"_code": "SP:41/IRC:86", "K1": ["yes/no per arm", "F+C"], "K2": ["parked|hoardings|stalls|vegetation|piers", "F"], "K3": ["m", "F+S"], "K4": ["m", "C+S"], "K5": ["haze|glare|night", "F"]},
+    "L": {"_code": "IRC:92/SP:90", "L1": ["count,type", "S"], "L2": ["lanes,width_m,km/h", "S"], "L3": ["m", "C+S"], "L4": ["flag", "F"], "L5": ["junction_type", "F+S"], "L6": ["flag,m", "F+S"], "L7": ["yes/no", "F"], "L8": ["flag", "F"], "L9": ["m", "F+S"]},
+    "M": {"_code": "IRC:98", "M1": ["count,in_carriageway", "F"], "M2": ["count,position", "F"], "M3": ["count,encroaching", "F"], "M4": ["flag", "F"], "M5": ["%", "C"]},
+    "N": {"_code": "derived", "effective_carriageway_width": "B3-H6-I5/H7", "effective_footpath_width": "D2-H7-D19", "crosswalk_compliance": "D7+D11+D12+D13", "marking_condition_index": "F1..F20", "sight_distance_risk": "K1+K2", "conflict_points": "A1+B6+B9", "completeness": "resolved/total"}
+  }
+}

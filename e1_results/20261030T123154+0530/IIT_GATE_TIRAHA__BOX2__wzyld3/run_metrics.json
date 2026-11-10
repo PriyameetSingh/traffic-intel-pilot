@@ -1,0 +1,16 @@
+{
+  "window": "20261030T123154+0530",
+  "camera": "IIT GATE TIRAHA _BOX2",
+  "model": "yolo11n.pt",
+  "target_fps": 8.0,
+  "source_fps": 20.0,
+  "source_frames": 4353,
+  "processed_frames": 1450,
+  "decode_fail_segs": 0,
+  "wall_s": 38.5,
+  "throughput_proc_fps": 37.67,
+  "infer_ms_p50": 12.8,
+  "infer_ms_p95": 16.0,
+  "tracks": 1034,
+  "counts_rows": 1425
+}

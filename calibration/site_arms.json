@@ -1,0 +1,2018 @@
+{
+ "ALLENGANJ": {
+  "junction_node": 560769151,
+  "junction_lat": 26.4852888,
+  "junction_lng": 80.3244183,
+  "junction_dist_m": 6.7,
+  "arms": [
+   {
+    "bearing": 42.4,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 105,
+    "direction": "rev",
+    "way_id": 44135085
+   },
+   {
+    "bearing": 138.8,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 117,
+    "direction": "rev",
+    "way_id": 44135015
+   },
+   {
+    "bearing": 312.5,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 77,
+    "direction": "fwd",
+    "way_id": 44135015
+   }
+  ],
+  "pole_lat": 26.485343,
+  "pole_lng": 80.324388,
+  "n_ways": 54
+ },
+ "ASHOK NAGAR CHAURAHA": {
+  "junction_node": 343572793,
+  "junction_lat": 26.4709647,
+  "junction_lng": 80.3198443,
+  "junction_dist_m": 20.9,
+  "arms": [
+   {
+    "bearing": 53.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 194,
+    "direction": "fwd",
+    "way_id": 954993541
+   },
+   {
+    "bearing": 118.5,
+    "way": "",
+    "highway": "unclassified",
+    "walked_m": 158,
+    "direction": "fwd",
+    "way_id": 949709244
+   },
+   {
+    "bearing": 234.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 80,
+    "direction": "rev",
+    "way_id": 954993541
+   },
+   {
+    "bearing": 318.3,
+    "way": "",
+    "highway": "unclassified",
+    "walked_m": 117,
+    "direction": "rev",
+    "way_id": 34814313
+   }
+  ],
+  "pole_lat": 26.470818,
+  "pole_lng": 80.319976,
+  "n_ways": 66
+ },
+ "BANNS MANDI CHAURAHA": {
+  "junction_node": 8813265176,
+  "junction_lat": 26.4616805,
+  "junction_lng": 80.3416237,
+  "junction_dist_m": 3.2,
+  "arms": [
+   {
+    "bearing": 41.5,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 86,
+    "direction": "fwd",
+    "way_id": 332926433
+   },
+   {
+    "bearing": 207.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 109,
+    "direction": "fwd",
+    "way_id": 952176753
+   }
+  ],
+  "pole_lat": 26.461709,
+  "pole_lng": 80.341626,
+  "n_ways": 54
+ },
+ "BARRA BYPAS CHAURAHA": {
+  "junction_node": 1180606678,
+  "junction_lat": 26.4275438,
+  "junction_lng": 80.3063679,
+  "junction_dist_m": 8.3,
+  "arms": [
+   {
+    "bearing": 21.1,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 121,
+    "direction": "fwd",
+    "way_id": 313316096
+   },
+   {
+    "bearing": 119.9,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 116,
+    "direction": "rev",
+    "way_id": 1273032098
+   },
+   {
+    "bearing": 186.6,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 26,
+    "direction": "rev",
+    "way_id": 954213443
+   },
+   {
+    "bearing": 298.7,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 137,
+    "direction": "fwd",
+    "way_id": 1273032098
+   }
+  ],
+  "pole_lat": 26.427605,
+  "pole_lng": 80.306416,
+  "n_ways": 54
+ },
+ "BHAIRO GHAT (KHALASI LINE)": {
+  "junction_node": 8816364154,
+  "junction_lat": 26.4896046,
+  "junction_lng": 80.3306367,
+  "junction_dist_m": 18.9,
+  "arms": [
+   {
+    "bearing": 0.7,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 35,
+    "direction": "fwd",
+    "way_id": 952539493
+   },
+   {
+    "bearing": 97.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 48,
+    "direction": "rev",
+    "way_id": 952539494
+   },
+   {
+    "bearing": 177.0,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 24,
+    "direction": "rev",
+    "way_id": 952539490
+   },
+   {
+    "bearing": 300.7,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 29,
+    "direction": "fwd",
+    "way_id": 952539494
+   }
+  ],
+  "pole_lat": 26.489751,
+  "pole_lng": 80.330733,
+  "n_ways": 46
+ },
+ "BITHOOR ROAD TIRAHA (On VMSB Pole)": {
+  "junction_node": 6598693957,
+  "junction_lat": 26.5030892,
+  "junction_lng": 80.253863,
+  "junction_dist_m": 79.3,
+  "arms": [
+   {
+    "bearing": 49.2,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 94,
+    "direction": "fwd",
+    "way_id": 702668018
+   },
+   {
+    "bearing": 230.9,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 53,
+    "direction": "rev",
+    "way_id": 953393341
+   }
+  ],
+  "pole_lat": 26.50302,
+  "pole_lng": 80.25307,
+  "n_ways": 81
+ },
+ "CHANDRIKA DEVI MANDIR": {
+  "junction_node": 418829126,
+  "junction_lat": 26.4625852,
+  "junction_lng": 80.3341988,
+  "junction_dist_m": 7.5,
+  "arms": [
+   {
+    "bearing": 29.8,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 129,
+    "direction": "rev",
+    "way_id": 1279294019
+   },
+   {
+    "bearing": 93.8,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 75,
+    "direction": "fwd",
+    "way_id": 35824949
+   },
+   {
+    "bearing": 198.6,
+    "way": "",
+    "highway": "unclassified",
+    "walked_m": 101,
+    "direction": "fwd",
+    "way_id": 952248380
+   },
+   {
+    "bearing": 277.7,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 93,
+    "direction": "rev",
+    "way_id": 35824949
+   }
+  ],
+  "pole_lat": 26.46252,
+  "pole_lng": 80.33418,
+  "n_ways": 65
+ },
+ "CHAWLA MARKET CHAURAHA": {
+  "junction_node": 8395232861,
+  "junction_lat": 26.4491906,
+  "junction_lng": 80.3093846,
+  "junction_dist_m": 1.8,
+  "arms": [
+   {
+    "bearing": 183.5,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 76,
+    "direction": "rev",
+    "way_id": 1280462173
+   },
+   {
+    "bearing": 331.5,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 28,
+    "direction": "rev",
+    "way_id": 903945081
+   }
+  ],
+  "pole_lat": 26.449195,
+  "pole_lng": 80.309367,
+  "n_ways": 76
+ },
+ "COCA COLA CHAURAHA": {
+  "junction_node": 9344004520,
+  "junction_lat": 26.4718052,
+  "junction_lng": 80.3137625,
+  "junction_dist_m": 83.1,
+  "arms": [
+   {
+    "bearing": 43.5,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 97,
+    "direction": "fwd",
+    "way_id": 1273027434
+   },
+   {
+    "bearing": 226.9,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 77,
+    "direction": "rev",
+    "way_id": 30907724
+   }
+  ],
+  "pole_lat": 26.4721168,
+  "pole_lng": 80.314521,
+  "n_ways": 52
+ },
+ "COLONEL GANJ TIRAHA": {
+  "junction_node": 559165272,
+  "junction_lat": 26.477686,
+  "junction_lng": 80.3359149,
+  "junction_dist_m": 13.8,
+  "arms": [
+   {
+    "bearing": 123.0,
+    "way": "The Mall Road",
+    "highway": "secondary",
+    "walked_m": 84,
+    "direction": "fwd",
+    "way_id": 1201822836
+   },
+   {
+    "bearing": 274.5,
+    "way": "The Mall Road",
+    "highway": "secondary",
+    "walked_m": 137,
+    "direction": "rev",
+    "way_id": 877365463
+   },
+   {
+    "bearing": 339.8,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 80,
+    "direction": "rev",
+    "way_id": 877365467
+   }
+  ],
+  "pole_lat": 26.477667,
+  "pole_lng": 80.335778,
+  "n_ways": 49
+ },
+ "DAV COLLEGE": {
+  "junction_node": 6290742488,
+  "junction_lat": 26.4805209,
+  "junction_lng": 80.3485124,
+  "junction_dist_m": 23.8,
+  "arms": [
+   {
+    "bearing": 119.3,
+    "way": "PB Road",
+    "highway": "tertiary",
+    "walked_m": 104,
+    "direction": "rev",
+    "way_id": 970001354
+   },
+   {
+    "bearing": 256.5,
+    "way": "",
+    "highway": "service",
+    "walked_m": 125,
+    "direction": "fwd",
+    "way_id": 671781485
+   },
+   {
+    "bearing": 296.0,
+    "way": "PB Road",
+    "highway": "tertiary",
+    "walked_m": 118,
+    "direction": "fwd",
+    "way_id": 970001354
+   }
+  ],
+  "pole_lat": 26.480507700000004,
+  "pole_lng": 80.3482737,
+  "n_ways": 44
+ },
+ "DBS TIRAHA": {
+  "junction_node": 567546109,
+  "junction_lat": 26.4525107,
+  "junction_lng": 80.3095045,
+  "junction_dist_m": 3.8,
+  "arms": [
+   {
+    "bearing": 88.8,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 16,
+    "direction": "rev",
+    "way_id": 1289573433
+   },
+   {
+    "bearing": 182.6,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 77,
+    "direction": "rev",
+    "way_id": 798261919
+   },
+   {
+    "bearing": 272.4,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 132,
+    "direction": "fwd",
+    "way_id": 44741017
+   }
+  ],
+  "pole_lat": 26.452505,
+  "pole_lng": 80.309542,
+  "n_ways": 64
+ },
+ "DEEP TAKIES TIRAHA": {
+  "junction_node": 607308328,
+  "junction_lat": 26.4410306,
+  "junction_lng": 80.3096969,
+  "junction_dist_m": 91.3,
+  "arms": [
+   {
+    "bearing": 5.8,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 114,
+    "direction": "rev",
+    "way_id": 671751822
+   },
+   {
+    "bearing": 124.3,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 103,
+    "direction": "rev",
+    "way_id": 903945083
+   },
+   {
+    "bearing": 183.1,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 160,
+    "direction": "fwd",
+    "way_id": 47737855
+   },
+   {
+    "bearing": 307.2,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 84,
+    "direction": "fwd",
+    "way_id": 903945083
+   }
+  ],
+  "pole_lat": 26.4415,
+  "pole_lng": 80.308944,
+  "n_ways": 30
+ },
+ "EIDGAH CHAURAHA": {
+  "junction_node": 409132075,
+  "junction_lat": 26.4757416,
+  "junction_lng": 80.3264686,
+  "junction_dist_m": 3.3,
+  "arms": [
+   {
+    "bearing": 15.8,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 94,
+    "direction": "fwd",
+    "way_id": 34886234
+   },
+   {
+    "bearing": 104.8,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 93,
+    "direction": "fwd",
+    "way_id": 971828395
+   },
+   {
+    "bearing": 287.5,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 89,
+    "direction": "rev",
+    "way_id": 1032521007
+   }
+  ],
+  "pole_lat": 26.475722,
+  "pole_lng": 80.326444,
+  "n_ways": 57
+ },
+ "GANGA BARRAGE ITMS Pole": {
+  "junction_node": 7054457445,
+  "junction_lat": 26.5025852,
+  "junction_lng": 80.3182946,
+  "junction_dist_m": 35.8,
+  "arms": [
+   {
+    "bearing": 20.4,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 76,
+    "direction": "fwd",
+    "way_id": 907528869
+   },
+   {
+    "bearing": 236.6,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 102,
+    "direction": "rev",
+    "way_id": 755182413
+   }
+  ],
+  "pole_lat": 26.5024868,
+  "pole_lng": 80.318637,
+  "n_ways": 10
+ },
+ "GAUSHALA PRATHAM": {
+  "junction_node": 8813209925,
+  "junction_lat": 26.4622905,
+  "junction_lng": 80.3518689,
+  "junction_dist_m": 14.0,
+  "arms": [
+   {
+    "bearing": 129.3,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 89,
+    "direction": "rev",
+    "way_id": 414465278
+   },
+   {
+    "bearing": 222.4,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 47,
+    "direction": "fwd",
+    "way_id": 952175099
+   },
+   {
+    "bearing": 308.9,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 92,
+    "direction": "fwd",
+    "way_id": 414465278
+   }
+  ],
+  "pole_lat": 26.4623295,
+  "pole_lng": 80.35173549999999,
+  "n_ways": 79
+ },
+ "GOL CHAURAHA": {
+  "junction_node": 559134373,
+  "junction_lat": 26.4797847,
+  "junction_lng": 80.3056933,
+  "junction_dist_m": 27.8,
+  "arms": [
+   {
+    "bearing": 84.6,
+    "way": "NH34",
+    "highway": "trunk",
+    "walked_m": 80,
+    "direction": "fwd",
+    "way_id": 43963632
+   },
+   {
+    "bearing": 215.2,
+    "way": "",
+    "highway": "path",
+    "walked_m": 28,
+    "direction": "rev",
+    "way_id": 314353467
+   },
+   {
+    "bearing": 298.4,
+    "way": "NH34",
+    "highway": "trunk",
+    "walked_m": 68,
+    "direction": "fwd",
+    "way_id": 43963630
+   }
+  ],
+  "pole_lat": 26.4796212,
+  "pole_lng": 80.305905,
+  "n_ways": 60
+ },
+ "GREEN PARK CHAURAHA": {
+  "junction_node": 6280155840,
+  "junction_lat": 26.4280984,
+  "junction_lng": 80.3004174,
+  "junction_dist_m": 98.5,
+  "arms": [
+   {
+    "bearing": 28.4,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 102,
+    "direction": "fwd",
+    "way_id": 670641183
+   },
+   {
+    "bearing": 119.0,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 82,
+    "direction": "fwd",
+    "way_id": 910124963
+   },
+   {
+    "bearing": 208.6,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 161,
+    "direction": "rev",
+    "way_id": 670641183
+   },
+   {
+    "bearing": 299.2,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 62,
+    "direction": "rev",
+    "way_id": 910124959
+   }
+  ],
+  "pole_lat": 26.4274724,
+  "pole_lng": 80.299717,
+  "n_ways": 87
+ },
+ "GUMTI NO.5 CHAURAHA": {
+  "junction_node": 11395504382,
+  "junction_lat": 26.4694435,
+  "junction_lng": 80.3176779,
+  "junction_dist_m": 84.6,
+  "arms": [
+   {
+    "bearing": 136.7,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 80,
+    "direction": "fwd",
+    "way_id": 33100654
+   },
+   {
+    "bearing": 233.5,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 99,
+    "direction": "fwd",
+    "way_id": 1228787056
+   }
+  ],
+  "pole_lat": 26.469109699999997,
+  "pole_lng": 80.316914,
+  "n_ways": 59
+ },
+ "GUTAIYA CROSSING TIRAHA": {
+  "junction_node": 245748800,
+  "junction_lat": 26.4820953,
+  "junction_lng": 80.3013324,
+  "junction_dist_m": 16.9,
+  "arms": [
+   {
+    "bearing": 128.3,
+    "way": "NH34",
+    "highway": "trunk",
+    "walked_m": 121,
+    "direction": "fwd",
+    "way_id": 44374742
+   },
+   {
+    "bearing": 306.9,
+    "way": "NH34",
+    "highway": "trunk",
+    "walked_m": 81,
+    "direction": "rev",
+    "way_id": 22833872
+   }
+  ],
+  "pole_lat": 26.482183,
+  "pole_lng": 80.301194,
+  "n_ways": 42
+ },
+ "HALIM COLLEGE CHAURAHA": {
+  "junction_node": 11876123046,
+  "junction_lat": 26.4659037,
+  "junction_lng": 80.3364425,
+  "junction_dist_m": 2.3,
+  "arms": [
+   {
+    "bearing": 33.3,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 91,
+    "direction": "rev",
+    "way_id": 35824972
+   },
+   {
+    "bearing": 235.4,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 20,
+    "direction": "fwd",
+    "way_id": 1279294020
+   }
+  ],
+  "pole_lat": 26.465886,
+  "pole_lng": 80.336454,
+  "n_ways": 78
+ },
+ "HALLET HOSPITAL GATE TIRAHA": {
+  "junction_node": 8815014178,
+  "junction_lat": 26.475609,
+  "junction_lng": 80.3120702,
+  "junction_dist_m": 37.2,
+  "arms": [
+   {
+    "bearing": 2.1,
+    "way": "",
+    "highway": "service",
+    "walked_m": 123,
+    "direction": "rev",
+    "way_id": 952393626
+   },
+   {
+    "bearing": 87.6,
+    "way": "",
+    "highway": "service",
+    "walked_m": 71,
+    "direction": "fwd",
+    "way_id": 952394543
+   },
+   {
+    "bearing": 245.5,
+    "way": "",
+    "highway": "service",
+    "walked_m": 39,
+    "direction": "rev",
+    "way_id": 952394543
+   }
+  ],
+  "pole_lat": 26.4752746,
+  "pole_lng": 80.3120606,
+  "n_ways": 27
+ },
+ "HARSH NAGAR TIRAHA": {
+  "junction_node": 407657392,
+  "junction_lat": 26.476203,
+  "junction_lng": 80.3249526,
+  "junction_dist_m": 4.1,
+  "arms": [
+   {
+    "bearing": 112.0,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 116,
+    "direction": "rev",
+    "way_id": 33099234
+   },
+   {
+    "bearing": 222.3,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 80,
+    "direction": "rev",
+    "way_id": 34814310
+   },
+   {
+    "bearing": 314.5,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 98,
+    "direction": "fwd",
+    "way_id": 33099234
+   }
+  ],
+  "pole_lat": 26.476167,
+  "pole_lng": 80.324944,
+  "n_ways": 50
+ },
+ "HARVANSH RAI CHOWK": {
+  "junction_node": 373475175,
+  "junction_lat": 26.4635648,
+  "junction_lng": 80.3086709,
+  "junction_dist_m": 111.5,
+  "arms": [
+   {
+    "bearing": 87.5,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 154,
+    "direction": "rev",
+    "way_id": 1280171293
+   },
+   {
+    "bearing": 160.0,
+    "way": "Govind Nagar Road",
+    "highway": "secondary",
+    "walked_m": 79,
+    "direction": "fwd",
+    "way_id": 1280456366
+   },
+   {
+    "bearing": 322.1,
+    "way": "Govind Nagar Road",
+    "highway": "secondary",
+    "walked_m": 116,
+    "direction": "rev",
+    "way_id": 45009504
+   }
+  ],
+  "pole_lat": 26.464306,
+  "pole_lng": 80.307917,
+  "n_ways": 44
+ },
+ "IIT GATE TIRAHA": {
+  "junction_node": 7183782077,
+  "junction_lat": 26.5108222,
+  "junction_lng": 80.2469595,
+  "junction_dist_m": 12.8,
+  "arms": [
+   {
+    "bearing": 52.7,
+    "way": "",
+    "highway": "service",
+    "walked_m": 83,
+    "direction": "fwd",
+    "way_id": 953270890
+   },
+   {
+    "bearing": 141.0,
+    "way": "NH34",
+    "highway": "trunk",
+    "walked_m": 114,
+    "direction": "fwd",
+    "way_id": 1105715128
+   },
+   {
+    "bearing": 262.7,
+    "way": "IIT Kanpur Main Road",
+    "highway": "residential",
+    "walked_m": 79,
+    "direction": "rev",
+    "way_id": 1273060492
+   },
+   {
+    "bearing": 318.5,
+    "way": "NH34",
+    "highway": "trunk",
+    "walked_m": 175,
+    "direction": "rev",
+    "way_id": 1105715128
+   }
+  ],
+  "pole_lat": 26.510842,
+  "pole_lng": 80.247086,
+  "n_ways": 43
+ },
+ "IMA TIRAHA": {
+  "junction_node": 559093249,
+  "junction_lat": 26.4728086,
+  "junction_lng": 80.3468751,
+  "junction_dist_m": 10.9,
+  "arms": [
+   {
+    "bearing": 9.3,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 113,
+    "direction": "fwd",
+    "way_id": 699633209
+   },
+   {
+    "bearing": 106.9,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 97,
+    "direction": "rev",
+    "way_id": 332926431
+   },
+   {
+    "bearing": 276.8,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 102,
+    "direction": "fwd",
+    "way_id": 332926431
+   }
+  ],
+  "pole_lat": 26.472905,
+  "pole_lng": 80.346855,
+  "n_ways": 59
+ },
+ "KABADI CHAURAHA": {
+  "junction_node": 343597579,
+  "junction_lat": 26.4645396,
+  "junction_lng": 80.31163,
+  "junction_dist_m": 2.8,
+  "arms": [
+   {
+    "bearing": 43.4,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 153,
+    "direction": "fwd",
+    "way_id": 30904788
+   },
+   {
+    "bearing": 177.9,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 97,
+    "direction": "rev",
+    "way_id": 1280171294
+   },
+   {
+    "bearing": 264.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 119,
+    "direction": "fwd",
+    "way_id": 30907733
+   }
+  ],
+  "pole_lat": 26.464519,
+  "pole_lng": 80.311614,
+  "n_ways": 39
+ },
+ "KALYANPUR CROSSING": {
+  "junction_node": 8397247899,
+  "junction_lat": 26.5010108,
+  "junction_lng": 80.2550485,
+  "junction_dist_m": 80.7,
+  "arms": [
+   {
+    "bearing": 45.1,
+    "way": "Bithoor Road",
+    "highway": "tertiary",
+    "walked_m": 112,
+    "direction": "fwd",
+    "way_id": 72644118
+   },
+   {
+    "bearing": 132.7,
+    "way": "NH34",
+    "highway": "trunk",
+    "walked_m": 79,
+    "direction": "fwd",
+    "way_id": 1226146494
+   },
+   {
+    "bearing": 321.0,
+    "way": "NH34",
+    "highway": "trunk",
+    "walked_m": 140,
+    "direction": "rev",
+    "way_id": 1105715128
+   }
+  ],
+  "pole_lat": 26.50159,
+  "pole_lng": 80.25456,
+  "n_ways": 70
+ },
+ "KARGIL PARK": {
+  "junction_node": 560780320,
+  "junction_lat": 26.4760083,
+  "junction_lng": 80.3174491,
+  "junction_dist_m": 53.7,
+  "arms": [
+   {
+    "bearing": 2.8,
+    "way": "",
+    "highway": "service",
+    "walked_m": 122,
+    "direction": "fwd",
+    "way_id": 44135917
+   },
+   {
+    "bearing": 204.9,
+    "way": "",
+    "highway": "service",
+    "walked_m": 68,
+    "direction": "fwd",
+    "way_id": 671753951
+   },
+   {
+    "bearing": 273.6,
+    "way": "",
+    "highway": "service",
+    "walked_m": 96,
+    "direction": "rev",
+    "way_id": 44135917
+   }
+  ],
+  "pole_lat": 26.4762584,
+  "pole_lng": 80.31698779999999,
+  "n_ways": 16
+ },
+ "KARSET CHAURAHA (PARADE CHAURAHA)": {
+  "junction_node": 8797631187,
+  "junction_lat": 26.4742632,
+  "junction_lng": 80.3448257,
+  "junction_dist_m": 12.7,
+  "arms": [
+   {
+    "bearing": 15.9,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 57,
+    "direction": "rev",
+    "way_id": 950296508
+   },
+   {
+    "bearing": 98.9,
+    "way": "The Mall Road",
+    "highway": "secondary",
+    "walked_m": 84,
+    "direction": "fwd",
+    "way_id": 950296500
+   },
+   {
+    "bearing": 186.3,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 96,
+    "direction": "fwd",
+    "way_id": 950296505
+   },
+   {
+    "bearing": 280.4,
+    "way": "The Mall Road",
+    "highway": "secondary",
+    "walked_m": 76,
+    "direction": "rev",
+    "way_id": 332926428
+   }
+  ],
+  "pole_lat": 26.47428,
+  "pole_lng": 80.3447,
+  "n_ways": 45
+ },
+ "KHOYA MANDI TIRAHA": {
+  "junction_node": 8791414656,
+  "junction_lat": 26.4417858,
+  "junction_lng": 80.3232241,
+  "junction_dist_m": 84.9,
+  "arms": [
+   {
+    "bearing": 28.3,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 97,
+    "direction": "fwd",
+    "way_id": 949649701
+   },
+   {
+    "bearing": 133.8,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 119,
+    "direction": "fwd",
+    "way_id": 949649700
+   },
+   {
+    "bearing": 205.8,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 76,
+    "direction": "rev",
+    "way_id": 949649701
+   },
+   {
+    "bearing": 315.8,
+    "way": "",
+    "highway": "service",
+    "walked_m": 168,
+    "direction": "fwd",
+    "way_id": 951475882
+   }
+  ],
+  "pole_lat": 26.441128,
+  "pole_lng": 80.322792,
+  "n_ways": 47
+ },
+ "KIDWAI NAGAR SIDE NO.1 CHAURAHA": {
+  "junction_node": 8791402211,
+  "junction_lat": 26.4352439,
+  "junction_lng": 80.3277947,
+  "junction_dist_m": 83.9,
+  "arms": [
+   {
+    "bearing": 55.1,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 98,
+    "direction": "fwd",
+    "way_id": 949649687
+   },
+   {
+    "bearing": 148.5,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 75,
+    "direction": "fwd",
+    "way_id": 44739211
+   },
+   {
+    "bearing": 235.2,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 44,
+    "direction": "rev",
+    "way_id": 949683678
+   },
+   {
+    "bearing": 328.8,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 75,
+    "direction": "rev",
+    "way_id": 44739211
+   }
+  ],
+  "pole_lat": 26.4352559,
+  "pole_lng": 80.3269526,
+  "n_ways": 64
+ },
+ "MAHILA THANA TIRAHA": {
+  "junction_node": 12464255830,
+  "junction_lat": 26.3530922,
+  "junction_lng": 79.9567482,
+  "junction_dist_m": 168.4,
+  "arms": [
+   {
+    "bearing": 15.8,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 81,
+    "direction": "fwd",
+    "way_id": 1347469614
+   },
+   {
+    "bearing": 197.4,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 146,
+    "direction": "rev",
+    "way_id": 1347469614
+   }
+  ],
+  "pole_lat": 26.3534041,
+  "pole_lng": 79.9550944,
+  "n_ways": 2
+ },
+ "MARIYAMPUR CHAURAHA": {
+  "junction_node": 343597561,
+  "junction_lat": 26.465419,
+  "junction_lng": 80.3065113,
+  "junction_dist_m": 3.5,
+  "arms": [
+   {
+    "bearing": 44.7,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 80,
+    "direction": "fwd",
+    "way_id": 949709250
+   },
+   {
+    "bearing": 131.2,
+    "way": "Govind Nagar Road",
+    "highway": "secondary",
+    "walked_m": 90,
+    "direction": "rev",
+    "way_id": 30907735
+   },
+   {
+    "bearing": 224.3,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 159,
+    "direction": "rev",
+    "way_id": 949709250
+   },
+   {
+    "bearing": 313.7,
+    "way": "Govind Nagar Road",
+    "highway": "secondary",
+    "walked_m": 85,
+    "direction": "fwd",
+    "way_id": 30907735
+   }
+  ],
+  "pole_lat": 26.465389,
+  "pole_lng": 80.3065,
+  "n_ways": 55
+ },
+ "MERCHANT CHAMBER TIRAHA": {
+  "junction_node": 559165341,
+  "junction_lat": 26.482407,
+  "junction_lng": 80.3436117,
+  "junction_dist_m": 6.6,
+  "arms": [
+   {
+    "bearing": 26.9,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 81,
+    "direction": "rev",
+    "way_id": 950867517
+   },
+   {
+    "bearing": 111.0,
+    "way": "PB Road",
+    "highway": "tertiary",
+    "walked_m": 79,
+    "direction": "rev",
+    "way_id": 970001354
+   },
+   {
+    "bearing": 200.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 77,
+    "direction": "rev",
+    "way_id": 332926435
+   },
+   {
+    "bearing": 303.7,
+    "way": "PB Road",
+    "highway": "tertiary",
+    "walked_m": 88,
+    "direction": "fwd",
+    "way_id": 44135007
+   }
+  ],
+  "pole_lat": 26.482448,
+  "pole_lng": 80.34366,
+  "n_ways": 40
+ },
+ "MOTI JHEEL CHAURAHA": {
+  "junction_node": 8813265135,
+  "junction_lat": 26.4665795,
+  "junction_lng": 80.3472792,
+  "junction_dist_m": 31.6,
+  "arms": [
+   {
+    "bearing": 333.2,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 112,
+    "direction": "rev",
+    "way_id": 952181731
+   }
+  ],
+  "pole_lat": 26.4668,
+  "pole_lng": 80.34748,
+  "n_ways": 82
+ },
+ "MOTI JHEEL GATE CHAURAHA": {
+  "junction_node": 407657371,
+  "junction_lat": 26.47911,
+  "junction_lng": 80.3150751,
+  "junction_dist_m": 19.1,
+  "arms": [
+   {
+    "bearing": 3.7,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 171,
+    "direction": "fwd",
+    "way_id": 949709249
+   },
+   {
+    "bearing": 88.2,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 67,
+    "direction": "fwd",
+    "way_id": 1280773492
+   },
+   {
+    "bearing": 178.6,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 49,
+    "direction": "rev",
+    "way_id": 1273021636
+   },
+   {
+    "bearing": 269.0,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 64,
+    "direction": "rev",
+    "way_id": 1280773492
+   }
+  ],
+  "pole_lat": 26.479118,
+  "pole_lng": 80.315267,
+  "n_ways": 40
+ },
+ "NAND LAL CHAURAHA": {
+  "junction_node": 8395232841,
+  "junction_lat": 26.4474336,
+  "junction_lng": 80.3093668,
+  "junction_dist_m": 3.8,
+  "arms": [
+   {
+    "bearing": 3.4,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 77,
+    "direction": "rev",
+    "way_id": 903945080
+   },
+   {
+    "bearing": 92.6,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 100,
+    "direction": "fwd",
+    "way_id": 44739186
+   },
+   {
+    "bearing": 183.3,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 161,
+    "direction": "fwd",
+    "way_id": 903945080
+   },
+   {
+    "bearing": 272.7,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 121,
+    "direction": "rev",
+    "way_id": 44739186
+   }
+  ],
+  "pole_lat": 26.447417,
+  "pole_lng": 80.309333,
+  "n_ways": 63
+ },
+ "PAC MOD  CHAURAHA": {
+  "junction_node": 8789274762,
+  "junction_lat": 26.4234026,
+  "junction_lng": 80.3724696,
+  "junction_dist_m": 19.0,
+  "arms": [
+   {
+    "bearing": 55.8,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 118,
+    "direction": "fwd",
+    "way_id": 672799327
+   },
+   {
+    "bearing": 221.4,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 97,
+    "direction": "fwd",
+    "way_id": 874793909
+   }
+  ],
+  "pole_lat": 26.423283,
+  "pole_lng": 80.372333,
+  "n_ways": 64
+ },
+ "PANDU NAGAR CHAURAHA": {
+  "junction_node": 567545749,
+  "junction_lat": 26.4130825,
+  "junction_lng": 80.3253968,
+  "junction_dist_m": 6.4,
+  "arms": [
+   {
+    "bearing": 31.7,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 105,
+    "direction": "fwd",
+    "way_id": 44740922
+   },
+   {
+    "bearing": 120.6,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 114,
+    "direction": "fwd",
+    "way_id": 313316091
+   },
+   {
+    "bearing": 300.0,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 78,
+    "direction": "rev",
+    "way_id": 313316091
+   }
+  ],
+  "pole_lat": 26.41313,
+  "pole_lng": 80.32536,
+  "n_ways": 63
+ },
+ "PANKI MANDIR CCTV": {
+  "junction_node": 373475078,
+  "junction_lat": 26.4729082,
+  "junction_lng": 80.3035249,
+  "junction_dist_m": 79.2,
+  "arms": [
+   {
+    "bearing": 10.2,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 109,
+    "direction": "rev",
+    "way_id": 877365451
+   },
+   {
+    "bearing": 191.0,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 63,
+    "direction": "fwd",
+    "way_id": 797227128
+   },
+   {
+    "bearing": 261.9,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 80,
+    "direction": "rev",
+    "way_id": 44734732
+   }
+  ],
+  "pole_lat": 26.472204,
+  "pole_lng": 80.303403,
+  "n_ways": 69
+ },
+ "PASHUPATI NAGAR CHAURAHA": {
+  "junction_node": 567514410,
+  "junction_lat": 26.4693609,
+  "junction_lng": 80.2380439,
+  "junction_dist_m": 3.7,
+  "arms": [
+   {
+    "bearing": 68.7,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 133,
+    "direction": "fwd",
+    "way_id": 44737034
+   },
+   {
+    "bearing": 142.3,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 80,
+    "direction": "fwd",
+    "way_id": 44737032
+   },
+   {
+    "bearing": 250.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 213,
+    "direction": "rev",
+    "way_id": 44737034
+   }
+  ],
+  "pole_lat": 26.46939314,
+  "pole_lng": 80.2380332,
+  "n_ways": 32
+ },
+ "POST-MARTAM HOUSE TIRAHA": {
+  "junction_node": 6274785818,
+  "junction_lat": 26.3707148,
+  "junction_lng": 79.9457154,
+  "junction_dist_m": 32.8,
+  "arms": [
+   {
+    "bearing": 71.8,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 101,
+    "direction": "rev",
+    "way_id": 670030992
+   },
+   {
+    "bearing": 231.2,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 198,
+    "direction": "fwd",
+    "way_id": 670030992
+   }
+  ],
+  "pole_lat": 26.370965599999998,
+  "pole_lng": 79.94554169999999,
+  "n_ways": 3
+ },
+ "RAJEEV PETROL PUMP CHAURAHA": {
+  "junction_node": 560780373,
+  "junction_lat": 26.4870611,
+  "junction_lng": 80.3223851,
+  "junction_dist_m": 5.8,
+  "arms": [
+   {
+    "bearing": 26.0,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 124,
+    "direction": "rev",
+    "way_id": 44135086
+   },
+   {
+    "bearing": 138.4,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 98,
+    "direction": "rev",
+    "way_id": 44135015
+   },
+   {
+    "bearing": 208.8,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 83,
+    "direction": "fwd",
+    "way_id": 970003253
+   },
+   {
+    "bearing": 324.2,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 152,
+    "direction": "fwd",
+    "way_id": 970003252
+   }
+  ],
+  "pole_lat": 26.487107,
+  "pole_lng": 80.322412,
+  "n_ways": 55
+ },
+ "RANI GHAT": {
+  "junction_node": 6257156356,
+  "junction_lat": 26.4916739,
+  "junction_lng": 80.3245233,
+  "junction_dist_m": 7.4,
+  "arms": [
+   {
+    "bearing": 96.1,
+    "way": "PB Road",
+    "highway": "tertiary",
+    "walked_m": 116,
+    "direction": "rev",
+    "way_id": 952523011
+   },
+   {
+    "bearing": 264.9,
+    "way": "PB Road",
+    "highway": "tertiary",
+    "walked_m": 98,
+    "direction": "fwd",
+    "way_id": 952523011
+   },
+   {
+    "bearing": 339.8,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 94,
+    "direction": "fwd",
+    "way_id": 668178458
+   }
+  ],
+  "pole_lat": 26.491722,
+  "pole_lng": 80.324472,
+  "n_ways": 39
+ },
+ "RAVE THREE MALL CHAURAHA": {
+  "junction_node": 560770645,
+  "junction_lat": 26.4897434,
+  "junction_lng": 80.3271782,
+  "junction_dist_m": 102.7,
+  "arms": [
+   {
+    "bearing": 31.8,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 104,
+    "direction": "rev",
+    "way_id": 44135085
+   },
+   {
+    "bearing": 134.2,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 139,
+    "direction": "fwd",
+    "way_id": 951849447
+   },
+   {
+    "bearing": 205.8,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 91,
+    "direction": "fwd",
+    "way_id": 44135085
+   },
+   {
+    "bearing": 293.2,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 171,
+    "direction": "rev",
+    "way_id": 952317497
+   }
+  ],
+  "pole_lat": 26.490528,
+  "pole_lng": 80.327722,
+  "n_ways": 42
+ },
+ "SADBHAWANA CHAWKI CHAURAHA": {
+  "junction_node": 8813254099,
+  "junction_lat": 26.4728403,
+  "junction_lng": 80.3445008,
+  "junction_dist_m": 3.3,
+  "arms": [
+   {
+    "bearing": 15.2,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 99,
+    "direction": "rev",
+    "way_id": 950296505
+   },
+   {
+    "bearing": 43.9,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 18,
+    "direction": "fwd",
+    "way_id": 1155695872
+   },
+   {
+    "bearing": 166.0,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 139,
+    "direction": "rev",
+    "way_id": 332926430
+   },
+   {
+    "bearing": 272.2,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 89,
+    "direction": "fwd",
+    "way_id": 1155695873
+   }
+  ],
+  "pole_lat": 26.472855,
+  "pole_lng": 80.344472,
+  "n_ways": 65
+ },
+ "SAKET NAGAR  TIRAHA": {
+  "junction_node": 10154728841,
+  "junction_lat": 26.4331747,
+  "junction_lng": 80.3085244,
+  "junction_dist_m": 98.2,
+  "arms": [
+   {
+    "bearing": 6.2,
+    "way": "",
+    "highway": "secondary",
+    "walked_m": 103,
+    "direction": "rev",
+    "way_id": 903945080
+   },
+   {
+    "bearing": 151.5,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 114,
+    "direction": "fwd",
+    "way_id": 699853477
+   }
+  ],
+  "pole_lat": 26.434058,
+  "pole_lng": 80.308537,
+  "n_ways": 57
+ },
+ "SALES TAX CHAURAHA": {
+  "junction_node": 6287663229,
+  "junction_lat": 26.4977885,
+  "junction_lng": 80.2795097,
+  "junction_dist_m": 88.8,
+  "arms": [
+   {
+    "bearing": 19.0,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 73,
+    "direction": "fwd",
+    "way_id": 671429757
+   },
+   {
+    "bearing": 110.1,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 130,
+    "direction": "rev",
+    "way_id": 414228879
+   },
+   {
+    "bearing": 267.4,
+    "way": "",
+    "highway": "service",
+    "walked_m": 121,
+    "direction": "rev",
+    "way_id": 952321741
+   },
+   {
+    "bearing": 290.3,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 90,
+    "direction": "fwd",
+    "way_id": 1190816065
+   }
+  ],
+  "pole_lat": 26.4972611,
+  "pole_lng": 80.27883969999999,
+  "n_ways": 43
+ },
+ "SARSAIYA GHAT CHOURAHA": {
+  "junction_node": 8823573589,
+  "junction_lat": 26.4789331,
+  "junction_lng": 80.357751,
+  "junction_dist_m": 77.6,
+  "arms": [
+   {
+    "bearing": 130.1,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 78,
+    "direction": "fwd",
+    "way_id": 953283328
+   },
+   {
+    "bearing": 212.1,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 94,
+    "direction": "rev",
+    "way_id": 953289651
+   },
+   {
+    "bearing": 302.3,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 116,
+    "direction": "rev",
+    "way_id": 953283328
+   }
+  ],
+  "pole_lat": 26.479123899999998,
+  "pole_lng": 80.3585006,
+  "n_ways": 13
+ },
+ "SHYAM NAGAR CHAURAHA": {
+  "junction_node": 569939168,
+  "junction_lat": 26.4152037,
+  "junction_lng": 80.3635811,
+  "junction_dist_m": 15.9,
+  "arms": [
+   {
+    "bearing": 43.0,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 105,
+    "direction": "fwd",
+    "way_id": 699820378
+   },
+   {
+    "bearing": 138.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 252,
+    "direction": "fwd",
+    "way_id": 952011523
+   },
+   {
+    "bearing": 222.2,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 104,
+    "direction": "rev",
+    "way_id": 699820378
+   },
+   {
+    "bearing": 318.5,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 304,
+    "direction": "rev",
+    "way_id": 1190777144
+   }
+  ],
+  "pole_lat": 26.415083,
+  "pole_lng": 80.363667,
+  "n_ways": 36
+ },
+ "SILVERTON TIRAHA": {
+  "junction_node": 560780361,
+  "junction_lat": 26.4862566,
+  "junction_lng": 80.3185852,
+  "junction_dist_m": 63.2,
+  "arms": [
+   {
+    "bearing": 53.7,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 98,
+    "direction": "rev",
+    "way_id": 44135918
+   },
+   {
+    "bearing": 146.4,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 89,
+    "direction": "fwd",
+    "way_id": 671190522
+   },
+   {
+    "bearing": 233.7,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 101,
+    "direction": "fwd",
+    "way_id": 44135918
+   },
+   {
+    "bearing": 328.9,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 136,
+    "direction": "rev",
+    "way_id": 1273004200
+   }
+  ],
+  "pole_lat": 26.485740699999997,
+  "pole_lng": 80.3188521,
+  "n_ways": 44
+ },
+ "SWARUP NAGAR CHAURAHA-1": {
+  "junction_node": 480455410,
+  "junction_lat": 26.4811155,
+  "junction_lng": 80.3110189,
+  "junction_dist_m": 3.7,
+  "arms": [
+   {
+    "bearing": 21.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 76,
+    "direction": "fwd",
+    "way_id": 39988678
+   },
+   {
+    "bearing": 46.0,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 39,
+    "direction": "rev",
+    "way_id": 39988678
+   },
+   {
+    "bearing": 184.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 80,
+    "direction": "rev",
+    "way_id": 39988679
+   }
+  ],
+  "pole_lat": 26.481149,
+  "pole_lng": 80.31102,
+  "n_ways": 57
+ },
+ "TAAT MILL CHAURAHA ITMS Pole accidental": {
+  "junction_node": 6288171709,
+  "junction_lat": 26.4483057,
+  "junction_lng": 80.3436064,
+  "junction_dist_m": 51.1,
+  "arms": [
+   {
+    "bearing": 31.8,
+    "way": "SH58",
+    "highway": "primary",
+    "walked_m": 81,
+    "direction": "rev",
+    "way_id": 43962877
+   },
+   {
+    "bearing": 89.2,
+    "way": "",
+    "highway": "primary_link",
+    "walked_m": 42,
+    "direction": "rev",
+    "way_id": 672211091
+   },
+   {
+    "bearing": 186.2,
+    "way": "Naya Flyover",
+    "highway": "primary",
+    "walked_m": 166,
+    "direction": "fwd",
+    "way_id": 877367448
+   }
+  ],
+  "pole_lat": 26.448471899999998,
+  "pole_lng": 80.34408499999999,
+  "n_ways": 61
+ },
+ "TAFCO PARMAT CHAURAHA": {
+  "junction_node": 559165313,
+  "junction_lat": 26.4863048,
+  "junction_lng": 80.3393857,
+  "junction_dist_m": 5.5,
+  "arms": [
+   {
+    "bearing": 86.1,
+    "way": "",
+    "highway": "tertiary",
+    "walked_m": 83,
+    "direction": "rev",
+    "way_id": 44135014
+   },
+   {
+    "bearing": 139.4,
+    "way": "PB Road",
+    "highway": "tertiary",
+    "walked_m": 274,
+    "direction": "rev",
+    "way_id": 44135007
+   },
+   {
+    "bearing": 295.8,
+    "way": "PB Road",
+    "highway": "tertiary",
+    "walked_m": 91,
+    "direction": "fwd",
+    "way_id": 44135007
+   }
+  ],
+  "pole_lat": 26.486289,
+  "pole_lng": 80.339333,
+  "n_ways": 32
+ },
+ "VANDE MATRAM": {
+  "junction_node": 567545884,
+  "junction_lat": 26.4174407,
+  "junction_lng": 80.3220617,
+  "junction_dist_m": 49.5,
+  "arms": [
+   {
+    "bearing": 31.4,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 110,
+    "direction": "rev",
+    "way_id": 44740983
+   },
+   {
+    "bearing": 118.2,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 109,
+    "direction": "fwd",
+    "way_id": 44740927
+   },
+   {
+    "bearing": 211.5,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 113,
+    "direction": "rev",
+    "way_id": 951358800
+   },
+   {
+    "bearing": 294.3,
+    "way": "",
+    "highway": "residential",
+    "walked_m": 92,
+    "direction": "rev",
+    "way_id": 44740927
+   }
+  ],
+  "pole_lat": 26.417284,
+  "pole_lng": 80.322527,
+  "n_ways": 51
+ }
+}

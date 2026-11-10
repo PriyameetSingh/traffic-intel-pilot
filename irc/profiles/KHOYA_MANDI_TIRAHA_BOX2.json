@@ -1,0 +1,8 @@
+{
+ "camera": "KHOYA_MANDI_TIRAHA_BOX2",
+ "capture_time": "2026-10-16T16:05:11.006046+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "dence med. (median continuous through visible stretch; no opening). state: I'll set state \"present\" (we can assess) value \"absent\" confidence med. Hmm the envelope: state present means visible; value absent = no opening. That's consistent: we see the median and it has no opening. OK state \"present\", value \"absent\", confidence \"med\". Wait but B9 value options include \"absent\". Good. So state present, value absent. But is there an opening far ahead? The median seems to continue to the horizon. In the far distance near the busy area the median might end (opening). Too far. For the clearly visible"
+}

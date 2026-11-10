@@ -1,0 +1,193 @@
+camera,site,grade_or_status,reason,suggested_action
+ALLENGANJ_BOX1,ALLENGANJ,auto_fit_low_conf,auto-fit unverified (med 19.3px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+ALLENGANJ_BOX2,ALLENGANJ,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+ALLENGANJ_Box4,ALLENGANJ,auto_fit_low_conf,auto-fit unverified (med 10.5px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+ALLENGANJ_PTZ,ALLENGANJ,good,not processed,"queue: operator UI, manual 4+ point calibration"
+ARYA NAGAR CHAURAHA _PTZ,ARYA NAGAR CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+ASHOK NAGAR CHAURAHA _BOX1,ASHOK NAGAR CHAURAHA,needs_operator,"vlm_bad: Green matched arm is only a short stub on the asphalt and most lettered pins land on lane/edge/pole features, but the 20/40/60 m rings run i",manual calibration; suspect 180° arm-direction flip or pole-GPS offset
+ASHOK NAGAR CHAURAHA _BOX2,ASHOK NAGAR CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 55.9px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+BAKAR MANDI DHAL CHAURAHA_BOX1,BAKAR MANDI DHAL CHAURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+BANNS MANDI CHAURAHA_BOX1,BANNS MANDI CHAURAHA,needs_operator,"vlm_bad: Lettered pins sit on real kerb/lane/pole features and the matched arm is on the right carriageway, but the 10/20/40/60m rings run backwards ",manual calibration; suspect 180° arm-direction flip or pole-GPS offset
+BANNS MANDI CHAURAHA_BOX2,BANNS MANDI CHAURAHA,good,label 'Hamraz MRKT(Back' Δ74.2° off every OSM arm,"confirm geocode/label, then manual calibration"
+BANNS MANDI CHAURAHA_Box4,BANNS MANDI CHAURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+BARRA BYPAS CHAURAHA _BOX1,BARRA BYPAS CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 48.1px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+BARRA BYPAS CHAURAHA _BOX2,BARRA BYPAS CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 228.5px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+BARRA BYPAS CHAURAHA _Box4,BARRA BYPAS CHAURAHA,needs_operator,"vlm_bad: Matched arm and lettered pins sit on the visible carriageway/real features, but the 10-60m chain is inverted (10m lands far up on the truck ",manual calibration with arm-bearing warm start
+BARRA BYPAS CHAURAHA _PTZ,BARRA BYPAS CHAURAHA,poor,"poor view (occlusion/tilt/rubble): tilted, other",camera-fix ticket first; recalibrate after physical fix
+BHAIRO GHAT (KHALASI LINE) _BOX1,BHAIRO GHAT (KHALASI LINE),marginal,label 'Khalasi Line' Δ40.3° off every OSM arm,"confirm geocode/label, then manual calibration"
+BHAIRO GHAT (KHALASI LINE) _BOX2,BHAIRO GHAT (KHALASI LINE),marginal,insufficient VLM ground points for auto fit,manual calibration with arm-bearing warm start
+BHAIRO GHAT (KHALASI LINE) _Box4,BHAIRO GHAT (KHALASI LINE),marginal,insufficient VLM ground points for auto fit,manual calibration with arm-bearing warm start
+BHAIRO GHAT (KHALASI LINE) _PTZ,BHAIRO GHAT (KHALASI LINE),good,not processed,"queue: operator UI, manual 4+ point calibration"
+BITHOOR ROAD TIRAHA (On VMSB Pole)_BOX1,BITHOOR ROAD TIRAHA (On VMSB Pole),good,label 'Kalyanpur' Δ84.6° off every OSM arm,"confirm geocode/label, then manual calibration"
+BITHOOR ROAD TIRAHA (On VMSB Pole)_PTZ,BITHOOR ROAD TIRAHA (On VMSB Pole),poor,"poor view (occlusion/tilt/rubble): cable_occlusion, tilted, glare, other",camera-fix ticket first; recalibrate after physical fix
+CHANDRIKA DEVI MANDIR_BOX1,CHANDRIKA DEVI MANDIR,needs_operator,"poor view (occlusion/tilt/rubble): cable_occlusion, glare, tilted, other",camera-fix ticket first; recalibrate after physical fix
+CHANDRIKA DEVI MANDIR_BOX2,CHANDRIKA DEVI MANDIR,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+CHANDRIKA DEVI MANDIR_Box4,CHANDRIKA DEVI MANDIR,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+CHANDRIKA DEVI MANDIR_PTZ,CHANDRIKA DEVI MANDIR,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+CHAWLA MARKET CHAURAHA _BOX2,CHAWLA MARKET CHAURAHA,good,label 'Param Purwa' Δ92.5° off every OSM arm,"confirm geocode/label, then manual calibration"
+CHAWLA MARKET CHAURAHA _PTZ,CHAWLA MARKET CHAURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+COCA COLA CHAURAHA_BOX1,COCA COLA CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+COCA COLA CHAURAHA_BOX2,COCA COLA CHAURAHA,good,label 'Motijheel' Δ51.3° off every OSM arm,"confirm geocode/label, then manual calibration"
+COCA COLA CHAURAHA_Box4,COCA COLA CHAURAHA,good,label 'Gol Chauraha' Δ87.3° off every OSM arm,"confirm geocode/label, then manual calibration"
+COLONEL GANJ TIRAHA _BOX1,COLONEL GANJ TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+COLONEL GANJ TIRAHA _BOX2,COLONEL GANJ TIRAHA,marginal,label 'Bakarmandi' Δ66.0° off every OSM arm,"confirm geocode/label, then manual calibration"
+COLONEL GANJ TIRAHA _Box4,COLONEL GANJ TIRAHA,needs_operator,"vlm_bad: Green matched arm sits on the right/Lal-Imli carriageway, cyan OSM ways track the crossing and near roads, JCT/PB anchor at the signal-pole ",manual calibration with arm-bearing warm start
+COLONEL GANJ TIRAHA _PTZ,COLONEL GANJ TIRAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+DARSHAN PURVA CHAURAHA _BOX1,DARSHAN PURVA CHAURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+DARSHAN PURVA CHAURAHA _BOX2,DARSHAN PURVA CHAURAHA,poor,"poor view (occlusion/tilt/rubble): cable_occlusion, tilted",camera-fix ticket first; recalibrate after physical fix
+DARSHAN PURVA CHAURAHA _PTZ,DARSHAN PURVA CHAURAHA,poor,"poor view (occlusion/tilt/rubble): blur, cable_occlusion, tilted",camera-fix ticket first; recalibrate after physical fix
+DAV COLLEGE_BOX1,DAV COLLEGE,marginal,label 'Mahila Thana' Δ62.6° off every OSM arm,"confirm geocode/label, then manual calibration"
+DAV COLLEGE_BOX2,DAV COLLEGE,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+DAV COLLEGE_PTZ,DAV COLLEGE,good,not processed,"queue: operator UI, manual 4+ point calibration"
+DAYANAND VIHAR-1_BOX1,DAYANAND VIHAR-1,good,not processed,"queue: operator UI, manual 4+ point calibration"
+DAYANAND VIHAR-1_BOX2,DAYANAND VIHAR-1,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+DAYANAND VIHAR-1_Box4,DAYANAND VIHAR-1,good,not processed,"queue: operator UI, manual 4+ point calibration"
+DAYANAND VIHAR-1_PTZ,DAYANAND VIHAR-1,good,not processed,"queue: operator UI, manual 4+ point calibration"
+DAYANAND VIHAR-2_BOX1,DAYANAND VIHAR-2,poor,"poor view (occlusion/tilt/rubble): overgrown, cable_occlusion, glare",camera-fix ticket first; recalibrate after physical fix
+DAYANAND VIHAR-2_BOX2,DAYANAND VIHAR-2,good,not processed,"queue: operator UI, manual 4+ point calibration"
+DAYANAND VIHAR-2_Box4,DAYANAND VIHAR-2,poor,"poor view (occlusion/tilt/rubble): overgrown, cable_occlusion, glare",camera-fix ticket first; recalibrate after physical fix
+DAYANAND VIHAR-2_PTZ,DAYANAND VIHAR-2,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+DBS TIRAHA_BOX1,DBS TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+DBS TIRAHA_BOX2,DBS TIRAHA,poor,"poor view (occlusion/tilt/rubble): tilted, other",camera-fix ticket first; recalibrate after physical fix
+DBS TIRAHA_Box4,DBS TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+DBS TIRAHA_PTZ,DBS TIRAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+DEEP TAKIES TIRAHA_BOX1,DEEP TAKIES TIRAHA,auto_fit_low_conf,auto-fit unverified (med 12.3px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+DEEP TAKIES TIRAHA_Box4,DEEP TAKIES TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+DEEP TAKIES TIRAHA_PTZ,DEEP TAKIES TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+EIDGAH CHAURAHA _BOX1,EIDGAH CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 211.9px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+EIDGAH CHAURAHA _BOX2,EIDGAH CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 0.0px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+EIDGAH CHAURAHA _Box4,EIDGAH CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+EIDGAH CHAURAHA _PTZ,EIDGAH CHAURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+GANGA BARRAGE ITMS Pole  BOX2,GANGA BARRAGE ITMS Pole,auto_fit_low_conf,auto-fit unverified (med 29.1px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+GAUSHALA PRATHAM_BOX1,GAUSHALA PRATHAM,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+GAUSHALA PRATHAM_BOX2,GAUSHALA PRATHAM,auto_fit_low_conf,auto-fit unverified (med 35.5px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+GAUSHALA PRATHAM_Box4,GAUSHALA PRATHAM,auto_fit_low_conf,auto-fit unverified (med 1.2px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+GAUSHALA PRATHAM_PTZ,GAUSHALA PRATHAM,good,not processed,"queue: operator UI, manual 4+ point calibration"
+GREEN PARK CHAURAHA_BOX1,GREEN PARK CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+GREEN PARK CHAURAHA_BOX2,GREEN PARK CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+GREEN PARK CHAURAHA_Box4,GREEN PARK CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+GUMTI NO.5 CHAURAHA _BOX1,GUMTI NO.5 CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+GUMTI NO.5 CHAURAHA _BOX2,GUMTI NO.5 CHAURAHA,good,label 'Ashok Nagar' Δ131.0° off every OSM arm,"confirm geocode/label, then manual calibration"
+GUMTI NO.5 CHAURAHA _Box4,GUMTI NO.5 CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+GUMTI NO.5 CHAURAHA _PTZ,GUMTI NO.5 CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+GUTAIYA CROSSING TIRAHA _BOX1,GUTAIYA CROSSING TIRAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+GUTAIYA CROSSING TIRAHA _BOX2,GUTAIYA CROSSING TIRAHA,auto_fit_low_conf,auto-fit unverified (med 34.2px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+GUTAIYA CROSSING TIRAHA _Box4,GUTAIYA CROSSING TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+GUTAIYA CROSSING TIRAHA _PTZ,GUTAIYA CROSSING TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+HALIM COLLEGE CHAURAHA _BOX1,HALIM COLLEGE CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+HALIM COLLEGE CHAURAHA _Box4,HALIM COLLEGE CHAURAHA,good,label 'Bansmandi' Δ65.6° off every OSM arm,"confirm geocode/label, then manual calibration"
+HALLET HOSPITAL GATE TIRAHA_BOX1,HALLET HOSPITAL GATE TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+HALLET HOSPITAL GATE TIRAHA_BOX2,HALLET HOSPITAL GATE TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+HALLET HOSPITAL GATE TIRAHA_Box4,HALLET HOSPITAL GATE TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+HALLET HOSPITAL GATE TIRAHA_PTZ,HALLET HOSPITAL GATE TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+HARSH NAGAR TIRAHA_BOX1,HARSH NAGAR TIRAHA,auto_fit_low_conf,auto-fit unverified (med 34.4px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+HARSH NAGAR TIRAHA_BOX2,HARSH NAGAR TIRAHA,marginal,label 'Coca Cola' Δ43.6° off every OSM arm,"confirm geocode/label, then manual calibration"
+HARSH NAGAR TIRAHA_Box4,HARSH NAGAR TIRAHA,good,label 'Motijheel' Δ44.1° off every OSM arm,"confirm geocode/label, then manual calibration"
+HARSH NAGAR TIRAHA_PTZ,HARSH NAGAR TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+HARVANSH RAI CHOWK_BOX2,HARVANSH RAI CHOWK,marginal,label 'fazalganj' Δ59.1° off every OSM arm,"confirm geocode/label, then manual calibration"
+HARVANSH RAI CHOWK_Box4,HARVANSH RAI CHOWK,needs_operator,vlm_bad: Range rings are inverted (10m lands up by the distant flyover while 40/60m sit on the nearby scooter) and the JCT/green arm fall on the left,manual calibration; suspect 180° arm-direction flip or pole-GPS offset
+IIT GATE TIRAHA _BOX1,IIT GATE TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+IIT GATE TIRAHA _Box4,IIT GATE TIRAHA,auto_fit_low_conf,auto-fit unverified (med 77.5px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+IIT GATE TIRAHA _PTZ,IIT GATE TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+IMA TIRAHA _BOX1,IMA TIRAHA,marginal,label 'Sadbhawna Chowki' Δ65.4° off every OSM arm,"confirm geocode/label, then manual calibration"
+IMA TIRAHA _BOX2,IMA TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+IMA TIRAHA _Box4,IMA TIRAHA,auto_fit_low_conf,auto-fit unverified (med 145.6px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+IMA TIRAHA _PTZ,IMA TIRAHA,poor,poor view (occlusion/tilt/rubble): other,camera-fix ticket first; recalibrate after physical fix
+KABADI CHAURAHA_BOX1,KABADI CHAURAHA,good,label 'Darshan Purwa' Δ58.7° off every OSM arm,"confirm geocode/label, then manual calibration"
+KABADI CHAURAHA_BOX2,KABADI CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+KABADI CHAURAHA_Box4,KABADI CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 10.8px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+KABADI CHAURAHA_PTZ,KABADI CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+KALYANPUR CROSSING_BOX1,KALYANPUR CROSSING,good,label 'Panki' Δ69.0° off every OSM arm,"confirm geocode/label, then manual calibration"
+KALYANPUR CROSSING_BOX2,KALYANPUR CROSSING,needs_operator,"vlm_bad: Matched arm is on the seen carriageway and most pins are plausible, but cyan ways/JCT land on foreground vehicles/shoulder and the 20/40/60m",manual calibration with arm-bearing warm start
+KALYANPUR CROSSING_Box4,KALYANPUR CROSSING,auto_fit_low_conf,auto-fit unverified (med 473.0px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+KALYANPUR CROSSING_PTZ,KALYANPUR CROSSING,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+KARGIL PARK _BOX1,KARGIL PARK,auto_fit_low_conf,auto-fit unverified (med 66.4px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+KARGIL PARK _BOX2,KARGIL PARK,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+KARGIL PARK _Box4,KARGIL PARK,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+KARSET CHAURAHA (PARADE CHAURAHA)_BOX1,KARSET CHAURAHA (PARADE CHAURAHA),good,insufficient VLM ground points for auto fit,manual calibration with arm-bearing warm start
+KARSET CHAURAHA (PARADE CHAURAHA)_BOX2,KARSET CHAURAHA (PARADE CHAURAHA),good,insufficient VLM ground points for auto fit,manual calibration with arm-bearing warm start
+KARSET CHAURAHA (PARADE CHAURAHA)_Box4,KARSET CHAURAHA (PARADE CHAURAHA),good,insufficient VLM ground points for auto fit,manual calibration with arm-bearing warm start
+KARSET CHAURAHA (PARADE CHAURAHA)_PTZ,KARSET CHAURAHA (PARADE CHAURAHA),good,not processed,"queue: operator UI, manual 4+ point calibration"
+KHOYA MANDI TIRAHA_BOX1,KHOYA MANDI TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+KHOYA MANDI TIRAHA_BOX2,KHOYA MANDI TIRAHA,auto_fit_low_conf,auto-fit unverified (med 235.6px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+KHOYA MANDI TIRAHA_Box4,KHOYA MANDI TIRAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+KHOYA MANDI TIRAHA_PTZ,KHOYA MANDI TIRAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+KIDWAI NAGAR SIDE NO.1 CHAURAHA_BOX2,KIDWAI NAGAR SIDE NO.1 CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+KMC ZONAL - 2 OFFICE _BOX1,KMC ZONAL - 2 OFFICE,good,not processed,"queue: operator UI, manual 4+ point calibration"
+KMC ZONAL - 2 OFFICE _BOX2,KMC ZONAL - 2 OFFICE,good,not processed,"queue: operator UI, manual 4+ point calibration"
+KMC ZONAL - 4 OFFICE_BOX1,KMC ZONAL - 4 OFFICE,poor,"poor view (occlusion/tilt/rubble): overgrown, glare",camera-fix ticket first; recalibrate after physical fix
+KMC ZONAL - 4 OFFICE_Box4,KMC ZONAL - 4 OFFICE,poor,"poor view (occlusion/tilt/rubble): glare, other",camera-fix ticket first; recalibrate after physical fix
+KMC ZONAL - 4 OFFICE_PTZ,KMC ZONAL - 4 OFFICE,poor,"poor view (occlusion/tilt/rubble): cable_occlusion, overgrown, tilted, other",camera-fix ticket first; recalibrate after physical fix
+KMC ZONAL - 6 OFFICE _PTZ,KMC ZONAL - 6 OFFICE,poor,"poor view (occlusion/tilt/rubble): cable_occlusion, other",camera-fix ticket first; recalibrate after physical fix
+MAHILA THANA TIRAHA _BOX1,MAHILA THANA TIRAHA,good,label 'Sarsaiya Ghat' Δ54.9° off every OSM arm,"confirm geocode/label, then manual calibration"
+MAHILA THANA TIRAHA _BOX2,MAHILA THANA TIRAHA,good,label 'DAV College' Δ54.3° off every OSM arm,"confirm geocode/label, then manual calibration"
+MAHILA THANA TIRAHA _Box4,MAHILA THANA TIRAHA,marginal,label 'Court Parking' Δ55.0° off every OSM arm,"confirm geocode/label, then manual calibration"
+MARIYAMPUR CHAURAHA _BOX1,MARIYAMPUR CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+MARIYAMPUR CHAURAHA _Box4,MARIYAMPUR CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+MARIYAMPUR CHAURAHA _PTZ,MARIYAMPUR CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+MERCHANT CHAMBER TIRAHA _BOX1,MERCHANT CHAMBER TIRAHA,needs_operator,"vlm_bad: Matched arm and the KB/XW/PB/RE pins sit on the real carriageway, kerb, zebra and pole base, but the cyan centerlines cut across the road wh",manual calibration; suspect 180° arm-direction flip or pole-GPS offset
+MERCHANT CHAMBER TIRAHA _BOX2,MERCHANT CHAMBER TIRAHA,auto_fit_low_conf,auto-fit unverified (med 177.2px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+MERCHANT CHAMBER TIRAHA _Box4,MERCHANT CHAMBER TIRAHA,auto_fit_low_conf,auto-fit unverified (med 312.0px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+MERCHANT CHAMBER TIRAHA _PTZ,MERCHANT CHAMBER TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+MOTI JHEEL CHAURAHA _BOX1,MOTI JHEEL CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 36.9px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+MOTI JHEEL CHAURAHA _BOX2,MOTI JHEEL CHAURAHA,good,label 'Kargil Park' Δ44.1° off every OSM arm,"confirm geocode/label, then manual calibration"
+MOTI JHEEL CHAURAHA _Box4,MOTI JHEEL CHAURAHA,good,label 'Motijheel Gate' Δ48.7° off every OSM arm,"confirm geocode/label, then manual calibration"
+MOTI JHEEL CHAURAHA _PTZ,MOTI JHEEL CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+MOTI JHEEL GATE CHAURAHA_BOX1,MOTI JHEEL GATE CHAURAHA,needs_operator,"vlm_bad: Green matched arm runs across the central billboard/island rather than a visible lane, the 10-60m heading rings collapse onto the pole/billb",manual calibration; suspect 180° arm-direction flip or pole-GPS offset
+MOTI JHEEL GATE CHAURAHA_BOX2,MOTI JHEEL GATE CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+MOTI JHEEL GATE CHAURAHA_PTZ,MOTI JHEEL GATE CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+NAND LAL CHAURAHA_BOX1,NAND LAL CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+NAND LAL CHAURAHA_BOX2,NAND LAL CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+NAND LAL CHAURAHA_PTZ,NAND LAL CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+PAC MOD  CHAURAHA_BOX1,PAC MOD  CHAURAHA,good,label 'Ramadevi' Δ77.1° off every OSM arm,"confirm geocode/label, then manual calibration"
+PAC MOD  CHAURAHA_PTZ,PAC MOD  CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+PANDU NAGAR CHAURAHA _BOX1,PANDU NAGAR CHAURAHA,marginal,label 'Gopala Tiraha' Δ40.4° off every OSM arm,"confirm geocode/label, then manual calibration"
+PANDU NAGAR CHAURAHA _Box4,PANDU NAGAR CHAURAHA,good,label 'ITI Tiraha' Δ42.6° off every OSM arm,"confirm geocode/label, then manual calibration"
+PANDU NAGAR CHAURAHA _PTZ,PANDU NAGAR CHAURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+PANKI MANDIR CCTV_BOX1,PANKI MANDIR CCTV,marginal,label 'Bhatia Tirah' Δ64.2° off every OSM arm,"confirm geocode/label, then manual calibration"
+PANKI MANDIR CCTV_Box4,PANKI MANDIR CCTV,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+PASHUPATI NAGAR CHAURAHA_BOX1,PASHUPATI NAGAR CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+PASHUPATI NAGAR CHAURAHA_BOX2,PASHUPATI NAGAR CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 203.9px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+PASHUPATI NAGAR CHAURAHA_Box4,PASHUPATI NAGAR CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+POST-MARTAM HOUSE TIRAHA_BOX1,POST-MARTAM HOUSE TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+POST-MARTAM HOUSE TIRAHA_BOX2,POST-MARTAM HOUSE TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+POST-MARTAM HOUSE TIRAHA_PTZ,POST-MARTAM HOUSE TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+RAJEEV PETROL PUMP CHAURAHA_Box4,RAJEEV PETROL PUMP CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+RAJEEV PETROL PUMP CHAURAHA_PTZ,RAJEEV PETROL PUMP CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+RAM BAGH CHAURAHA_Box4,RAM BAGH CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+RANI GHAT _BOX2,RANI GHAT,needs_operator,"vlm_bad: Matched arm sits on the carriageway, but the 20/40/60m rings are depth-inverted (60m projects nearer than 20m) and cyan OSM ways sprawl acro",manual calibration; suspect 180° arm-direction flip or pole-GPS offset
+RANI GHAT _Box4,RANI GHAT,auto_fit_low_conf,auto-fit unverified (med 25.5px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+RANI GHAT _PTZ,RANI GHAT,good,not processed,"queue: operator UI, manual 4+ point calibration"
+RAVE THREE MALL CHAURAHA _BOX2,RAVE THREE MALL CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 678.8px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+RAVE THREE MALL CHAURAHA _PTZ,RAVE THREE MALL CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+SADBHAWANA CHAWKI CHAURAHA_BOX1,SADBHAWANA CHAWKI CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 388.4px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+SADBHAWANA CHAWKI CHAURAHA_BOX2,SADBHAWANA CHAWKI CHAURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+SADBHAWANA CHAWKI CHAURAHA_Box4,SADBHAWANA CHAWKI CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+SAKET NAGAR  TIRAHA _BOX2,SAKET NAGAR  TIRAHA,marginal,label 'Sachan Guest Hou' Δ46.9° off every OSM arm,"confirm geocode/label, then manual calibration"
+SAKET NAGAR  TIRAHA _Box4,SAKET NAGAR  TIRAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+SAKET NAGAR  TIRAHA _PTZ,SAKET NAGAR  TIRAHA,poor,"poor view (occlusion/tilt/rubble): cable_occlusion, other",camera-fix ticket first; recalibrate after physical fix
+SALES TAX CHAURAHA _PTZ,SALES TAX CHAURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+SARSAIYA GHAT CHOURAHA _BOX1,SARSAIYA GHAT CHOURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+SARSAIYA GHAT CHOURAHA _BOX2,SARSAIYA GHAT CHOURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+SARSAIYA GHAT CHOURAHA _PTZ,SARSAIYA GHAT CHOURAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+SHYAM NAGAR CHAURAHA _BOX1,SHYAM NAGAR CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+SHYAM NAGAR CHAURAHA _BOX2,SHYAM NAGAR CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 64.6px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+SHYAM NAGAR CHAURAHA _Box4,SHYAM NAGAR CHAURAHA,auto_fit_low_conf,auto-fit unverified (med 74.6px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"
+SHYAM NAGAR CHAURAHA _PTZ,SHYAM NAGAR CHAURAHA,poor,"poor view (occlusion/tilt/rubble): blur, other",camera-fix ticket first; recalibrate after physical fix
+SILVERTON TIRAHA _BOX1,SILVERTON TIRAHA,good,label 'MG College' Δ43.8° off every OSM arm,"confirm geocode/label, then manual calibration"
+SILVERTON TIRAHA _BOX2,SILVERTON TIRAHA,marginal,not processed,"queue: operator UI, manual 4+ point calibration"
+SILVERTON TIRAHA _Box4,SILVERTON TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+SILVERTON TIRAHA _PTZ,SILVERTON TIRAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+SWARUP NAGAR CHAURAHA 2_BOX1,SWARUP NAGAR CHAURAHA 2,poor,"poor view (occlusion/tilt/rubble): glare, overgrown",camera-fix ticket first; recalibrate after physical fix
+SWARUP NAGAR CHAURAHA 2_BOX2,SWARUP NAGAR CHAURAHA 2,poor,"poor view (occlusion/tilt/rubble): overgrown, blur, cable_occlusion, tilted",camera-fix ticket first; recalibrate after physical fix
+SWARUP NAGAR CHAURAHA 2_PTZ,SWARUP NAGAR CHAURAHA 2,poor,"poor view (occlusion/tilt/rubble): overgrown, cable_occlusion, blur, glare",camera-fix ticket first; recalibrate after physical fix
+SWARUP NAGAR CHAURAHA-1 _BOX1,SWARUP NAGAR CHAURAHA-1,poor,"poor view (occlusion/tilt/rubble): overgrown, tilted, cable_occlusion, glare",camera-fix ticket first; recalibrate after physical fix
+SWARUP NAGAR CHAURAHA-1 _BOX2,SWARUP NAGAR CHAURAHA-1,marginal,label 'madhuraj' Δ59.1° off every OSM arm,"confirm geocode/label, then manual calibration"
+SWARUP NAGAR CHAURAHA-1 _Box4,SWARUP NAGAR CHAURAHA-1,poor,"poor view (occlusion/tilt/rubble): overgrown, cable_occlusion, tilted",camera-fix ticket first; recalibrate after physical fix
+TAAT MILL CHAURAHA ITMS Pole accidental  BOX1,TAAT MILL CHAURAHA ITMS Pole accidental,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+TAAT MILL CHAURAHA ITMS Pole accidental  BOX2,TAAT MILL CHAURAHA ITMS Pole accidental,good,not processed,"queue: operator UI, manual 4+ point calibration"
+TAFCO PARMAT CHAURAHA _Box4,TAFCO PARMAT CHAURAHA,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+TAFCO PARMAT CHAURAHA _PTZ,TAFCO PARMAT CHAURAHA,good,not processed,"queue: operator UI, manual 4+ point calibration"
+VANDE MATRAM _BOX1,VANDE MATRAM,needs_operator,auto-fit failed to converge,manual calibration with arm-bearing warm start
+VANDE MATRAM _BOX2,VANDE MATRAM,needs_operator,"vlm_bad: Range rings are inverted (20m projects farther up-road than 40m/60m), the green matched arm is a clipped segment at the left frame edge, and",manual calibration; suspect 180° arm-direction flip or pole-GPS offset
+VANDE MATRAM _Box4,VANDE MATRAM,auto_fit_low_conf,auto-fit unverified (med 49.8px; VLM: marginal),"verify preview, nudge yaw/pitch/FOV warm start, accept"

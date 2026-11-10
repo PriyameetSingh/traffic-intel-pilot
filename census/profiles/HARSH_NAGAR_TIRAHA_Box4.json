@@ -1,0 +1,138 @@
+{
+  "scene_summary": "Daytime mid-block urban commercial street with moving cars, two-wheelers and an auto-rickshaw, parked vehicles and pedestrians along an encroached right footpath.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "clear",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": [
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 235,
+      "y": 905,
+      "kind": "crosswalk_corner",
+      "desc": "near zebra stripe corner bottom-left",
+      "confidence": "high"
+    },
+    {
+      "x": 505,
+      "y": 885,
+      "kind": "crosswalk_corner",
+      "desc": "zebra crossing edge at lane line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1372,
+      "y": 588,
+      "kind": "pole_base",
+      "desc": "base of large utility pole by signboards",
+      "confidence": "high"
+    },
+    {
+      "x": 1338,
+      "y": 815,
+      "kind": "other",
+      "desc": "base of red CAR signboard",
+      "confidence": "medium"
+    },
+    {
+      "x": 900,
+      "y": 612,
+      "kind": "kerb",
+      "desc": "kerb between carriageway and parking bay",
+      "confidence": "medium"
+    },
+    {
+      "x": 170,
+      "y": 820,
+      "kind": "road_edge",
+      "desc": "left carriageway edge at median",
+      "confidence": "medium"
+    },
+    {
+      "x": 1235,
+      "y": 470,
+      "kind": "building_corner",
+      "desc": "corner of boundary wall by parked van",
+      "confidence": "medium"
+    },
+    {
+      "x": 555,
+      "y": 648,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane line joint mid-road",
+      "confidence": "low"
+    },
+    {
+      "x": 1048,
+      "y": 352,
+      "kind": "building_corner",
+      "desc": "wall/gate corner behind parked vehicles",
+      "confidence": "low"
+    },
+    {
+      "x": 720,
+      "y": 455,
+      "kind": "road_edge",
+      "desc": "right edge of main carriageway",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "01-01-1970 Thu 04:35:50 ; From Motijheel"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 7,
+      "cycle": 1,
+      "pedestrians": 6
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "several fixed landmarks (zebra, pole base, kerbs, wall corners) span the frame, but oblique mid-block view with right-side encroachment limits precision",
+  "_camera_id": "cmty6jk6p005mo3firphk0xnk",
+  "_camera_name": "HARSH NAGAR TIRAHA_Box4",
+  "_lat": "26.476167",
+  "_lng": "80.324944",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HARSH_NAGAR_TIRAHA_Box4.jpg",
+  "_captured_at": "2026-10-16T17:34:28+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3668,
+    "prompt_tokens": 3498,
+    "total_tokens": 7166
+  }
+}

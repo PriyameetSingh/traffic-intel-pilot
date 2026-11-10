@@ -1,0 +1,32 @@
+cameras: 524 enabled, 372 to process
+[snap] 25/372 done, 22 failed, 26s
+[snap] 50/372 done, 40 failed, 47s
+[snap] 75/372 done, 61 failed, 69s
+[snap] 100/372 done, 81 failed, 92s
+[snap] 125/372 done, 101 failed, 114s
+[snap] 150/372 done, 118 failed, 133s
+[snap] 175/372 done, 136 failed, 156s
+[snap] 200/372 done, 159 failed, 177s
+[snap] 225/372 done, 183 failed, 202s
+[snap] 250/372 done, 199 failed, 222s
+[snap] 275/372 done, 221 failed, 245s
+[snap] 300/372 done, 231 failed, 265s
+[snap] 325/372 done, 243 failed, 282s
+[snap] 350/372 done, 258 failed, 301s
+[snap] complete: 92 ok, 280 failed, 324s
+[vlm] 1/92 done, ok=1, 369s
+[vlm] 2/92 done, ok=2, 568s
+[vlm] 3/92 done, ok=3, 570s
+[vlm] 4/92 done, ok=4, 575s
+[vlm] 5/92 done, ok=5, 713s
+[vlm] 6/92 done, ok=6, 870s
+[vlm] 7/92 done, ok=7, 877s
+[vlm] 10/92 done, ok=7, 1488s
+[vlm] 14/92 done, ok=8, 2047s
+[vlm] 15/92 done, ok=9, 2076s
+[vlm] 17/92 done, ok=10, 2353s
+[vlm] 20/92 done, ok=10, 2723s
+[vlm] 21/92 done, ok=11, 2861s
+[vlm] 23/92 done, ok=12, 2976s
+[vlm] 25/92 done, ok=13, 3240s
+[vlm] 26/92 done, ok=14, 3453s

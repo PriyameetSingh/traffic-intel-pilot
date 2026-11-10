@@ -1,0 +1,8 @@
+{
+ "camera": "DAV_COLLEGE_BOX1",
+ "capture_time": "2026-10-23T11:26:23.929288+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "to many is fine. I'll add to items where med/low. Keep it reasonable.\n\nLet me produce the JSON carefully.\n\nOne more: A7_channelised value must be boolean true/false. Set false.\n\ntraffic_snapshot numbers: car 1, bus_or_truck 1, auto_rickshaw 1, two_wheeler 9, cycle 1, pedestrians 1. density \"moderate\".\n\nHmm, reconsider car count: There's the white hatchback (1). In the distance top-center, behind/near the truck, there's a white/silver car (x~785 y~80) and a darker SUV (x~800 y~90). Actually the dark vehicle at top (x~795 y~88) looks like an SUV (Tata Safari/Sumo) \u2014 count as car? And a white car"
+}

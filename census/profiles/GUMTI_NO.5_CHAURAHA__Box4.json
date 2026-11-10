@@ -1,0 +1,139 @@
+{
+  "scene_summary": "Daytime view of a congested urban arterial road running parallel to railway tracks, with queued buses, cars, auto-rickshaws and two-wheelers.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 3,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.55,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 388,
+      "y": 948,
+      "kind": "road_edge",
+      "desc": "left carriageway edge bottom-left",
+      "confidence": "high"
+    },
+    {
+      "x": 1245,
+      "y": 612,
+      "kind": "kerb",
+      "desc": "concrete barrier start corner near tracks",
+      "confidence": "high"
+    },
+    {
+      "x": 1422,
+      "y": 695,
+      "kind": "other",
+      "desc": "railway track fixed point mid-frame",
+      "confidence": "medium"
+    },
+    {
+      "x": 1698,
+      "y": 1005,
+      "kind": "kerb",
+      "desc": "railway wall base bottom-right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1405,
+      "y": 468,
+      "kind": "pole_base",
+      "desc": "utility pole base beside tracks",
+      "confidence": "medium"
+    },
+    {
+      "x": 1712,
+      "y": 292,
+      "kind": "building_corner",
+      "desc": "white multi-storey building corner right",
+      "confidence": "medium"
+    },
+    {
+      "x": 935,
+      "y": 118,
+      "kind": "other",
+      "desc": "overhead gantry signboard corner",
+      "confidence": "high"
+    },
+    {
+      "x": 1118,
+      "y": 212,
+      "kind": "building_corner",
+      "desc": "distant billboard corner across tracks",
+      "confidence": "low"
+    },
+    {
+      "x": 705,
+      "y": 1008,
+      "kind": "road_edge",
+      "desc": "bottom-center carriageway edge",
+      "confidence": "low"
+    },
+    {
+      "x": 282,
+      "y": 490,
+      "kind": "pole_base",
+      "desc": "left side pole base behind bus queue",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-23-2026 Fri 11:26:39 ; From Zareeb Chowki"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 6,
+      "bus_or_truck": 2,
+      "auto_rickshaw": 4,
+      "two_wheeler": 7,
+      "cycle": 0,
+      "pedestrians": 2
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Fixed landmarks (railway barrier, poles, buildings, gantry) are spread across frame, but foreground occlusion and haze limit clean ground-plane points => medium",
+  "_camera_id": "cmty6j83d004zo3fih637u4wa",
+  "_camera_name": "GUMTI NO.5 CHAURAHA _Box4",
+  "_lat": "26.468944",
+  "_lng": "80.316833",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "GUMTI_NO.5_CHAURAHA__Box4.jpg",
+  "_captured_at": "2026-10-23T11:54:18+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 3120,
+    "prompt_tokens": 3498,
+    "total_tokens": 6618
+  }
+}

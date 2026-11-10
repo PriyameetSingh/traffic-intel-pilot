@@ -1,0 +1,121 @@
+{
+  "scene_summary": "Daytime mid-block urban carriageway with several two-wheelers moving toward and away from the camera and a partial vehicle at the left edge.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "unclear",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.97,
+    "usability_for_analytics": "good",
+    "issues": [
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 270,
+      "y": 948,
+      "kind": "manhole",
+      "desc": "large oval manhole cover bottom-left",
+      "confidence": "high"
+    },
+    {
+      "x": 1110,
+      "y": 200,
+      "kind": "manhole",
+      "desc": "rectangular manhole/grate mid-carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 46,
+      "y": 252,
+      "kind": "road_edge",
+      "desc": "left carriageway edge by side strip",
+      "confidence": "medium"
+    },
+    {
+      "x": 1008,
+      "y": 604,
+      "kind": "other",
+      "desc": "corner of concrete road patch",
+      "confidence": "low"
+    },
+    {
+      "x": 560,
+      "y": 470,
+      "kind": "other",
+      "desc": "edge where asphalt meets concrete patch",
+      "confidence": "low"
+    },
+    {
+      "x": 482,
+      "y": 10,
+      "kind": "manhole",
+      "desc": "small circular drain at top edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1500,
+      "y": 385,
+      "kind": "road_edge",
+      "desc": "right shoulder edge line",
+      "confidence": "low"
+    },
+    {
+      "x": 1855,
+      "y": 128,
+      "kind": "road_edge",
+      "desc": "right road edge near parked green bike",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "10-16-2026 Fri 16:08:19"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 4,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": false
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "A couple of manhole covers give scale but no lane markings or junction and few well-spread fixed landmarks => medium.",
+  "_camera_id": "cmty6sof4001ko3qarla2l81d",
+  "_camera_name": "TAFCO PARMAT CHAURAHA _PTZ",
+  "_lat": "26.486289",
+  "_lng": "80.339333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "TAFCO_PARMAT_CHAURAHA__PTZ.jpg",
+  "_captured_at": "2026-10-16T18:23:44+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5084,
+    "prompt_tokens": 3498,
+    "total_tokens": 8582
+  }
+}

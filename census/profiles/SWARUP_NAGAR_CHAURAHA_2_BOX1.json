@@ -1,0 +1,115 @@
+{
+  "scene_summary": "Daytime elevated view of an unmarked paved area with a parked white SUV, a police vehicle and two-wheelers, heavily occluded by overgrown foliage and a strong glare blob.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "glare"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 0,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": false,
+    "footpath_condition": "missing",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "steep",
+    "ground_plane_share": 0.7,
+    "usability_for_analytics": "poor",
+    "issues": [
+      "glare",
+      "overgrown"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 88,
+      "y": 898,
+      "kind": "other",
+      "desc": "concrete slab joint corner on bottom-left pavement",
+      "confidence": "medium"
+    },
+    {
+      "x": 512,
+      "y": 268,
+      "kind": "manhole",
+      "desc": "dark square feature on carriageway, possible drain",
+      "confidence": "low"
+    },
+    {
+      "x": 1190,
+      "y": 323,
+      "kind": "manhole",
+      "desc": "small dark square on road surface",
+      "confidence": "low"
+    },
+    {
+      "x": 430,
+      "y": 132,
+      "kind": "road_edge",
+      "desc": "pavement edge at top-left beside white SUV",
+      "confidence": "low"
+    },
+    {
+      "x": 820,
+      "y": 60,
+      "kind": "road_edge",
+      "desc": "far edge where paved surface meets unpaved shoulder",
+      "confidence": "low"
+    },
+    {
+      "x": 1570,
+      "y": 600,
+      "kind": "road_edge",
+      "desc": "right carriageway edge partly behind leaves",
+      "confidence": "low"
+    },
+    {
+      "x": 1345,
+      "y": 1005,
+      "kind": "road_edge",
+      "desc": "pavement edge at bottom-right beside motorcycle",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [],
+    "overlay_text_visible": "01-01-1970 Thu 00:01:18 ; 176"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 2,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 2,
+      "cycle": 0,
+      "pedestrians": 0
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "low",
+  "calibration_priority_reason": "poor/occluded: heavy foliage, glare blob and no lane markings leave few stable fixed landmarks for reliable calibration",
+  "_camera_id": "cmty6sgpx0010o3qazpradquq",
+  "_camera_name": "SWARUP NAGAR CHAURAHA 2_BOX1",
+  "_lat": "26.482886",
+  "_lng": "80.317332",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SWARUP_NAGAR_CHAURAHA_2_BOX1.jpg",
+  "_captured_at": "2026-10-16T18:19:34+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4238,
+    "prompt_tokens": 3498,
+    "total_tokens": 7736
+  }
+}

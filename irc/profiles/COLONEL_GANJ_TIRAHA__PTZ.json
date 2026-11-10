@@ -1,0 +1,8 @@
+{
+ "camera": "COLONEL_GANJ_TIRAHA__PTZ",
+ "capture_time": "2026-10-16T16:02:41.740095+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "re schema shows a value and I set state \"absent\", should I include value? E.g., I1 absent -> value not applicable (value describes the breaker when present). So absent -> state only (or state+confidence). For B9 state present value \"absent\" (value vocab includes absent) -> include value. For F1 if I set state present value \"none\" -> include. I need consistency: \n- If the observation is \"the feature is not there\" AND the value vocab has a none/absent option, use state \"present\" (spot visible) + value \"none/absent\". \n- If the spot is NOT visible, use state \"not_visible\" (no value).\n- Use state \""
+}

@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Busy daytime four-arm urban chauraha with mixed traffic (cars, two-wheelers, autos) flowing past encroached commercial footpaths and large hoardings.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 4,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.58,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 560,
+      "y": 598,
+      "kind": "crosswalk_corner",
+      "desc": "left corner of faded zebra crossing on near arm",
+      "confidence": "medium"
+    },
+    {
+      "x": 706,
+      "y": 612,
+      "kind": "crosswalk_corner",
+      "desc": "right end of faded zebra crossing fragment",
+      "confidence": "low"
+    },
+    {
+      "x": 905,
+      "y": 498,
+      "kind": "building_corner",
+      "desc": "corner of small masonry booth at junction edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1046,
+      "y": 560,
+      "kind": "pole_base",
+      "desc": "base of large hoarding support pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 1240,
+      "y": 586,
+      "kind": "kerb",
+      "desc": "footpath kerb edge at stall line on right arm",
+      "confidence": "medium"
+    },
+    {
+      "x": 1430,
+      "y": 560,
+      "kind": "kerb",
+      "desc": "kerb/road edge by fruit stall on right footpath",
+      "confidence": "low"
+    },
+    {
+      "x": 1694,
+      "y": 536,
+      "kind": "pole_base",
+      "desc": "base of 'THE SPORTZ HUB' sign pole",
+      "confidence": "medium"
+    },
+    {
+      "x": 1776,
+      "y": 232,
+      "kind": "building_corner",
+      "desc": "top corner of right-side commercial building",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:36"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 8,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 4,
+      "two_wheeler": 14,
+      "cycle": 1,
+      "pedestrians": 10
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed landmarks (hoarding poles, building corners, faded crosswalk) span multiple arms, but cable/pole occlusion and worn markings prevent high confidence.",
+  "_camera_id": "cmty6jfil0057o3fixs56lxyt",
+  "_camera_name": "HARSH NAGAR TIRAHA_PTZ",
+  "_lat": "26.476167",
+  "_lng": "80.324944",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "HARSH_NAGAR_TIRAHA_PTZ.jpg",
+  "_captured_at": "2026-10-16T17:35:19+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4591,
+    "prompt_tokens": 3498,
+    "total_tokens": 8089
+  }
+}

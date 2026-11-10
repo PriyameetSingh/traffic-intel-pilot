@@ -1,0 +1,137 @@
+{
+  "scene_summary": "Elevated fixed camera overlooks a busy daylight chauraha at Harsh Nagar with a central billboard island, mixed two-wheeler/auto/car traffic circulating and parked motorcycles encroaching the right edge.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 4,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.78,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 560,
+      "y": 600,
+      "kind": "kerb",
+      "desc": "near corner of raised central island with yellow-black chevron",
+      "confidence": "high"
+    },
+    {
+      "x": 792,
+      "y": 626,
+      "kind": "road_edge",
+      "desc": "outer edge of central island apron meeting carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 452,
+      "y": 438,
+      "kind": "pole_base",
+      "desc": "base of billboard/sign pole on the island",
+      "confidence": "high"
+    },
+    {
+      "x": 676,
+      "y": 252,
+      "kind": "building_corner",
+      "desc": "far column/wall corner at the overpass side",
+      "confidence": "medium"
+    },
+    {
+      "x": 1736,
+      "y": 300,
+      "kind": "pole_base",
+      "desc": "small sign pole base on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1812,
+      "y": 196,
+      "kind": "building_corner",
+      "desc": "right-side building wall corner above footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 1638,
+      "y": 512,
+      "kind": "kerb",
+      "desc": "right carriageway kerb by parked motorcycles",
+      "confidence": "medium"
+    },
+    {
+      "x": 392,
+      "y": 918,
+      "kind": "road_edge",
+      "desc": "near-side road edge at bottom of frame",
+      "confidence": "low"
+    },
+    {
+      "x": 1880,
+      "y": 746,
+      "kind": "manhole",
+      "desc": "dark circular patch/manhole on right carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 1498,
+      "y": 168,
+      "kind": "kerb",
+      "desc": "far kerb corner by row of parked motorcycles",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:05:14 ; From Harsh Nagar"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 4,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 3,
+      "two_wheeler": 15,
+      "cycle": 0,
+      "pedestrians": 9
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Wide junction span with several fixed landmarks (island kerb, sign-pole base, building corners, right kerb) despite absent lane paint.",
+  "_camera_id": "cmty6l4vn009yo3fijfl8315b",
+  "_camera_name": "MOTI JHEEL GATE CHAURAHA_BOX2",
+  "_lat": "26.479118",
+  "_lng": "80.315267",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "MOTI_JHEEL_GATE_CHAURAHA_BOX2.jpg",
+  "_captured_at": "2026-10-16T17:56:53+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6035,
+    "prompt_tokens": 3498,
+    "total_tokens": 9533
+  }
+}

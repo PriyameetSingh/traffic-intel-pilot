@@ -1,0 +1,8 @@
+{
+ "camera": "SARSAIYA_GHAT_CHOURAHA__PTZ",
+ "capture_time": "2026-10-23T11:28:35.324713+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "te\": \"absent\", \"confidence\": \"low\"},\n   \"G4_sign_visibility\": {\"state\": \"present\", \"value\": \"obstructed\", \"confidence\": \"med\"},\n   \"G5_sign_condition\": {\"state\": \"present\", \"value\": \"missing\", \"confidence\": \"low\"},\n   \"G6_signal_heads\": {\"state\": \"absent\", \"value\": \"0\", \"confidence\": \"low\"},\n   \"G8_vms_sign\": {\"state\": \"absent\", \"confidence\": \"low\"},\n   \"G9_enforcement_camera\": {\"state\": \"absent\", \"confidence\": \"low\"}\n },\n \"kerbside_safety\": {\n   \"H1_on_street_parking\": {\"state\": \"present\", \"value\": \"parallel, far side\", \"confidence\": \"low\"},\n   \"H3_parked_now\": {\"state\": \"present\", \"value\": \""
+}

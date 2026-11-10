@@ -1,0 +1,122 @@
+{
+  "scene_summary": "Congested divided urban arterial with queued mixed traffic (trucks, cars, auto-rickshaws and many two-wheelers) at a signalised mid-block/approach in daytime.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 4,
+    "divided": true,
+    "median_type": "concrete_barrier",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.82,
+    "usability_for_analytics": "good",
+    "issues": []
+  },
+  "gcp_candidates": [
+    {
+      "x": 204,
+      "y": 458,
+      "kind": "pole_base",
+      "desc": "traffic signal pole base on left footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 164,
+      "y": 588,
+      "kind": "kerb",
+      "desc": "left footpath kerb corner at road edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 232,
+      "y": 704,
+      "kind": "crosswalk_corner",
+      "desc": "left zebra crossing stripe corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 424,
+      "y": 872,
+      "kind": "crosswalk_corner",
+      "desc": "lower zebra stripe corner near foreground truck",
+      "confidence": "medium"
+    },
+    {
+      "x": 1008,
+      "y": 802,
+      "kind": "crosswalk_corner",
+      "desc": "central zebra stripe corner",
+      "confidence": "medium"
+    },
+    {
+      "x": 1396,
+      "y": 838,
+      "kind": "crosswalk_corner",
+      "desc": "right zebra stripe corner",
+      "confidence": "low"
+    },
+    {
+      "x": 1682,
+      "y": 676,
+      "kind": "kerb",
+      "desc": "nose of yellow-black concrete median barrier",
+      "confidence": "high"
+    },
+    {
+      "x": 1824,
+      "y": 838,
+      "kind": "kerb",
+      "desc": "far corner of concrete median barrier bottom right",
+      "confidence": "high"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:02:08 ; From Khadepur"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 14,
+      "bus_or_truck": 6,
+      "auto_rickshaw": 8,
+      "two_wheeler": 16,
+      "cycle": 2,
+      "pedestrians": 8
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "Enough fixed landmarks (signal pole base, striped concrete median, faded zebra corners, kerbs) spread across a usable elevated view, despite heavy vehicle occlusion.",
+  "_camera_id": "cmty6i4c2001oo3fiijl2qj7d",
+  "_camera_name": "BARRA BYPAS CHAURAHA _BOX2",
+  "_lat": "26.427605",
+  "_lng": "80.306416",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "BARRA_BYPAS_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:13:05+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 4569,
+    "prompt_tokens": 3498,
+    "total_tokens": 8067
+  }
+}

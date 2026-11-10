@@ -1,0 +1,8 @@
+{
+ "camera": "GOL_CHAURAHA__BOX2",
+ "capture_time": "2026-10-23T11:26:35.166960+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "{\n \"view_meta\": {\n   \"time_of_day\": \"day\",\n   \"visibility\": \"clear\",\n   \"overlay_text\": \"10-23-2026 Fri 11:26:32 | To Motijheel\",\n   \"usability_for_analytics\": \"good\",\n   \"issues\": []\n },\n \"road_view\": {\n   \"A1_junction_type\": {\"state\": \"present\", \"value\": \"T\", \"confidence\": \"low\"},\n   \"A2_arms_visible\": {\"state\": \"present"
+}

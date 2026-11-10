@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Daytime elevated view of a two-lane undivided urban street with a faded zebra crossing, rows of parked two-wheelers on both edges, one moving car, pedestrians on the right footpath, and heavy cable occlusion across the frame.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "mid_block",
+    "junction_arms_visible": 0,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": true,
+    "crosswalk_condition": "faded",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "worn"
+  },
+  "camera_view": {
+    "mount_height_hint": "building",
+    "tilt": "moderate",
+    "ground_plane_share": 0.72,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "glare"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 784,
+      "y": 704,
+      "kind": "crosswalk_corner",
+      "desc": "left end of transverse stop/crosswalk line",
+      "confidence": "medium"
+    },
+    {
+      "x": 1178,
+      "y": 716,
+      "kind": "crosswalk_corner",
+      "desc": "right end of transverse line at right kerb",
+      "confidence": "medium"
+    },
+    {
+      "x": 1015,
+      "y": 905,
+      "kind": "crosswalk_corner",
+      "desc": "upper corner of nearest zebra stripe",
+      "confidence": "medium"
+    },
+    {
+      "x": 1435,
+      "y": 690,
+      "kind": "kerb",
+      "desc": "right carriageway edge meeting footpath",
+      "confidence": "high"
+    },
+    {
+      "x": 300,
+      "y": 612,
+      "kind": "road_edge",
+      "desc": "left road edge alongside parked two-wheelers",
+      "confidence": "medium"
+    },
+    {
+      "x": 1600,
+      "y": 1055,
+      "kind": "pole_base",
+      "desc": "base of yellow utility pole in right foreground",
+      "confidence": "high"
+    },
+    {
+      "x": 1536,
+      "y": 470,
+      "kind": "building_corner",
+      "desc": "front corner of encroaching stall on right footpath",
+      "confidence": "medium"
+    },
+    {
+      "x": 212,
+      "y": 700,
+      "kind": "road_edge",
+      "desc": "left kerb where crosswalk line meets edge",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:30 ; From Gurudrawar Back"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 0,
+      "two_wheeler": 15,
+      "cycle": 0,
+      "pedestrians": 5
+    },
+    "current_density": "free_flow",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Crosswalk corners, kerbs and a pole base give usable fixed GCPs spanning the frame, but heavy cable occlusion and parked two-wheelers reduce reliability.",
+  "_camera_id": "cmty6hpi9000oo3fi8qe34tn5",
+  "_camera_name": "ASHOK NAGAR CHAURAHA _BOX2",
+  "_lat": "26.470818",
+  "_lng": "80.319976",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "ASHOK_NAGAR_CHAURAHA__BOX2.jpg",
+  "_captured_at": "2026-10-16T17:10:50+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5001,
+    "prompt_tokens": 3498,
+    "total_tokens": 8499
+  }
+}

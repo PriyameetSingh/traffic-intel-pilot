@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Busy daytime market street/junction partially blocked by a large white banner and dense overhead cables, with two-wheelers, an auto-rickshaw, pedestrians and encroaching fruit stalls.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "other",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 2,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": false,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.5,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "cable_occlusion",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 985,
+      "y": 838,
+      "kind": "pole_base",
+      "desc": "base of fixed metal frame/post at carriageway edge",
+      "confidence": "medium"
+    },
+    {
+      "x": 1330,
+      "y": 860,
+      "kind": "pole_base",
+      "desc": "blue utility pole base beside parked scooter",
+      "confidence": "medium"
+    },
+    {
+      "x": 1708,
+      "y": 690,
+      "kind": "building_corner",
+      "desc": "corner of masonry shop wall on right",
+      "confidence": "medium"
+    },
+    {
+      "x": 1875,
+      "y": 600,
+      "kind": "building_corner",
+      "desc": "edge of closed shop shutter on right",
+      "confidence": "low"
+    },
+    {
+      "x": 380,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "left carriageway edge at fruit-stall line",
+      "confidence": "low"
+    },
+    {
+      "x": 1298,
+      "y": 128,
+      "kind": "other",
+      "desc": "electrical transformer cabinet fixed on pole",
+      "confidence": "high"
+    },
+    {
+      "x": 1115,
+      "y": 950,
+      "kind": "manhole",
+      "desc": "dark circular manhole patch on carriageway",
+      "confidence": "low"
+    },
+    {
+      "x": 455,
+      "y": 300,
+      "kind": "building_corner",
+      "desc": "fixed shop signboard corner on left side",
+      "confidence": "medium"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:07:39 ; From IMA"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 0,
+      "bus_or_truck": 0,
+      "auto_rickshaw": 1,
+      "two_wheeler": 7,
+      "cycle": 0,
+      "pedestrians": 12
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "Several fixed landmarks (poles, building corners, transformer) span the view, but the large banner and dense cables occlude the junction carriageway, so not high.",
+  "_camera_id": "cmty6sgp7000vo3qaen4v9d1r",
+  "_camera_name": "SADBHAWANA CHAWKI CHAURAHA_Box4",
+  "_lat": "26.472855",
+  "_lng": "80.344472",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "SADBHAWANA_CHAWKI_CHAURAHA_Box4.jpg",
+  "_captured_at": "2026-10-16T18:14:02+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 5661,
+    "prompt_tokens": 3498,
+    "total_tokens": 9159
+  }
+}

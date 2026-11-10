@@ -1,0 +1,8 @@
+{
+ "camera": "MERCHANT_CHAMBER_TIRAHA__Box4",
+ "capture_time": "2026-10-16T16:06:12.228012+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": " \"per arm\" note; I'll just put \"yes_right\". And D3 \"concrete\". D4 state not_visible (no value in template? D4 has value \"yes|no\"). D4 template: {\"state\":\"...\",\"value\":\"yes|no\"}. So D4 has value. If state not_visible, value? I'll set D4 state \"not_visible\", value \"no\", confidence \"low\". Hmm value \"no\" with not_visible is odd. Since no side roads are visible, continuity across side roads can't be assessed \u2192 not_visible; set value \"no\" as placeholder? I'll set value \"no\" confidence low. Eh. Alternatively set D4 state \"not_visible\" and value \"no\". Fine.\n\nD5 kerb_ramps: template state-only. state \""
+}

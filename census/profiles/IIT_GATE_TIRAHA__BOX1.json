@@ -1,0 +1,125 @@
+{
+  "scene_summary": "Hazy daytime view from the IIT Campus side onto a multi-lane undivided arterial with parked two-wheelers on the left, temporary ad-barricades and cones channelizing traffic, and light mixed traffic with several pedestrians.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "haze"
+  },
+  "road_geometry": {
+    "kind": "t_junction",
+    "junction_arms_visible": 2,
+    "lanes_main_carriageway": 4,
+    "divided": false,
+    "median_type": "none",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": false,
+    "road_markup_quality": "faded"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.8,
+    "usability_for_analytics": "marginal",
+    "issues": [
+      "glare",
+      "other"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 115,
+      "y": 1045,
+      "kind": "lane_marking_corner",
+      "desc": "near-edge dashed lane line lower left",
+      "confidence": "medium"
+    },
+    {
+      "x": 625,
+      "y": 1038,
+      "kind": "lane_marking_corner",
+      "desc": "near-edge dashed lane line lower center",
+      "confidence": "medium"
+    },
+    {
+      "x": 1140,
+      "y": 1015,
+      "kind": "lane_marking_corner",
+      "desc": "near-edge dashed lane line lower right",
+      "confidence": "medium"
+    },
+    {
+      "x": 838,
+      "y": 760,
+      "kind": "lane_marking_corner",
+      "desc": "solid lane-line end mid carriageway",
+      "confidence": "medium"
+    },
+    {
+      "x": 525,
+      "y": 560,
+      "kind": "lane_marking_corner",
+      "desc": "dashed lane line mid-frame",
+      "confidence": "low"
+    },
+    {
+      "x": 1620,
+      "y": 905,
+      "kind": "kerb",
+      "desc": "right footpath kerb at carriageway edge",
+      "confidence": "low"
+    },
+    {
+      "x": 1795,
+      "y": 735,
+      "kind": "road_edge",
+      "desc": "right side-road and carriageway edge",
+      "confidence": "low"
+    },
+    {
+      "x": 400,
+      "y": 150,
+      "kind": "building_corner",
+      "desc": "left roadside structure corner",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "mixed",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": "10-16-2026 Fri 16:04:07 ; From IIT Campus"
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 1,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 1,
+      "two_wheeler": 11,
+      "cycle": 0,
+      "pedestrians": 13
+    },
+    "current_density": "moderate",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "medium",
+  "calibration_priority_reason": "lane markings and road edges span the foreground giving usable GCPs, but haze plus parked two-wheelers and temporary barricades/cones occlude permanent features.",
+  "_camera_id": "cmty6jiwq005io3fihv9n2gvn",
+  "_camera_name": "IIT GATE TIRAHA _BOX1",
+  "_lat": "26.510842",
+  "_lng": "80.247086",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "IIT_GATE_TIRAHA__BOX1.jpg",
+  "_captured_at": "2026-10-16T17:36:16+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6481,
+    "prompt_tokens": 3498,
+    "total_tokens": 9979
+  }
+}

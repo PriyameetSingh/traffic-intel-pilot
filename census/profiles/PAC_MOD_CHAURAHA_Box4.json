@@ -1,0 +1,124 @@
+{
+  "scene_summary": "Daytime view of a busy commercial four-arm chauraha with a red signal, queued mixed traffic and shop-lined right side.",
+  "captured_conditions": {
+    "time_of_day": "day",
+    "visibility": "clear"
+  },
+  "road_geometry": {
+    "kind": "four_arm_chauraha",
+    "junction_arms_visible": 3,
+    "lanes_main_carriageway": 3,
+    "divided": true,
+    "median_type": "kerb",
+    "service_lane_visible": true,
+    "footpath_visible": true,
+    "footpath_condition": "encroached",
+    "crosswalk_visible": false,
+    "crosswalk_condition": "none",
+    "traffic_signal_visible": true,
+    "road_markup_quality": "none"
+  },
+  "camera_view": {
+    "mount_height_hint": "medium_pole",
+    "tilt": "moderate",
+    "ground_plane_share": 0.6,
+    "usability_for_analytics": "good",
+    "issues": [
+      "cable_occlusion"
+    ]
+  },
+  "gcp_candidates": [
+    {
+      "x": 220,
+      "y": 725,
+      "kind": "pole_base",
+      "desc": "traffic signal pole base on left median",
+      "confidence": "high"
+    },
+    {
+      "x": 175,
+      "y": 700,
+      "kind": "kerb",
+      "desc": "left median kerb corner by signal",
+      "confidence": "medium"
+    },
+    {
+      "x": 300,
+      "y": 952,
+      "kind": "manhole",
+      "desc": "dark road patch / manhole bottom-left",
+      "confidence": "low"
+    },
+    {
+      "x": 1055,
+      "y": 548,
+      "kind": "pole_base",
+      "desc": "computer-education signboard post base",
+      "confidence": "low"
+    },
+    {
+      "x": 1305,
+      "y": 600,
+      "kind": "kerb",
+      "desc": "raised shop-platform edge meets dirt shoulder",
+      "confidence": "medium"
+    },
+    {
+      "x": 1590,
+      "y": 845,
+      "kind": "pole_base",
+      "desc": "tall banner pole base by right shop",
+      "confidence": "medium"
+    },
+    {
+      "x": 1490,
+      "y": 410,
+      "kind": "building_corner",
+      "desc": "JK Tyre yellow facade corner at awning",
+      "confidence": "medium"
+    },
+    {
+      "x": 835,
+      "y": 470,
+      "kind": "building_corner",
+      "desc": "blue building corner mid-frame",
+      "confidence": "low"
+    }
+  ],
+  "scene_context": {
+    "land_use": "commercial",
+    "notable_fixed_objects": [
+      "billboard",
+      "stalls_encroaching"
+    ],
+    "overlay_text_visible": ""
+  },
+  "traffic_snapshot": {
+    "vehicles_visible": {
+      "car": 9,
+      "bus_or_truck": 1,
+      "auto_rickshaw": 6,
+      "two_wheeler": 13,
+      "cycle": 0,
+      "pedestrians": 4
+    },
+    "current_density": "congested",
+    "parked_vehicles_on_carriageway": true
+  },
+  "calibration_priority": "high",
+  "calibration_priority_reason": "clear day with multiple fixed poles, kerbs and building corners spread across good depth, despite absent lane paint.",
+  "_camera_id": "cmty6lcya00aoo3fi1d46qszp",
+  "_camera_name": "PAC MOD  CHAURAHA_Box4",
+  "_lat": "26.423283",
+  "_lng": "80.372333",
+  "_ward": "",
+  "_zone": "",
+  "_frame": "PAC_MOD_CHAURAHA_Box4.jpg",
+  "_captured_at": "2026-10-21T14:01:56+0530",
+  "_model": "kimi-k2.6",
+  "_usage": {
+    "completion_tokens": 6556,
+    "prompt_tokens": 3498,
+    "total_tokens": 10054
+  }
+}

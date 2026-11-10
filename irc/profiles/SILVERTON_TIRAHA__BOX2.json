@@ -1,0 +1,8 @@
+{
+ "camera": "SILVERTON_TIRAHA__BOX2",
+ "capture_time": "2026-10-23T11:28:38.533442+05:30",
+ "model": "kimi-k2.6",
+ "status": "parse_error",
+ "profile": null,
+ "raw_tail": "and a north-south road going up on the east (right). So there IS a north-south arm on the right (going up/north) \u2014 but it's mostly occupied by footpath in this view; the carriageway of that north-south arm would be to the right of the footpath (out of frame) or it's the area near the shrine. Hmm.\n\nThis is getting too deep. Practical call: It's a junction; I'll classify A1 as \"4-arm\" with LOW confidence (could be T/staggered), arms_visible = 3 (low). Actually, given the strong corner on the right and the main east-west road plus a road going north on the east side, plus the road continuing west"
+}
