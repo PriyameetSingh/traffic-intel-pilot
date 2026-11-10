@@ -28,4 +28,9 @@ __pycache__/
 *.engine
 *.trt
 
+# Active worker control files (status/results remain tracked)
+irc/supervisor.pid
+irc/worker.log
+*.tmp
+
 .DS_Store

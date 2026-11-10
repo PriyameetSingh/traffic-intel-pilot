@@ -1,0 +1,12 @@
+{
+  "camera": "SALES_TAX_CHAURAHA__PTZ",
+  "source_profile": "irc/profiles/SALES_TAX_CHAURAHA__PTZ.json",
+  "source_frame": "census/frames/SALES_TAX_CHAURAHA__PTZ.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T07:41:28.406571Z",
+  "latency_seconds": 554.535,
+  "model": "kimi-k2.6,kimi-k3 (attempted in order)",
+  "status": "error",
+  "error": "RuntimeError: TypeError: object of type 'NoneType' has no len()"
+}

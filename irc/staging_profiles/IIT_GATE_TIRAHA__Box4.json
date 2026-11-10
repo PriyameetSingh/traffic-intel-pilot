@@ -1,0 +1,36 @@
+{
+ "camera": "IIT_GATE_TIRAHA__Box4",
+ "capture_time": "2026-10-16T16:04:19.799994+05:30",
+ "model": null,
+ "status": "error",
+ "profile": null,
+ "error": "TimeoutError: The read operation timed out",
+ "schema": "camera_profile.schema.json",
+ "prompt_sha256": "5811fb3d632446a2559f23ae8b6ab054c99353df11fc62588d332b95aaf92d5c",
+ "response": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "model": "kimi-k2.6",
+    "status": "request_error",
+    "error": "TimeoutError: The read operation timed out",
+    "latency_seconds": 301.223
+   },
+   {
+    "attempt": 2,
+    "model": "kimi-k3",
+    "status": "request_error",
+    "error": "TimeoutError: The read operation timed out",
+    "latency_seconds": 301.214
+   }
+  ],
+  "last_error": "TimeoutError: The read operation timed out"
+ },
+ "latency_seconds": 604.063,
+ "extracted_at": "2026-11-10T07:59:42.721235+00:00",
+ "frame": {
+  "path": "census/frames/IIT_GATE_TIRAHA__Box4.jpg",
+  "width": 1920,
+  "height": 1080
+ }
+}

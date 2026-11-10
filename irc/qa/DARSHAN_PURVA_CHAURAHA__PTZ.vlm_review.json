@@ -1,0 +1,67 @@
+{
+  "camera": "DARSHAN_PURVA_CHAURAHA__PTZ",
+  "source_profile": "irc/profiles/DARSHAN_PURVA_CHAURAHA__PTZ.json",
+  "source_frame": "census/frames/DARSHAN_PURVA_CHAURAHA__PTZ.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T07:42:06.973110+00:00",
+  "latency_seconds": 135.176,
+  "model": "kimi-k2.6",
+  "status": "ok",
+  "review": {
+    "verdict": "revise",
+    "summary": "The readable overlay, daylight setting, poor analytic usability, and extensive not_visible handling are consistent with the severely motion-blurred, cable-occluded frame. The profile appropriately avoids most junction-wide geometry and absence claims, but its traffic snapshot and parts of the cable/GCP records are more definitive than the image supports. Other low-confidence present claims remain unverified rather than visually disproved.",
+    "issues": [
+      {
+        "item": "traffic_snapshot.vehicles_visible",
+        "severity": "medium",
+        "kind": "internal_inconsistency",
+        "recorded": "car=1 and every other road-user class=0, while the notes state that the yellow vehicle mass is class uncertain but counted as a car.",
+        "observed": "A blurred yellow/light vehicle-like mass is visible near the lower center-right, but its class and exact extent are not resolved. Severe blur also makes the class-specific zero counts unreliable as confirmed observations.",
+        "correction": "Describe at most one blurred vehicle-like object with undetermined class and mark the class-specific snapshot uncertain; do not present the car classification as confirmed without a sharper frame.",
+        "confidence": "high"
+      },
+      {
+        "item": "traffic_snapshot.current_density",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "free_flow",
+        "observed": "The frame shows neither a sufficiently discernible carriageway nor reliable vehicle spacing, speed, or flow. A single blurred frame cannot establish free-flow operation for the junction.",
+        "correction": "Set current_density to unknown/not_determinable, or explicitly limit any density description to the visible crop without implying traffic operation.",
+        "confidence": "high"
+      },
+      {
+        "item": "pavement_visibility.M1_overhead_cables_poles",
+        "severity": "low",
+        "kind": "unsupported_inference",
+        "recorded": "approx 4-6 horizontal cables across frame, in_carriageway n",
+        "observed": "Multiple approximately horizontal cables are visible, and the approximate count is plausible, but the carriageway extent is not sufficiently discernible to determine whether the cables are in or over it.",
+        "correction": "Retain the visible-cable observation with an approximate, uncertain count, but change the in_carriageway attribute to unknown/not_determinable rather than n.",
+        "confidence": "high"
+      },
+      {
+        "item": "gcp_candidates fixedness and positions",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "Six low-confidence GCP candidates, including road-edge/kerb points and a cable convergence at (1180,300) described as fixed at off-frame poles.",
+        "observed": "All candidates are affected by severe blur. The upper rigid-structure corners are merely tentative; the road-edge/kerb identities and exact pixels are not clearly resolved. An apparent cable convergence is not a sharp, unique physical ground point, and off-frame supports do not establish its fixedness.",
+        "correction": "Do not treat these as validated GCPs. Remove or mark the cable convergence unsuitable, keep only tentative rigid-structure candidates, and verify all identities, fixedness, and coordinates on a stable frame.",
+        "confidence": "med"
+      }
+    ],
+    "unresolvable": [
+      "Camera identity, the precise stored capture instant, and the +05:30 offset cannot be verified visually. The readable overlay is 10-16-2026 Fri 16:02:44; the stored capture time is about five seconds later and is not inherently contradictory.",
+      "Junction type, road arms, carriageways, lanes, medians, pedestrian facilities, markings, signs/signals, and kerbside conditions remain indeterminate. The not_visible entries are appropriate and must not be interpreted as proof of physical absence.",
+      "The low-confidence bituminous surface, pier obstruction, and atmospherically clear claims cannot be independently confirmed from this frame. Poor analytic visibility and clear atmospheric conditions are not necessarily contradictory.",
+      "Exact vehicle class/count, traffic conditions, and precise GCP locations require a sharper stable frame; the image does not support factual corrections to specific alternative values."
+    ],
+    "coverage": {
+      "metadata": "checked",
+      "road_arms": "checked",
+      "pedestrian_markings": "checked",
+      "signs_kerbside": "checked",
+      "gcp": "partial",
+      "traffic_snapshot": "checked"
+    }
+  }
+}

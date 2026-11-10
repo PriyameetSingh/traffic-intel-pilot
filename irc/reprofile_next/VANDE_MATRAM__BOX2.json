@@ -1,0 +1,408 @@
+{
+ "camera": "VANDE_MATRAM__BOX2",
+ "capture_time": "2026-10-16T16:08:31.021977+05:30",
+ "model": "kimi-k2.6",
+ "status": "ok",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "clear",
+   "overlay_text": "From Yashoda Highway",
+   "usability_for_analytics": "marginal",
+   "issues": [
+    "cable_occlusion",
+    "overgrown"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 1,
+    "confidence": "med"
+   },
+   "A6_control": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "A7_channelised": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "A8_grade_separated": {
+    "state": "absent",
+    "confidence": "high"
+   },
+   "A11_land_use": {
+    "state": "present",
+    "value": "mixed",
+    "confidence": "low"
+   }
+  },
+  "arm_items": [
+   {
+    "arm_label": "center arm receding to top-center",
+    "B1_carriageway": {
+     "state": "present",
+     "value": "undivided",
+     "confidence": "high"
+    },
+    "B2_lanes_per_direction": {
+     "state": "not_visible",
+     "confidence": "low"
+    },
+    "B4_lane_use": {
+     "state": "present",
+     "value": "shared",
+     "confidence": "low"
+    },
+    "B8_median": {
+     "state": "absent",
+     "confidence": "high"
+    },
+    "B11_service_road": {
+     "state": "not_visible",
+     "confidence": "low"
+    },
+    "B12_shoulder": {
+     "state": "present",
+     "value": "paved, condition poor",
+     "confidence": "low"
+    }
+   }
+  ],
+  "ped_NMT_pt": {
+   "D1_footpath": {
+    "state": "present",
+    "value": "yes_right, center arm",
+    "confidence": "low"
+   },
+   "D3_footpath_surface": {
+    "state": "present",
+    "value": "paver",
+    "confidence": "low"
+   },
+   "D4_footpath_continuous_side_roads": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D5_kerb_ramps": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "D6_tactile_paving": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "D7_crosswalk": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "D14_ped_refuge": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "D15_ped_signal": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "D16_fob_subway": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "E1_cycle_track": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E2_bus_stop": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E3_bus_shelter": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E5_auto_taxi_stand": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "E6_metro_access": {
+    "state": "not_visible",
+    "confidence": "med"
+   }
+  },
+  "markings": {
+   "F1_centre_line": {
+    "state": "present",
+    "value": "broken",
+    "confidence": "med"
+   },
+   "F2_lane_lines": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F3_edge_lines": {
+    "state": "present",
+    "value": "one_side, faded",
+    "confidence": "med"
+   },
+   "F4_no_overtaking_double": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F5_stop_line": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "F6_give_way_line": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "F7_zebra_marking": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "F8_hatch_chevron": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F9_direction_arrows": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F10_word_messages": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F11_kerb_painting": {
+    "state": "present",
+    "value": "black_yellow, faded",
+    "confidence": "low"
+   },
+   "F12_parking_bays": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F13_bus_stop_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F14_cycle_lane_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F15_rumble_transverse_bars": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F16_speed_hump_marking": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F17_keep_clear_box": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "F19_colour_correct": {
+    "state": "present",
+    "value": "white standard ok",
+    "confidence": "med"
+   },
+   "F20_overall_condition": {
+    "state": "present",
+    "value": "faded, est 50% worn",
+    "confidence": "low"
+   }
+  },
+  "signs_signals": {
+   "G1_regulatory_signs": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "G2_warning_signs": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "G3_direction_gantry": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "G6_signal_heads": {
+    "state": "not_visible",
+    "confidence": "med"
+   },
+   "G8_vms_sign": {
+    "state": "absent",
+    "confidence": "med"
+   }
+  },
+  "kerbside_safety": {
+   "H1_on_street_parking": {
+    "state": "present",
+    "value": "parallel, both sides",
+    "confidence": "low"
+   },
+   "H3_parked_now": {
+    "state": "present",
+    "value": "5 cars, 8 two-wheelers clearly distinguishable; overlapping clusters make the two-wheeler count approximate",
+    "confidence": "low"
+   },
+   "I1_speed_breaker": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I2_crash_barrier": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I3_bollards_delineators": {
+    "state": "absent",
+    "confidence": "med"
+   },
+   "I5_workzone_barricades": {
+    "state": "absent",
+    "confidence": "med"
+   }
+  },
+  "pavement_visibility": {
+   "J1_surface_type": {
+    "state": "present",
+    "value": "bituminous",
+    "confidence": "high"
+   },
+   "J2_surface_defects": {
+    "state": "present",
+    "value": "edge_break",
+    "confidence": "med"
+   },
+   "J5_waterlogging": {
+    "state": "present",
+    "value": "standing water on foreground carriageway and along the right shoulder",
+    "confidence": "med"
+   },
+   "K2_sight_obstructions": {
+    "state": "present",
+    "value": "parked, stalls, vegetation",
+    "confidence": "med"
+   },
+   "K5_visibility_condition": {
+    "state": "present",
+    "value": "clear",
+    "confidence": "med"
+   },
+   "M1_overhead_cables_poles": {
+    "state": "present",
+    "value": "at least 10 cables, 2 poles clearly visible; in_carriageway n",
+    "confidence": "low"
+   },
+   "M2_billboards": {
+    "state": "present",
+    "value": "1, right roadside above parked motorcycles",
+    "confidence": "low"
+   },
+   "M3_trees": {
+    "state": "present",
+    "value": "at least 6 trees, encroaching y",
+    "confidence": "med"
+   },
+   "M4_boundary_walls": {
+    "state": "present",
+    "value": "right-side boundary wall/fence, largely occluded by vegetation",
+    "confidence": "low"
+   }
+  },
+  "gcp_candidates": [
+   {
+    "x": 557,
+    "y": 578,
+    "kind": "lane_marking_corner",
+    "desc": "lower end of faded broken centre-line dash",
+    "confidence": "low"
+   },
+   {
+    "x": 1000,
+    "y": 542,
+    "kind": "road_edge",
+    "desc": "right asphalt edge beside paved shoulder",
+    "confidence": "low"
+   },
+   {
+    "x": 1110,
+    "y": 858,
+    "kind": "kerb",
+    "desc": "right kerb near start of painted segment",
+    "confidence": "med"
+   },
+   {
+    "x": 1180,
+    "y": 1030,
+    "kind": "kerb",
+    "desc": "yellow-black kerb near bottom edge",
+    "confidence": "med"
+   },
+   {
+    "x": 1050,
+    "y": 333,
+    "kind": "pole_base",
+    "desc": "slim pole base on right roadside",
+    "confidence": "low"
+   },
+   {
+    "x": 1600,
+    "y": 754,
+    "kind": "other",
+    "desc": "large tree trunk base at paved right edge",
+    "confidence": "low"
+   }
+  ],
+  "traffic_snapshot": {
+   "vehicles_visible": {
+    "car": 5,
+    "bus_or_truck": 0,
+    "auto_rickshaw": 0,
+    "two_wheeler": 8,
+    "cycle": 0,
+    "pedestrians": 0
+   },
+   "current_density": "free_flow"
+  },
+  "notes": "No junction node is discernible in this frame; junction type, control and node-level crossing facilities are therefore not_visible, and only one road arm is assessed. The right paved strip may be a forecourt rather than a footpath, so D1/D3 are low confidence. B12 refers to the paved but damaged right shoulder; the left verge is unpaved. The carriageway is wet with standing water and strong reflections, but current rainfall is not inferred. A sand pile and black tarp occupy the left verge, and a vending cart is parked nearby; active works or hawker operation are not inferred. Dense vegetation and overhead cables obscure the right frontage. Vehicle counts are conservative because several vehicles are partial or overlap."
+ },
+ "review_status": "pending",
+ "schema": "camera_profile.schema.json",
+ "prompt_sha256": "5811fb3d632446a2559f23ae8b6ab054c99353df11fc62588d332b95aaf92d5c",
+ "response": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "model": "kimi-k2.6",
+    "status": "valid",
+    "response_model": "kimi-k2.6",
+    "response_id": "chatcmpl-863ee111a6a7ba76",
+    "finish_reason": "stop",
+    "usage": {
+     "completion_tokens": 16823,
+     "prompt_tokens": 5948,
+     "total_tokens": 22771,
+     "completion_tokens_details": {
+      "reasoning_tokens": 15181
+     }
+    },
+    "raw_length": 6598,
+    "validation_error_count": 0,
+    "latency_seconds": 252.703
+   }
+  ],
+  "validation_errors": []
+ },
+ "latency_seconds": 252.706,
+ "extracted_at": "2026-11-10T08:17:34.884197+00:00",
+ "frame": {
+  "path": "census/frames/VANDE_MATRAM__BOX2.jpg",
+  "width": 1920,
+  "height": 1080
+ }
+}

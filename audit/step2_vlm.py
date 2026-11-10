@@ -91,16 +91,29 @@ def tail_json(text):
 class Blocked(Exception):
     pass
 
-def call_vlm(prompt_col, img_path, retries=RETRIES, max_tok=MAX_TOK):
+def call_vlm(prompt_col, img_path, retries=RETRIES, max_tok=MAX_TOK, *,
+             response_format=None, strict_json=False, response_check=None,
+             metadata=None):
+    """Call the VLM, optionally retrying invalid responses.
+
+    The legacy return shape and permissive parser are unchanged by default.
+    response_check returns a list of validation errors. metadata, when supplied,
+    is populated with non-secret per-attempt diagnostics, never request headers.
+    """
     models = MODELS
     last_err = "?"
+    last_rejected = None
     for attempt in range(retries * len(models)):
         model = models[attempt % len(models)]
+        started = time.monotonic()
+        attempt_log = {"attempt": attempt + 1, "model": model}
         payload = {
             "model": model, "max_tokens": max_tok, "temperature": 0.0,
             "messages": [{"role": "user", "content": [
                 {"type": "text", "text": prompt_col},
                 {"type": "image_url", "image_url": {"url": b64img(img_path)}}]}]}
+        if response_format is not None:
+            payload["response_format"] = response_format
         req = urllib.request.Request(
             API, data=json.dumps(payload).encode(),
             headers={"Authorization": f"Bearer {KEY}",
@@ -108,21 +121,66 @@ def call_vlm(prompt_col, img_path, retries=RETRIES, max_tok=MAX_TOK):
         try:
             with urllib.request.urlopen(req, timeout=REQ_TIMEOUT) as r:
                 body = json.loads(r.read().decode())
-            content = body["choices"][0]["message"]["content"]
-            parsed = tail_json(content)
-            return model, parsed, content
+            choice = body["choices"][0]
+            content = choice["message"]["content"]
+            if strict_json:
+                try:
+                    parsed = json.loads(content)
+                except (TypeError, json.JSONDecodeError) as e:
+                    parsed = None
+                    last_err = f"strict JSON: {e}"
+            else:
+                parsed = tail_json(content)
+            if response_check is None:
+                attempt_log.update(
+                    status="response", response_model=body.get("model"),
+                    response_id=body.get("id"), finish_reason=choice.get("finish_reason"),
+                    usage=body.get("usage"), raw_length=len(content) if isinstance(content, str) else None)
+                if metadata is not None:
+                    metadata.setdefault("attempts", []).append(attempt_log)
+                return model, parsed, content
         except urllib.error.HTTPError as e:
             code = e.code
             detail = e.read()[:300].decode(errors="replace")
             last_err = f"HTTP {code} {detail}"
+            attempt_log.update(status="http_error", error=last_err)
+            if metadata is not None:
+                metadata.setdefault("attempts", []).append(attempt_log)
             if code in (401, 403):
                 raise Blocked(f"AUTH {code}: {detail}")
             if code == 404 or (code == 400 and "model" in detail.lower()):
                 continue  # model unavailable -> try next model immediately
-            time.sleep(min(2 ** attempt, 30) + random.random())  # 429/5xx/etc
+        except Blocked:
+            raise
         except Exception as e:
             last_err = f"{type(e).__name__}: {e}"
+            attempt_log.update(status="request_error", error=last_err)
+            if metadata is not None:
+                metadata.setdefault("attempts", []).append(attempt_log)
+        else:
+            errors = list(response_check(parsed)) if response_check else []
+            attempt_log.update(
+                status="valid" if not errors else "invalid_response",
+                response_model=body.get("model"), response_id=body.get("id"),
+                finish_reason=choice.get("finish_reason"), usage=body.get("usage"),
+                raw_length=len(content) if isinstance(content, str) else None, validation_error_count=len(errors))
+            if errors:
+                attempt_log["validation_errors"] = errors[:20]
+                last_err = f"response validation failed ({len(errors)} errors)"
+            if metadata is not None:
+                metadata.setdefault("attempts", []).append(attempt_log)
+                metadata["validation_errors"] = errors
+            if not errors:
+                return model, parsed, content
+            last_rejected = (model, parsed, content)
+        finally:
+            attempt_log["latency_seconds"] = round(time.monotonic() - started, 3)
+        if attempt + 1 < retries * len(models):
             time.sleep(min(2 ** attempt, 30) + random.random())
+    if metadata is not None:
+        metadata["last_error"] = last_err
+    if last_rejected is not None:
+        return last_rejected
     raise RuntimeError(last_err)
 
 def load_done(path, key):

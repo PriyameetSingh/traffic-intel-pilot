@@ -1,0 +1,124 @@
+{
+ "camera": "DARSHAN_PURVA_CHAURAHA__PTZ",
+ "capture_time": "2026-10-16T16:02:49.467956+05:30",
+ "model": "kimi-k3",
+ "status": "invalid",
+ "profile": {
+  "view_meta": {
+   "time_of_day": "day",
+   "visibility": "poor",
+   "overlay_text": "10-16-2026 Fri 16:02:44",
+   "usability_for_analytics": "poor",
+   "issues": [
+    "blur",
+    "cable_occlusion"
+   ]
+  },
+  "road_view": {
+   "A1_junction_type": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "A2_arms_visible": {
+    "state": "present",
+    "value": 0,
+    "confidence": "low"
+   },
+   "A6_control": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "A7_channelised": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "A8_grade_separated": {
+    "state": "not_visible",
+    "confidence": "low"
+   },
+   "A11_land_use": {
+    "state": "not_visible",
+    "confidence": "low"
+   }
+  },
+  "arm_items": [],
+  "ped_NMT_pt": {},
+  "markings": {},
+  "signs_signals": {},
+  "kerbside_safety": {},
+  "pavement_visibility": {},
+  "gcp_candidates": [],
+  "traffic_snapshot": {},
+  "notes": "Severe horizontal motion blur and multiple cable-like occlusions prevent reliable identification of the junction node, road arms, carriageway geometry, markings, signs, signals, pavement features, or fixed ground-control points. The large yellow blurred region near the bottom cannot be reliably classified as a vehicle or another object. Traffic counts and density are therefore omitted rather than guessed. No camera-name or location text is legible beyond the timestamp."
+ },
+ "review_status": "not_eligible",
+ "validation_errors": [
+  "traffic_snapshot: 'current_density' is a required property",
+  "traffic_snapshot: 'vehicles_visible' is a required property"
+ ],
+ "raw_response": "{\"view_meta\":{\"time_of_day\":\"day\",\"visibility\":\"poor\",\"overlay_text\":\"10-16-2026 Fri 16:02:44\",\"usability_for_analytics\":\"poor\",\"issues\":[\"blur\",\"cable_occlusion\"]},\"road_view\":{\"A1_junction_type\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A2_arms_visible\":{\"state\":\"present\",\"value\":0,\"confidence\":\"low\"},\"A6_control\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A7_channelised\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A8_grade_separated\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A11_land_use\":{\"state\":\"not_visible\",\"confidence\":\"low\"}},\"arm_items\":[],\"ped_NMT_pt\":{},\"markings\":{},\"signs_signals\":{},\"kerbside_safety\":{},\"pavement_visibility\":{},\"gcp_candidates\":[],\"traffic_snapshot\":{},\"notes\":\"Severe horizontal motion blur and multiple cable-like occlusions prevent reliable identification of the junction node, road arms, carriageway geometry, markings, signs, signals, pavement features, or fixed ground-control points. The large yellow blurred region near the bottom cannot be reliably classified as a vehicle or another object. Traffic counts and density are therefore omitted rather than guessed. No camera-name or location text is legible beyond the timestamp.\"}",
+ "schema": "camera_profile.schema.json",
+ "prompt_sha256": "5811fb3d632446a2559f23ae8b6ab054c99353df11fc62588d332b95aaf92d5c",
+ "response": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "model": "kimi-k2.6",
+    "status": "invalid_response",
+    "response_model": "kimi-k2.6",
+    "response_id": "chatcmpl-b48f0d175b8eec07",
+    "finish_reason": "stop",
+    "usage": {
+     "completion_tokens": 4424,
+     "prompt_tokens": 5948,
+     "total_tokens": 10372,
+     "completion_tokens_details": {
+      "reasoning_tokens": 4116
+     }
+    },
+    "raw_length": 1281,
+    "validation_error_count": 2,
+    "validation_errors": [
+     "traffic_snapshot: 'current_density' is a required property",
+     "traffic_snapshot: 'vehicles_visible' is a required property"
+    ],
+    "latency_seconds": 88.799
+   },
+   {
+    "attempt": 2,
+    "model": "kimi-k3",
+    "status": "invalid_response",
+    "response_model": "kimi-k3",
+    "response_id": "chatcmpl-bddaf8c2d25a1756",
+    "finish_reason": "stop",
+    "usage": {
+     "completion_tokens": 4175,
+     "prompt_tokens": 5948,
+     "total_tokens": 10123,
+     "completion_tokens_details": {
+      "reasoning_tokens": 3894
+     }
+    },
+    "raw_length": 1182,
+    "validation_error_count": 2,
+    "validation_errors": [
+     "traffic_snapshot: 'current_density' is a required property",
+     "traffic_snapshot: 'vehicles_visible' is a required property"
+    ],
+    "latency_seconds": 67.98
+   }
+  ],
+  "validation_errors": [
+   "traffic_snapshot: 'current_density' is a required property",
+   "traffic_snapshot: 'vehicles_visible' is a required property"
+  ],
+  "last_error": "response validation failed (2 errors)"
+ },
+ "latency_seconds": 157.882,
+ "extracted_at": "2026-11-10T08:11:22.710000+00:00",
+ "frame": {
+  "path": "census/frames/DARSHAN_PURVA_CHAURAHA__PTZ.jpg",
+  "width": 1920,
+  "height": 1080
+ }
+}

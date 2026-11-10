@@ -3,12 +3,19 @@ as part of a junction inventory built on Indian Roads Congress parameters.
 This camera is ONE VIEW of a multi-camera junction. Report only what THIS FRAME shows.
 
 STATE VOCABULARY (mandatory, per item):
-- "present": visible in frame (or clearly empty spot — see rule for "absent")
+- "present": the feature/property is visibly supported by this frame.
 - "absent": ONLY if this camera clearly covers the spot where the item would be,
   and it is empty. Never guess absence for coverage you can't see.
 - "not_visible": the relevant spot is outside this view / occluded / too far.
 - Omit items whose state would be "unknown" (undecidable from the frame).
-- Occluded/low-quality: still report, but confidence "low".
+- Occluded/low-quality: only report what remains discernible, with confidence "low".
+  If a required type/count is undecidable, use not_visible or omit the item instead of guessing.
+- Every observation has "state" and "confidence" (high|med|low).
+- A present observation REQUIRES a non-null value. An absent or not_visible observation
+  MUST OMIT value: never attach a guessed type, count, condition, or empty string.
+- Never use state present with a value such as none, absent, or missing to negate the
+  feature. If covered space is clearly empty, use absent with no value. Describe the
+  retained visible condition in notes where needed; never infer previous wear.
 
 Reply with STRICT JSON ONLY — no markdown fences, no prose outside the JSON:
 {
@@ -118,7 +125,7 @@ Reply with STRICT JSON ONLY — no markdown fences, no prose outside the JSON:
    "M3_trees": {"state": "...", "value": "count, encroaching y/n"},
    "M4_boundary_walls": {"state": "..."}
  },
- "gcp_candidates": [{"x": 0, "y": 0, "kind": "lane_marking_corner|crosswalk_corner|road_edge|kerb|pole_base|building_corner|manhole|other", "desc": "short", "confidence": "high|medium|low"}],
+ "gcp_candidates": [{"x": 0, "y": 0, "kind": "lane_marking_corner|crosswalk_corner|road_edge|kerb|pole_base|building_corner|manhole|other", "desc": "short", "confidence": "high|med|low"}],
  "traffic_snapshot": {
    "vehicles_visible": {"car": 0, "bus_or_truck": 0, "auto_rickshaw": 0, "two_wheeler": 0, "cycle": 0, "pedestrians": 0},
    "current_density": "free_flow|moderate|congested|jammed"
@@ -127,10 +134,27 @@ Reply with STRICT JSON ONLY — no markdown fences, no prose outside the JSON:
 }
 
 Rules:
-- Every exported item uses EXACTLY the key names above with its (state, value, confidence?) envelope.
-- 6-10 gcp_candidates, well spread, only FIXED permanent features (never vehicles/people),
-  prefer the bottom half of frame. Pixel coords relative to THIS image's actual width/height.
-- traffic_snapshot describes ONLY this instant.
+- Use EXACTLY the key names and section structure above. Keep every top-level section;
+  use {} for undecidable groups and [] when no arms or reliable GCPs are assessable.
+- Every observation has state and confidence (high|med|low). Only present observations
+  have a non-null value; absent and not_visible observations MUST omit value.
+- A2_arms_visible is a non-negative integer and equals the number of arm_items records.
+  Describe each independently visible junction arm; do not invent arms from junction name.
+  If the junction node is outside the frame, junction type/control/facilities at that node
+  are not_visible; absence on an approach does not establish absence at the whole junction.
+- Lane and traffic counts are non-negative integers. B16 is a positive integer km/h value
+  only when a posted speed number is legible. Never guess from unmarked operating width.
+- Do not infer stand/hawker/workzone operation from parked objects or people alone, or
+  regulatory sign type from illegible text. Distinguish unpaved verge from footpath.
+  Never infer corridor identity or prior wear/construction from labels or current absence.
+- gcp_candidates has at most 10 well-spread FIXED permanent features. Return fewer,
+  including [], rather than inventing locations or using moving/ambiguous features.
+  Avoid vehicles, people, wet reflections, repairs/cracks, and ambiguous light objects.
+- GCP x/y are INTEGER PIXEL coordinates within THIS image, not normalized fractions:
+  x is a column in 0..image_width-1; y is a row in 0..image_height-1, origin at top-left.
+  Always give integer pixels, never a 0-1 fraction. Confidence is high|med|low.
+- traffic_snapshot and parked status describe ONLY this instant, not standing activity.
+- notes must not contradict structured fields; explicitly describe unresolved ambiguity.
 - "absent" is a strong claim: only when the camera plainly covers that spot and it is empty.
   When in doubt between absent and not_visible -> not_visible.
-- JSON only. Start with '{' and end with '}'.
+- JSON only. Start with '{' and end with '}'. No code fences, reasoning, or outside prose.

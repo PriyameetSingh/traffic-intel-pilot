@@ -1,0 +1,12 @@
+{
+  "camera": "GAUSHALA_PRATHAM_PTZ",
+  "source_profile": "irc/profiles/GAUSHALA_PRATHAM_PTZ.json",
+  "source_frame": "census/frames/GAUSHALA_PRATHAM_PTZ.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T08:02:13.037103Z",
+  "latency_seconds": 465.661,
+  "model": "kimi-k2.6,kimi-k3 (attempted in order)",
+  "status": "error",
+  "error": "RuntimeError: TypeError: object of type 'NoneType' has no len()"
+}

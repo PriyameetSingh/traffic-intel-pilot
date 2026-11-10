@@ -1,0 +1,84 @@
+{
+  "camera": "SAKET_NAGAR_TIRAHA__BOX1",
+  "source_profile": "irc/profiles/SAKET_NAGAR_TIRAHA__BOX1.json",
+  "source_frame": "census/frames/SAKET_NAGAR_TIRAHA__BOX1.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T07:59:11.349291Z",
+  "latency_seconds": 181.68,
+  "model": "kimi-k2.6",
+  "status": "ok",
+  "review": {
+    "verdict": "revise",
+    "summary": "The daylight metadata, single visible approach, unmarked bituminous carriageway, unpaved right verge, coconut stall, two utility covers, and principal fixed GCPs generally fit the image. Several junction, lane, absence, parking, and pavement-condition claims exceed the single-frame evidence, and the stall location is internally inconsistent.",
+    "issues": [
+      {
+        "item": "road_view.A1_junction_type and A6_control",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "A1 is not_visible but retains value '4-arm'; A6 is present/'uncontrolled'.",
+        "observed": "Only one approach is visible. The junction node, other arms, and any control at the junction are outside the frame.",
+        "correction": "Leave junction type and junction control unknown/not_visible without retaining 4-arm or uncontrolled values.",
+        "confidence": "high"
+      },
+      {
+        "item": "arm_items[0].B2_lanes_per_direction",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "Present, one lane per direction, low confidence.",
+        "observed": "The undivided carriageway is unmarked and partly occupied or occluded by vehicles; its formal lane count cannot be distinguished from this frame.",
+        "correction": "Mark the lane count undetermined while retaining the supported undivided/shared-carriageway description.",
+        "confidence": "med"
+      },
+      {
+        "item": "Off-frame and occluded facility state discipline",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "Examples include D4 not_visible with value 'no', absent kerb ramps and pedestrian signals, absent metro access, and G6 signal_heads absent/'0'.",
+        "observed": "Side roads and the junction are off-frame, while parts of the left kerb and street frontage are occluded or cropped. These views cannot establish site-wide absence of ramps, pedestrian signals, metro access, or all signal heads.",
+        "correction": "Clear speculative values on not_visible fields and use not_visible/unknown where relevant locations are off-frame or occluded; reserve absent for visibly empty covered locations.",
+        "confidence": "high"
+      },
+      {
+        "item": "kerbside_safety.H7_stalls_hawkers versus D1_footpath",
+        "severity": "low",
+        "kind": "internal_inconsistency",
+        "recorded": "One stall 'on footpath', although D1 records no footpath and B12 describes an unpaved shoulder.",
+        "observed": "The coconut stall occupies the right unpaved verge/shoulder; no paved footpath is visible beneath it.",
+        "correction": "Describe the stall as on the right unpaved verge/shoulder rather than on a footpath.",
+        "confidence": "high"
+      },
+      {
+        "item": "kerbside_safety.H5_parking_illegal_zone",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "Present, 'on carriageway'.",
+        "observed": "A goods tempo is standing or parked along the left carriageway, but no visible sign or marking establishes an illegal-parking zone.",
+        "correction": "Record the observed on-carriageway standing/parking without determining illegality, or mark illegal-zone status unknown.",
+        "confidence": "high"
+      },
+      {
+        "item": "markings.F20_overall_condition",
+        "severity": "low",
+        "kind": "unsupported_inference",
+        "recorded": "'missing, est 100% worn'.",
+        "observed": "No markings are discernible on the visible pavement, but the image cannot distinguish completely worn markings from markings never installed.",
+        "correction": "Use 'no markings visible in the visible carriageway' and remove the unsupported 100% wear estimate.",
+        "confidence": "high"
+      }
+    ],
+    "unresolvable": [
+      "traffic_snapshot and H3: one goods truck is clearly separable on the left, but cropping and overlap prevent confident verification of the claimed second bus_or_truck.",
+      "M3_trees: a possible second trunk is partly hidden beneath the right stall tarp, so the exact tree count cannot be settled.",
+      "The exact point placement of road_edge GCPs at (918,838) and (984,642) is difficult to verify on the extended irregular edge; the manhole, tree-base, and pole-base candidates are visibly fixed and approximately aligned."
+    ],
+    "coverage": {
+      "metadata": "checked",
+      "road_arms": "checked",
+      "pedestrian_markings": "checked",
+      "signs_kerbside": "checked",
+      "gcp": "checked",
+      "traffic_snapshot": "checked"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "camera": "IIT_GATE_TIRAHA__Box4",
+  "source_profile": "irc/profiles/IIT_GATE_TIRAHA__Box4.json",
+  "source_frame": "census/frames/IIT_GATE_TIRAHA__Box4.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T07:31:42.610244Z",
+  "latency_seconds": 585.789,
+  "model": "kimi-k2.6,kimi-k3 (attempted in order)",
+  "status": "error",
+  "error": "RuntimeError: TypeError: object of type 'NoneType' has no len()"
+}

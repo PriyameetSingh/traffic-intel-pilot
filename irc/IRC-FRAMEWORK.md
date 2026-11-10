@@ -49,9 +49,18 @@ junction ── arm ── camera_view ── element (crossing, island, bay, si
   - The old prompt bug this kills: `crosswalk_visible: false` meant "this camera
     can't see a crosswalk", not "the junction has none". `not_visible` exists
     precisely for this.
-- **Field envelope** (every stored observation):
+- **Field envelope** (every normalized inventory observation):
   `{value, state, source_camera, confidence, capture_time, evidence_frame}`.
-  Machine-readable schema: `irc/junction_inventory.schema.json`.
+  `source` records the extraction class. Normalization adds the camera/frame provenance
+  to each observation; the raw VLM response does not invent it separately for every field.
+  Machine-readable inventory schema: `irc/junction_inventory.schema.json`.
+- **Raw camera-profile contract:** `irc/camera_profile.schema.json`, enforced by
+  `profile_validation.py` before `step3_profile.py` records `status: ok`. This is structural
+  validity, not visual approval. Confidence is always `high|med|low`; present observations
+  require a non-null value; absent/not_visible observations omit value. Unknown items are
+  omitted. GCPs use integer pixels in the source frame, never normalized fractions.
+  Frame dimensions are recorded with the raw result; fewer than six GCPs is valid when
+  the image lacks reliable fixed landmarks. Contract-valid profiles remain review-pending.
 
 ## Parameter groups A–N
 

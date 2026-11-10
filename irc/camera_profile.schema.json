@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pilot.local/irc/camera_profile.schema.json",
+  "title": "IRC raw camera-frame extraction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["view_meta", "road_view", "arm_items", "ped_NMT_pt", "markings", "signs_signals", "kerbside_safety", "pavement_visibility", "gcp_candidates", "traffic_snapshot", "notes"],
+  "properties": {
+    "view_meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["time_of_day", "visibility", "overlay_text", "usability_for_analytics", "issues"],
+      "properties": {
+        "time_of_day": {"enum": ["day", "night", "dusk"]},
+        "visibility": {"enum": ["clear", "haze", "rain", "glare", "poor"]},
+        "overlay_text": {"type": "string"},
+        "usability_for_analytics": {"enum": ["good", "marginal", "poor"]},
+        "issues": {"type": "array", "uniqueItems": true, "items": {"enum": ["blur", "night_ir", "glare", "cable_occlusion", "overgrown", "tilted", "fisheye", "other"]}}
+      }
+    },
+    "road_view": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "A1_junction_type": {"$ref": "#/$defs/observation"},
+        "A2_arms_visible": {"$ref": "#/$defs/nonnegative_integer_observation"},
+        "A6_control": {"$ref": "#/$defs/observation"},
+        "A7_channelised": {"$ref": "#/$defs/boolean_observation"},
+        "A8_grade_separated": {"$ref": "#/$defs/observation"},
+        "A11_land_use": {"$ref": "#/$defs/observation"}
+      }
+    },
+    "arm_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["arm_label"],
+        "properties": {
+          "arm_label": {"type": "string", "minLength": 1},
+          "B1_carriageway": {"$ref": "#/$defs/observation"},
+          "B2_lanes_per_direction": {"$ref": "#/$defs/nonnegative_integer_observation"},
+          "B4_lane_use": {"$ref": "#/$defs/observation"},
+          "B8_median": {"$ref": "#/$defs/observation"},
+          "B9_median_opening": {"$ref": "#/$defs/observation"},
+          "B11_service_road": {"$ref": "#/$defs/observation"},
+          "B12_shoulder": {"$ref": "#/$defs/observation"},
+          "B16_posted_speed_sign": {"$ref": "#/$defs/positive_integer_observation"}
+        }
+      }
+    },
+    "ped_NMT_pt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "D1_footpath": {"$ref": "#/$defs/observation"},
+        "D3_footpath_surface": {"$ref": "#/$defs/observation"},
+        "D4_footpath_continuous_side_roads": {"$ref": "#/$defs/observation"},
+        "D5_kerb_ramps": {"$ref": "#/$defs/observation"},
+        "D6_tactile_paving": {"$ref": "#/$defs/observation"},
+        "D7_crosswalk": {"$ref": "#/$defs/observation"},
+        "D8_crosswalk_type": {"$ref": "#/$defs/observation"},
+        "D11_crosswalk_condition": {"$ref": "#/$defs/observation"},
+        "D12_crosswalk_obstructed": {"$ref": "#/$defs/observation"},
+        "D14_ped_refuge": {"$ref": "#/$defs/observation"},
+        "D15_ped_signal": {"$ref": "#/$defs/observation"},
+        "D16_fob_subway": {"$ref": "#/$defs/observation"},
+        "D17_ped_railing": {"$ref": "#/$defs/observation"},
+        "D19_furniture_obstructing": {"$ref": "#/$defs/observation"},
+        "E1_cycle_track": {"$ref": "#/$defs/observation"},
+        "E2_bus_stop": {"$ref": "#/$defs/observation"},
+        "E3_bus_shelter": {"$ref": "#/$defs/observation"},
+        "E5_auto_taxi_stand": {"$ref": "#/$defs/observation"},
+        "E6_metro_access": {"$ref": "#/$defs/observation"}
+      }
+    },
+    "markings": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "F1_centre_line": {"$ref": "#/$defs/observation"},
+        "F2_lane_lines": {"$ref": "#/$defs/observation"},
+        "F3_edge_lines": {"$ref": "#/$defs/observation"},
+        "F4_no_overtaking_double": {"$ref": "#/$defs/observation"},
+        "F5_stop_line": {"$ref": "#/$defs/observation"},
+        "F6_give_way_line": {"$ref": "#/$defs/observation"},
+        "F7_zebra_marking": {"$ref": "#/$defs/observation"},
+        "F8_hatch_chevron": {"$ref": "#/$defs/observation"},
+        "F9_direction_arrows": {"$ref": "#/$defs/observation"},
+        "F10_word_messages": {"$ref": "#/$defs/observation"},
+        "F11_kerb_painting": {"$ref": "#/$defs/observation"},
+        "F12_parking_bays": {"$ref": "#/$defs/observation"},
+        "F13_bus_stop_lane_marking": {"$ref": "#/$defs/observation"},
+        "F14_cycle_lane_marking": {"$ref": "#/$defs/observation"},
+        "F15_rumble_transverse_bars": {"$ref": "#/$defs/observation"},
+        "F16_speed_hump_marking": {"$ref": "#/$defs/observation"},
+        "F17_keep_clear_box": {"$ref": "#/$defs/observation"},
+        "F18_object_markers": {"$ref": "#/$defs/observation"},
+        "F19_colour_correct": {"$ref": "#/$defs/observation"},
+        "F20_overall_condition": {"$ref": "#/$defs/observation"}
+      }
+    },
+    "signs_signals": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "G1_regulatory_signs": {"$ref": "#/$defs/observation"},
+        "G2_warning_signs": {"$ref": "#/$defs/observation"},
+        "G3_direction_gantry": {"$ref": "#/$defs/observation"},
+        "G4_sign_visibility": {"$ref": "#/$defs/observation"},
+        "G5_sign_condition": {"$ref": "#/$defs/observation"},
+        "G6_signal_heads": {"$ref": "#/$defs/observation"},
+        "G8_vms_sign": {"$ref": "#/$defs/observation"},
+        "G9_enforcement_camera": {"$ref": "#/$defs/observation"}
+      }
+    },
+    "kerbside_safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "H1_on_street_parking": {"$ref": "#/$defs/observation"},
+        "H3_parked_now": {"$ref": "#/$defs/observation"},
+        "H5_parking_illegal_zone": {"$ref": "#/$defs/observation"},
+        "H7_stalls_hawkers": {"$ref": "#/$defs/observation"},
+        "H9_offstreet_parking_access": {"$ref": "#/$defs/observation"},
+        "I1_speed_breaker": {"$ref": "#/$defs/observation"},
+        "I2_crash_barrier": {"$ref": "#/$defs/observation"},
+        "I3_bollards_delineators": {"$ref": "#/$defs/observation"},
+        "I4_median_fence": {"$ref": "#/$defs/observation"},
+        "I5_workzone_barricades": {"$ref": "#/$defs/observation"},
+        "I6_street_lighting": {"$ref": "#/$defs/observation"},
+        "I7_high_mast": {"$ref": "#/$defs/observation"}
+      }
+    },
+    "pavement_visibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "J1_surface_type": {"$ref": "#/$defs/observation"},
+        "J2_surface_defects": {"$ref": "#/$defs/observation"},
+        "J3_utility_covers": {"$ref": "#/$defs/observation"},
+        "J4_drain_inlets": {"$ref": "#/$defs/observation"},
+        "J5_waterlogging": {"$ref": "#/$defs/observation"},
+        "K2_sight_obstructions": {"$ref": "#/$defs/observation"},
+        "K5_visibility_condition": {"$ref": "#/$defs/observation"},
+        "M1_overhead_cables_poles": {"$ref": "#/$defs/observation"},
+        "M2_billboards": {"$ref": "#/$defs/observation"},
+        "M3_trees": {"$ref": "#/$defs/observation"},
+        "M4_boundary_walls": {"$ref": "#/$defs/observation"}
+      }
+    },
+    "gcp_candidates": {
+      "type": "array",
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["x", "y", "kind", "desc", "confidence"],
+        "properties": {
+          "x": {"type": "integer", "minimum": 0},
+          "y": {"type": "integer", "minimum": 0},
+          "kind": {"enum": ["lane_marking_corner", "crosswalk_corner", "road_edge", "kerb", "pole_base", "building_corner", "manhole", "other"]},
+          "desc": {"type": "string", "minLength": 1},
+          "confidence": {"$ref": "#/$defs/confidence"}
+        }
+      }
+    },
+    "traffic_snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vehicles_visible", "current_density"],
+      "properties": {
+        "vehicles_visible": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["car", "bus_or_truck", "auto_rickshaw", "two_wheeler", "cycle", "pedestrians"],
+          "properties": {
+            "car": {"type": "integer", "minimum": 0},
+            "bus_or_truck": {"type": "integer", "minimum": 0},
+            "auto_rickshaw": {"type": "integer", "minimum": 0},
+            "two_wheeler": {"type": "integer", "minimum": 0},
+            "cycle": {"type": "integer", "minimum": 0},
+            "pedestrians": {"type": "integer", "minimum": 0}
+          }
+        },
+        "current_density": {"enum": ["free_flow", "moderate", "congested", "jammed"]}
+      }
+    },
+    "notes": {"type": "string"}
+  },
+  "$defs": {
+    "confidence": {"enum": ["high", "med", "low"]},
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "confidence"],
+      "properties": {
+        "state": {"enum": ["present", "absent", "not_visible"]},
+        "value": {"type": ["string", "number", "boolean", "object", "array"]},
+        "confidence": {"$ref": "#/$defs/confidence"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"state": {"const": "present"}}},
+          "then": {"required": ["value"]}
+        },
+        {
+          "if": {"properties": {"state": {"enum": ["absent", "not_visible"]}}},
+          "then": {"not": {"required": ["value"]}}
+        }
+      ]
+    },
+    "nonnegative_integer_observation": {
+      "allOf": [
+        {"$ref": "#/$defs/observation"},
+        {"properties": {"value": {"type": "integer", "minimum": 0}}}
+      ]
+    },
+    "positive_integer_observation": {
+      "allOf": [
+        {"$ref": "#/$defs/observation"},
+        {"properties": {"value": {"type": "integer", "exclusiveMinimum": 0}}}
+      ]
+    },
+    "boolean_observation": {
+      "allOf": [
+        {"$ref": "#/$defs/observation"},
+        {"properties": {"value": {"type": "boolean"}}}
+      ]
+    }
+  }
+}

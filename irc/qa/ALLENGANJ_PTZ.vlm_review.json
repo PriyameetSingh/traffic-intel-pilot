@@ -1,0 +1,49 @@
+{
+  "camera": "ALLENGANJ_PTZ",
+  "source_profile": "irc/profiles/ALLENGANJ_PTZ.json",
+  "source_frame": "census/frames/ALLENGANJ_PTZ.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T07:50:42.949041Z",
+  "latency_seconds": 508.399,
+  "model": "kimi-k3",
+  "status": "ok",
+  "review": {
+    "verdict": "revise",
+    "summary": "The overlay, daylight conditions, broad T-junction geometry, parking activity, and most fixed-feature observations fit the frame. However, the profile contradicts the clearly visible foreground zebra crossing and overclassifies an illegible kerbside board as a no-parking sign.",
+    "issues": [
+      {
+        "item": "ped_NMT_pt.D7_crosswalk and notes versus the foreground zebra",
+        "severity": "high",
+        "kind": "visual_conflict",
+        "recorded": "D7 records 'near arm: no', and the notes describe only a far-side zebra, although the first two GCPs are explicitly ends of the foreground zebra.",
+        "observed": "A broad, faded zebra is clearly visible across the foreground/near-junction carriageway, approximately from normalized (0.41,0.40) to (0.82,0.45). Another set of faded zebra bars is visible farther up the through road.",
+        "correction": "Record the foreground crossing in D7 and the notes, and describe both visible zebra locations consistently with the crosswalk GCPs.",
+        "confidence": "high"
+      },
+      {
+        "item": "signs_signals.G1_regulatory_signs and associated sign-condition claims",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "G1 asserts present/no_parking, with G4 'obstructed' and G5 'faded', while the notes acknowledge that the left red kerbside board is illegible and only possibly regulatory.",
+        "observed": "The left red/white board is not readable enough to establish a no-parking legend or regulatory type; no other no-parking sign is clearly readable. Its resolution-limited legibility alone does not establish obstruction or fading.",
+        "correction": "Use not_visible or uncertain for the regulatory sign type and unsupported condition details unless a specific readable sign can be identified; do not assert no_parking from this board.",
+        "confidence": "high"
+      }
+    ],
+    "unresolvable": [
+      "Exact distant vehicle and pedestrian totals, and the H3 parked-versus-moving split, cannot be reliably verified because several far-arm objects are small or occluded.",
+      "The distant umbrella-like object on the far-left arm is insufficient to confirm or refute the H7 claim that stalls/hawkers are absent.",
+      "The left arm is partly cropped and occluded, so its stated one lane per direction cannot be independently resolved.",
+      "Small pole-mounted equipment is not resolved clearly enough to confirm street-light luminaires or exclude an enforcement camera."
+    ],
+    "coverage": {
+      "metadata": "checked",
+      "road_arms": "checked",
+      "pedestrian_markings": "checked",
+      "signs_kerbside": "checked",
+      "gcp": "checked",
+      "traffic_snapshot": "checked"
+    }
+  }
+}

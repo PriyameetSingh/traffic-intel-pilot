@@ -1,0 +1,18 @@
+{
+ "model_requested": "qwen-vl",
+ "status": "error",
+ "error": "RuntimeError: HTTP 400 {\"error\":{\"message\":\"/chat/completions: Invalid model name passed in model=qwen-vl. Call `/v1/models` to view available models for your key.\",\"type\":\"None\",\"param\":\"None\",\"code\":\"400\",\"provider_specific_fields\":{\"error\":\"/chat/completions: Invalid model name passed in model=qwen-vl. Call `/v1/models",
+ "latency_seconds": 2.645,
+ "response": {
+  "attempts": [
+   {
+    "attempt": 1,
+    "model": "qwen-vl",
+    "status": "http_error",
+    "error": "HTTP 400 {\"error\":{\"message\":\"/chat/completions: Invalid model name passed in model=qwen-vl. Call `/v1/models` to view available models for your key.\",\"type\":\"None\",\"param\":\"None\",\"code\":\"400\",\"provider_specific_fields\":{\"error\":\"/chat/completions: Invalid model name passed in model=qwen-vl. Call `/v1/models",
+    "latency_seconds": 2.645
+   }
+  ],
+  "last_error": "HTTP 400 {\"error\":{\"message\":\"/chat/completions: Invalid model name passed in model=qwen-vl. Call `/v1/models` to view available models for your key.\",\"type\":\"None\",\"param\":\"None\",\"code\":\"400\",\"provider_specific_fields\":{\"error\":\"/chat/completions: Invalid model name passed in model=qwen-vl. Call `/v1/models"
+ }
+}

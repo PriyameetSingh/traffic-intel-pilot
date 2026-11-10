@@ -1,0 +1,12 @@
+{
+  "camera": "VANDE_MATRAM__BOX2",
+  "source_profile": "irc/profiles/VANDE_MATRAM__BOX2.json",
+  "source_frame": "census/frames/VANDE_MATRAM__BOX2.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T07:28:29.266537+00:00",
+  "latency_seconds": 606.621,
+  "model": null,
+  "status": "error",
+  "error": "TypeError: object of type 'NoneType' has no len()"
+}

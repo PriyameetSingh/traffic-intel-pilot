@@ -1,0 +1,105 @@
+{
+  "camera": "HARSH_NAGAR_TIRAHA_PTZ",
+  "source_profile": "irc/profiles/HARSH_NAGAR_TIRAHA_PTZ.json",
+  "source_frame": "census/frames/HARSH_NAGAR_TIRAHA_PTZ.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T07:53:35.577908+00:00",
+  "latency_seconds": 259.772,
+  "model": "kimi-k2.6",
+  "status": "ok",
+  "review": {
+    "verdict": "revise",
+    "summary": "The frame supports a daytime, glare- and cable-affected commercial junction view with an illegible signal head, a faded zebra crossing, right-side stalls, overhead wires and dry bituminous pavement. The notes appropriately leave 4-arm versus T uncertain. However, the capture timestamp conflicts with the overlay, several per-arm and operational claims exceed single-frame evidence, some absence/wear claims are too broad, traffic totals are not reliably reproduced, and two GCPs are clearly mislocated.",
+    "issues": [
+      {
+        "item": "capture_time versus frame overlay",
+        "severity": "medium",
+        "kind": "visual_conflict",
+        "recorded": "capture_time is 2026-10-16T16:04:02.493985+05:30, while overlay_text is 10-16-2026 Fri 16:05:36.",
+        "observed": "The image overlay reads 10-16-2026 Fri 16:05:36, approximately 94 seconds later than the recorded capture_time.",
+        "correction": "Reconcile the timestamps or document their different provenance; the image alone cannot establish which is the actual capture instant.",
+        "confidence": "high"
+      },
+      {
+        "item": "per-arm lane counts and cross-sections",
+        "severity": "high",
+        "kind": "unsupported_inference",
+        "recorded": "The left, right and near arms are assigned 3, 2 and 2 lanes per direction respectively, together with undivided/no-median/no-service-road/no-shoulder cross-sections.",
+        "observed": "There are no usable lane lines. The left arm is heavily vehicle-occluded, the right edge is obscured by stalls and vehicles, and the near arm is mostly cropped foreground with its full width and edges unavailable.",
+        "correction": "Do not retain numeric lanes-per-direction guesses. Use unknown/not_visible for lane counts and covered cross-section attributes, and scope any no-median or undivided observation to pavement actually visible on each arm.",
+        "confidence": "high"
+      },
+      {
+        "item": "parking, stand and signal-queue status inferred from a still",
+        "severity": "high",
+        "kind": "unsupported_inference",
+        "recorded": "E5 reports an auto/taxi stand; H1/H3 report parking and parked-now counts; H5 reports illegal footpath parking; the notes describe a long standing queue likely caused by the signal.",
+        "observed": "Vehicles and auto-rickshaws are visible, but this frame cannot establish parked versus queued or moving states, a designated stand, parking illegality, queue duration or signal causation.",
+        "correction": "Describe only visible vehicle locations and congestion. Mark parking status, stand designation, legality and signal-queue causation as unresolvable without additional evidence.",
+        "confidence": "high"
+      },
+      {
+        "item": "marking absence, crossing obstruction and wear estimate",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "F5 says the stop line is missing, D12 says the crosswalk is not obstructed, F20 says 'missing, est 90% worn', and several approach/kerbside features are recorded absent or missing.",
+        "observed": "The faded zebra is visible, but road users cover parts of the crossing and approaches, while other relevant locations are cropped or kerbside-occluded. The visible remnants provide no basis for a precise 90% wear estimate.",
+        "correction": "Use 'visible carriageway largely unmarked; visible zebra faded'. Use not_visible where the relevant pavement is covered, keep D12 uncertain for obscured portions without inferring permanent obstruction, and remove the unsupported wear percentage.",
+        "confidence": "high"
+      },
+      {
+        "item": "clearly mislocated GCP candidates",
+        "severity": "high",
+        "kind": "visual_conflict",
+        "recorded": "(95,1005) is described as the foreground pole base, and (1310,690) as a right-arm road edge behind the white hatchback.",
+        "observed": "(95,1005) lies on the foreground pole shaft while its base continues out of frame. (1310,690) falls on the white hatchback body, not on a fixed road edge.",
+        "correction": "Reject or reposition both candidates onto sharply defined, visible fixed features; do not use the vehicle or an off-frame pole base.",
+        "confidence": "high"
+      },
+      {
+        "item": "remaining GCP fixedness and coordinate precision",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "Faded zebra corners are proposed at (560,600) and (655,572), and kerb points at (1505,575) and (1710,600), with medium or low confidence.",
+        "observed": "The zebra ends are faded and traffic-adjacent, while the right-side candidates are within scooter/pedestrian/road-edge areas rather than on clearly exposed, unambiguous kerb corners. Their exact feature identities are not reproducible confidently from this frame.",
+        "correction": "Verify every candidate at pixel level and re-select unoccluded fixed corners or bases where possible; retain explicit uncertainty for faded paint and ambiguous kerb edges.",
+        "confidence": "med"
+      },
+      {
+        "item": "traffic_snapshot exact totals",
+        "severity": "medium",
+        "kind": "visual_conflict",
+        "recorded": "The snapshot records car=10, two_wheeler=16, pedestrians=10 and cycle=1, alongside other exact totals.",
+        "observed": "The receding left queue plus foreground traffic appears to contain more than 10 car-like vehicles, and more than 16 two-wheelers are apparent across the frame. Distance and occlusion prevent a dependable exact recount, and one pedal cycle is not clearly confirmable.",
+        "correction": "Recount using explicit category, crop and occlusion rules; label totals as estimates or visible minimums where appropriate. Retain 'moderate' only as a view-specific qualitative density.",
+        "confidence": "med"
+      },
+      {
+        "item": "billboard/sign count",
+        "severity": "low",
+        "kind": "visual_conflict",
+        "recorded": "M2_billboards reports three boards: the central political banner, Sportz Hub sign and left political banner.",
+        "observed": "A cropped red commercial board is also visible at the extreme right edge. Whether it is counted as a billboard or shop sign is not defined.",
+        "correction": "Apply a consistent board/sign counting convention and include or explicitly exclude the cropped right-edge board.",
+        "confidence": "med"
+      }
+    ],
+    "unresolvable": [
+      "Actual camera identity/location and the provenance of the differing capture timestamps cannot be verified from the image.",
+      "Whole-junction 4-arm versus T geometry and the obscured far/north arm cannot be settled from this crop.",
+      "True marked lane counts and cross-sections of the cropped or occluded arms are unavailable.",
+      "Signal phase, vehicle motion, queue cause, parked-versus-standing status, designated auto/taxi standing and parking legality cannot be determined from one frame.",
+      "Footpath continuity and features or markings in occluded areas and beyond the current camera remain unknown; in-frame absence must not be extended to the whole junction.",
+      "Exact totals for small, distant or partially occluded road users cannot be independently confirmed."
+    ],
+    "coverage": {
+      "metadata": "checked",
+      "road_arms": "checked",
+      "pedestrian_markings": "checked",
+      "signs_kerbside": "checked",
+      "gcp": "checked",
+      "traffic_snapshot": "checked"
+    }
+  }
+}

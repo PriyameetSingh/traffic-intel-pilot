@@ -1,0 +1,122 @@
+{
+  "camera": "KMC_ZONAL_-_4_OFFICE_PTZ",
+  "source_profile": "irc/profiles/KMC_ZONAL_-_4_OFFICE_PTZ.json",
+  "source_frame": "census/frames/KMC_ZONAL_-_4_OFFICE_PTZ.jpg",
+  "reviewer_type": "vlm_assisted",
+  "human_signoff": false,
+  "requested_at": "2026-11-10T07:38:35.895511+00:00",
+  "latency_seconds": 211.076,
+  "model": "kimi-k2.6",
+  "status": "ok",
+  "review": {
+    "verdict": "revise",
+    "summary": "Basic daytime/poor-usability observations, the paver footpath, asphalt patch, one crouched person and one partial two-wheeler are broadly consistent with the frame. However, the profile repeatedly supplies substantive guesses under not_visible, overclaims enforcement-camera, parking and traffic-flow conditions, and includes questionable GCPs. Exact metadata and most junction conditions remain unverifiable from this severely occluded single frame.",
+    "issues": [
+      {
+        "item": "road_view and arm_items",
+        "severity": "high",
+        "kind": "unsupported_inference",
+        "recorded": "A1=4-arm, A2=present/1, A6=uncontrolled, A7=false, A8=none and A11=mixed; the sole arm assigns undivided, 0 lanes per direction, shared use, no median/opening/service road/shoulder despite not_visible states.",
+        "observed": "Only a small asphalt patch and road edge are visible between occluders. No junction, road-arm geometry, lane arrangement, median or surrounding land-use context is assessable.",
+        "correction": "Keep these fields not_visible and leave their substantive values unset/null as the schema permits. Do not treat the visible road patch as a confirmed arm; A2 should be not_visible or explicitly describe only a partial road area.",
+        "confidence": "high"
+      },
+      {
+        "item": "pedestrian facilities and bus-stop fields",
+        "severity": "high",
+        "kind": "unsupported_inference",
+        "recorded": "D4=no, D6=present_poor, D7=no, D8=zebra, D11=missing, D12=no, D15=present/countdown no/push_button no, E2=kerbside near_side and D19=present/poles.",
+        "observed": "The interlocking-paver footpath at bottom-right supports D1 and D3, but tactile paving, crosswalks, pedestrian-signal equipment, bus-stop location and continuity beyond the crop are not shown. The foreground pole occludes the camera; it is not demonstrated to obstruct the visible footpath.",
+        "correction": "Retain the supported footpath and paver-surface entries. Clear unsupported values from not_visible fields, and make D19 not_visible unless obstruction of an actual pedestrian route is visible.",
+        "confidence": "high"
+      },
+      {
+        "item": "markings",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "Not_visible entries nevertheless specify no centre line, missing lane/stop/zebra markings, none/faded edge lines, black_white/faded kerb painting, zero parking bays, white colour and missing/estimated-worn overall condition.",
+        "observed": "No markings are visible in the limited asphalt patch, but most of the carriageway and kerb are occluded. This does not establish arm-wide or junction-wide absence, fading, colour, parking-bay count or overall condition.",
+        "correction": "Use not_visible without substantive condition values for these fields. At most, record separately that no markings are seen in the small visible patch; remove the placeholder-like overall-condition value.",
+        "confidence": "high"
+      },
+      {
+        "item": "traffic sign and signal visibility",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "G4=present/obstructed, G5 has value missing while not_visible, and G6 states that the signal zone is occluded.",
+        "observed": "No identifiable traffic-sign face or signal head is visible. Heavy occlusion of this view does not establish traffic-sign condition or locate a junction signal zone.",
+        "correction": "Set sign visibility/condition to not_visible unless a specific traffic sign is identified. Limit G6 to the observation that no signal head is visible in this frame, without inferring a signal zone.",
+        "confidence": "med"
+      },
+      {
+        "item": "G9_enforcement_camera",
+        "severity": "medium",
+        "kind": "internal_inconsistency",
+        "recorded": "G9 is present, while the notes state that the Hikvision unit is not clearly identifiable as an enforcement camera.",
+        "observed": "A Hikvision bullet surveillance camera is visible, but its enforcement function cannot be established visually.",
+        "correction": "Change G9 to not_visible/uncertain or record a generic surveillance camera separately, removing the contradiction with the notes.",
+        "confidence": "high"
+      },
+      {
+        "item": "kerbside parking and hawkers",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "H1 and H5 contain none under not_visible; H3 parked_now is present although its value says parked/moving unclear; H7 is present while reporting 0 stalls and no clear vending setup.",
+        "observed": "One partial two-wheeler is visible at top-right and one person crouches near the road edge. Parking status, parking-legality zone and vending activity cannot be determined, and no stall is visible.",
+        "correction": "Keep the vehicle and person observations in traffic_snapshot. Make parked status, parking-zone and hawker fields unknown/not_visible, and remove unsupported none/present values.",
+        "confidence": "high"
+      },
+      {
+        "item": "I1_speed_breaker and I5_workzone_barricades",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "I1 is not_visible but has value present, marked n, signed n; I5 is not_visible but has value informal_ad_barricades.",
+        "observed": "No speed breaker or work zone is assessable. The partial board at the bottom edge does not establish an informal advertising barricade.",
+        "correction": "Clear these unsupported values and retain not_visible; do not convert the partial board into a workzone barricade.",
+        "confidence": "high"
+      },
+      {
+        "item": "K2_sight_obstructions versus H7",
+        "severity": "medium",
+        "kind": "internal_inconsistency",
+        "recorded": "K2 lists vegetation, poles, stalls with high confidence, whereas H7 reports 0 stalls visible.",
+        "observed": "Vegetation, poles/cables and camera hardware obstruct the view; no stall is visible.",
+        "correction": "Remove stalls from K2 and reconcile it with H7, retaining the supported vegetation and pole/camera occlusions.",
+        "confidence": "high"
+      },
+      {
+        "item": "gcp_candidates",
+        "severity": "medium",
+        "kind": "visual_conflict",
+        "recorded": "Candidates include a manhole at (0.356,0.802), a kerb at (0.889,0.987), a pole_base at (0.246,0.982), and several purportedly fixed white-structure or broken-slab points.",
+        "observed": "The circular opening is in the white mounting box, not a road manhole. The rusty pole base is cut off, so the nominated point is not a visible base. The kerb candidate at (0.889,0.987) appears within the pavers away from the asphalt/kerb boundary. Several other points lack a sharp described corner or established permanence.",
+        "correction": "Reclassify or remove the manhole candidate, remove the unseen pole base, relocate the kerb candidate only onto a visibly verified fixed edge, and retain only sharp, plausibly fixed features with permanence uncertainty flagged.",
+        "confidence": "med"
+      },
+      {
+        "item": "traffic_snapshot.current_density",
+        "severity": "medium",
+        "kind": "unsupported_inference",
+        "recorded": "current_density=free_flow.",
+        "observed": "The counts of one partial two-wheeler and one crouched person are plausible, but almost no carriageway is visible and traffic movement cannot be assessed from this single frame.",
+        "correction": "Set current_density to unknown/not_assessable; retain the counts with partial-visibility qualifiers.",
+        "confidence": "high"
+      }
+    ],
+    "unresolvable": [
+      "Camera identifier and exact capture_time cannot be verified because no metadata overlay is visible.",
+      "Whole-junction geometry, control, land use, markings, signals and facilities outside the small visible road and footpath patches.",
+      "Whether the top-right two-wheeler is parked or moving, and the actual traffic density or flow.",
+      "Whether the visible Hikvision camera performs an enforcement function.",
+      "Identity and permanence of the large beige foreground object and some white board/rail structures relevant to GCP fixedness."
+    ],
+    "coverage": {
+      "metadata": "partial",
+      "road_arms": "checked",
+      "pedestrian_markings": "checked",
+      "signs_kerbside": "checked",
+      "gcp": "checked",
+      "traffic_snapshot": "checked"
+    }
+  }
+}
