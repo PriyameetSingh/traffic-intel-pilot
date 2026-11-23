@@ -3,7 +3,7 @@
 
   python tools/auto_homography.py
 
-Inputs : profiles/*.json (VLM GCP pixels), geo/site_features.json (OSM
+Inputs : census/profiles/*.json (VLM GCP pixels), geo/site_features.json (OSM
          crossing/signal nodes), geo/geocode_results.jsonl (pole GPS, site)
 Method : per camera, enumerate injective class-compatible pixel<->ground
          assignments (signal pole bases <-> OSM traffic_signals nodes,
@@ -20,7 +20,7 @@ from homography import solve_dlt, reproject  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEO = os.path.join(ROOT, "geo")
-PROFILES = os.path.join(ROOT, "profiles")
+PROFILES = os.path.join(ROOT, "census", "profiles")
 OUT = os.path.join(GEO, "auto_homography.json")
 
 RMS_ACCEPT_PX = 12.0

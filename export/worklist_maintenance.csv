@@ -1,0 +1,163 @@
+camera,defect,severity,evidence
+ALLENGANJ_BOX1,clock wrong: OSD shows 09-16-2020,medium,ALLENGANJ_BOX1.jpg
+ALLENGANJ_BOX1,cable_occlusion,high,ALLENGANJ_BOX1.jpg
+ALLENGANJ_BOX2,overgrown,high,ALLENGANJ_BOX2.jpg
+ALLENGANJ_Box4,clock wrong: OSD shows 10-16-2025,medium,ALLENGANJ_Box4.jpg
+ALLENGANJ_Box4,cable_occlusion+overgrown,high,ALLENGANJ_Box4.jpg
+ASHOK NAGAR CHAURAHA _BOX1,cable_occlusion,high,ASHOK_NAGAR_CHAURAHA__BOX1.jpg
+ASHOK NAGAR CHAURAHA _BOX2,cable_occlusion+glare,high,ASHOK_NAGAR_CHAURAHA__BOX2.jpg
+BAKAR MANDI DHAL CHAURAHA_BOX1,cable_occlusion+overgrown+other,high,BAKAR_MANDI_DHAL_CHAURAHA_BOX1.jpg
+BANNS MANDI CHAURAHA_BOX1,cable_occlusion+other,high,BANNS_MANDI_CHAURAHA_BOX1.jpg
+BANNS MANDI CHAURAHA_BOX2,cable_occlusion+overgrown,high,BANNS_MANDI_CHAURAHA_BOX2.jpg
+BANNS MANDI CHAURAHA_Box4,cable_occlusion+overgrown,high,BANNS_MANDI_CHAURAHA_Box4.jpg
+BARRA BYPAS CHAURAHA _BOX1,cable_occlusion,high,BARRA_BYPAS_CHAURAHA__BOX1.jpg
+BHAIRO GHAT (KHALASI LINE) _BOX1,glare+cable_occlusion+other,high,BHAIRO_GHAT_KHALASI_LINE__BOX1.jpg
+BHAIRO GHAT (KHALASI LINE) _BOX2,cable_occlusion+other,high,BHAIRO_GHAT_KHALASI_LINE__BOX2.jpg
+BHAIRO GHAT (KHALASI LINE) _Box4,cable_occlusion+other,high,BHAIRO_GHAT_KHALASI_LINE__Box4.jpg
+BHAIRO GHAT (KHALASI LINE) _PTZ,cable_occlusion,high,BHAIRO_GHAT_KHALASI_LINE__PTZ.jpg
+BITHOOR ROAD TIRAHA (On VMSB Pole)_BOX1,overgrown+glare,high,BITHOOR_ROAD_TIRAHA_On_VMSB_Pole__BOX1.jpg
+BITHOOR ROAD TIRAHA (On VMSB Pole)_PTZ,cable_occlusion+tilted+glare+other,high,BITHOOR_ROAD_TIRAHA_On_VMSB_Pole__PTZ.jpg
+CHANDRIKA DEVI MANDIR_BOX1,cable_occlusion+glare+tilted+other,high,CHANDRIKA_DEVI_MANDIR_BOX1.jpg
+CHANDRIKA DEVI MANDIR_BOX2,cable_occlusion+overgrown+other,high,CHANDRIKA_DEVI_MANDIR_BOX2.jpg
+CHANDRIKA DEVI MANDIR_Box4,cable_occlusion+other,high,CHANDRIKA_DEVI_MANDIR_Box4.jpg
+CHAWLA MARKET CHAURAHA _BOX2,cable_occlusion,high,CHAWLA_MARKET_CHAURAHA__BOX2.jpg
+CHAWLA MARKET CHAURAHA _PTZ,cable_occlusion,high,CHAWLA_MARKET_CHAURAHA__PTZ.jpg
+COCA COLA CHAURAHA_BOX2,cable_occlusion,high,COCA_COLA_CHAURAHA_BOX2.jpg
+COCA COLA CHAURAHA_Box4,cable_occlusion+other,high,COCA_COLA_CHAURAHA_Box4.jpg
+COLONEL GANJ TIRAHA _BOX1,cable_occlusion+other,high,COLONEL_GANJ_TIRAHA__BOX1.jpg
+COLONEL GANJ TIRAHA _Box4,overgrown,high,COLONEL_GANJ_TIRAHA__Box4.jpg
+COLONEL GANJ TIRAHA _PTZ,overgrown+other,high,COLONEL_GANJ_TIRAHA__PTZ.jpg
+DARSHAN PURVA CHAURAHA _BOX1,cable_occlusion+glare+other,high,DARSHAN_PURVA_CHAURAHA__BOX1.jpg
+DARSHAN PURVA CHAURAHA _BOX2,cable_occlusion+tilted,high,DARSHAN_PURVA_CHAURAHA__BOX2.jpg
+DARSHAN PURVA CHAURAHA _PTZ,blur+cable_occlusion+tilted,high,DARSHAN_PURVA_CHAURAHA__PTZ.jpg
+DAV COLLEGE_BOX1,cable_occlusion+overgrown,high,DAV_COLLEGE_BOX1.jpg
+DAV COLLEGE_BOX2,cable_occlusion+glare+other,high,DAV_COLLEGE_BOX2.jpg
+DAV COLLEGE_PTZ,cable_occlusion+glare+overgrown,high,DAV_COLLEGE_PTZ.jpg
+DAYANAND VIHAR-1_BOX2,glare+overgrown+cable_occlusion,high,DAYANAND_VIHAR-1_BOX2.jpg
+DAYANAND VIHAR-1_Box4,cable_occlusion+overgrown,high,DAYANAND_VIHAR-1_Box4.jpg
+DAYANAND VIHAR-1_PTZ,cable_occlusion,high,DAYANAND_VIHAR-1_PTZ.jpg
+DAYANAND VIHAR-2_BOX1,overgrown+cable_occlusion+glare,high,DAYANAND_VIHAR-2_BOX1.jpg
+DAYANAND VIHAR-2_Box4,overgrown+cable_occlusion+glare,high,DAYANAND_VIHAR-2_Box4.jpg
+DAYANAND VIHAR-2_PTZ,blur+overgrown+other,high,DAYANAND_VIHAR-2_PTZ.jpg
+DBS TIRAHA_BOX1,clock wrong: OSD shows 01-01-1970,medium,DBS_TIRAHA_BOX1.jpg
+DBS TIRAHA_BOX1,cable_occlusion+tilted+other,high,DBS_TIRAHA_BOX1.jpg
+DBS TIRAHA_Box4,cable_occlusion+other,high,DBS_TIRAHA_Box4.jpg
+DBS TIRAHA_PTZ,cable_occlusion+tilted,high,DBS_TIRAHA_PTZ.jpg
+DEEP TAKIES TIRAHA_BOX1,cable_occlusion,high,DEEP_TAKIES_TIRAHA_BOX1.jpg
+DEEP TAKIES TIRAHA_Box4,cable_occlusion,high,DEEP_TAKIES_TIRAHA_Box4.jpg
+EIDGAH CHAURAHA _BOX1,clock wrong: OSD shows 01-01-1970,medium,EIDGAH_CHAURAHA__BOX1.jpg
+EIDGAH CHAURAHA _BOX1,cable_occlusion+overgrown,high,EIDGAH_CHAURAHA__BOX1.jpg
+EIDGAH CHAURAHA _BOX2,clock wrong: OSD shows 01-01-1970,medium,EIDGAH_CHAURAHA__BOX2.jpg
+EIDGAH CHAURAHA _BOX2,cable_occlusion+other,high,EIDGAH_CHAURAHA__BOX2.jpg
+EIDGAH CHAURAHA _Box4,clock wrong: OSD shows 01-01-1970,medium,EIDGAH_CHAURAHA__Box4.jpg
+EIDGAH CHAURAHA _Box4,cable_occlusion+blur,high,EIDGAH_CHAURAHA__Box4.jpg
+EIDGAH CHAURAHA _PTZ,cable_occlusion,high,EIDGAH_CHAURAHA__PTZ.jpg
+GAUSHALA PRATHAM_BOX1,cable_occlusion+overgrown+other,high,GAUSHALA_PRATHAM_BOX1.jpg
+GAUSHALA PRATHAM_Box4,overgrown+cable_occlusion,high,GAUSHALA_PRATHAM_Box4.jpg
+GREEN PARK CHAURAHA_BOX1,overgrown,high,GREEN_PARK_CHAURAHA_BOX1.jpg
+GREEN PARK CHAURAHA_BOX2,cable_occlusion+other,high,GREEN_PARK_CHAURAHA_BOX2.jpg
+GREEN PARK CHAURAHA_Box4,cable_occlusion+overgrown,high,GREEN_PARK_CHAURAHA_Box4.jpg
+GUMTI NO.5 CHAURAHA _BOX2,cable_occlusion,high,GUMTI_NO.5_CHAURAHA__BOX2.jpg
+GUMTI NO.5 CHAURAHA _Box4,cable_occlusion+other,high,GUMTI_NO.5_CHAURAHA__Box4.jpg
+GUTAIYA CROSSING TIRAHA _BOX2,cable_occlusion+overgrown,high,GUTAIYA_CROSSING_TIRAHA__BOX2.jpg
+GUTAIYA CROSSING TIRAHA _Box4,cable_occlusion,high,GUTAIYA_CROSSING_TIRAHA__Box4.jpg
+HALIM COLLEGE CHAURAHA _Box4,cable_occlusion+other,high,HALIM_COLLEGE_CHAURAHA__Box4.jpg
+HALLET HOSPITAL GATE TIRAHA_PTZ,overgrown+other,high,HALLET_HOSPITAL_GATE_TIRAHA_PTZ.jpg
+HARSH NAGAR TIRAHA_BOX1,overgrown+cable_occlusion,high,HARSH_NAGAR_TIRAHA_BOX1.jpg
+HARSH NAGAR TIRAHA_BOX2,cable_occlusion,high,HARSH_NAGAR_TIRAHA_BOX2.jpg
+HARSH NAGAR TIRAHA_Box4,clock wrong: OSD shows 01-01-1970,medium,HARSH_NAGAR_TIRAHA_Box4.jpg
+HARSH NAGAR TIRAHA_Box4,overgrown,high,HARSH_NAGAR_TIRAHA_Box4.jpg
+HARSH NAGAR TIRAHA_PTZ,cable_occlusion+glare,high,HARSH_NAGAR_TIRAHA_PTZ.jpg
+HARVANSH RAI CHOWK_BOX2,cable_occlusion,high,HARVANSH_RAI_CHOWK_BOX2.jpg
+HARVANSH RAI CHOWK_Box4,cable_occlusion,high,HARVANSH_RAI_CHOWK_Box4.jpg
+IIT GATE TIRAHA _Box4,cable_occlusion+glare,high,IIT_GATE_TIRAHA__Box4.jpg
+IMA TIRAHA _BOX1,clock wrong: OSD shows 01-01-1970,medium,IMA_TIRAHA__BOX1.jpg
+IMA TIRAHA _BOX1,cable_occlusion+overgrown+other,high,IMA_TIRAHA__BOX1.jpg
+IMA TIRAHA _BOX2,cable_occlusion,high,IMA_TIRAHA__BOX2.jpg
+IMA TIRAHA _Box4,clock wrong: OSD shows 01-01-1970,medium,IMA_TIRAHA__Box4.jpg
+IMA TIRAHA _Box4,cable_occlusion,high,IMA_TIRAHA__Box4.jpg
+KABADI CHAURAHA_BOX1,cable_occlusion,high,KABADI_CHAURAHA_BOX1.jpg
+KABADI CHAURAHA_BOX2,cable_occlusion,high,KABADI_CHAURAHA_BOX2.jpg
+KABADI CHAURAHA_Box4,cable_occlusion+glare+other,high,KABADI_CHAURAHA_Box4.jpg
+KABADI CHAURAHA_PTZ,cable_occlusion,high,KABADI_CHAURAHA_PTZ.jpg
+KALYANPUR CROSSING_BOX1,clock wrong: OSD shows 01-01-1970,medium,KALYANPUR_CROSSING_BOX1.jpg
+KALYANPUR CROSSING_Box4,clock wrong: OSD shows 01-01-1970,medium,KALYANPUR_CROSSING_Box4.jpg
+KARGIL PARK _BOX1,clock wrong: OSD shows 01-02-1970,medium,KARGIL_PARK__BOX1.jpg
+KARGIL PARK _BOX2,clock wrong: OSD shows 01-02-1970,medium,KARGIL_PARK__BOX2.jpg
+KARGIL PARK _BOX2,overgrown+glare+other,high,KARGIL_PARK__BOX2.jpg
+KARGIL PARK _Box4,clock wrong: OSD shows 01-01-1970,medium,KARGIL_PARK__Box4.jpg
+KARSET CHAURAHA (PARADE CHAURAHA)_BOX2,cable_occlusion,high,KARSET_CHAURAHA_PARADE_CHAURAHA__BOX2.jpg
+KARSET CHAURAHA (PARADE CHAURAHA)_Box4,overgrown,high,KARSET_CHAURAHA_PARADE_CHAURAHA__Box4.jpg
+KHOYA MANDI TIRAHA_BOX1,cable_occlusion+overgrown+other,high,KHOYA_MANDI_TIRAHA_BOX1.jpg
+KHOYA MANDI TIRAHA_BOX2,cable_occlusion,high,KHOYA_MANDI_TIRAHA_BOX2.jpg
+KHOYA MANDI TIRAHA_Box4,overgrown+cable_occlusion+other,high,KHOYA_MANDI_TIRAHA_Box4.jpg
+KHOYA MANDI TIRAHA_PTZ,overgrown,high,KHOYA_MANDI_TIRAHA_PTZ.jpg
+KMC ZONAL - 2 OFFICE _BOX1,overgrown,high,KMC_ZONAL_-_2_OFFICE__BOX1.jpg
+KMC ZONAL - 4 OFFICE_BOX1,overgrown+glare,high,KMC_ZONAL_-_4_OFFICE_BOX1.jpg
+KMC ZONAL - 4 OFFICE_PTZ,cable_occlusion+overgrown+tilted+other,high,KMC_ZONAL_-_4_OFFICE_PTZ.jpg
+KMC ZONAL - 6 OFFICE _PTZ,cable_occlusion+other,high,KMC_ZONAL_-_6_OFFICE__PTZ.jpg
+MAHILA THANA TIRAHA _BOX1,cable_occlusion+overgrown,high,MAHILA_THANA_TIRAHA__BOX1.jpg
+MAHILA THANA TIRAHA _BOX2,cable_occlusion,high,MAHILA_THANA_TIRAHA__BOX2.jpg
+MAHILA THANA TIRAHA _Box4,cable_occlusion,high,MAHILA_THANA_TIRAHA__Box4.jpg
+MARIYAMPUR CHAURAHA _BOX1,cable_occlusion+overgrown,high,MARIYAMPUR_CHAURAHA__BOX1.jpg
+MARIYAMPUR CHAURAHA _Box4,cable_occlusion+overgrown,high,MARIYAMPUR_CHAURAHA__Box4.jpg
+MARIYAMPUR CHAURAHA _PTZ,cable_occlusion,high,MARIYAMPUR_CHAURAHA__PTZ.jpg
+MERCHANT CHAMBER TIRAHA _BOX1,cable_occlusion,high,MERCHANT_CHAMBER_TIRAHA__BOX1.jpg
+MERCHANT CHAMBER TIRAHA _BOX2,cable_occlusion,high,MERCHANT_CHAMBER_TIRAHA__BOX2.jpg
+MERCHANT CHAMBER TIRAHA _Box4,cable_occlusion+glare+other,high,MERCHANT_CHAMBER_TIRAHA__Box4.jpg
+MOTI JHEEL CHAURAHA _BOX1,clock wrong: OSD shows 01-01-1970,medium,MOTI_JHEEL_CHAURAHA__BOX1.jpg
+MOTI JHEEL CHAURAHA _BOX1,cable_occlusion+other,high,MOTI_JHEEL_CHAURAHA__BOX1.jpg
+MOTI JHEEL CHAURAHA _PTZ,cable_occlusion,high,MOTI_JHEEL_CHAURAHA__PTZ.jpg
+MOTI JHEEL GATE CHAURAHA_BOX2,cable_occlusion,high,MOTI_JHEEL_GATE_CHAURAHA_BOX2.jpg
+NAND LAL CHAURAHA_BOX1,cable_occlusion+other,high,NAND_LAL_CHAURAHA_BOX1.jpg
+NAND LAL CHAURAHA_BOX2,cable_occlusion,high,NAND_LAL_CHAURAHA_BOX2.jpg
+PAC MOD  CHAURAHA_BOX2,cable_occlusion+overgrown,high,PAC_MOD_CHAURAHA_BOX2.jpg
+PAC MOD  CHAURAHA_PTZ,cable_occlusion,high,PAC_MOD_CHAURAHA_PTZ.jpg
+PANDU NAGAR CHAURAHA _BOX1,overgrown+cable_occlusion,high,PANDU_NAGAR_CHAURAHA__BOX1.jpg
+PANDU NAGAR CHAURAHA _Box4,cable_occlusion+overgrown,high,PANDU_NAGAR_CHAURAHA__Box4.jpg
+PANKI MANDIR CCTV_BOX1,cable_occlusion+other,high,PANKI_MANDIR_CCTV_BOX1.jpg
+PANKI MANDIR CCTV_Box4,cable_occlusion,high,PANKI_MANDIR_CCTV_Box4.jpg
+PASHUPATI NAGAR CHAURAHA_BOX1,cable_occlusion,high,PASHUPATI_NAGAR_CHAURAHA_BOX1.jpg
+PASHUPATI NAGAR CHAURAHA_BOX2,blur+cable_occlusion+glare,high,PASHUPATI_NAGAR_CHAURAHA_BOX2.jpg
+PASHUPATI NAGAR CHAURAHA_Box4,cable_occlusion+overgrown,high,PASHUPATI_NAGAR_CHAURAHA_Box4.jpg
+POST-MARTAM HOUSE TIRAHA_BOX1,clock wrong: OSD shows 01-02-1970,medium,POST-MARTAM_HOUSE_TIRAHA_BOX1.jpg
+POST-MARTAM HOUSE TIRAHA_BOX1,overgrown,high,POST-MARTAM_HOUSE_TIRAHA_BOX1.jpg
+POST-MARTAM HOUSE TIRAHA_BOX2,clock wrong: OSD shows 01-02-1970,medium,POST-MARTAM_HOUSE_TIRAHA_BOX2.jpg
+RAJEEV PETROL PUMP CHAURAHA_Box4,overgrown,high,RAJEEV_PETROL_PUMP_CHAURAHA_Box4.jpg
+RAM BAGH CHAURAHA_Box4,cable_occlusion,high,RAM_BAGH_CHAURAHA_Box4.jpg
+RANI GHAT _BOX2,cable_occlusion+overgrown+blur,high,RANI_GHAT__BOX2.jpg
+RANI GHAT _Box4,cable_occlusion,high,RANI_GHAT__Box4.jpg
+RANI GHAT _PTZ,cable_occlusion+overgrown,high,RANI_GHAT__PTZ.jpg
+RAVE THREE MALL CHAURAHA _PTZ,cable_occlusion+overgrown,high,RAVE_THREE_MALL_CHAURAHA__PTZ.jpg
+SADBHAWANA CHAWKI CHAURAHA_BOX1,cable_occlusion,high,SADBHAWANA_CHAWKI_CHAURAHA_BOX1.jpg
+SADBHAWANA CHAWKI CHAURAHA_BOX2,cable_occlusion+other,high,SADBHAWANA_CHAWKI_CHAURAHA_BOX2.jpg
+SADBHAWANA CHAWKI CHAURAHA_Box4,cable_occlusion+other,high,SADBHAWANA_CHAWKI_CHAURAHA_Box4.jpg
+SAKET NAGAR  TIRAHA _BOX2,cable_occlusion+other,high,SAKET_NAGAR_TIRAHA__BOX2.jpg
+SAKET NAGAR  TIRAHA _PTZ,cable_occlusion+other,high,SAKET_NAGAR_TIRAHA__PTZ.jpg
+SALES TAX CHAURAHA _Box4,cable_occlusion,high,SALES_TAX_CHAURAHA__Box4.jpg
+SALES TAX CHAURAHA _PTZ,cable_occlusion+overgrown+other,high,SALES_TAX_CHAURAHA__PTZ.jpg
+SARSAIYA GHAT CHOURAHA _BOX1,cable_occlusion+glare+overgrown,high,SARSAIYA_GHAT_CHOURAHA__BOX1.jpg
+SARSAIYA GHAT CHOURAHA _BOX2,cable_occlusion+overgrown+other,high,SARSAIYA_GHAT_CHOURAHA__BOX2.jpg
+SARSAIYA GHAT CHOURAHA _PTZ,cable_occlusion+glare+other,high,SARSAIYA_GHAT_CHOURAHA__PTZ.jpg
+SILVERTON TIRAHA _BOX1,overgrown+glare,high,SILVERTON_TIRAHA__BOX1.jpg
+SILVERTON TIRAHA _Box4,cable_occlusion+overgrown+glare,high,SILVERTON_TIRAHA__Box4.jpg
+SILVERTON TIRAHA _PTZ,cable_occlusion+glare+overgrown,high,SILVERTON_TIRAHA__PTZ.jpg
+SWARUP NAGAR CHAURAHA 2_BOX1,clock wrong: OSD shows 01-01-1970,medium,SWARUP_NAGAR_CHAURAHA_2_BOX1.jpg
+SWARUP NAGAR CHAURAHA 2_BOX1,glare+overgrown,high,SWARUP_NAGAR_CHAURAHA_2_BOX1.jpg
+SWARUP NAGAR CHAURAHA 2_BOX2,overgrown+blur+cable_occlusion+tilted,high,SWARUP_NAGAR_CHAURAHA_2_BOX2.jpg
+SWARUP NAGAR CHAURAHA 2_PTZ,overgrown+cable_occlusion+blur+glare,high,SWARUP_NAGAR_CHAURAHA_2_PTZ.jpg
+SWARUP NAGAR CHAURAHA-1 _BOX1,overgrown+tilted+cable_occlusion+glare,high,SWARUP_NAGAR_CHAURAHA-1__BOX1.jpg
+SWARUP NAGAR CHAURAHA-1 _BOX2,cable_occlusion+overgrown,high,SWARUP_NAGAR_CHAURAHA-1__BOX2.jpg
+SWARUP NAGAR CHAURAHA-1 _Box4,overgrown+cable_occlusion+tilted,high,SWARUP_NAGAR_CHAURAHA-1__Box4.jpg
+TAAT MILL CHAURAHA ITMS Pole accidental  BOX1,cable_occlusion,high,TAAT_MILL_CHAURAHA_ITMS_Pole_accidental__BOX1.jpg
+TAAT MILL CHAURAHA ITMS Pole accidental  BOX2,cable_occlusion,high,TAAT_MILL_CHAURAHA_ITMS_Pole_accidental__BOX2.jpg
+TAFCO PARMAT CHAURAHA _Box4,glare+cable_occlusion+overgrown+other,high,TAFCO_PARMAT_CHAURAHA__Box4.jpg
+VANDE MATRAM _BOX1,cable_occlusion,high,VANDE_MATRAM__BOX1.jpg
+VANDE MATRAM _BOX2,cable_occlusion+overgrown+glare,high,VANDE_MATRAM__BOX2.jpg
+VANDE MATRAM _Box4,cable_occlusion+other,high,VANDE_MATRAM__Box4.jpg
+ALLENGANJ_BOX2,recorder STALLED but RTSP up (check recorder config),medium,
+ALLENGANJ_Box4,recorder STALLED but RTSP up (check recorder config),medium,
+ALLENGANJ_PTZ,recorder STALLED but RTSP up (check recorder config),medium,
+IMA TIRAHA _PTZ,recorder STALLED but RTSP up (check recorder config),medium,
+NAND LAL CHAURAHA_BOX2,recorder STALLED but RTSP up (check recorder config),medium,
+VANDE MATRAM _BOX2,recorder STALLED but RTSP up (check recorder config),medium,

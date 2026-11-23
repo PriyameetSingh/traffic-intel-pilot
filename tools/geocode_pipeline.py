@@ -2,7 +2,7 @@
 """Overlay-label -> geocode -> bearing pipeline.
 
 Usage:
-  python tools/geocode_pipeline.py extract                 # profiles/ -> geo/from_labels.csv
+  python tools/geocode_pipeline.py extract                 # census/profiles/ -> geo/from_labels.csv
   python tools/geocode_pipeline.py geocode [--provider google|nominatim|both] [--limit N]
   python tools/geocode_pipeline.py bearings                # recompute bearings/dist from cache, no network
 
@@ -13,7 +13,7 @@ import csv, json, math, os, re, sys, time, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEO = os.path.join(ROOT, "geo")
-PROFILES = os.path.join(ROOT, "profiles")
+PROFILES = os.path.join(ROOT, "census", "profiles")
 CACHE = os.path.join(GEO, "geocode_cache.json")
 CSV_OUT = os.path.join(GEO, "from_labels.csv")
 JSONL_OUT = os.path.join(GEO, "geocode_results.jsonl")

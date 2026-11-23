@@ -151,7 +151,7 @@ def main():
     armsj = json.load(open(os.path.join(GEO, "site_arms.json"), encoding="utf-8"))
     import glob
     profs = {}
-    for p in glob.glob(os.path.join(GEO, "..", "profiles", "*.json")):
+    for p in glob.glob(os.path.join(GEO, "..", "census", "profiles", "*.json")):
         dd = json.load(open(p, encoding="utf-8"))
         dd["cam_hint"] = hints.get(dd["_camera_name"], "")
         profs[dd["_camera_name"]] = dd

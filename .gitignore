@@ -34,3 +34,6 @@ irc/worker.log
 *.tmp
 
 .DS_Store
+
+# Local geocode results cache (regenerable, avoids stray diffs)
+geo/geocode_cache.json

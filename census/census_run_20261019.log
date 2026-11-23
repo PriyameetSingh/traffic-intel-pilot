@@ -1,0 +1,38 @@
+cameras: 524 enabled, 524 to process
+[snap] 25/524 done, 18 failed, 26s
+[snap] 50/524 done, 40 failed, 47s
+[snap] 75/524 done, 55 failed, 67s
+[snap] 100/524 done, 69 failed, 82s
+[snap] 125/524 done, 78 failed, 100s
+[snap] 150/524 done, 95 failed, 119s
+[snap] 175/524 done, 119 failed, 143s
+[snap] 200/524 done, 136 failed, 163s
+[snap] 225/524 done, 154 failed, 187s
+[snap] 250/524 done, 178 failed, 214s
+[snap] 275/524 done, 188 failed, 232s
+[snap] 300/524 done, 207 failed, 253s
+[snap] 325/524 done, 232 failed, 278s
+[snap] 350/524 done, 249 failed, 297s
+[snap] 375/524 done, 264 failed, 319s
+[snap] 400/524 done, 278 failed, 336s
+[snap] 425/524 done, 298 failed, 359s
+[snap] 450/524 done, 315 failed, 379s
+[snap] 475/524 done, 332 failed, 400s
+[snap] 500/524 done, 347 failed, 426s
+[snap] complete: 156 ok, 368 failed, 450s
+[vlm] 10/156 done, ok=0, 495s
+[vlm] 20/156 done, ok=0, 525s
+[vlm] 30/156 done, ok=0, 570s
+[vlm] 40/156 done, ok=0, 600s
+[vlm] 50/156 done, ok=0, 645s
+[vlm] 60/156 done, ok=0, 675s
+[vlm] 70/156 done, ok=0, 720s
+[vlm] 80/156 done, ok=0, 750s
+[vlm] 90/156 done, ok=0, 795s
+[vlm] 100/156 done, ok=0, 825s
+[vlm] 110/156 done, ok=0, 870s
+[vlm] 120/156 done, ok=0, 900s
+[vlm] 130/156 done, ok=0, 945s
+[vlm] 140/156 done, ok=0, 975s
+[vlm] 150/156 done, ok=0, 1020s
+DONE. profiles=0/524 failed=524 elapsed=1035s

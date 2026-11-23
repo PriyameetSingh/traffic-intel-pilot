@@ -110,7 +110,7 @@ def main():
     arms_rows = {r["camera"]: r for r in
                  csv.DictReader(open(os.path.join(GEO, "arm_assignment.csv"), encoding="utf-8"))}
     profs = {}
-    for p in glob.glob(os.path.join(ROOT, "profiles", "*.json")):
+    for p in glob.glob(os.path.join(ROOT, "census", "profiles", "*.json")):
         d = json.load(open(p, encoding="utf-8"))
         profs[d["_camera_name"]] = d
 

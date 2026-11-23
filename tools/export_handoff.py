@@ -37,7 +37,7 @@ def main():
         r = json.loads(l)
         geo_rows[r["camera"]] = r
     profs = {}
-    for fn in glob.glob(os.path.join(ROOT, "profiles", "*.json")):
+    for fn in glob.glob(os.path.join(ROOT, "census", "profiles", "*.json")):
         d = json.load(open(fn, encoding="utf-8"))
         profs[d["_camera_name"]] = d
 

@@ -5,7 +5,7 @@
 
 Re-renders only cameras with grades auto_fit_ok/auto_fit_low_conf unless
 --only narrows further. Reads overlay_fit.json + site_arms.json +
-arm_assignment.csv + profiles/.
+arm_assignment.csv + census/profiles/.
 """
 import csv, glob, importlib, json, math, os, sys
 
@@ -24,7 +24,7 @@ def main():
     fit = json.load(open(os.path.join(GEO, "overlay_fit.json"), encoding="utf-8"))
     site_arms = json.load(open(os.path.join(GEO, "site_arms.json"), encoding="utf-8"))
     profs = {}
-    for p in glob.glob(os.path.join(ROOT, "profiles", "*.json")):
+    for p in glob.glob(os.path.join(ROOT, "census", "profiles", "*.json")):
         d = json.load(open(p, encoding="utf-8"))
         profs[d["_camera_name"]] = d
     arms_rows = {r["camera"]: r for r in

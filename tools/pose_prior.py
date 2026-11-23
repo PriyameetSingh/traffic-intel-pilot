@@ -111,9 +111,9 @@ def load_inputs():
         r = json.loads(l)
         gres[r["camera"]] = r
     hints = {}
-    for fn in os.listdir(os.path.join(ROOT, "profiles")):
+    for fn in os.listdir(os.path.join(ROOT, "census", "profiles")):
         if fn.endswith(".json"):
-            d = json.load(open(os.path.join(ROOT, "profiles", fn), encoding="utf-8"))
+            d = json.load(open(os.path.join(ROOT, "census", "profiles", fn), encoding="utf-8"))
             hints[d["_camera_name"]] = d.get("camera_view", {}).get("mount_height_hint", "")
     return arms, gres, hints
 

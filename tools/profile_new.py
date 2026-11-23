@@ -5,7 +5,7 @@
 
 Reads JP                                   Gs from the batch dir, calls the VLM
 (VLM_BASE_URL/VLM_API_KEY/VLM_MODEL) for a structured scene profile, and writes
-profiles/<STEM>.json compatible with the rest of the chain.
+census/profiles/<STEM>.json compatible with the rest of the chain.
 
 Then:
   python tools/profile_new.py polefix
@@ -21,7 +21,7 @@ import urllib.parse, urllib.request, urllib.error
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BATCH = os.path.join(ROOT, "newly-available-20261023", "newly-available-20261023")
 FRAMES = os.path.join(ROOT, "frames")
-PROFILES = os.path.join(ROOT, "profiles")
+PROFILES = os.path.join(ROOT, "census", "profiles")
 GEO = os.path.join(ROOT, "geo")
 SITE_CACHE = os.path.join(GEO, "site_geocode_cache.json")
 
@@ -149,7 +149,7 @@ def main():
                 print(f"  [{i}/{len(jpgs)}] {cam:44s} {st}", flush=True)
             except Exception as e:
                 print(f"  [{i}/{len(jpgs)}] {futs[fut]:44s} FAIL {e}", flush=True)
-    print(f"[profile] {ok}/{len(jpgs)} profiled -> profiles/")
+    print(f"[profile] {ok}/{len(jpgs)} profiled -> census/profiles/")
 
 CAM_SUFFIX = re.compile(r"[_ ](?:BOX\s?\d|Box\s?\d|box\s?\d|PTZ)$", re.I)
 
