@@ -1,0 +1,128 @@
+{
+ "scene_summary": "Elevated CCTV view of a busy divided commercial street in Kanpur with two-way traffic, a low concrete block median, signal gantry overhead and the right footpath encroached by parked motorcycles and trees.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 4,
+  "divided": true,
+  "median_type": "concrete",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": true,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.5,
+  "usability_for_analytics": "good",
+  "issues": [
+   "cable_occlusion",
+   "overgrown"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 560,
+   "y": 596,
+   "kind": "kerb",
+   "desc": "concrete median nose by oncoming lane",
+   "confidence": "medium"
+  },
+  {
+   "x": 596,
+   "y": 900,
+   "kind": "kerb",
+   "desc": "block median edge lower foreground",
+   "confidence": "medium"
+  },
+  {
+   "x": 1178,
+   "y": 712,
+   "kind": "road_edge",
+   "desc": "white edge line at right parking bay",
+   "confidence": "medium"
+  },
+  {
+   "x": 1078,
+   "y": 590,
+   "kind": "pole_base",
+   "desc": "utility pole base among parked motorcycles",
+   "confidence": "medium"
+  },
+  {
+   "x": 1778,
+   "y": 822,
+   "kind": "pole_base",
+   "desc": "signal pole base beside rusted signboard",
+   "confidence": "medium"
+  },
+  {
+   "x": 1590,
+   "y": 848,
+   "kind": "pole_base",
+   "desc": "left post base of rusted signboard",
+   "confidence": "low"
+  },
+  {
+   "x": 846,
+   "y": 282,
+   "kind": "road_edge",
+   "desc": "far kerb by row of parked cars",
+   "confidence": "low"
+  },
+  {
+   "x": 838,
+   "y": 198,
+   "kind": "building_corner",
+   "desc": "salon building corner above street",
+   "confidence": "low"
+  },
+  {
+   "x": 150,
+   "y": 612,
+   "kind": "road_edge",
+   "desc": "far-left kerb where asphalt meets shoulder",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard",
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:26:37 From Merchant Chamber"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 12,
+   "bus_or_truck": 3,
+   "auto_rickshaw": 2,
+   "two_wheeler": 14,
+   "cycle": 0,
+   "pedestrians": 3
+  },
+  "current_density": "heavy",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "pole bases, median nose and signboard posts give foreground-to-background spread, but dense overhead cables, tree encroachment and faded markings cap landmark confidence",
+ "_camera_name": "GREEN PARK CHAURAHA_Box4",
+ "_frame": "GREEN_PARK_CHAURAHA_Box4.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4274724",
+ "_lng": "80.299717",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Green Park (4.1km from centre)"
+}

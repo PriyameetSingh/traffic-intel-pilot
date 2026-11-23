@@ -1,0 +1,121 @@
+{
+ "scene_summary": "Elevated CCTV view of a manned railway level crossing with the barrier raised, mixed traffic including a white Hyundai Creta crossing the tracks and two-wheelers waiting.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "other",
+  "junction_arms_visible": 2,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.78,
+  "usability_for_analytics": "good",
+  "issues": [
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 788,
+   "y": 704,
+   "kind": "pole_base",
+   "desc": "triangular rail crossing warning sign post base",
+   "confidence": "high"
+  },
+  {
+   "x": 1034,
+   "y": 982,
+   "kind": "pole_base",
+   "desc": "large Hindi notice board right leg base",
+   "confidence": "medium"
+  },
+  {
+   "x": 654,
+   "y": 858,
+   "kind": "other",
+   "desc": "fixed grey trackside electrical cabinet",
+   "confidence": "medium"
+  },
+  {
+   "x": 1138,
+   "y": 838,
+   "kind": "other",
+   "desc": "second fixed trackside relay cabinet base",
+   "confidence": "medium"
+  },
+  {
+   "x": 742,
+   "y": 330,
+   "kind": "kerb",
+   "desc": "near edge where brick crossing meets asphalt",
+   "confidence": "medium"
+  },
+  {
+   "x": 880,
+   "y": 300,
+   "kind": "pole_base",
+   "desc": "overhead danger board support post base",
+   "confidence": "medium"
+  },
+  {
+   "x": 1060,
+   "y": 240,
+   "kind": "manhole",
+   "desc": "dark manhole patch on far carriageway",
+   "confidence": "low"
+  },
+  {
+   "x": 1560,
+   "y": 292,
+   "kind": "road_edge",
+   "desc": "far right shoulder edge at bush line",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": ""
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 3,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 3,
+   "two_wheeler": 6,
+   "cycle": 0,
+   "pedestrians": 3
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fixed sign posts, trackside cabinets and rail-paving joints spread foreground to background, but no painted crosswalk and the raised barrier board occludes the far arm",
+ "_camera_name": "COCA COLA CHAURAHA_BOX1",
+ "_frame": "COCA_COLA_CHAURAHA_BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4721168",
+ "_lng": "80.314521",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Cocacola Chauraha (3.0km from centre)"
+}

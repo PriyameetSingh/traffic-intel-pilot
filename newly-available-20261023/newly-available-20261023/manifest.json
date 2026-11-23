@@ -1,0 +1,243 @@
+{
+  "captured_at_ist": "2026-10-23",
+  "run_log": "census/census_run_20261023.log in ~/dev/traffic-intel-pilot",
+  "note": "Newly-online cameras: reachable/captureable now, not covered by previous census (no profile). One live RTSP frame per camera, same capture as phase1_census_live.py.",
+  "count": 47,
+  "frames": [
+    {
+      "file": "BAKAR_MANDI_DHAL_CHAURAHA_BOX1.jpg",
+      "bytes": 354324,
+      "sha256": "8137a299d4217977a02aec0dab20a1d3aac5fbad924942ceb3b82ec391332c5a"
+    },
+    {
+      "file": "COCA_COLA_CHAURAHA_BOX1.jpg",
+      "bytes": 358992,
+      "sha256": "38f2e890bc114f75fd314d5e554eed2f6f2b0b1e46a309f4f91c2f7b3dc6c7a9"
+    },
+    {
+      "file": "COCA_COLA_CHAURAHA_BOX2.jpg",
+      "bytes": 342527,
+      "sha256": "61f7e9d8cea31a4ac763979a54f16e62434227b3b86b8544a0075463b073c251"
+    },
+    {
+      "file": "COCA_COLA_CHAURAHA_Box4.jpg",
+      "bytes": 294466,
+      "sha256": "68ed13133c74ebe45a9c901af50ce9be895de81b02f21fdbe21baca08ba5af16"
+    },
+    {
+      "file": "DAV_COLLEGE_BOX1.jpg",
+      "bytes": 306256,
+      "sha256": "7b06ae3329cb5d4b3729e8483be0dcd85be4845196dfa999da5ba5a7d8fd2915"
+    },
+    {
+      "file": "DAV_COLLEGE_BOX2.jpg",
+      "bytes": 295945,
+      "sha256": "54fc2bae8c0ef6517ca1b770bde61321a9c9e3e1a6b22ada1ed761e465c0ee06"
+    },
+    {
+      "file": "DAV_COLLEGE_PTZ.jpg",
+      "bytes": 259970,
+      "sha256": "ec385531d56e10f48322e1b5935b8eb07b0508a861c9d39aa15c2d0d9333ce6b"
+    },
+    {
+      "file": "GANGA_BARRAGE_ITMS_Pole__BOX2.jpg",
+      "bytes": 182893,
+      "sha256": "3b599d381af762d2311933618218e311cc8ba0eafe24ba37d5a4905f64b5b67f"
+    },
+    {
+      "file": "GOL_CHAURAHA__BOX2.jpg",
+      "bytes": 208258,
+      "sha256": "4f885564ef1893800ad5a6220e944fec453efb0455311e93e0500bde0f52f494"
+    },
+    {
+      "file": "GREEN_PARK_CHAURAHA_BOX1.jpg",
+      "bytes": 224158,
+      "sha256": "0771461e956a5091902208b8492b667a8f834c6f7c6a34700b684ea1651d00b3"
+    },
+    {
+      "file": "GREEN_PARK_CHAURAHA_BOX2.jpg",
+      "bytes": 357581,
+      "sha256": "5b87fdcdd5b237c3aafff57ddff4683b4faba4715b3623e695989146f41aebcd"
+    },
+    {
+      "file": "GREEN_PARK_CHAURAHA_Box4.jpg",
+      "bytes": 396023,
+      "sha256": "9e5e32feaca005e7c298a4f1eee292b83f018e242eb76ba62fc460a40c5e9c13"
+    },
+    {
+      "file": "GUMTI_NO.5_CHAURAHA__BOX1.jpg",
+      "bytes": 412639,
+      "sha256": "8b1bfc961410e6523a81f7e44567ded31359f0a6061adff0ac5027a57384ed00"
+    },
+    {
+      "file": "GUMTI_NO.5_CHAURAHA__BOX2.jpg",
+      "bytes": 374999,
+      "sha256": "4f40862fdf692d5521537c537a06d732086dceabdc12bb0a2fe5d4d2710791ae"
+    },
+    {
+      "file": "GUMTI_NO.5_CHAURAHA__Box4.jpg",
+      "bytes": 253250,
+      "sha256": "17787d44739433ef0a6fe067c806c4cac4b69a9c4eff330bfec2443cbcc7e98d"
+    },
+    {
+      "file": "GUMTI_NO.5_CHAURAHA__PTZ.jpg",
+      "bytes": 193396,
+      "sha256": "3f0ffb5de9b137dad391bdc4de180ad84eff0103ccdf56b736bd64c858cf8863"
+    },
+    {
+      "file": "GUTAIYA_CROSSING_TIRAHA__BOX1.jpg",
+      "bytes": 427051,
+      "sha256": "cdb8b2995766a8ba15e5f68fc07698fa4214af1a723ad22ae11b1b60c38e739b"
+    },
+    {
+      "file": "GUTAIYA_CROSSING_TIRAHA__BOX2.jpg",
+      "bytes": 301959,
+      "sha256": "ffbf7b07349a3f6e854ee778c3feeedd6c55b03e40960505c59c15ddeaeaa924"
+    },
+    {
+      "file": "GUTAIYA_CROSSING_TIRAHA__Box4.jpg",
+      "bytes": 322283,
+      "sha256": "5a1428f3632c2d1390558c05b4f69b2700069579be735dacb576d238357bc8d3"
+    },
+    {
+      "file": "GUTAIYA_CROSSING_TIRAHA__PTZ.jpg",
+      "bytes": 293366,
+      "sha256": "a49a69a99671f92aa414b496293ba71b8712f5ae190034a98918a3599534e878"
+    },
+    {
+      "file": "HALLET_HOSPITAL_GATE_TIRAHA_BOX1.jpg",
+      "bytes": 369128,
+      "sha256": "c570743ac24713d4bdab9a1a9004828f487d03944ae3e94e040019df7f49eeaa"
+    },
+    {
+      "file": "HALLET_HOSPITAL_GATE_TIRAHA_BOX2.jpg",
+      "bytes": 351857,
+      "sha256": "10dcffb17ddf68103724b6e3454555bd2d20017b1e74ceec969faeb2e983a157"
+    },
+    {
+      "file": "HALLET_HOSPITAL_GATE_TIRAHA_Box4.jpg",
+      "bytes": 225982,
+      "sha256": "b514de5d1be898259632772ed5d34bb497c0c697593e796892226ee96320e02e"
+    },
+    {
+      "file": "HALLET_HOSPITAL_GATE_TIRAHA_PTZ.jpg",
+      "bytes": 456190,
+      "sha256": "70b53b3d0bae7910ca2cc926aa3a34061f5545d3adc58cedfb4effec3db25932"
+    },
+    {
+      "file": "IMA_TIRAHA__PTZ.jpg",
+      "bytes": 64327,
+      "sha256": "68174eff708adc5e9a27e4b1223139602c72325ea9794d97954f55b749c72356"
+    },
+    {
+      "file": "KARGIL_PARK__BOX1.jpg",
+      "bytes": 202939,
+      "sha256": "ac78ad8778cad556f3e9b7c486a55eab67540c75320b2a2ed0a575e488157b82"
+    },
+    {
+      "file": "KARGIL_PARK__BOX2.jpg",
+      "bytes": 279836,
+      "sha256": "ffe1e26f3d6436e26ea0145ebe69cc41aabbebd864bbb5c9a3a6ef4bb7fe33b8"
+    },
+    {
+      "file": "KARGIL_PARK__Box4.jpg",
+      "bytes": 280092,
+      "sha256": "2957f9abba6cfe246a393302cae17cfc2a3c9212728f5210acae62efb0888747"
+    },
+    {
+      "file": "KIDWAI_NAGAR_SIDE_NO.1_CHAURAHA_BOX2.jpg",
+      "bytes": 188962,
+      "sha256": "1e27f9a41502d3a9a739c7878157c7b151e1dbbfed737b2001f70a85826b9a5f"
+    },
+    {
+      "file": "MAHILA_THANA_TIRAHA__BOX1.jpg",
+      "bytes": 202751,
+      "sha256": "b9eb37f810d224413f7b69896cf3fb297509aca293f5679bd91d8e232f93d0d3"
+    },
+    {
+      "file": "MAHILA_THANA_TIRAHA__BOX2.jpg",
+      "bytes": 300745,
+      "sha256": "db880d2a9c3767cf500c3e45a50146f7c739e147875570f9e9115cfb4e955297"
+    },
+    {
+      "file": "MAHILA_THANA_TIRAHA__Box4.jpg",
+      "bytes": 310221,
+      "sha256": "63cde661a9ea79dffc872a5776ce85ff3ceff2052be934bdb0d179216919585f"
+    },
+    {
+      "file": "POST-MARTAM_HOUSE_TIRAHA_BOX1.jpg",
+      "bytes": 752803,
+      "sha256": "6b4f5fc7dbbedc5b2e0a81583cf1358df05b2430621a9ca58095e45d4978af4e"
+    },
+    {
+      "file": "POST-MARTAM_HOUSE_TIRAHA_BOX2.jpg",
+      "bytes": 235117,
+      "sha256": "3f881ce91defab29643b07b19e8eb1a800a9f37af70d5425bced35fd26be04a1"
+    },
+    {
+      "file": "POST-MARTAM_HOUSE_TIRAHA_PTZ.jpg",
+      "bytes": 535063,
+      "sha256": "88b324746abe07105f13c9c49e770e62fd6d2d87bb318db682ce462716e019d9"
+    },
+    {
+      "file": "RAM_BAGH_CHAURAHA_Box4.jpg",
+      "bytes": 376737,
+      "sha256": "f0226c5275f4cd68bd9b9e7783a80b70d6d353056ff68d441917c6341800da68"
+    },
+    {
+      "file": "SALES_TAX_CHAURAHA__Box4.jpg",
+      "bytes": 300885,
+      "sha256": "38e6db8631f615a673a33af9db4a5910d6a93d03d3f1f13c8e0a3babb1d11c30"
+    },
+    {
+      "file": "SALES_TAX_CHAURAHA__PTZ.jpg",
+      "bytes": 359603,
+      "sha256": "4e27a9e826af79f5adb7ebd1e1694c5bc9d9d8b31d644854ff7c5e6fd63d35a2"
+    },
+    {
+      "file": "SARSAIYA_GHAT_CHOURAHA__BOX1.jpg",
+      "bytes": 196277,
+      "sha256": "84cacb2e0bb62b0f08a33d9d404acf01c26624de0203f299d7c70ec49a46fc28"
+    },
+    {
+      "file": "SARSAIYA_GHAT_CHOURAHA__BOX2.jpg",
+      "bytes": 366277,
+      "sha256": "866150ae9ffa091526889d9b37270858cf55120feea01eb06098f2168b84be95"
+    },
+    {
+      "file": "SARSAIYA_GHAT_CHOURAHA__PTZ.jpg",
+      "bytes": 235955,
+      "sha256": "7749f7658e8e22eb75492d6a0f3633340c24fada2a536cc6fe2cfff89dd57025"
+    },
+    {
+      "file": "SILVERTON_TIRAHA__BOX1.jpg",
+      "bytes": 267290,
+      "sha256": "9acec775eb39229d10d3bf04aec3785c1bc7464e93979643e4101b6bf582f0a0"
+    },
+    {
+      "file": "SILVERTON_TIRAHA__BOX2.jpg",
+      "bytes": 129628,
+      "sha256": "f78c70c7430adb35f79f8ed549a2119291d931cb52d6749f462f4fe8a6de8215"
+    },
+    {
+      "file": "SILVERTON_TIRAHA__Box4.jpg",
+      "bytes": 259580,
+      "sha256": "2092ca6a3392b6631cc14447508340183135b90b04aa54c0cabe10b592f0b1a1"
+    },
+    {
+      "file": "SILVERTON_TIRAHA__PTZ.jpg",
+      "bytes": 213363,
+      "sha256": "748f54515cd73ac86f877fd669fc97f518962208432592cc55ffde2d8c522aef"
+    },
+    {
+      "file": "TAAT_MILL_CHAURAHA_ITMS_Pole_accidental__BOX1.jpg",
+      "bytes": 385007,
+      "sha256": "cedb9911678602b2d416e2c98488145fcb0352bef3a263a689e412147b636f29"
+    },
+    {
+      "file": "TAAT_MILL_CHAURAHA_ITMS_Pole_accidental__BOX2.jpg",
+      "bytes": 336104,
+      "sha256": "30837e1fecc5bed7b1a2926f79dcb2c4f5cbdd9e3538ea00421705047eb8cb5a"
+    }
+  ]
+}

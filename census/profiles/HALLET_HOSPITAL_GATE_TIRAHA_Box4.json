@@ -1,0 +1,135 @@
+{
+ "scene_summary": "Elevated CCTV view along an undivided urban road in Swarup Nagar with an encroaching juice stall and billboards on the left footpath, pedestrians and a police officer mid-block, cars parked on the right, and a scooter passing in bright sun.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "high_mast",
+  "tilt": "moderate",
+  "ground_plane_share": 0.7,
+  "usability_for_analytics": "good",
+  "issues": [
+   "glare"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 213,
+   "y": 414,
+   "kind": "pole_base",
+   "desc": "striped bollard base on left footpath",
+   "confidence": "high"
+  },
+  {
+   "x": 262,
+   "y": 398,
+   "kind": "pole_base",
+   "desc": "second striped bollard base left side",
+   "confidence": "medium"
+  },
+  {
+   "x": 278,
+   "y": 389,
+   "kind": "building_corner",
+   "desc": "shrine base corner with road-name sign",
+   "confidence": "high"
+  },
+  {
+   "x": 906,
+   "y": 291,
+   "kind": "pole_base",
+   "desc": "sign pole base below distance board",
+   "confidence": "medium"
+  },
+  {
+   "x": 724,
+   "y": 462,
+   "kind": "kerb",
+   "desc": "left footpath kerb meeting carriageway",
+   "confidence": "medium"
+  },
+  {
+   "x": 1042,
+   "y": 232,
+   "kind": "kerb",
+   "desc": "left road edge by covered vehicle",
+   "confidence": "medium"
+  },
+  {
+   "x": 246,
+   "y": 836,
+   "kind": "manhole",
+   "desc": "dark rectangular manhole foreground road",
+   "confidence": "medium"
+  },
+  {
+   "x": 1878,
+   "y": 862,
+   "kind": "kerb",
+   "desc": "yellow black striped kerb bottom right",
+   "confidence": "high"
+  },
+  {
+   "x": 1238,
+   "y": 126,
+   "kind": "building_corner",
+   "desc": "background building wall corner right",
+   "confidence": "low"
+  },
+  {
+   "x": 560,
+   "y": 397,
+   "kind": "manhole",
+   "desc": "small drain grate beside juice cart",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:25:58 AM From Swarup Nagar"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 3,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 2,
+   "cycle": 0,
+   "pedestrians": 8
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fixed kerb, pole and building points spread foreground-to-background but no painted markings and a harsh shadow edge",
+ "_camera_name": "HALLET HOSPITAL GATE TIRAHA_Box4",
+ "_frame": "HALLET_HOSPITAL_GATE_TIRAHA_Box4.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4752746",
+ "_lng": "80.3120606",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Hallet Hospital Campus, New Buliding Block-C (3.4km from centre)"
+}

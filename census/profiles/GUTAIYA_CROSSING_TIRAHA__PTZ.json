@@ -1,0 +1,126 @@
+{
+ "scene_summary": "Elevated permanent CCTV over a sunlit divided urban arterial mid-block, with a shadowed left carriageway carrying an SUV and auto-rickshaw and a brighter right carriageway with two-wheelers, separated by a fenced earthen median with a yellow-black kerb.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 2,
+  "divided": true,
+  "median_type": "concrete",
+  "service_lane_visible": false,
+  "footpath_visible": false,
+  "footpath_condition": "none",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.9,
+  "usability_for_analytics": "good",
+  "issues": [
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1440,
+   "y": 120,
+   "kind": "kerb",
+   "desc": "yellow black median kerb upper",
+   "confidence": "medium"
+  },
+  {
+   "x": 1412,
+   "y": 470,
+   "kind": "kerb",
+   "desc": "median kerb joint mid frame",
+   "confidence": "high"
+  },
+  {
+   "x": 1384,
+   "y": 905,
+   "kind": "kerb",
+   "desc": "median kerb lower foreground",
+   "confidence": "high"
+  },
+  {
+   "x": 1526,
+   "y": 330,
+   "kind": "lane_marking_corner",
+   "desc": "white edge line right carriageway",
+   "confidence": "medium"
+  },
+  {
+   "x": 1548,
+   "y": 820,
+   "kind": "lane_marking_corner",
+   "desc": "white edge line lower right",
+   "confidence": "medium"
+  },
+  {
+   "x": 1005,
+   "y": 40,
+   "kind": "road_edge",
+   "desc": "fence median corner background",
+   "confidence": "medium"
+  },
+  {
+   "x": 770,
+   "y": 560,
+   "kind": "road_edge",
+   "desc": "fence base left carriageway edge",
+   "confidence": "medium"
+  },
+  {
+   "x": 600,
+   "y": 1010,
+   "kind": "road_edge",
+   "desc": "fence base foreground bottom",
+   "confidence": "medium"
+  },
+  {
+   "x": 1630,
+   "y": 985,
+   "kind": "manhole",
+   "desc": "small drain manhole right lane",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:26:42"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 1,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 1,
+   "two_wheeler": 4,
+   "cycle": 0,
+   "pedestrians": 0
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "high",
+ "calibration_priority_reason": "long parallel kerb, fence and lane-line landmarks spread foreground-to-background give a strong well-conditioned ground-plane constraint",
+ "_camera_name": "GUTAIYA CROSSING TIRAHA _PTZ",
+ "_frame": "GUTAIYA_CROSSING_TIRAHA__PTZ.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.482183",
+ "_lng": "80.301194",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Rawatpur Crossing (4.7km from centre)"
+}

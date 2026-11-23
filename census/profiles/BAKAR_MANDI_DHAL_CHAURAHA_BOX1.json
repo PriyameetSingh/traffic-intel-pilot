@@ -1,0 +1,123 @@
+{
+ "scene_summary": "Elevated CCTV view of a busy undivided four-arm chauraha in Kanpur with two-wheelers, an e-rickshaw, a cyclist and encroaching roadside stalls.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "four_arm_chauraha",
+  "junction_arms_visible": 4,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "high_mast",
+  "tilt": "steep",
+  "ground_plane_share": 0.52,
+  "usability_for_analytics": "marginal",
+  "issues": [
+   "cable_occlusion",
+   "overgrown",
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1312,
+   "y": 1002,
+   "kind": "manhole",
+   "desc": "dark manhole on asphalt lower right foreground",
+   "confidence": "medium"
+  },
+  {
+   "x": 1742,
+   "y": 618,
+   "kind": "pole_base",
+   "desc": "right utility pole base at kerb by shop",
+   "confidence": "medium"
+  },
+  {
+   "x": 1588,
+   "y": 596,
+   "kind": "building_corner",
+   "desc": "ground corner of brown roadside kiosk right",
+   "confidence": "medium"
+  },
+  {
+   "x": 1180,
+   "y": 390,
+   "kind": "road_edge",
+   "desc": "near corner where right arm joins chauraha",
+   "confidence": "medium"
+  },
+  {
+   "x": 642,
+   "y": 408,
+   "kind": "road_edge",
+   "desc": "left kerb at junction by parked motorcycles",
+   "confidence": "medium"
+  },
+  {
+   "x": 1236,
+   "y": 358,
+   "kind": "kerb",
+   "desc": "kerb beside fruit cart on right arm",
+   "confidence": "low"
+  },
+  {
+   "x": 706,
+   "y": 430,
+   "kind": "road_edge",
+   "desc": "left carriageway edge behind red e-rickshaw",
+   "confidence": "low"
+  },
+  {
+   "x": 352,
+   "y": 566,
+   "kind": "road_edge",
+   "desc": "far left kerb where footpath meets road",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": ""
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 0,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 1,
+   "two_wheeler": 13,
+   "cycle": 1,
+   "pedestrians": 6
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "wide junction view with several kerb and pole-base GCPs but no painted markings and heavy foreground pole and cable occlusion",
+ "_camera_name": "BAKAR MANDI DHAL CHAURAHA_BOX1",
+ "_frame": "BAKAR_MANDI_DHAL_CHAURAHA_BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4751265",
+ "_lng": "80.3325419",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Bakar mandi Chauraha (2.8km from centre)"
+}

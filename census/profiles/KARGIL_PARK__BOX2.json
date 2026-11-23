@@ -1,0 +1,122 @@
+{
+ "scene_summary": "Daytime view along an undivided Kanpur street with an encroached left footpath, a coconut-water stall blocking the right foreground, overhanging branches and strong sun glare on empty asphalt.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.45,
+  "usability_for_analytics": "marginal",
+  "issues": [
+   "overgrown",
+   "glare",
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 0,
+   "y": 332,
+   "kind": "kerb",
+   "desc": "left footpath kerb at frame edge",
+   "confidence": "medium"
+  },
+  {
+   "x": 372,
+   "y": 270,
+   "kind": "kerb",
+   "desc": "kerb by seated vendor and red cart",
+   "confidence": "medium"
+  },
+  {
+   "x": 560,
+   "y": 250,
+   "kind": "kerb",
+   "desc": "kerb joint opposite red food cart",
+   "confidence": "medium"
+  },
+  {
+   "x": 742,
+   "y": 218,
+   "kind": "other",
+   "desc": "large roadside tree trunk base",
+   "confidence": "medium"
+  },
+  {
+   "x": 893,
+   "y": 202,
+   "kind": "pole_base",
+   "desc": "slim utility pole base near blue bin",
+   "confidence": "medium"
+  },
+  {
+   "x": 1015,
+   "y": 188,
+   "kind": "road_edge",
+   "desc": "far road edge where footpath ends",
+   "confidence": "low"
+  },
+  {
+   "x": 1185,
+   "y": 205,
+   "kind": "road_edge",
+   "desc": "right far carriageway edge under umbrella",
+   "confidence": "low"
+  },
+  {
+   "x": 90,
+   "y": 178,
+   "kind": "building_corner",
+   "desc": "background wall corner at ground line",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": "01-02-1970 Fri 00:39:49 | From Coca Cola"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 0,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 0,
+   "cycle": 0,
+   "pedestrians": 1
+  },
+  "current_density": "empty",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "long receding kerb plus pole and tree bases give depth spread, but no lane markings and right foreground is blocked by a coconut stall",
+ "_camera_name": "KARGIL PARK _BOX2",
+ "_frame": "KARGIL_PARK__BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4762584",
+ "_lng": "80.31698779999999",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Kaargil Park (3.3km from centre)"
+}

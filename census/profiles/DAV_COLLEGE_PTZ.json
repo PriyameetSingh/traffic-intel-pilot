@@ -1,0 +1,130 @@
+{
+ "scene_summary": "Elevated CCTV view of the DAV College chauraha with an undivided main road, faded zebra crossing, signal pole, encroached footpaths and light mixed traffic under bright sun.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "four_arm_chauraha",
+  "junction_arms_visible": 4,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": true,
+  "crosswalk_condition": "faded",
+  "traffic_signal_visible": true,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "high_mast",
+  "tilt": "moderate",
+  "ground_plane_share": 0.55,
+  "usability_for_analytics": "good",
+  "issues": [
+   "cable_occlusion",
+   "glare",
+   "overgrown"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1508,
+   "y": 903,
+   "kind": "manhole",
+   "desc": "circular manhole cover on right carriageway",
+   "confidence": "high"
+  },
+  {
+   "x": 548,
+   "y": 642,
+   "kind": "pole_base",
+   "desc": "concrete utility pole base on left footpath",
+   "confidence": "high"
+  },
+  {
+   "x": 724,
+   "y": 628,
+   "kind": "pole_base",
+   "desc": "second utility pole base by boundary wall",
+   "confidence": "medium"
+  },
+  {
+   "x": 938,
+   "y": 590,
+   "kind": "pole_base",
+   "desc": "traffic signal pole base at junction",
+   "confidence": "medium"
+  },
+  {
+   "x": 1338,
+   "y": 588,
+   "kind": "crosswalk_corner",
+   "desc": "near left corner of faded zebra crossing",
+   "confidence": "medium"
+  },
+  {
+   "x": 1548,
+   "y": 548,
+   "kind": "crosswalk_corner",
+   "desc": "far right corner of faded zebra crossing",
+   "confidence": "medium"
+  },
+  {
+   "x": 640,
+   "y": 612,
+   "kind": "building_corner",
+   "desc": "red boundary wall corner at footpath edge",
+   "confidence": "medium"
+  },
+  {
+   "x": 420,
+   "y": 792,
+   "kind": "road_edge",
+   "desc": "left carriageway edge line in foreground",
+   "confidence": "medium"
+  },
+  {
+   "x": 1655,
+   "y": 700,
+   "kind": "kerb",
+   "desc": "right kerb where stalls meet carriageway",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:26:18 DAV Collge"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 1,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 1,
+   "two_wheeler": 5,
+   "cycle": 1,
+   "pedestrians": 7
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "good foreground-to-background landmark spread (manhole, pole bases, crosswalk corners) but faded paint, cable occlusion and right-side glare lower confidence",
+ "_camera_name": "DAV COLLEGE_PTZ",
+ "_frame": "DAV_COLLEGE_PTZ.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.480507700000004",
+ "_lng": "80.3482737",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: D. A. V. (Dayanand Anglo Vedic) College (3.8km from centre)"
+}

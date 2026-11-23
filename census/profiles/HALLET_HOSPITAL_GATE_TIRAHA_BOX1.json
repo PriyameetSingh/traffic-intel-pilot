@@ -1,0 +1,117 @@
+{
+ "scene_summary": "Busy urban mid-block carriageway from Motijheel with mixed cars, autos and two-wheelers, a fenced two-wheeler parking lane and a blood-bank sign on the right.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 3,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": true,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.8,
+  "usability_for_analytics": "good",
+  "issues": []
+ },
+ "gcp_candidates": [
+  {
+   "x": 1540,
+   "y": 772,
+   "kind": "manhole",
+   "desc": "round manhole cover on right shoulder",
+   "confidence": "medium"
+  },
+  {
+   "x": 1716,
+   "y": 666,
+   "kind": "building_corner",
+   "desc": "base corner of blood bank sign structure",
+   "confidence": "medium"
+  },
+  {
+   "x": 1448,
+   "y": 452,
+   "kind": "road_edge",
+   "desc": "near end of metal parking railing",
+   "confidence": "medium"
+  },
+  {
+   "x": 1764,
+   "y": 690,
+   "kind": "kerb",
+   "desc": "footpath kerb by standing men right side",
+   "confidence": "medium"
+  },
+  {
+   "x": 1138,
+   "y": 250,
+   "kind": "road_edge",
+   "desc": "railing base along parking edge midframe",
+   "confidence": "low"
+  },
+  {
+   "x": 884,
+   "y": 72,
+   "kind": "road_edge",
+   "desc": "far railing base at top of parking row",
+   "confidence": "low"
+  },
+  {
+   "x": 128,
+   "y": 1420,
+   "kind": "road_edge",
+   "desc": "base of striped left parapet foreground",
+   "confidence": "low"
+  },
+  {
+   "x": 70,
+   "y": 992,
+   "kind": "other",
+   "desc": "top corner of striped left parapet wall",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:25:44 From Motijheel"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 4,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 4,
+   "two_wheeler": 7,
+   "cycle": 0,
+   "pedestrians": 8
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fixed railing line, manhole and building corners spread foreground-to-background but no painted lane or crosswalk corners",
+ "_camera_name": "HALLET HOSPITAL GATE TIRAHA_BOX1",
+ "_frame": "HALLET_HOSPITAL_GATE_TIRAHA_BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4752746",
+ "_lng": "80.3120606",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Hallet Hospital Campus, New Buliding Block-C (3.4km from centre)"
+}

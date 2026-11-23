@@ -1,0 +1,128 @@
+{
+ "scene_summary": "Elevated CCTV overlooks a busy divided urban carriageway in Kanpur with auto-rickshaws, cars and a large cancer-care billboard on the left wall.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 3,
+  "divided": true,
+  "median_type": "concrete",
+  "service_lane_visible": true,
+  "footpath_visible": false,
+  "footpath_condition": "none",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "high_mast",
+  "tilt": "moderate",
+  "ground_plane_share": 0.6,
+  "usability_for_analytics": "good",
+  "issues": [
+   "cable_occlusion",
+   "overgrown"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 805,
+   "y": 720,
+   "kind": "road_edge",
+   "desc": "left divider wall base foreground",
+   "confidence": "high"
+  },
+  {
+   "x": 828,
+   "y": 600,
+   "kind": "road_edge",
+   "desc": "left divider wall base mid view",
+   "confidence": "high"
+  },
+  {
+   "x": 860,
+   "y": 400,
+   "kind": "road_edge",
+   "desc": "left divider wall base mid distance",
+   "confidence": "high"
+  },
+  {
+   "x": 900,
+   "y": 210,
+   "kind": "road_edge",
+   "desc": "left divider wall base far",
+   "confidence": "medium"
+  },
+  {
+   "x": 1400,
+   "y": 205,
+   "kind": "kerb",
+   "desc": "concrete median base mid distance",
+   "confidence": "high"
+  },
+  {
+   "x": 1575,
+   "y": 370,
+   "kind": "kerb",
+   "desc": "concrete median base foreground",
+   "confidence": "high"
+  },
+  {
+   "x": 1780,
+   "y": 580,
+   "kind": "kerb",
+   "desc": "concrete median base near foreground",
+   "confidence": "medium"
+  },
+  {
+   "x": 1350,
+   "y": 118,
+   "kind": "road_edge",
+   "desc": "median nose where barrier starts",
+   "confidence": "medium"
+  },
+  {
+   "x": 1745,
+   "y": 25,
+   "kind": "building_corner",
+   "desc": "far right background building corner",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard",
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:26:43 From Gol Chauraha"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 3,
+   "bus_or_truck": 1,
+   "auto_rickshaw": 7,
+   "two_wheeler": 3,
+   "cycle": 0,
+   "pedestrians": 3
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "high",
+ "calibration_priority_reason": "clear concrete median and divider-wall edges yield many high-confidence GCPs spread foreground-to-background across both carriageway sides",
+ "_camera_name": "GUTAIYA CROSSING TIRAHA _BOX2",
+ "_frame": "GUTAIYA_CROSSING_TIRAHA__BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.482183",
+ "_lng": "80.301194",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Rawatpur Crossing (4.7km from centre)"
+}

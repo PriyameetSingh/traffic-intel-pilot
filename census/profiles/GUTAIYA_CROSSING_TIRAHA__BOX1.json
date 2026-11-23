@@ -1,0 +1,119 @@
+{
+ "scene_summary": "Elevated CCTV looks past a flyover pier and fenced planted median at an Ashok Leyland truck on the right carriageway and a second truck on the left in hazy daylight.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "haze"
+ },
+ "road_geometry": {
+  "kind": "flyover",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 2,
+  "divided": true,
+  "median_type": "metal",
+  "service_lane_visible": false,
+  "footpath_visible": false,
+  "footpath_condition": "none",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.3,
+  "usability_for_analytics": "marginal",
+  "issues": [
+   "glare"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 170,
+   "y": 995,
+   "kind": "pole_base",
+   "desc": "foreground fence post concrete footing",
+   "confidence": "medium"
+  },
+  {
+   "x": 1385,
+   "y": 1075,
+   "kind": "road_edge",
+   "desc": "right road white edge line at bottom",
+   "confidence": "medium"
+  },
+  {
+   "x": 1240,
+   "y": 1060,
+   "kind": "kerb",
+   "desc": "median edge meets right asphalt foreground",
+   "confidence": "medium"
+  },
+  {
+   "x": 1375,
+   "y": 895,
+   "kind": "lane_marking_corner",
+   "desc": "white lane line segment right carriageway",
+   "confidence": "medium"
+  },
+  {
+   "x": 1225,
+   "y": 640,
+   "kind": "kerb",
+   "desc": "right median kerb in shadow midframe",
+   "confidence": "medium"
+  },
+  {
+   "x": 860,
+   "y": 400,
+   "kind": "other",
+   "desc": "flyover pier pedestal front base rim",
+   "confidence": "high"
+  },
+  {
+   "x": 615,
+   "y": 365,
+   "kind": "other",
+   "desc": "pier pedestal left base ground contact",
+   "confidence": "medium"
+  },
+  {
+   "x": 455,
+   "y": 30,
+   "kind": "road_edge",
+   "desc": "left carriageway far edge at frame top",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "other",
+  "notable_fixed_objects": [
+   "trees"
+  ],
+  "overlay_text_visible": ""
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 0,
+   "bus_or_truck": 2,
+   "auto_rickshaw": 0,
+   "two_wheeler": 0,
+   "cycle": 0,
+   "pedestrians": 0
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fixed flyover pier and fence footings give foreground-to-background spread, but haze and sparse crisp lane paint cap precision",
+ "_camera_name": "GUTAIYA CROSSING TIRAHA _BOX1",
+ "_frame": "GUTAIYA_CROSSING_TIRAHA__BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.482183",
+ "_lng": "80.301194",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Rawatpur Crossing (4.7km from centre)"
+}

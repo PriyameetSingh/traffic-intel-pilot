@@ -1,0 +1,129 @@
+{
+ "scene_summary": "Elevated CCTV view of a sunny four-arm chauraha with a bollard-divided near arm, encroaching food carts on the left and vehicles parked along the right edge.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "four_arm_chauraha",
+  "junction_arms_visible": 4,
+  "lanes_main_carriageway": 2,
+  "divided": true,
+  "median_type": "metal",
+  "service_lane_visible": true,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": true,
+  "crosswalk_condition": "faded",
+  "traffic_signal_visible": true,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.55,
+  "usability_for_analytics": "good",
+  "issues": [
+   "cable_occlusion",
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 895,
+   "y": 995,
+   "kind": "crosswalk_corner",
+   "desc": "foreground zebra stripe corner bottom centre",
+   "confidence": "high"
+  },
+  {
+   "x": 1395,
+   "y": 1020,
+   "kind": "crosswalk_corner",
+   "desc": "right foreground zebra stripe corner",
+   "confidence": "medium"
+  },
+  {
+   "x": 800,
+   "y": 800,
+   "kind": "other",
+   "desc": "near base of orange median delineator",
+   "confidence": "high"
+  },
+  {
+   "x": 972,
+   "y": 560,
+   "kind": "other",
+   "desc": "far nose of median delineator line",
+   "confidence": "high"
+  },
+  {
+   "x": 1048,
+   "y": 500,
+   "kind": "lane_marking_corner",
+   "desc": "centre lane dash midpoint",
+   "confidence": "medium"
+  },
+  {
+   "x": 1092,
+   "y": 420,
+   "kind": "lane_marking_corner",
+   "desc": "lane line end at junction mouth",
+   "confidence": "medium"
+  },
+  {
+   "x": 862,
+   "y": 356,
+   "kind": "building_corner",
+   "desc": "blue hoarding ground corner background",
+   "confidence": "medium"
+  },
+  {
+   "x": 1206,
+   "y": 348,
+   "kind": "pole_base",
+   "desc": "traffic signal pole base background",
+   "confidence": "medium"
+  },
+  {
+   "x": 352,
+   "y": 560,
+   "kind": "road_edge",
+   "desc": "left carriageway edge beside food carts",
+   "confidence": "medium"
+  }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": ""
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 4,
+   "bus_or_truck": 1,
+   "auto_rickshaw": 1,
+   "two_wheeler": 8,
+   "cycle": 2,
+   "pedestrians": 2
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "wide foreground-to-background spread of crosswalk, median-nose and lane-line GCPs but paint is faded and dense cables clutter the far arm",
+ "_camera_name": "GREEN PARK CHAURAHA_BOX2",
+ "_frame": "GREEN_PARK_CHAURAHA_BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4274724",
+ "_lng": "80.299717",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Green Park (4.1km from centre)"
+}

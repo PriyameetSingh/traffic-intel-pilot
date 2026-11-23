@@ -1,0 +1,129 @@
+{
+ "scene_summary": "Busy divided commercial arterial passing a central flyover pier in Kanpur with mixed traffic, encroached shop footpaths and a hospital billboard on the column.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 3,
+  "divided": true,
+  "median_type": "concrete",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.55,
+  "usability_for_analytics": "good",
+  "issues": [
+   "overgrown",
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 742,
+   "y": 905,
+   "kind": "pole_base",
+   "desc": "striped flyover pier base left corner",
+   "confidence": "medium"
+  },
+  {
+   "x": 1008,
+   "y": 898,
+   "kind": "pole_base",
+   "desc": "striped flyover pier base right corner",
+   "confidence": "medium"
+  },
+  {
+   "x": 225,
+   "y": 590,
+   "kind": "kerb",
+   "desc": "left concrete barrier base mid distance",
+   "confidence": "medium"
+  },
+  {
+   "x": 435,
+   "y": 500,
+   "kind": "kerb",
+   "desc": "left barrier base further along wall",
+   "confidence": "medium"
+  },
+  {
+   "x": 625,
+   "y": 412,
+   "kind": "kerb",
+   "desc": "left barrier base toward vanishing area",
+   "confidence": "low"
+  },
+  {
+   "x": 1450,
+   "y": 560,
+   "kind": "kerb",
+   "desc": "right footpath edge by parked motorcycles",
+   "confidence": "medium"
+  },
+  {
+   "x": 1640,
+   "y": 720,
+   "kind": "kerb",
+   "desc": "right kerb at cycle parking foreground",
+   "confidence": "medium"
+  },
+  {
+   "x": 1560,
+   "y": 540,
+   "kind": "building_corner",
+   "desc": "shop plinth corner at street level",
+   "confidence": "medium"
+  },
+  {
+   "x": 1230,
+   "y": 455,
+   "kind": "road_edge",
+   "desc": "right carriageway edge down the street",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:30:47"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 8,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 3,
+   "two_wheeler": 14,
+   "cycle": 4,
+   "pedestrians": 9
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fixed pier-base, concrete-barrier and shop-front kerb points spread foreground-to-background, but the central pier-billboard occludes mid-carriageway and painted markings are absent",
+ "_camera_name": "HALLET HOSPITAL GATE TIRAHA_PTZ",
+ "_frame": "HALLET_HOSPITAL_GATE_TIRAHA_PTZ.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4752746",
+ "_lng": "80.3120606",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Hallet Hospital Campus, New Buliding Block-C (3.4km from centre)"
+}

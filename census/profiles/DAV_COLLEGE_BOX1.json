@@ -1,0 +1,120 @@
+{
+ "scene_summary": "Signalised urban carriageway outside Mahila Thana with mixed two-wheeler, car, auto and cycle-rickshaw traffic crossing a zebra in bright daylight.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 3,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "good",
+  "crosswalk_visible": true,
+  "crosswalk_condition": "clear",
+  "traffic_signal_visible": true,
+  "road_markup_quality": "clear"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.55,
+  "usability_for_analytics": "marginal",
+  "issues": [
+   "cable_occlusion",
+   "overgrown"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 690,
+   "y": 935,
+   "kind": "crosswalk_corner",
+   "desc": "far-left zebra crossing corner",
+   "confidence": "medium"
+  },
+  {
+   "x": 1335,
+   "y": 905,
+   "kind": "crosswalk_corner",
+   "desc": "far-right zebra crossing corner",
+   "confidence": "medium"
+  },
+  {
+   "x": 1090,
+   "y": 505,
+   "kind": "lane_marking_corner",
+   "desc": "dashed centre lane line joint",
+   "confidence": "medium"
+  },
+  {
+   "x": 540,
+   "y": 600,
+   "kind": "road_edge",
+   "desc": "left carriageway edge line point",
+   "confidence": "medium"
+  },
+  {
+   "x": 1490,
+   "y": 500,
+   "kind": "kerb",
+   "desc": "right footpath kerb by crossing pedestrian",
+   "confidence": "high"
+  },
+  {
+   "x": 1445,
+   "y": 360,
+   "kind": "building_corner",
+   "desc": "gate pillar base at Mahila Thana",
+   "confidence": "high"
+  },
+  {
+   "x": 1620,
+   "y": 625,
+   "kind": "kerb",
+   "desc": "right kerb beside cycle rickshaw",
+   "confidence": "medium"
+  },
+  {
+   "x": 415,
+   "y": 760,
+   "kind": "pole_base",
+   "desc": "signal pole base behind leaves",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:26:19 From Mahila Thana"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 2,
+   "bus_or_truck": 1,
+   "auto_rickshaw": 1,
+   "two_wheeler": 8,
+   "cycle": 1,
+   "pedestrians": 1
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "crosswalk, kerb and gate landmarks spread foreground-to-background but cables and left foliage occlude the view",
+ "_camera_name": "DAV COLLEGE_BOX1",
+ "_frame": "DAV_COLLEGE_BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.480507700000004",
+ "_lng": "80.3482737",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: D. A. V. (Dayanand Anglo Vedic) College (3.8km from centre)"
+}

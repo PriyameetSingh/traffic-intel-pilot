@@ -1,0 +1,128 @@
+{
+ "scene_summary": "Elevated CCTV view along an undivided urban arterial with a zebra crossing, moving two-wheelers and cars, and a row of parked vehicles along the right boundary wall.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 4,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": true,
+  "crosswalk_condition": "clear",
+  "traffic_signal_visible": true,
+  "road_markup_quality": "clear"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.72,
+  "usability_for_analytics": "good",
+  "issues": [
+   "cable_occlusion",
+   "overgrown"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 906,
+   "y": 800,
+   "kind": "crosswalk_corner",
+   "desc": "near left corner of zebra crossing",
+   "confidence": "medium"
+  },
+  {
+   "x": 940,
+   "y": 664,
+   "kind": "crosswalk_corner",
+   "desc": "far left corner of zebra crossing",
+   "confidence": "high"
+  },
+  {
+   "x": 1452,
+   "y": 660,
+   "kind": "crosswalk_corner",
+   "desc": "far right zebra corner by black SUV",
+   "confidence": "medium"
+  },
+  {
+   "x": 1500,
+   "y": 628,
+   "kind": "lane_marking_corner",
+   "desc": "right end of transverse stop line",
+   "confidence": "low"
+  },
+  {
+   "x": 716,
+   "y": 378,
+   "kind": "lane_marking_corner",
+   "desc": "centre lane dash segment in distance",
+   "confidence": "medium"
+  },
+  {
+   "x": 344,
+   "y": 200,
+   "kind": "road_edge",
+   "desc": "left kerb line in far background",
+   "confidence": "medium"
+  },
+  {
+   "x": 1306,
+   "y": 82,
+   "kind": "building_corner",
+   "desc": "red pillar at start of right boundary wall",
+   "confidence": "high"
+  },
+  {
+   "x": 1782,
+   "y": 368,
+   "kind": "building_corner",
+   "desc": "corner of grey signal cabinet right",
+   "confidence": "medium"
+  },
+  {
+   "x": 910,
+   "y": 920,
+   "kind": "pole_base",
+   "desc": "foreground red bollard base centre",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard",
+   "trees"
+  ],
+  "overlay_text_visible": "23-10-2026 Fri 11:27:46 From Sarsaiya Ghat"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 12,
+   "bus_or_truck": 2,
+   "auto_rickshaw": 0,
+   "two_wheeler": 8,
+   "cycle": 1,
+   "pedestrians": 5
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "high",
+ "calibration_priority_reason": "clear zebra crossing, stop line and centre dashes plus wall and cabinet corners give well-spread fixed points from foreground bollards to the far background",
+ "_camera_name": "MAHILA THANA TIRAHA _BOX1",
+ "_frame": "MAHILA_THANA_TIRAHA__BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.3534041",
+ "_lng": "79.9550944",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Mahila Thana (39.0km from centre)"
+}

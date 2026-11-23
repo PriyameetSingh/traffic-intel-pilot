@@ -1,0 +1,118 @@
+{
+ "scene_summary": "Daytime junction view with an auto-rickshaw, two moving two-wheelers and shop frontage on the left.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "haze"
+ },
+ "road_geometry": {
+  "kind": "four_arm_chauraha",
+  "junction_arms_visible": 3,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "damaged",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.7,
+  "usability_for_analytics": "good",
+  "issues": []
+ },
+ "gcp_candidates": [
+  {
+   "x": 1246,
+   "y": 250,
+   "kind": "pole_base",
+   "desc": "base of pink sign pole by banner",
+   "confidence": "medium"
+  },
+  {
+   "x": 408,
+   "y": 262,
+   "kind": "building_corner",
+   "desc": "shop wall corner meeting footpath edge",
+   "confidence": "medium"
+  },
+  {
+   "x": 552,
+   "y": 278,
+   "kind": "kerb",
+   "desc": "footpath ramp kerb joint at road",
+   "confidence": "medium"
+  },
+  {
+   "x": 498,
+   "y": 238,
+   "kind": "manhole",
+   "desc": "square drain opening near shop front",
+   "confidence": "medium"
+  },
+  {
+   "x": 112,
+   "y": 402,
+   "kind": "manhole",
+   "desc": "rectangular concrete drain cover left shoulder",
+   "confidence": "medium"
+  },
+  {
+   "x": 214,
+   "y": 455,
+   "kind": "kerb",
+   "desc": "concrete kerb blocks along left edge",
+   "confidence": "low"
+  },
+  {
+   "x": 706,
+   "y": 200,
+   "kind": "kerb",
+   "desc": "kerb at parked scooter bay top",
+   "confidence": "low"
+  },
+  {
+   "x": 1690,
+   "y": 120,
+   "kind": "road_edge",
+   "desc": "far road edge by white car",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:27:22 From U P Kirana Schoo"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 1,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 1,
+   "two_wheeler": 4,
+   "cycle": 1,
+   "pedestrians": 3
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fair spread of pole, kerb and manhole GCPs but no painted markings",
+ "_camera_name": "KIDWAI NAGAR SIDE NO.1 CHAURAHA_BOX2",
+ "_frame": "KIDWAI_NAGAR_SIDE_NO.1_CHAURAHA_BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4352559",
+ "_lng": "80.3269526",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Side no-1 kidwai Nagar Kanpur (1.7km from centre)"
+}

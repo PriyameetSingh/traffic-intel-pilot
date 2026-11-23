@@ -1,0 +1,127 @@
+{
+ "scene_summary": "Daytime view of the Kaushalpuri Gumti No.5 rail level crossing with two-wheelers, a loaded goods auto-rickshaw and pedestrians passing a central V MART signboard.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "other",
+  "junction_arms_visible": 3,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.75,
+  "usability_for_analytics": "good",
+  "issues": [
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1140,
+   "y": 1008,
+   "kind": "other",
+   "desc": "metal cabinet base beside crossing",
+   "confidence": "high"
+  },
+  {
+   "x": 838,
+   "y": 1002,
+   "kind": "pole_base",
+   "desc": "railway warning sign pole base",
+   "confidence": "medium"
+  },
+  {
+   "x": 596,
+   "y": 572,
+   "kind": "manhole",
+   "desc": "dark square cover in sett paving",
+   "confidence": "medium"
+  },
+  {
+   "x": 404,
+   "y": 336,
+   "kind": "kerb",
+   "desc": "footpath kerb corner by parked scooter",
+   "confidence": "medium"
+  },
+  {
+   "x": 742,
+   "y": 706,
+   "kind": "road_edge",
+   "desc": "near rail meets cobble carriageway",
+   "confidence": "medium"
+  },
+  {
+   "x": 1692,
+   "y": 318,
+   "kind": "building_corner",
+   "desc": "blue shop plinth corner right side",
+   "confidence": "medium"
+  },
+  {
+   "x": 560,
+   "y": 392,
+   "kind": "kerb",
+   "desc": "raised footpath edge joint mid-frame",
+   "confidence": "low"
+  },
+  {
+   "x": 1238,
+   "y": 204,
+   "kind": "building_corner",
+   "desc": "rear building corner at lane end",
+   "confidence": "low"
+  },
+  {
+   "x": 252,
+   "y": 452,
+   "kind": "road_edge",
+   "desc": "left carriageway edge at debris line",
+   "confidence": "low"
+  }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching"
+  ],
+  "overlay_text_visible": ""
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 0,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 1,
+   "two_wheeler": 5,
+   "cycle": 0,
+   "pedestrians": 2
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fixed rails, cabinet, sign pole and kerbs spread foreground-to-background, but the central V MART board and striped post occlude the mid-frame",
+ "_camera_name": "GUMTI NO.5 CHAURAHA _BOX1",
+ "_frame": "GUMTI_NO.5_CHAURAHA__BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.469109699999997",
+ "_lng": "80.316914",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: gumti no.5 chauraha (2.6km from centre)"
+}
