@@ -1,132 +1,129 @@
 {
-  "scene_summary": "Daytime fixed-camera view of a divided urban signalised chauraha with moderate mixed traffic and a zebra crossing in the foreground.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "haze"
+ "scene_summary": "Hazy late-morning view along a divided urban arterial at the Meghdoot signalised crossing, with queued traffic, a zebra crossing and a right-side signal pole.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "haze"
+ },
+ "road_geometry": {
+  "kind": "four_arm_chauraha",
+  "junction_arms_visible": 2,
+  "lanes_main_carriageway": 4,
+  "divided": true,
+  "median_type": "metal",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": true,
+  "crosswalk_condition": "faded",
+  "traffic_signal_visible": true,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.6,
+  "usability_for_analytics": "marginal",
+  "issues": [
+   "cable_occlusion",
+   "glare",
+   "overgrown"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1012,
+   "y": 798,
+   "kind": "crosswalk_corner",
+   "desc": "zebra corner just right of median nose",
+   "confidence": "high"
   },
-  "road_geometry": {
-    "kind": "four_arm_chauraha",
-    "junction_arms_visible": 3,
-    "lanes_main_carriageway": 3,
-    "divided": true,
-    "median_type": "paint",
-    "service_lane_visible": false,
-    "footpath_visible": true,
-    "footpath_condition": "encroached",
-    "crosswalk_visible": true,
-    "crosswalk_condition": "faded",
-    "traffic_signal_visible": true,
-    "road_markup_quality": "faded"
+  {
+   "x": 818,
+   "y": 662,
+   "kind": "other",
+   "desc": "median delineator nose at stop line",
+   "confidence": "medium"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.8,
-    "usability_for_analytics": "marginal",
-    "issues": [
-      "glare",
-      "cable_occlusion",
-      "overgrown"
-    ]
+  {
+   "x": 360,
+   "y": 820,
+   "kind": "crosswalk_corner",
+   "desc": "left zebra stripe corner in shadow",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 205,
-      "y": 900,
-      "kind": "crosswalk_corner",
-      "desc": "near-left start of zebra crossing",
-      "confidence": "high"
-    },
-    {
-      "x": 660,
-      "y": 940,
-      "kind": "crosswalk_corner",
-      "desc": "bottom edge of central zebra stripe",
-      "confidence": "high"
-    },
-    {
-      "x": 870,
-      "y": 800,
-      "kind": "crosswalk_corner",
-      "desc": "right end of foreground crosswalk",
-      "confidence": "medium"
-    },
-    {
-      "x": 815,
-      "y": 670,
-      "kind": "lane_marking_corner",
-      "desc": "median nose with red delineator bollards",
-      "confidence": "medium"
-    },
-    {
-      "x": 770,
-      "y": 500,
-      "kind": "lane_marking_corner",
-      "desc": "dashed centre-lane marking joint mid-road",
-      "confidence": "medium"
-    },
-    {
-      "x": 1810,
-      "y": 820,
-      "kind": "pole_base",
-      "desc": "traffic-signal pole base on right corner",
-      "confidence": "high"
-    },
-    {
-      "x": 1450,
-      "y": 575,
-      "kind": "pole_base",
-      "desc": "utility pole base by right-side tree",
-      "confidence": "medium"
-    },
-    {
-      "x": 285,
-      "y": 560,
-      "kind": "road_edge",
-      "desc": "left kerb where footpath meets carriageway",
-      "confidence": "medium"
-    },
-    {
-      "x": 1235,
-      "y": 800,
-      "kind": "road_edge",
-      "desc": "right lane edge line beside white SUV",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "billboard"
-    ],
-    "overlay_text_visible": "10-23-2026 Fri 11:28:30 ; From Meghdoot"
+  {
+   "x": 356,
+   "y": 590,
+   "kind": "kerb",
+   "desc": "left kerb edge beside white hatchback",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 9,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 1,
-      "two_wheeler": 4,
-      "cycle": 1,
-      "pedestrians": 4
-    },
-    "current_density": "moderate",
-    "parked_vehicles_on_carriageway": false
+  {
+   "x": 1812,
+   "y": 828,
+   "kind": "pole_base",
+   "desc": "signal pole base behind white SUV",
+   "confidence": "medium"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "Crosswalk corners, signal-pole base and lane marks span the frame, but haze/glare soften edges so validate after calibration.",
-  "_camera_id": "cmty6s90j0004o3qapnp4h9he",
-  "_camera_name": "SARSAIYA GHAT CHOURAHA _BOX1",
-  "_lat": "26.477018",
-  "_lng": "80.356314",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "SARSAIYA_GHAT_CHOURAHA__BOX1.jpg",
-  "_captured_at": "2026-10-23T12:24:45+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 6254,
-    "prompt_tokens": 3498,
-    "total_tokens": 9752
+  {
+   "x": 234,
+   "y": 470,
+   "kind": "pole_base",
+   "desc": "left footpath signboard pole base",
+   "confidence": "medium"
+  },
+  {
+   "x": 820,
+   "y": 448,
+   "kind": "other",
+   "desc": "median delineator post base upstream",
+   "confidence": "medium"
+  },
+  {
+   "x": 1452,
+   "y": 600,
+   "kind": "pole_base",
+   "desc": "leaning utility pole base right verge",
+   "confidence": "low"
+  },
+  {
+   "x": 1238,
+   "y": 292,
+   "kind": "road_edge",
+   "desc": "far right road edge under trees",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "trees",
+   "billboard"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:28:30 From Meghdoot"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 12,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 1,
+   "two_wheeler": 4,
+   "cycle": 2,
+   "pedestrians": 6
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "good foreground-to-background spread of crosswalk, median-nose, kerb and pole-base GCPs, but haze, glare and overhead cables lower distant-landmark contrast",
+ "_camera_name": "SARSAIYA GHAT CHOURAHA _BOX1",
+ "_frame": "SARSAIYA_GHAT_CHOURAHA__BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.479123899999998",
+ "_lng": "80.3585006",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Sarsaiya Ghat (4.2km from centre)"
 }

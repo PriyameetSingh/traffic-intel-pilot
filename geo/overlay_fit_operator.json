@@ -1,0 +1,45 @@
+{
+ "EIDGAH CHAURAHA _BOX1": {
+  "site": "EIDGAH CHAURAHA",
+  "grade": "operator_verified",
+  "params": {
+   "yaw": 92.19999999999999,
+   "pitch": 31.799999999999997,
+   "fov": 120.0
+  },
+  "med_px": 211.9,
+  "snapped": 2,
+  "n_gcp": 5,
+  "match": "high",
+  "arm_bearing": 104.8,
+  "frame": "EIDGAH_CHAURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   167.4226281,
+   -123.38547558,
+   960.0,
+   35.16012967,
+   -1.35071594,
+   1433.92383213,
+   0.17907179,
+   -0.00687924,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.60919357,
+   "pitch": 0.5550147,
+   "h": 9.0,
+   "fx": 554.25625842,
+   "fy": 554.25625842,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.475722,
+   "pole_lng": 80.326444
+  },
+  "vlm_verdict": "marginal",
+  "source": "operator_ui"
+ }
+}

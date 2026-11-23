@@ -1,122 +1,119 @@
 {
-  "scene_summary": "Daytime view of an undivided residential road past the Officers Colony boundary wall, with several two-wheelers and one cyclist moving and a side gate on the right.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "glare"
+ "scene_summary": "Daytime view along an undivided residential street beside the Officers Colony boundary wall, with two-wheelers and a cyclist moving past a colony gate.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "damaged",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.62,
+  "usability_for_analytics": "good",
+  "issues": [
+   "glare"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 96,
+   "y": 134,
+   "kind": "road_edge",
+   "desc": "far left carriageway edge at shoulder",
+   "confidence": "low"
   },
-  "road_geometry": {
-    "kind": "t_junction",
-    "junction_arms_visible": 2,
-    "lanes_main_carriageway": 2,
-    "divided": false,
-    "median_type": "none",
-    "service_lane_visible": false,
-    "footpath_visible": true,
-    "footpath_condition": "poor",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "none"
+  {
+   "x": 415,
+   "y": 200,
+   "kind": "pole_base",
+   "desc": "utility pole base at far boundary wall",
+   "confidence": "medium"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.6,
-    "usability_for_analytics": "good",
-    "issues": [
-      "glare",
-      "overgrown"
-    ]
+  {
+   "x": 742,
+   "y": 276,
+   "kind": "kerb",
+   "desc": "kerb where footpath meets carriageway",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 150,
-      "y": 470,
-      "kind": "road_edge",
-      "desc": "left tarmac edge meets earthen shoulder",
-      "confidence": "medium"
-    },
-    {
-      "x": 585,
-      "y": 300,
-      "kind": "kerb",
-      "desc": "kerb at base of boundary wall left-of-centre",
-      "confidence": "medium"
-    },
-    {
-      "x": 980,
-      "y": 365,
-      "kind": "kerb",
-      "desc": "kerb along wall base mid-right",
-      "confidence": "medium"
-    },
-    {
-      "x": 1265,
-      "y": 455,
-      "kind": "kerb",
-      "desc": "kerb corner at colony side-entrance",
-      "confidence": "high"
-    },
-    {
-      "x": 1590,
-      "y": 330,
-      "kind": "pole_base",
-      "desc": "vertical pole at gate pier right side",
-      "confidence": "medium"
-    },
-    {
-      "x": 720,
-      "y": 890,
-      "kind": "manhole",
-      "desc": "dark rectangular road patch lower carriageway",
-      "confidence": "low"
-    },
-    {
-      "x": 1810,
-      "y": 560,
-      "kind": "road_edge",
-      "desc": "right road edge at deep shadow line",
-      "confidence": "low"
-    },
-    {
-      "x": 420,
-      "y": 230,
-      "kind": "building_corner",
-      "desc": "boundary wall pier/corner left background",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "residential",
-    "notable_fixed_objects": [],
-    "overlay_text_visible": "01-02-1970 Fri 00:39:49 ; From Officers Colony"
+  {
+   "x": 1048,
+   "y": 366,
+   "kind": "kerb",
+   "desc": "footpath kerb edge beside cyclist",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 0,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 5,
-      "cycle": 1,
-      "pedestrians": 0
-    },
-    "current_density": "free_flow",
-    "parked_vehicles_on_carriageway": false
+  {
+   "x": 1276,
+   "y": 404,
+   "kind": "pole_base",
+   "desc": "concrete pole base at wall kerb line",
+   "confidence": "high"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "Boundary wall, kerb line and gate poles give fixed references across a wide span, but absent lane markings and right-edge shadow limit crisp GCPs.",
-  "_camera_id": "cmty6k2s40075o3fil9101p1e",
-  "_camera_name": "KARGIL PARK _BOX1",
-  "_lat": "26.475278",
-  "_lng": "80.314444",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "KARGIL_PARK__BOX1.jpg",
-  "_captured_at": "2026-10-23T12:01:20+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 4479,
-    "prompt_tokens": 3498,
-    "total_tokens": 7977
+  {
+   "x": 1490,
+   "y": 452,
+   "kind": "building_corner",
+   "desc": "colony gate pillar base at wall",
+   "confidence": "low"
+  },
+  {
+   "x": 1336,
+   "y": 472,
+   "kind": "kerb",
+   "desc": "near kerb joint below gate pillar",
+   "confidence": "medium"
+  },
+  {
+   "x": 2,
+   "y": 502,
+   "kind": "road_edge",
+   "desc": "near left asphalt edge at shoulder",
+   "confidence": "medium"
   }
+ ],
+ "scene_context": {
+  "land_use": "residential",
+  "notable_fixed_objects": [
+   "trees"
+  ],
+  "overlay_text_visible": "01-02-1970 Fri 00:39:49 From Officers Colony"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 0,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 5,
+   "cycle": 1,
+   "pedestrians": 0
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "kerb line and pole bases spread foreground-to-background but painted markings and crosswalk are absent",
+ "_camera_name": "KARGIL PARK _BOX1",
+ "_frame": "KARGIL_PARK__BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4762584",
+ "_lng": "80.31698779999999",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Kaargil Park (3.3km from centre)"
 }

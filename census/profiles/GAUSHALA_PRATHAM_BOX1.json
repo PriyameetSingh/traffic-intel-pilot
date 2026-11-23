@@ -1,125 +1,127 @@
 {
-  "scene_summary": "Daytime elevated view of Deep Tiraha T-junction with the right side under fresh-concrete reconstruction, red-white barriers and caution tape, parked two-wheelers lining the left, a water tanker and scooter on the right service lane, and a large hoarding occluding the right edge.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Daytime elevated view of Deep Tiraha T-junction with the right side under fresh-concrete reconstruction, red-white barriers and caution tape, parked two-wheelers lining the left, a water tanker and scooter on the right service lane, and a large hoarding occluding the right edge.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "t_junction",
+  "junction_arms_visible": 3,
+  "lanes_main_carriageway": 2,
+  "divided": true,
+  "median_type": "concrete_barrier",
+  "service_lane_visible": true,
+  "footpath_visible": true,
+  "footpath_condition": "poor",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.8,
+  "usability_for_analytics": "marginal",
+  "issues": [
+   "cable_occlusion",
+   "overgrown",
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1110,
+   "y": 252,
+   "kind": "pole_base",
+   "desc": "base of grey sign pole at median nose",
+   "confidence": "medium"
   },
-  "road_geometry": {
-    "kind": "t_junction",
-    "junction_arms_visible": 3,
-    "lanes_main_carriageway": 2,
-    "divided": true,
-    "median_type": "concrete_barrier",
-    "service_lane_visible": true,
-    "footpath_visible": true,
-    "footpath_condition": "poor",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "none"
+  {
+   "x": 1248,
+   "y": 200,
+   "kind": "kerb",
+   "desc": "nose of black-yellow striped concrete median",
+   "confidence": "high"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.8,
-    "usability_for_analytics": "marginal",
-    "issues": [
-      "cable_occlusion",
-      "overgrown",
-      "other"
-    ]
+  {
+   "x": 1005,
+   "y": 345,
+   "kind": "road_edge",
+   "desc": "joint where old asphalt meets new concrete",
+   "confidence": "high"
   },
-  "gcp_candidates": [
-    {
-      "x": 1110,
-      "y": 252,
-      "kind": "pole_base",
-      "desc": "base of grey sign pole at median nose",
-      "confidence": "medium"
-    },
-    {
-      "x": 1248,
-      "y": 200,
-      "kind": "kerb",
-      "desc": "nose of black-yellow striped concrete median",
-      "confidence": "high"
-    },
-    {
-      "x": 1005,
-      "y": 345,
-      "kind": "road_edge",
-      "desc": "joint where old asphalt meets new concrete",
-      "confidence": "high"
-    },
-    {
-      "x": 560,
-      "y": 540,
-      "kind": "road_edge",
-      "desc": "left edge of new concrete slab at gravel",
-      "confidence": "medium"
-    },
-    {
-      "x": 1185,
-      "y": 835,
-      "kind": "road_edge",
-      "desc": "lower edge of concrete slab at gravel shoulder",
-      "confidence": "medium"
-    },
-    {
-      "x": 1645,
-      "y": 170,
-      "kind": "pole_base",
-      "desc": "utility pole base with bundled cables",
-      "confidence": "medium"
-    },
-    {
-      "x": 1440,
-      "y": 305,
-      "kind": "building_corner",
-      "desc": "upper corner of fixed hoarding frame",
-      "confidence": "low"
-    },
-    {
-      "x": 180,
-      "y": 248,
-      "kind": "building_corner",
-      "desc": "corner of red-blue fixed roadside booth",
-      "confidence": "medium"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "billboard"
-    ],
-    "overlay_text_visible": "10-16-2026 Fri 16:03:18 | FROM DEEP TIRAHA"
+  {
+   "x": 560,
+   "y": 540,
+   "kind": "road_edge",
+   "desc": "left edge of new concrete slab at gravel",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 1,
-      "bus_or_truck": 1,
-      "auto_rickshaw": 1,
-      "two_wheeler": 12,
-      "cycle": 1,
-      "pedestrians": 1
-    },
-    "current_density": "moderate",
-    "parked_vehicles_on_carriageway": true
+  {
+   "x": 1185,
+   "y": 835,
+   "kind": "road_edge",
+   "desc": "lower edge of concrete slab at gravel shoulder",
+   "confidence": "medium"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "Several fixed landmarks (striped median, sign and utility poles, concrete slab edges) span the junction, but the right arm is occluded by a hoarding and the carriageway is under reconstruction.",
-  "_camera_id": "cmty6sogg0020o3qach6uia5j",
-  "_camera_name": "GAUSHALA PRATHAM_BOX1",
-  "_lat": "",
-  "_lng": "",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "GAUSHALA_PRATHAM_BOX1.jpg",
-  "_captured_at": "2026-10-16T17:31:30+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 7964,
-    "prompt_tokens": 3498,
-    "total_tokens": 11462
+  {
+   "x": 1645,
+   "y": 170,
+   "kind": "pole_base",
+   "desc": "utility pole base with bundled cables",
+   "confidence": "medium"
+  },
+  {
+   "x": 1440,
+   "y": 305,
+   "kind": "building_corner",
+   "desc": "upper corner of fixed hoarding frame",
+   "confidence": "low"
+  },
+  {
+   "x": 180,
+   "y": 248,
+   "kind": "building_corner",
+   "desc": "corner of red-blue fixed roadside booth",
+   "confidence": "medium"
   }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard"
+  ],
+  "overlay_text_visible": "10-16-2026 Fri 16:03:18 | FROM DEEP TIRAHA"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 1,
+   "bus_or_truck": 1,
+   "auto_rickshaw": 1,
+   "two_wheeler": 12,
+   "cycle": 1,
+   "pedestrians": 1
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "Several fixed landmarks (striped median, sign and utility poles, concrete slab edges) span the junction, but the right arm is occluded by a hoarding and the carriageway is under reconstruction.",
+ "_camera_id": "cmty6sogg0020o3qach6uia5j",
+ "_camera_name": "GAUSHALA PRATHAM_BOX1",
+ "_lat": "26.4623295",
+ "_lng": "80.35173549999999",
+ "_ward": "",
+ "_zone": "",
+ "_frame": "GAUSHALA_PRATHAM_BOX1.jpg",
+ "_captured_at": "2026-10-16T17:31:30+0530",
+ "_model": "kimi-k2.6",
+ "_usage": {
+  "completion_tokens": 7964,
+  "prompt_tokens": 3498,
+  "total_tokens": 11462
+ },
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Kanpur Gaushala Society (2.4km from centre)"
 }

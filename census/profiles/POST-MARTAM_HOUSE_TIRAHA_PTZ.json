@@ -1,117 +1,118 @@
 {
-  "scene_summary": "Elevated fixed camera captures a sunlit undivided urban mid-block carriageway with two moving two-wheelers and a mural-covered wall on the far side.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Sunlit mid-block arterial with a passing motorcyclist, a mural and poster covered compound wall on the far side and shrubs along the near edge.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 3,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": false,
+  "footpath_condition": "none",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.8,
+  "usability_for_analytics": "good",
+  "issues": []
+ },
+ "gcp_candidates": [
+  {
+   "x": 898,
+   "y": 143,
+   "kind": "building_corner",
+   "desc": "wall joint below poster left edge",
+   "confidence": "medium"
   },
-  "road_geometry": {
-    "kind": "mid_block",
-    "junction_arms_visible": 0,
-    "lanes_main_carriageway": 3,
-    "divided": false,
-    "median_type": "none",
-    "service_lane_visible": false,
-    "footpath_visible": true,
-    "footpath_condition": "unclear",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "none"
+  {
+   "x": 1213,
+   "y": 140,
+   "kind": "building_corner",
+   "desc": "wall joint below poster right edge",
+   "confidence": "medium"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.72,
-    "usability_for_analytics": "good",
-    "issues": [
-      "glare",
-      "overgrown"
-    ]
+  {
+   "x": 1835,
+   "y": 150,
+   "kind": "building_corner",
+   "desc": "mural panel joint at far kerb",
+   "confidence": "low"
   },
-  "gcp_candidates": [
-    {
-      "x": 15,
-      "y": 220,
-      "kind": "road_edge",
-      "desc": "left far carriageway edge at footpath",
-      "confidence": "medium"
-    },
-    {
-      "x": 520,
-      "y": 168,
-      "kind": "kerb",
-      "desc": "far kerb under mural wall left-of-centre",
-      "confidence": "medium"
-    },
-    {
-      "x": 1000,
-      "y": 150,
-      "kind": "kerb",
-      "desc": "far kerb mid at base of wall",
-      "confidence": "medium"
-    },
-    {
-      "x": 1135,
-      "y": 100,
-      "kind": "pole_base",
-      "desc": "base of signboard post on far footpath",
-      "confidence": "medium"
-    },
-    {
-      "x": 1710,
-      "y": 185,
-      "kind": "kerb",
-      "desc": "far kerb right under wall",
-      "confidence": "medium"
-    },
-    {
-      "x": 430,
-      "y": 1070,
-      "kind": "road_edge",
-      "desc": "near carriageway edge left behind foreground planter",
-      "confidence": "low"
-    },
-    {
-      "x": 1580,
-      "y": 1078,
-      "kind": "road_edge",
-      "desc": "near carriageway edge right behind foreground planter",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "billboard"
-    ],
-    "overlay_text_visible": "10-23-2026 Fri 11:32:09"
+  {
+   "x": 330,
+   "y": 170,
+   "kind": "kerb",
+   "desc": "far kerb below left mural wall",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 0,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 2,
-      "cycle": 0,
-      "pedestrians": 0
-    },
-    "current_density": "free_flow",
-    "parked_vehicles_on_carriageway": false
+  {
+   "x": 1560,
+   "y": 158,
+   "kind": "kerb",
+   "desc": "far kerb midpoint below wall",
+   "confidence": "medium"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "Spans the full carriageway with a continuous far kerb and a signboard post as references, but no lane markings or crosswalk and the near edge is partly occluded by foreground planters.",
-  "_camera_id": "cmty6lec900ato3fi650dgrta",
-  "_camera_name": "POST-MARTAM HOUSE TIRAHA_PTZ",
-  "_lat": "26.479282",
-  "_lng": "80.312501",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "POST-MARTAM_HOUSE_TIRAHA_PTZ.jpg",
-  "_captured_at": "2026-10-23T12:21:27+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 4882,
-    "prompt_tokens": 4877,
-    "total_tokens": 9759
+  {
+   "x": 640,
+   "y": 1400,
+   "kind": "road_edge",
+   "desc": "near road edge at planter gap",
+   "confidence": "low"
+  },
+  {
+   "x": 1330,
+   "y": 1430,
+   "kind": "road_edge",
+   "desc": "near road edge at planter gap",
+   "confidence": "low"
+  },
+  {
+   "x": 1990,
+   "y": 1390,
+   "kind": "road_edge",
+   "desc": "near edge by right foreground shrubs",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard",
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:32:09"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 0,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 2,
+   "cycle": 0,
+   "pedestrians": 0
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fixed landmarks sit only on the far kerb and foreground planter edge with no mid-road markings, so spread is two near-parallel lines",
+ "_camera_name": "POST-MARTAM HOUSE TIRAHA_PTZ",
+ "_frame": "POST-MARTAM_HOUSE_TIRAHA_PTZ.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.370965599999998",
+ "_lng": "79.94554169999999",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Post Mortem House, Kanpur Dehat (39.5km from centre)"
 }

@@ -1,138 +1,118 @@
 {
-  "scene_summary": "Daytime mid-block urban street with a fruit cart encroaching on the shoulder, garbage piled on the left footpath, and two-wheelers moving on the main carriageway.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Daytime mid-block roadside view along Motijheel with an encroaching fruit cart on the paved footpath, a striped concrete barrier and vegetation on the left, and two-wheelers on the asphalt carriageway to the right.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.75,
+  "usability_for_analytics": "good",
+  "issues": []
+ },
+ "gcp_candidates": [
+  {
+   "x": 404,
+   "y": 597,
+   "kind": "pole_base",
+   "desc": "grey vertical pole base at barrier",
+   "confidence": "medium"
   },
-  "road_geometry": {
-    "kind": "mid_block",
-    "junction_arms_visible": 0,
-    "lanes_main_carriageway": 2,
-    "divided": false,
-    "median_type": "none",
-    "service_lane_visible": true,
-    "footpath_visible": true,
-    "footpath_condition": "encroached",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "none"
+  {
+   "x": 168,
+   "y": 935,
+   "kind": "kerb",
+   "desc": "striped concrete barrier base foreground left",
+   "confidence": "high"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.78,
-    "usability_for_analytics": "good",
-    "issues": [
-      "overgrown",
-      "other"
-    ]
+  {
+   "x": 300,
+   "y": 640,
+   "kind": "kerb",
+   "desc": "precast barrier segment joint mid-left",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 425,
-      "y": 600,
-      "kind": "pole_base",
-      "desc": "vertical pole base on left footpath edge",
-      "confidence": "high"
-    },
-    {
-      "x": 120,
-      "y": 1000,
-      "kind": "kerb",
-      "desc": "concrete barrier corner bottom-left foreground",
-      "confidence": "medium"
-    },
-    {
-      "x": 290,
-      "y": 720,
-      "kind": "kerb",
-      "desc": "yellow-black barrier segment joint left side",
-      "confidence": "medium"
-    },
-    {
-      "x": 1230,
-      "y": 600,
-      "kind": "road_edge",
-      "desc": "brick-paved shoulder to asphalt carriageway transition",
-      "confidence": "high"
-    },
-    {
-      "x": 1235,
-      "y": 250,
-      "kind": "manhole",
-      "desc": "dark drain patch beside fruit cart",
-      "confidence": "medium"
-    },
-    {
-      "x": 1150,
-      "y": 295,
-      "kind": "kerb",
-      "desc": "kerb corner at edge of paved vending area",
-      "confidence": "medium"
-    },
-    {
-      "x": 1700,
-      "y": 460,
-      "kind": "road_edge",
-      "desc": "right edge of asphalt carriageway meeting dirt shoulder",
-      "confidence": "medium"
-    },
-    {
-      "x": 270,
-      "y": 500,
-      "kind": "building_corner",
-      "desc": "corner of painted wall with Hindi text",
-      "confidence": "medium"
-    },
-    {
-      "x": 850,
-      "y": 450,
-      "kind": "road_edge",
-      "desc": "footpath edge meeting paved shoulder mid-frame",
-      "confidence": "low"
-    },
-    {
-      "x": 700,
-      "y": 210,
-      "kind": "kerb",
-      "desc": "rear kerb line near background stalls",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "stalls_encroaching"
-    ],
-    "overlay_text_visible": "01-01-1970 Thu 08:50:33 ; From Motijheel"
+  {
+   "x": 470,
+   "y": 455,
+   "kind": "kerb",
+   "desc": "barrier joint beside piled garbage bags",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 0,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 2,
-      "cycle": 0,
-      "pedestrians": 0
-    },
-    "current_density": "free_flow",
-    "parked_vehicles_on_carriageway": false
+  {
+   "x": 720,
+   "y": 165,
+   "kind": "kerb",
+   "desc": "black-white kerb blocks background centre",
+   "confidence": "low"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "several fixed kerb, pole and barrier landmarks spread across frame but no lane markings and limited far-field span",
-  "_camera_id": "cmty6k5fp007co3fi7f96t1ao",
-  "_camera_name": "KARGIL PARK _Box4",
-  "_lat": "26.475278",
-  "_lng": "80.314444",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "KARGIL_PARK__Box4.jpg",
-  "_captured_at": "2026-10-23T12:14:37+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 2610,
-    "prompt_tokens": 3498,
-    "total_tokens": 6108
+  {
+   "x": 1240,
+   "y": 245,
+   "kind": "road_edge",
+   "desc": "footpath asphalt edge by fruit cart",
+   "confidence": "medium"
+  },
+  {
+   "x": 1560,
+   "y": 360,
+   "kind": "road_edge",
+   "desc": "asphalt edge at debris line right",
+   "confidence": "low"
+  },
+  {
+   "x": 1810,
+   "y": 640,
+   "kind": "road_edge",
+   "desc": "carriageway edge meets dirt shoulder",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": "01-01-1970 Thu 08:50:33 From Motijheel"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 0,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 3,
+   "cycle": 0,
+   "pedestrians": 0
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "pole base and regularly jointed striped barrier give foreground-to-background spread but no painted lane or crosswalk markings",
+ "_camera_name": "KARGIL PARK _Box4",
+ "_frame": "KARGIL_PARK__Box4.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4762584",
+ "_lng": "80.31698779999999",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Kaargil Park (3.3km from centre)"
 }

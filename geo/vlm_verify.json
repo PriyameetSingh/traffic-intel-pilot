@@ -1,0 +1,636 @@
+{
+ "BARRA BYPAS CHAURAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Anchored at the right junction (JCT by the signal pole, KB pins on the right kerb, green on a real approach), but the along-heading rings run backward (0m lands far on an auto while 40/60m sit closer on a bike) and cyan centerlines fan across the main carriageway/vehicles instead of lying on distinct cross-roads, so heading/scale need correction."
+ },
+ "BARRA BYPAS CHAURAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Matched arm and lettered pins sit on the visible carriageway/real features, but the 10-60m chain is inverted (10m lands far up on the truck while 60m sits at the near bumper) and several cyan ways spill onto the side wall/footpath, so the along-track scale/heading is wrong."
+ },
+ "ASHOK NAGAR CHAURAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green/cyan arms and the RE/XW/KB/PB pins sit on the visible carriageway, kerb and crosswalk, but the 10/20/40/60m rings are depth-inverted (10m up by the far car, 60m in the near/mid road) with spacing expanding toward the horizon, so the metric scale/heading needs a manual fix."
+ },
+ "ASHOK NAGAR CHAURAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Green matched arm is only a short stub on the asphalt and most lettered pins land on lane/edge/pole features, but the 20/40/60 m rings run in reverse depth order (60 m projects nearer than 20 m) and the cyan OSM ways fan across the junction onto the right-hand parking/sidewalk instead of coinciding with visible carriageways, so the heading/scale is wrong."
+ },
+ "BARRA BYPAS CHAURAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm lies on the left carriageway and JCT/lettered pins sit on real road features, but the 40m/60m rings land on the nearby SUV closer than the 20m pole, so the distance scale/tilt is compressed and needs a manual nudge."
+ },
+ "BANNS MANDI CHAURAHA_BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Lettered pins sit on real kerb/lane/pole features and the matched arm is on the right carriageway, but the 10/20/40/60m rings run backwards (10m up by the distant buildings, 60m in the foreground, spacing compressing toward the camera) and the thin cyan ways cut across the road instead of tracing visible side roads, so the calibration geometry cannot be trusted."
+ },
+ "ALLENGANJ_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm and lettered pins sit on the visible carriageway/kerbs, but the 20/40/60m rings run in reverse (farther image points labelled as nearer distances) and the cyan OSM ways cut across the carriageway instead of following visible roads, so the heading/arm direction needs a manual nudge."
+ },
+ "ALLENGANJ_BOX1": {
+  "green_on_road": false,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": false,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Cyan ways, the junction node and the 10-60m rings roughly track the carriageway at sensible spacing, but the thick green matched arm is offset onto the right parking/shoulder strip and several pins (XW) sit on the black car rather than the zebra crossing, so it needs a manual nudge."
+ },
+ "EIDGAH CHAURAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Overlay sits on the correct junction with lettered pins on ground/road features and a sensible 10-60m spread, but projected centerlines drift onto the central planted median/sidewalk and the range rings bunch around the signal pole rather than cleanly on the carriageway, so it needs a small manual nudge."
+ },
+ "COLONEL GANJ TIRAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green matched arm sits on the right/Lal-Imli carriageway, cyan OSM ways track the crossing and near roads, JCT/PB anchor at the signal-pole corner of the junction, lettered pins rest on road/kerb surface (not sky/buildings/vehicles), and the 10-60m ladder spreads across the frame at sensible ranges for h=13m rather than collapsing into a patch."
+ },
+ "DEEP TAKIES TIRAHA_BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm, cyan ways, JCT and most lettered pins land on the visible junction/carriageway features, but the 10/20/40/60 m rings run opposite to perspective (10 m toward the horizon, 60 m at the near pole), so the matched-arm heading/scale is reversed and needs flipping."
+ },
+ "EIDGAH CHAURAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Right chauraha and lettered pins sit on real kerb/road-edge/pole features, but the 20/40/60m rings are squeezed into the short white-car-to-auto gap (with slight drift onto the right building edge/parked trucks), so metric scale needs a manual nudge."
+ },
+ "HARSH NAGAR TIRAHA_BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Pose puts the matched arm, OSM ways and lettered pins on the correct carriageway/kerb features, but the 20/40/60m rings run opposite to image depth (20m thrown to the far background while 60m lands in the near foreground), so the along-heading distance origin/scale needs a manual fix."
+ },
+ "KABADI CHAURAHA_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm sits on the visible carriageway and the 20-60m rings span a sensible road extent with lettered pins on asphalt/kerb rather than sky or vehicles, but the cyan OSM ways only roughly match the junction arms and the JCT node is not clearly in-frame, so a small manual nudge is warranted."
+ },
+ "HARVANSH RAI CHOWK_Box4": {
+  "green_on_road": false,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Range rings are inverted (10m lands up by the distant flyover while 40/60m sit on the nearby scooter) and the JCT/green arm fall on the left roadside by the workers and cable coils rather than on the junction carriageway; only the vision pins sit on real kerb/edge features."
+ },
+ "KALYANPUR CROSSING_BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Matched arm is on the seen carriageway and most pins are plausible, but cyan ways/JCT land on foreground vehicles/shoulder and the 20/40/60m points are inverted (60m closer than 20m)."
+ },
+ "IIT GATE TIRAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Arm and other centerlines track the visible carriageways, lettered pins sit on real kerb/lane/road-edge/crosswalk/pole features and the 10-60m rings span a sensible range, but the JCT node lands on a signboard/pole at the very top edge rather than on the road junction and the arm hugs the median/kerb, so it needs a manual nudge."
+ },
+ "IMA TIRAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm and cyan centerlines land on the visible carriageways and the Kotwali Chauraha junction area fits, with lettered pins mostly on kerbs/road edges (BC on a building corner as intended), but the 10/20/40/60 m rings are inverted\u201410 m sits near the horizon while 60 m is close to the pole and spacing expands rather than compresses\u2014so the distance scale/heading needs flipping."
+ },
+ "KHOYA MANDI TIRAHA_BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Matched arm and the 10-60m rings sit sensibly on the carriageway and the tagged pins land on real kerb/divider, building-corner, pole-base and manhole features, but the JCT square projects onto the nearest motorcyclist and the thin cyan side-legs are drawn straight across the main road/continuous divider where no side road is visible, so the along-track origin needs a manual nudge."
+ },
+ "KALYANPUR CROSSING_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Matched arm, cross-road centerlines, JCT and feature pins all register on the visible carriageways/kerbs, but the distance rings run backwards (20 m projects farther up-frame than 60 m while closer vehicles sit below the 60 m ring), i.e. the along-heading axis is flipped ~180 deg and needs a sign fix."
+ },
+ "MERCHANT CHAMBER TIRAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Matched arm and the KB/XW/PB/RE pins sit on the real carriageway, kerb, zebra and pole base, but the cyan centerlines cut across the road where no side street is visible, the JCT is pushed to the far top edge/horizon, and the 10-60m rings are inverted (60m in the near foreground, 10m toward the horizon), so the calibration heading/chainage is wrong."
+ },
+ "MERCHANT CHAMBER TIRAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Matched arm, other centerlines and lettered pins all sit on the visible carriageway/kerbs, but the 20/40/60m chain is reversed (larger distances project nearer the camera), so the along-heading distance sign is flipped and needs correction."
+ },
+ "MOTI JHEEL CHAURAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "JCT and lettered pins sit on the crossing/road features, but several cyan ways spill onto the dug-up rubble foreground and the 10-60m rings are not a clean on-ground progression (one lands on the boundary wall), so pose/scale needs a manual nudge."
+ },
+ "MERCHANT CHAMBER TIRAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm and JCT land correctly on the visible left carriageway/junction and the lettered pins sit on real lane/kerb/manhole features, but the 10-60m rings run the wrong way (60m plots nearer the camera than 10m), so the metric scale needs a manual fix."
+ },
+ "MOTI JHEEL GATE CHAURAHA_BOX1": {
+  "green_on_road": false,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": false,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Green matched arm runs across the central billboard/island rather than a visible lane, the 10-60m heading rings collapse onto the pole/billboard in inverted order (20m high, 60m at the base), and lettered pins such as LM sit on vehicles, so the registration is wrong."
+ },
+ "PAC MOD  CHAURAHA_BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green centerline tracks the visible carriageway up to the junction and across the near crossing, cyan lines fall on the intersecting road/crosswalk, XW/KB/RE/PB pins sit on real road features, and the 20-60m points are spread sensibly along the road."
+ },
+ "SAKET NAGAR  TIRAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green arm and JCT sit on the visible carriageway of the tiraha, cyan centerlines fan across the junction/side road, MH/KB/PB pins land on real manholes/kerb/pole base, and the 10-60m markers spread believably along the receding road edge."
+ },
+ "PASHUPATI NAGAR CHAURAHA_BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm tracks the visible carriageway and LM/MH/PB/BC pins plus the 40m ring land sensibly, but the cyan OSM ways run straight across the footpath, parked SUV and fruit stall rather than any visible side road, and the JCT/KB points sit on the kerb/vehicle edge, so it needs a small manual nudge."
+ },
+ "RANI GHAT _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Matched arm sits on the carriageway, but the 20/40/60m rings are depth-inverted (60m projects nearer than 20m) and cyan OSM ways sprawl across the foreground onto the left grass verge and right footpath where no side road is visible, indicating a wrong heading/pose rather than a small nudge."
+ },
+ "SADBHAWANA CHAWKI CHAURAHA_BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm and KB/RE pins sit correctly on the right carriageway and concrete kerb, but the 10-60m rings run the wrong way (60m in the near foreground, 10m at the far shops) and cyan centerlines are loose, so flip heading and nudge."
+ },
+ "RANI GHAT _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Matched arm and OSM ways sit on the visible carriageways and the tagged pins land on real features (zebra crossing, lane line, kerb, manhole, pole base), but the 10-60m rings run opposite to perspective (20m plots farther up the road than 60m), so the along-arm distance origin/heading needs a manual nudge."
+ },
+ "RAVE THREE MALL CHAURAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm and lettered pins (XW/KB/RE/PB/MH) sit on the real carriageway, crosswalk and kerbs, but the 20/40/60 m rings are depth-reversed (60 m projects nearer than 20 m with gaps shrinking toward the camera), so the along-track scale needs a sign/heading fix."
+ },
+ "VANDE MATRAM _BOX2": {
+  "green_on_road": false,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "bad",
+  "one_line_reason": "Range rings are inverted (20m projects farther up-road than 40m/60m), the green matched arm is a clipped segment at the left frame edge, and cyan ways cut across the carriageway where no side roads are visible."
+ },
+ "SHYAM NAGAR CHAURAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm, JCT and most pins (MH sits exactly on the manhole) land on the carriageway, but the 20/40/60m rings run backwards\u201420m is up by the distant riders while 60m is in the near foreground\u2014so the along-heading distance/heading needs a flip."
+ },
+ "VANDE MATRAM _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm and cyan cross-lines sit on the visible carriageways and the tagged pins land on real kerb/median/pole-base/road-edge points, but the 10/20/40/60m rings are reversed along the heading (10m projects up near the vanishing area while 60m sits in the near field, with spacing that compresses toward the camera), so the metric scale needs a sign/origin fix."
+ },
+ "ASHOK NAGAR CHAURAHA _BOX1 (run1_pose)": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": false,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm, cyan cross-road, JCT and lettered pins all register on the visible junction/markings, but the 10-60m ladder runs the wrong way: 10m plots at the far van (~80m) and 60m down in the near intersection (~15m); spacing matches h=9m, so flip the range/heading sign rather than recalibrate."
+ },
+ "GAUSHALA PRATHAM_BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Pins and 10-60m rings land sensibly (LM on lane dashes, KB/PB on island kerb/pole base, RE on road edge), but projected centerlines run into the central poster pillar/traffic island instead of the open carriageway, so the arm match needs a small manual nudge."
+ },
+ "GANGA BARRAGE ITMS Pole  BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Overlay stays on asphalt and the 10-60m rings are sensibly spaced, but the green matched arm cuts diagonally across the junction from the left kerb and curls into the right kerb instead of tracking the carriageway toward the gate, so it needs a manual nudge."
+ },
+ "GAUSHALA PRATHAM_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Centerlines and the 10-60m rings sit on the visible carriageway with sensible perspective and the lettered pins are on real ground features, but the JCT node lands at the bottom foreground among parked autos instead of the actual mid-frame intersection, so the junction/arm match needs a manual nudge."
+ },
+ "IIT GATE TIRAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green arm and cyan centerlines track the visible tiraha carriageways, the 20/40/60m spacing compresses with distance as perspective expects, and LM/RE/PB/BC pins sit on lane lines, road edge and the right frontage rather than sky or vehicles."
+ },
+ "GUTAIYA CROSSING TIRAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Right arm, junction and perspective scale, with KB pins on the median kerb and RE pins on the left road edge, but the green centerline hugs the left kerb/edge about a lane left of the 20/40/60m heading rings, so it needs a small lateral nudge."
+ },
+ "KARGIL PARK _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": false,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm, JCT and 20/40/60m rings sit plausibly on the carriageway with believable perspective spacing, but right-side KB/BC pins land on the parked motorcycle and rider instead of kerb/building features, so the pin layer needs a manual nudge."
+ },
+ "RAVE THREE MALL CHAURAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green matched arm and cyan OSM ways lie on visible carriageways, JCT sits in the intersection, lettered pins are on ground/road features (crosswalk, kerb, road edge), and 20/40/60m rings show sensible perspective spacing."
+ },
+ "SALES TAX CHAURAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green and cyan centerlines track the visible carriageways, JCT sits in the intersection, lettered pins land on crosswalk/kerb/road-edge/pole-base points, and the 10-60m rings are perspective-consistent across the road."
+ },
+ "RAJEEV PETROL PUMP CHAURAHA_BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "10-60m heading rings are perspective-consistent and centered on the carriageway, lettered pins sit on real kerb/pole-base/building-corner/road-edge features, and the cyan cross-ways land at the petrol-pump chauraha rather than on sky or vehicles."
+ },
+ "SHYAM NAGAR CHAURAHA _BOX2": {
+  "green_on_road": false,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Matched green arm is shifted onto the raised right verge/kerb wall (pots, laundry, graffiti) instead of the asphalt lane, but cyan ways, the edge JCT, feature pins and the 10-60m perspective spacing all sit sensibly on the visible road, so a lateral/heading nudge should fix it."
+ },
+ "GOL CHAURAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Projected OSM arms fall on the visible junction carriageways, JCT and tagged pins sit on roadway/kerb features, and the 20-60m spacing matches perspective."
+ },
+ "DBS TIRAHA_BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Right scene and sensible 20-60m perspective spread with pins on real features (MH in carriageway, KB/RE on edges, BC on building), but the matched arm hugs the left kerb/parked-bicycle line and the far rings land on the shop/yellow-building front instead of lane centre, so heading needs a small rightward nudge."
+ },
+ "DBS TIRAHA_Box4": {
+  "green_on_road": false,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Distance rings compress correctly with perspective and the KB/BC/MH/RE pins sit on real kerb, building-corner and road features, but the thick green matched arm rides up onto the shop signboard/shutter line rather than the carriageway, so it needs a small manual nudge."
+ },
+ "ALLENGANJ_BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm, JCT, lettered pins (kerb/road-edge/pole-base/crosswalk) and the 20-60m spacing all sit on real road features with sensible perspective, but the thin cyan centerlines run near-horizontal across the parked van/verge and into the right foliage instead of along the diagonal visible carriageways, indicating a heading/yaw nudge is needed."
+ },
+ "COLONEL GANJ TIRAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "bad",
+  "one_line_reason": "OSM ways and the 10-60m rings track the visible carriageway, but the JCT square lands on the foreground banner (inside the ~20m ring, off the heading) instead of the tiraha far up the road, so the junction anchor is fundamentally misplaced."
+ },
+ "GREEN PARK CHAURAHA_Box4": {
+  "verdict": "error",
+  "one_line_reason": "HTTP 429: {\"error\":{\"message\":\"GPU is at capacity. Please try again later.\",\"type\":\"overloaded_error\",\"code\":429,\"param\":null}}"
+ },
+ "DEEP TAKIES TIRAHA_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Matched arm and other OSM ways lie on the visible carriageways of the tiraha, JCT sits in the junction area, lettered pins are on the ground plane at road/pole features (one lane point is transiently covered by a car), and the 10-60m rings show correct perspective spacing for a ~9m camera."
+ },
+ "EIDGAH CHAURAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "20/40/60m rings obey clean 1/d ground-plane spacing (implied horizon ~y=468 matches the scene vanishing area), green arm sits on the junction carriageway, cyan centerlines converge to the same horizon, and pins land on pole bases/kerb/road edge rather than sky or vehicles."
+ },
+ "GUTAIYA CROSSING TIRAHA _Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green arm and cyan ways follow visible carriageways, 20/40/60m rings show correct inverse-distance perspective spacing, JCT sits ~18m out at the junction approach by the median, and pins land on real features (manhole, kerb, pole/building corner)."
+ },
+ "HALLET HOSPITAL GATE TIRAHA_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green arm and cyan centerlines lie on the visible tiraha carriageways, JCT and lettered pins land on road/kerb ground features, and the 40-60m spacing is consistent with the stated 16m camera height."
+ },
+ "HALLET HOSPITAL GATE TIRAHA_BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Matched arm and cyan centerlines lie on the visible carriageways, JCT sits within the tiraha area, lettered pins land on real ground features (manhole/road edges), and the 10-60m rings are well spread with sensible perspective compression."
+ },
+ "GREEN PARK CHAURAHA_BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm, JCT, lettered pins (XW on the zebra, PB at the pole base, MH/RE on the carriageway) and the 20/40/60m rings all land on real road features with sound perspective spacing, but the thin cyan other-road centerlines are sheared into several parallel horizontal cuts across the main carriageway (plus a spur into the left lane by the truck) rather than lying on a visible side street, so it needs a small heading/offset nudge."
+ },
+ "IIT GATE TIRAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Projected centerlines stay on the carriageway/tiraha, the 20/40/60 m heading rings match h=9 m perspective spacing, and the LM/KB pins sit on real lane dashes and the kerb (RE only grazes a bike parked at the road edge)."
+ },
+ "KHOYA MANDI TIRAHA_BOX1": {
+  "green_on_road": false,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Right corridor toward Khoya with believable 10-60m spread and pins on real ground features, but the pose is pitched high so the JCT and the far green/cyan centerlines ride the corner building and wire band instead of the asphalt; needs a small tilt nudge."
+ },
+ "KARGIL PARK _Box4": {
+  "green_on_road": false,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "bad",
+  "one_line_reason": "20/40/60m rings are spaced consistently with h\u22488m and the KB/RE pins sit on the kerb/road edge, but the green matched arm and JCT box run along the left park railing/kerb off the travelled carriageway, and the cyan centerlines cut across the visible road rather than following it."
+ },
+ "NAND LAL CHAURAHA_BOX1": {
+  "green_on_road": false,
+  "cyan_on_roads": false,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "bad",
+  "one_line_reason": "Green matched arm rides the right kerb/rubble strip instead of the trafficked carriageway and the cyan OSM ways are fanned across the billboard/background rather than visible roads, so road registration is wrong even though the 20/40m rings and ground pins look roughly sensible."
+ },
+ "MOTI JHEEL GATE CHAURAHA_BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green/cyan lines and lettered pins land on the visible carriageway/kerbs and the 20-40-60m rings show correct perspective compression, but the matched arm and JCT stop at the very near edge of the junction instead of meeting the projected cross-road centerlines, so it needs a small manual nudge."
+ },
+ "RAJEEV PETROL PUMP CHAURAHA_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Projected OSM arm/centerlines lie on the visible carriageway, lettered pins sit on kerbs/pole bases/road surface rather than sky or vehicles, and the 10-60m rings show correct perspective compression (~6:3:1 spacing)."
+ },
+ "PANKI MANDIR CCTV_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green arm tracks the visible carriageway into the junction, cyan lines follow the crossing/right-hand roads, JCT sits at the junction mouth, lettered pins rest on kerb/pole-base/road-edge features, and the 20/40/60m rings compress with perspective at sensible distances."
+ },
+ "NAND LAL CHAURAHA_BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": false,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green arm and the 10/20/40/60m rings land on the visible market carriageway with sensible perspective spacing, but the cyan centerlines cut across the main flow and overrun the right-hand footpath/shopfronts, and several pins (RE on the close foreground vehicle and mid-carriageway, MH on the pole banner) miss their claimed features, so it needs a manual nudge."
+ },
+ "SADBHAWANA CHAWKI CHAURAHA_Box4": {
+  "green_on_road": true,
+  "cyan_on_roads": false,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Heading/scale look consistent for h~9m (10-60m rings compress sensibly and the matched arm runs down the visible carriageway) and lettered pins sit on real ground/building features, but a huge banner occludes the junction arm and several cyan centerlines drape over the banner/shop fronts instead of clearly lying on visible roads, so it needs a manual nudge/verification."
+ },
+ "SARSAIYA GHAT CHOURAHA _BOX2": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Green/cyan centerlines track the visible carriageways, the JCT node lands at the crossing, the 20/40/60 m rings spread with correct perspective, and the tagged pins sit on plausible lane/kerb/pole-base/manhole locations (a couple are only visually covered by stopped traffic)."
+ },
+ "SARSAIYA GHAT CHOURAHA _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": false,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green/cyan centerlines stay on the visible carriageway and converge at a JCT that sits in the junction, and the 10/20/40/60m points are correctly ordered and spaced down the lane, but several lettered pins (PB on the SUV roof, XW on a windshield) render on vehicles instead of ground features, so it needs a manual nudge."
+ },
+ "TAAT MILL CHAURAHA ITMS Pole accidental  BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": false,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "marginal",
+  "one_line_reason": "Green matched arm and the 10-60m rings lie on the carriageway with sensible perspective and pins sit on real kerb/corner/edge features, but the JCT node renders up on the foreground pole rather than on the ground crossing and a few cyan ways extend over occluded canopy, so nudge/verify the junction and heading before trusting it."
+ },
+ "VANDE MATRAM _BOX1": {
+  "green_on_road": true,
+  "cyan_on_roads": true,
+  "junction_plausible": true,
+  "pins_plausible": true,
+  "scale_plausible": true,
+  "verdict": "good",
+  "one_line_reason": "Matched arm and OSM ways land on the visible carriageway/junction, lettered pins sit on ground/road features (lane line, road edges, manhole, roadside pole base) rather than sky/buildings, and the 10-60m rings show sensible perspective spacing with bottom-of-frame ~10m consistent with the stated ~9m mount height."
+ }
+}

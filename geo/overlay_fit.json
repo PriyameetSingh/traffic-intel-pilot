@@ -1,0 +1,3409 @@
+{
+ "ALLENGANJ_BOX1": {
+  "site": "ALLENGANJ",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 345.14,
+   "pitch": 10.61,
+   "fov": 84.66
+  },
+  "med_px": 19.3,
+  "snapped": 5,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 42.4,
+  "frame": "ALLENGANJ_BOX1.jpg",
+  "frame_wh": [
+   2048,
+   1536
+  ],
+  "H_ground_to_px": [
+   499.990015,
+   761.072639,
+   1024.0,
+   -84.792957,
+   319.566378,
+   6769.698091,
+   -0.152122,
+   0.573315,
+   1.0
+  ],
+  "pose": {
+   "yaw": 6.023824,
+   "pitch": 0.185177,
+   "h": 9.0,
+   "fx": 1124.254863,
+   "fy": 1124.254863,
+   "cx": 1024.0,
+   "cy": 768.0,
+   "pole_lat": 26.485343,
+   "pole_lng": 80.324388
+  },
+  "vlm_verdict": "marginal"
+ },
+ "ALLENGANJ_BOX2": {
+  "site": "ALLENGANJ",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 145.93,
+   "pitch": 13.17,
+   "fov": 106.15
+  },
+  "med_px": 23.8,
+  "snapped": 6,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 138.8,
+  "frame": "ALLENGANJ_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -24.998776,
+   -397.82537,
+   960.0,
+   68.337704,
+   -101.055841,
+   3622.989453,
+   0.184125,
+   -0.272279,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.546994,
+   "pitch": 0.229891,
+   "h": 13.0,
+   "fx": 721.505762,
+   "fy": 721.505762,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.485343,
+   "pole_lng": 80.324388
+  },
+  "vlm_verdict": "marginal"
+ },
+ "ALLENGANJ_Box4": {
+  "site": "ALLENGANJ",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 313.96,
+   "pitch": 14.05,
+   "fov": 88.58
+  },
+  "med_px": 10.5,
+  "snapped": 5,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 312.5,
+  "frame": "ALLENGANJ_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   5.802539,
+   620.262645,
+   960.0,
+   -93.924656,
+   90.562321,
+   4473.609695,
+   -0.319707,
+   0.308262,
+   1.0
+  ],
+  "pose": {
+   "yaw": 5.479564,
+   "pitch": 0.245154,
+   "h": 9.0,
+   "fx": 984.133191,
+   "fy": 984.133191,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.485343,
+   "pole_lng": 80.324388
+  },
+  "vlm_verdict": "marginal"
+ },
+ "ASHOK NAGAR CHAURAHA _BOX1": {
+  "site": "ASHOK NAGAR CHAURAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 185.98,
+   "pitch": 10.03,
+   "fov": 62.49
+  },
+  "med_px": 60.4,
+  "snapped": 4,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 118.5,
+  "frame": "ASHOK_NAGAR_CHAURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -1066.449017,
+   -494.506431,
+   960.0,
+   -17.010743,
+   -162.429287,
+   9483.38216,
+   -0.065413,
+   -0.6246,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.245939,
+   "pitch": 0.175112,
+   "h": 9.0,
+   "fx": 1582.299162,
+   "fy": 1582.299162,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.470818,
+   "pole_lng": 80.319976
+  },
+  "vlm_verdict": "bad"
+ },
+ "ASHOK NAGAR CHAURAHA _BOX2": {
+  "site": "ASHOK NAGAR CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 160.95,
+   "pitch": 8.01,
+   "fov": 114.64
+  },
+  "med_px": 55.9,
+  "snapped": 5,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 118.5,
+  "frame": "ASHOK_NAGAR_CHAURAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -150.126418,
+   -607.314815,
+   960.0,
+   80.93381,
+   -234.398456,
+   4918.444216,
+   0.178507,
+   -0.516988,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.809126,
+   "pitch": 0.139727,
+   "h": 13.0,
+   "fx": 615.797735,
+   "fy": 615.797735,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.470818,
+   "pole_lng": 80.319976
+  },
+  "vlm_verdict": "marginal"
+ },
+ "BANNS MANDI CHAURAHA_BOX1": {
+  "site": "BANNS MANDI CHAURAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 154.28,
+   "pitch": 18.92,
+   "fov": 114.3
+  },
+  "med_px": 9.9,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 41.5,
+  "frame": "BANNS_MANDI_CHAURAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -56.28594,
+   -372.591464,
+   960.0,
+   46.094982,
+   -95.680619,
+   2348.517556,
+   0.140712,
+   -0.292081,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.692644,
+   "pitch": 0.33017,
+   "h": 9.0,
+   "fx": 619.806387,
+   "fy": 619.806387,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.461709,
+   "pole_lng": 80.341626
+  },
+  "vlm_verdict": "bad"
+ },
+ "BARRA BYPAS CHAURAHA _BOX1": {
+  "site": "BARRA BYPAS CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 49.17,
+   "pitch": 12.06,
+   "fov": 47.13
+  },
+  "med_px": 48.1,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 21.1,
+  "frame": "BARRA_BYPAS_CHAURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   1143.172248,
+   -559.283806,
+   960.0,
+   27.476425,
+   23.742037,
+   10843.002842,
+   0.393553,
+   0.340064,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.85818,
+   "pitch": 0.210461,
+   "h": 9.0,
+   "fx": 2200.977829,
+   "fy": 2200.977829,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.427605,
+   "pole_lng": 80.306416
+  },
+  "vlm_verdict": "marginal"
+ },
+ "BARRA BYPAS CHAURAHA _BOX2": {
+  "site": "BARRA BYPAS CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 229.67,
+   "pitch": 16.82,
+   "fov": 77.65
+  },
+  "med_px": 33.5,
+  "snapped": 4,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 186.6,
+  "frame": "BARRA_BYPAS_CHAURAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -565.458706,
+   120.843972,
+   960.0,
+   -50.280889,
+   -42.682612,
+   4486.243003,
+   -0.280229,
+   -0.237882,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.008544,
+   "pitch": 0.293544,
+   "h": 9.0,
+   "fx": 1192.855888,
+   "fy": 1192.855888,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.427605,
+   "pole_lng": 80.306416
+  },
+  "vlm_verdict": "marginal"
+ },
+ "BARRA BYPAS CHAURAHA _Box4": {
+  "site": "BARRA BYPAS CHAURAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 31.35,
+   "pitch": 17.02,
+   "fov": 76.79
+  },
+  "med_px": 57.4,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 298.7,
+  "frame": "BARRA_BYPAS_CHAURAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   574.016756,
+   58.378457,
+   960.0,
+   31.955998,
+   52.459497,
+   4497.44257,
+   0.188844,
+   0.31001,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.547124,
+   "pitch": 0.297036,
+   "h": 9.0,
+   "fx": 1211.340569,
+   "fy": 1211.340569,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.427605,
+   "pole_lng": 80.306416
+  },
+  "vlm_verdict": "bad"
+ },
+ "BHAIRO GHAT (KHALASI LINE) _BOX2": {
+  "site": "BHAIRO GHAT (KHALASI LINE)",
+  "grade": "needs_operator",
+  "reason": "no frame"
+ },
+ "BHAIRO GHAT (KHALASI LINE) _Box4": {
+  "site": "BHAIRO GHAT (KHALASI LINE)",
+  "grade": "needs_operator",
+  "reason": "no frame"
+ },
+ "CHANDRIKA DEVI MANDIR_BOX1": {
+  "site": "CHANDRIKA DEVI MANDIR",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "CHANDRIKA DEVI MANDIR_BOX2": {
+  "site": "CHANDRIKA DEVI MANDIR",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 2.58,
+   "pitch": 37.97,
+   "fov": 114.98
+  },
+  "med_px": 424.9,
+  "snapped": 1,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 29.8,
+  "frame": "CHANDRIKA_DEVI_MANDIR_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   80.670513,
+   91.095234,
+   960.0,
+   0.277243,
+   6.161994,
+   1323.966873,
+   0.004431,
+   0.098472,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.044962,
+   "pitch": 0.662659,
+   "h": 13.0,
+   "fx": 611.788104,
+   "fy": 611.788104,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.46252,
+   "pole_lng": 80.33418
+  }
+ },
+ "COLONEL GANJ TIRAHA _BOX1": {
+  "site": "COLONEL GANJ TIRAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 100.65,
+   "pitch": 19.83,
+   "fov": 84.73
+  },
+  "med_px": 6.4,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 339.8,
+  "frame": "COLONEL_GANJ_TIRAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   227.032024,
+   -393.579458,
+   960.0,
+   48.615777,
+   -9.142785,
+   3459.595307,
+   0.302881,
+   -0.05696,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.756687,
+   "pitch": 0.346022,
+   "h": 9.0,
+   "fx": 1052.593897,
+   "fy": 1052.593897,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.477667,
+   "pole_lng": 80.335778
+  },
+  "vlm_verdict": "bad"
+ },
+ "COLONEL GANJ TIRAHA _Box4": {
+  "site": "COLONEL GANJ TIRAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 103.04,
+   "pitch": 19.33,
+   "fov": 91.19
+  },
+  "med_px": 30.2,
+  "snapped": 4,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 123.0,
+  "frame": "COLONEL_GANJ_TIRAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   112.531845,
+   -188.087492,
+   960.0,
+   32.438084,
+   -7.51247,
+   3221.144537,
+   0.154319,
+   -0.035739,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.798378,
+   "pitch": 0.337319,
+   "h": 18.0,
+   "fx": 940.338284,
+   "fy": 940.338284,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.477667,
+   "pole_lng": 80.335778
+  },
+  "vlm_verdict": "good"
+ },
+ "DAV COLLEGE_BOX2": {
+  "site": "DAV COLLEGE",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 266.46,
+   "pitch": 17.82,
+   "fov": 75.0
+  },
+  "med_px": 487.4,
+  "snapped": 0,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 256.5,
+  "frame": "DAV_COLLEGE_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -359.232276,
+   432.942037,
+   960.0,
+   -47.56527,
+   -2.938642,
+   4432.29978,
+   -0.345021,
+   -0.021316,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.650686,
+   "pitch": 0.310998,
+   "h": 9.0,
+   "fx": 1251.096358,
+   "fy": 1251.096358,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.480508,
+   "pole_lng": 80.348274
+  }
+ },
+ "DBS TIRAHA_BOX1": {
+  "site": "DBS TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 98.15,
+   "pitch": 28.13,
+   "fov": 63.77
+  },
+  "med_px": 69.2,
+  "snapped": 3,
+  "n_gcp": 4,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 88.8,
+  "frame": "DBS_TIRAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   101.055991,
+   -268.850748,
+   960.0,
+   -40.576356,
+   5.811853,
+   3426.943875,
+   0.142457,
+   -0.020404,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.713061,
+   "pitch": 0.490881,
+   "h": 13.0,
+   "fx": 1543.12864,
+   "fy": 1543.12864,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.452505,
+   "pole_lng": 80.309542
+  },
+  "vlm_verdict": "marginal"
+ },
+ "DBS TIRAHA_Box4": {
+  "site": "DBS TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 296.94,
+   "pitch": 22.97,
+   "fov": 78.95
+  },
+  "med_px": 43.3,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 272.4,
+  "frame": "DBS_TIRAHA_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -51.258142,
+   283.813483,
+   960.0,
+   -7.451864,
+   3.786408,
+   3290.670578,
+   -0.161831,
+   0.082229,
+   1.0
+  ],
+  "pose": {
+   "yaw": 5.182508,
+   "pitch": 0.400823,
+   "h": 13.0,
+   "fx": 1165.63348,
+   "fy": 1165.63348,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.452505,
+   "pole_lng": 80.309542
+  },
+  "vlm_verdict": "marginal"
+ },
+ "DEEP TAKIES TIRAHA_BOX1": {
+  "site": "DEEP TAKIES TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 124.26,
+   "pitch": 14.56,
+   "fov": 115.0
+  },
+  "med_px": 12.3,
+  "snapped": 5,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 5.8,
+  "frame": "DEEP_TAKIES_TIRAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   187.198845,
+   -454.551709,
+   960.0,
+   134.727857,
+   -91.774713,
+   2894.416823,
+   0.353504,
+   -0.240802,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.168783,
+   "pitch": 0.254154,
+   "h": 9.0,
+   "fx": 611.60953,
+   "fy": 611.60953,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.4415,
+   "pole_lng": 80.308944
+  },
+  "vlm_verdict": "marginal"
+ },
+ "DEEP TAKIES TIRAHA_Box4": {
+  "site": "DEEP TAKIES TIRAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 140.85,
+   "pitch": 14.33,
+   "fov": 97.73
+  },
+  "med_px": 5.6,
+  "snapped": 5,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 183.1,
+  "frame": "DEEP_TAKIES_TIRAHA_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -28.276711,
+   -561.489591,
+   960.0,
+   89.478862,
+   -109.907319,
+   3822.446072,
+   0.274626,
+   -0.337324,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.458295,
+   "pitch": 0.250092,
+   "h": 9.0,
+   "fx": 838.468836,
+   "fy": 838.468836,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.4415,
+   "pole_lng": 80.308944
+  },
+  "vlm_verdict": "good"
+ },
+ "EIDGAH CHAURAHA _BOX1": {
+  "site": "EIDGAH CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 55.59,
+   "pitch": 8.0,
+   "fov": 97.95
+  },
+  "med_px": 54.4,
+  "snapped": 4,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 104.8,
+  "frame": "EIDGAH_CHAURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   1002.93532,
+   -121.174889,
+   960.0,
+   275.640769,
+   188.81436,
+   6482.407818,
+   0.652221,
+   0.446772,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.970208,
+   "pitch": 0.139631,
+   "h": 9.0,
+   "fx": 835.181204,
+   "fy": 835.181204,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.475722,
+   "pole_lng": 80.326444
+  },
+  "vlm_verdict": "marginal"
+ },
+ "EIDGAH CHAURAHA _BOX2": {
+  "site": "EIDGAH CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 256.52,
+   "pitch": 12.73,
+   "fov": 95.35
+  },
+  "med_px": 0.0,
+  "snapped": 5,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 287.5,
+  "frame": "EIDGAH_CHAURAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -280.875719,
+   159.256969,
+   960.0,
+   -81.863593,
+   -19.6263,
+   4408.765225,
+   -0.239066,
+   -0.057315,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.477086,
+   "pitch": 0.222249,
+   "h": 18.0,
+   "fx": 874.271012,
+   "fy": 874.271012,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.475722,
+   "pole_lng": 80.326444
+  },
+  "vlm_verdict": "marginal"
+ },
+ "EIDGAH CHAURAHA _Box4": {
+  "site": "EIDGAH CHAURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 13.75,
+   "pitch": 8.0,
+   "fov": 114.48
+  },
+  "med_px": 124.2,
+  "snapped": 4,
+  "n_gcp": 6,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 15.8,
+  "frame": "EIDGAH_CHAURAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   456.435969,
+   429.160486,
+   960.0,
+   58.947066,
+   240.889096,
+   4934.30053,
+   0.130076,
+   0.531558,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.23999,
+   "pitch": 0.13965,
+   "h": 13.0,
+   "fx": 617.68464,
+   "fy": 617.68464,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.475722,
+   "pole_lng": 80.326444
+  },
+  "vlm_verdict": "good"
+ },
+ "GANGA BARRAGE ITMS Pole  BOX2": {
+  "site": "GANGA BARRAGE ITMS Pole",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 323.88,
+   "pitch": 15.74,
+   "fov": 93.03
+  },
+  "med_px": 29.1,
+  "snapped": 4,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 20.4,
+  "frame": "GANGA_BARRAGE_ITMS_Pole__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   78.176715,
+   525.659953,
+   960.0,
+   -65.884663,
+   90.293216,
+   3771.152441,
+   -0.232432,
+   0.318542,
+   1.0
+  ],
+  "pose": {
+   "yaw": 5.65282,
+   "pitch": 0.274653,
+   "h": 9.0,
+   "fx": 910.454621,
+   "fy": 910.454621,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.502487,
+   "pole_lng": 80.318637
+  },
+  "vlm_verdict": "marginal"
+ },
+ "GAUSHALA PRATHAM_BOX1": {
+  "site": "GAUSHALA PRATHAM",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "GAUSHALA PRATHAM_BOX2": {
+  "site": "GAUSHALA PRATHAM",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 249.38,
+   "pitch": 15.38,
+   "fov": 92.91
+  },
+  "med_px": 35.5,
+  "snapped": 4,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 222.4,
+  "frame": "GAUSHALA_PRATHAM_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -497.620083,
+   221.225391,
+   960.0,
+   -109.289705,
+   -41.124189,
+   3857.538726,
+   -0.378105,
+   -0.142276,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.352491,
+   "pitch": 0.2684,
+   "h": 9.0,
+   "fx": 912.442213,
+   "fy": 912.442213,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.462329,
+   "pole_lng": 80.351735
+  },
+  "vlm_verdict": "marginal"
+ },
+ "GAUSHALA PRATHAM_Box4": {
+  "site": "GAUSHALA PRATHAM",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 103.21,
+   "pitch": 9.4,
+   "fov": 114.27
+  },
+  "med_px": 1.2,
+  "snapped": 5,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 222.4,
+  "frame": "GAUSHALA_PRATHAM_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   367.344444,
+   -386.189344,
+   960.0,
+   197.725127,
+   -46.420971,
+   4285.068139,
+   0.452173,
+   -0.106159,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.801395,
+   "pitch": 0.164126,
+   "h": 13.0,
+   "fx": 620.242344,
+   "fy": 620.242344,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.462329,
+   "pole_lng": 80.351735
+  },
+  "vlm_verdict": "marginal"
+ },
+ "GOL CHAURAHA _BOX2": {
+  "site": "GOL CHAURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 355.79,
+   "pitch": 11.95,
+   "fov": 87.96
+  },
+  "med_px": 18.6,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 84.6,
+  "frame": "GOL_CHAURAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   495.587625,
+   542.022941,
+   960.0,
+   -12.70793,
+   172.583376,
+   5242.383773,
+   -0.038566,
+   0.523755,
+   1.0
+  ],
+  "pose": {
+   "yaw": 6.209684,
+   "pitch": 0.208496,
+   "h": 9.0,
+   "fx": 994.885557,
+   "fy": 994.885557,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.479621,
+   "pole_lng": 80.305905
+  },
+  "vlm_verdict": "good"
+ },
+ "GREEN PARK CHAURAHA_BOX1": {
+  "site": "GREEN PARK CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 36.78,
+   "pitch": 12.14,
+   "fov": 71.81
+  },
+  "med_px": 13.5,
+  "snapped": 7,
+  "n_gcp": 8,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 28.4,
+  "frame": "GREEN_PARK_CHAURAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   858.194802,
+   -22.20349,
+   960.0,
+   78.840906,
+   105.480325,
+   6705.264021,
+   0.309328,
+   0.413847,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.641865,
+   "pitch": 0.211824,
+   "h": 9.0,
+   "fx": 1325.841098,
+   "fy": 1325.841098,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.427472,
+   "pole_lng": 80.299717
+  },
+  "vlm_verdict": "marginal"
+ },
+ "GREEN PARK CHAURAHA_Box4": {
+  "site": "GREEN PARK CHAURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 51.09,
+   "pitch": 8.0,
+   "fov": 101.72
+  },
+  "med_px": 39.5,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 28.4,
+  "frame": "GREEN_PARK_CHAURAHA_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   982.384186,
+   -8.623611,
+   960.0,
+   264.632718,
+   213.636347,
+   6099.509263,
+   0.615155,
+   0.49661,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.891624,
+   "pitch": 0.139627,
+   "h": 9.0,
+   "fx": 781.341873,
+   "fy": 781.341873,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.427472,
+   "pole_lng": 80.299717
+  }
+ },
+ "GUMTI NO.5 CHAURAHA _Box4": {
+  "site": "GUMTI NO.5 CHAURAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 63.98,
+   "pitch": 32.74,
+   "fov": 75.0
+  },
+  "med_px": 609.4,
+  "snapped": 0,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 136.7,
+  "frame": "GUMTI_NO.5_CHAURAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   130.937771,
+   -79.113593,
+   960.0,
+   -20.524002,
+   -10.01853,
+   2486.14989,
+   0.077661,
+   0.037909,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.116684,
+   "pitch": 0.571337,
+   "h": 18.0,
+   "fx": 1251.096358,
+   "fy": 1251.096358,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.46911,
+   "pole_lng": 80.316914
+  }
+ },
+ "GUTAIYA CROSSING TIRAHA _BOX2": {
+  "site": "GUTAIYA CROSSING TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 133.51,
+   "pitch": 33.54,
+   "fov": 73.65
+  },
+  "med_px": 34.2,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 128.3,
+  "frame": "GUTAIYA_CROSSING_TIRAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -30.394427,
+   -148.871645,
+   960.0,
+   -18.838162,
+   17.881588,
+   2473.803917,
+   0.060777,
+   -0.057691,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.33015,
+   "pitch": 0.585436,
+   "h": 18.0,
+   "fx": 1282.046147,
+   "fy": 1282.046147,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.482183,
+   "pole_lng": 80.301194
+  },
+  "vlm_verdict": "marginal"
+ },
+ "GUTAIYA CROSSING TIRAHA _Box4": {
+  "site": "GUTAIYA CROSSING TIRAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 120.3,
+   "pitch": 14.9,
+   "fov": 83.69
+  },
+  "med_px": 104.5,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 128.3,
+  "frame": "GUTAIYA_CROSSING_TIRAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   112.385172,
+   -602.028437,
+   960.0,
+   91.79524,
+   -53.637823,
+   4567.65189,
+   0.360438,
+   -0.210611,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.099607,
+   "pitch": 0.260129,
+   "h": 9.0,
+   "fx": 1071.999381,
+   "fy": 1071.999381,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.482183,
+   "pole_lng": 80.301194
+  },
+  "vlm_verdict": "good"
+ },
+ "HALIM COLLEGE CHAURAHA _BOX1": {
+  "site": "HALIM COLLEGE CHAURAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 300.41,
+   "pitch": 14.38,
+   "fov": 114.99
+  },
+  "med_px": 207.5,
+  "snapped": 1,
+  "n_gcp": 4,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 33.3,
+  "frame": "HALIM_COLLEGE_CHAURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -220.268461,
+   446.486565,
+   960.0,
+   -143.175377,
+   84.018202,
+   2925.212361,
+   -0.373688,
+   0.219288,
+   1.0
+  ],
+  "pose": {
+   "yaw": 5.243061,
+   "pitch": 0.251033,
+   "h": 9.0,
+   "fx": 611.670828,
+   "fy": 611.670828,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.465886,
+   "pole_lng": 80.336454
+  }
+ },
+ "HALLET HOSPITAL GATE TIRAHA_BOX1": {
+  "site": "HALLET HOSPITAL GATE TIRAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 1.57,
+   "pitch": 15.8,
+   "fov": 78.05
+  },
+  "med_px": 12.0,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 87.6,
+  "frame": "HALLET_HOSPITAL_GATE_TIRAHA_BOX1.jpg",
+  "frame_wh": [
+   2048,
+   1536
+  ],
+  "H_ground_to_px": [
+   526.308374,
+   387.666511,
+   1024.0,
+   4.423538,
+   161.032314,
+   5231.815062,
+   0.010779,
+   0.392403,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.027463,
+   "pitch": 0.275833,
+   "h": 9.0,
+   "fx": 1263.476865,
+   "fy": 1263.476865,
+   "cx": 1024.0,
+   "cy": 768.0,
+   "pole_lat": 26.475275,
+   "pole_lng": 80.312061
+  },
+  "vlm_verdict": "good"
+ },
+ "HALLET HOSPITAL GATE TIRAHA_Box4": {
+  "site": "HALLET HOSPITAL GATE TIRAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 0.57,
+   "pitch": 13.21,
+   "fov": 85.02
+  },
+  "med_px": 62.1,
+  "snapped": 7,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 2.1,
+  "frame": "HALLET_HOSPITAL_GATE_TIRAHA_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   256.801811,
+   224.643378,
+   960.0,
+   0.68886,
+   69.599701,
+   5000.901497,
+   0.002342,
+   0.236628,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.009897,
+   "pitch": 0.230593,
+   "h": 18.0,
+   "fx": 1047.280118,
+   "fy": 1047.280118,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.475275,
+   "pole_lng": 80.312061
+  },
+  "vlm_verdict": "good"
+ },
+ "HARSH NAGAR TIRAHA_BOX1": {
+  "site": "HARSH NAGAR TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 8.75,
+   "pitch": 24.39,
+   "fov": 68.73
+  },
+  "med_px": 34.4,
+  "snapped": 5,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 112.0,
+  "frame": "HARSH_NAGAR_TIRAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   283.227155,
+   121.195691,
+   960.0,
+   -2.49287,
+   -16.205111,
+   3636.1384,
+   0.025792,
+   0.167663,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.152636,
+   "pitch": 0.425729,
+   "h": 13.0,
+   "fx": 1403.982134,
+   "fy": 1403.982134,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.476167,
+   "pole_lng": 80.324944
+  },
+  "vlm_verdict": "marginal"
+ },
+ "HARVANSH RAI CHOWK_Box4": {
+  "site": "HARVANSH RAI CHOWK",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 173.75,
+   "pitch": 8.02,
+   "fov": 74.21
+  },
+  "med_px": 25.5,
+  "snapped": 5,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 322.1,
+  "frame": "HARVANSH_RAI_CHOWK_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -922.387564,
+   -862.608183,
+   960.0,
+   30.991654,
+   -283.204242,
+   9547.805578,
+   0.085797,
+   -0.784017,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.032594,
+   "pitch": 0.139958,
+   "h": 9.0,
+   "fx": 1269.013511,
+   "fy": 1269.013511,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.464306,
+   "pole_lng": 80.307917
+  },
+  "vlm_verdict": "bad"
+ },
+ "IIT GATE TIRAHA _BOX1": {
+  "site": "IIT GATE TIRAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 298.05,
+   "pitch": 8.04,
+   "fov": 94.24
+  },
+  "med_px": 46.7,
+  "snapped": 3,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 262.7,
+  "frame": "IIT_GATE_TIRAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -333.188445,
+   979.576742,
+   960.0,
+   -287.255669,
+   153.089085,
+   6847.261568,
+   -0.693817,
+   0.36976,
+   1.0
+  ],
+  "pose": {
+   "yaw": 5.202037,
+   "pitch": 0.140398,
+   "h": 9.0,
+   "fx": 891.389038,
+   "fy": 891.389038,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.510842,
+   "pole_lng": 80.247086
+  },
+  "vlm_verdict": "good"
+ },
+ "IIT GATE TIRAHA _BOX2": {
+  "site": "IIT GATE TIRAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 280.89,
+   "pitch": 16.8,
+   "fov": 75.78
+  },
+  "med_px": 12.9,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 262.7,
+  "frame": "IIT_GATE_TIRAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -178.144969,
+   368.52448,
+   960.0,
+   -41.893602,
+   8.057122,
+   4625.019328,
+   -0.250144,
+   0.048109,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.902392,
+   "pitch": 0.293273,
+   "h": 13.0,
+   "fx": 1233.596651,
+   "fy": 1233.596651,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.510842,
+   "pole_lng": 80.247086
+  },
+  "vlm_verdict": "good"
+ },
+ "IIT GATE TIRAHA _Box4": {
+  "site": "IIT GATE TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 265.69,
+   "pitch": 24.5,
+   "fov": 80.66
+  },
+  "med_px": 77.5,
+  "snapped": 6,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 318.5,
+  "frame": "IIT_GATE_TIRAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -128.11474,
+   142.283045,
+   960.0,
+   -3.014337,
+   -0.22728,
+   3021.765188,
+   -0.121587,
+   -0.009168,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.637132,
+   "pitch": 0.427525,
+   "h": 18.0,
+   "fx": 1130.763459,
+   "fy": 1130.763459,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.510842,
+   "pole_lng": 80.247086
+  },
+  "vlm_verdict": "marginal"
+ },
+ "IMA TIRAHA _Box4": {
+  "site": "IMA TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 178.09,
+   "pitch": 12.0,
+   "fov": 86.27
+  },
+  "med_px": 49.7,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 106.9,
+  "frame": "IMA_TIRAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -530.523678,
+   -519.835314,
+   960.0,
+   5.621648,
+   -168.345828,
+   5360.51014,
+   0.017447,
+   -0.522458,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.108212,
+   "pitch": 0.209435,
+   "h": 9.0,
+   "fx": 1024.605832,
+   "fy": 1024.605832,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.472905,
+   "pole_lng": 80.346855
+  },
+  "vlm_verdict": "marginal"
+ },
+ "KABADI CHAURAHA_Box4": {
+  "site": "KABADI CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 248.56,
+   "pitch": 13.26,
+   "fov": 89.89
+  },
+  "med_px": 10.8,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 264.1,
+  "frame": "KABADI_CHAURAHA_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -409.743571,
+   185.737949,
+   960.0,
+   -95.265328,
+   -37.415495,
+   4622.9625,
+   -0.303944,
+   -0.119374,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.338148,
+   "pitch": 0.231348,
+   "h": 13.0,
+   "fx": 961.807647,
+   "fy": 961.807647,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.464519,
+   "pole_lng": 80.311614
+  },
+  "vlm_verdict": "marginal"
+ },
+ "KALYANPUR CROSSING_BOX2": {
+  "site": "KALYANPUR CROSSING",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 187.04,
+   "pitch": 8.86,
+   "fov": 83.3
+  },
+  "med_px": 66.2,
+  "snapped": 6,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 321.0,
+  "frame": "KALYANPUR_CROSSING_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -428.542349,
+   -291.965295,
+   960.0,
+   -16.250882,
+   -131.572743,
+   7467.790362,
+   -0.043707,
+   -0.353868,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.264483,
+   "pitch": 0.154568,
+   "h": 18.0,
+   "fx": 1079.427299,
+   "fy": 1079.427299,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.50159,
+   "pole_lng": 80.25456
+  },
+  "vlm_verdict": "bad"
+ },
+ "KALYANPUR CROSSING_Box4": {
+  "site": "KALYANPUR CROSSING",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 120.56,
+   "pitch": 8.13,
+   "fov": 115.0
+  },
+  "med_px": 207.6,
+  "snapped": 1,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 132.7,
+  "frame": "KALYANPUR_CROSSING_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   398.5291,
+   -793.144434,
+   960.0,
+   303.031955,
+   -178.914319,
+   4819.847181,
+   0.669537,
+   -0.395304,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.104138,
+   "pitch": 0.141943,
+   "h": 9.0,
+   "fx": 611.605638,
+   "fy": 611.605638,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.50159,
+   "pole_lng": 80.25456
+  },
+  "vlm_verdict": "marginal"
+ },
+ "KARGIL PARK _BOX1": {
+  "site": "KARGIL PARK",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 119.72,
+   "pitch": 14.64,
+   "fov": 61.18
+  },
+  "med_px": 66.4,
+  "snapped": 3,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 273.6,
+  "frame": "KARGIL_PARK__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   0.720835,
+   -822.466771,
+   960.0,
+   42.768994,
+   -24.411779,
+   6756.871901,
+   0.36941,
+   -0.210853,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.089455,
+   "pitch": 0.255513,
+   "h": 9.0,
+   "fx": 1623.989765,
+   "fy": 1623.989765,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.476258,
+   "pole_lng": 80.316988
+  },
+  "vlm_verdict": "marginal"
+ },
+ "KARGIL PARK _BOX2": {
+  "site": "KARGIL PARK",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "KARGIL PARK _Box4": {
+  "site": "KARGIL PARK",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 151.63,
+   "pitch": 8.5,
+   "fov": 79.94
+  },
+  "med_px": 29.3,
+  "snapped": 3,
+  "n_gcp": 4,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 273.6,
+  "frame": "KARGIL_PARK__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -418.486349,
+   -1037.50884,
+   960.0,
+   130.387365,
+   -241.420735,
+   8206.139006,
+   0.35344,
+   -0.654416,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.646395,
+   "pitch": 0.148294,
+   "h": 9.0,
+   "fx": 1145.251209,
+   "fy": 1145.251209,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.476258,
+   "pole_lng": 80.316988
+  },
+  "vlm_verdict": "bad"
+ },
+ "KARSET CHAURAHA (PARADE CHAURAHA)_BOX1": {
+  "site": "KARSET CHAURAHA (PARADE CHAURAHA)",
+  "grade": "needs_operator",
+  "reason": "no frame"
+ },
+ "KARSET CHAURAHA (PARADE CHAURAHA)_BOX2": {
+  "site": "KARSET CHAURAHA (PARADE CHAURAHA)",
+  "grade": "needs_operator",
+  "reason": "no frame"
+ },
+ "KARSET CHAURAHA (PARADE CHAURAHA)_Box4": {
+  "site": "KARSET CHAURAHA (PARADE CHAURAHA)",
+  "grade": "needs_operator",
+  "reason": "no frame"
+ },
+ "KHOYA MANDI TIRAHA_BOX1": {
+  "site": "KHOYA MANDI TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 19.06,
+   "pitch": 16.91,
+   "fov": 99.41
+  },
+  "med_px": 37.3,
+  "snapped": 6,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 28.3,
+  "frame": "KHOYA_MANDI_TIRAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   408.384603,
+   230.010723,
+   960.0,
+   34.909291,
+   101.016833,
+   3216.71526,
+   0.119349,
+   0.34536,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.332731,
+   "pitch": 0.295196,
+   "h": 9.0,
+   "fx": 813.936982,
+   "fy": 813.936982,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.441128,
+   "pole_lng": 80.322792
+  },
+  "vlm_verdict": "marginal"
+ },
+ "KHOYA MANDI TIRAHA_BOX2": {
+  "site": "KHOYA MANDI TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 119.08,
+   "pitch": 11.55,
+   "fov": 87.51
+  },
+  "med_px": 120.7,
+  "snapped": 3,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 315.8,
+  "frame": "KHOYA_MANDI_TIRAHA_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   185.765795,
+   -740.203791,
+   960.0,
+   159.324635,
+   -88.621628,
+   5447.759061,
+   0.475324,
+   -0.264391,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.078412,
+   "pitch": 0.20151,
+   "h": 9.0,
+   "fx": 1002.571881,
+   "fy": 1002.571881,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.441128,
+   "pole_lng": 80.322792
+  },
+  "vlm_verdict": "marginal"
+ },
+ "KIDWAI NAGAR SIDE NO.1 CHAURAHA_BOX2": {
+  "site": "KIDWAI NAGAR SIDE NO.1 CHAURAHA",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "MARIYAMPUR CHAURAHA _BOX1": {
+  "site": "MARIYAMPUR CHAURAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 198.63,
+   "pitch": 17.82,
+   "fov": 75.0
+  },
+  "med_px": 511.9,
+  "snapped": 0,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 224.3,
+  "frame": "MARIYAMPUR_CHAURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -536.489608,
+   -169.308995,
+   960.0,
+   -15.226928,
+   -45.157848,
+   4432.29978,
+   -0.110451,
+   -0.327559,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.466813,
+   "pitch": 0.310998,
+   "h": 9.0,
+   "fx": 1251.096358,
+   "fy": 1251.096358,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.465389,
+   "pole_lng": 80.3065
+  }
+ },
+ "MERCHANT CHAMBER TIRAHA _BOX1": {
+  "site": "MERCHANT CHAMBER TIRAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 233.0,
+   "pitch": 32.58,
+   "fov": 51.79
+  },
+  "med_px": 174.0,
+  "snapped": 2,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 111.0,
+  "frame": "MERCHANT_CHAMBER_TIRAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -378.876959,
+   225.42162,
+   960.0,
+   100.50971,
+   75.746674,
+   3634.485799,
+   -0.138845,
+   -0.104637,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.066572,
+   "pitch": 0.568668,
+   "h": 9.0,
+   "fx": 1977.655964,
+   "fy": 1977.655964,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.482448,
+   "pole_lng": 80.34366
+  },
+  "vlm_verdict": "bad"
+ },
+ "MERCHANT CHAMBER TIRAHA _BOX2": {
+  "site": "MERCHANT CHAMBER TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 223.16,
+   "pitch": 8.01,
+   "fov": 92.93
+  },
+  "med_px": 67.4,
+  "snapped": 7,
+  "n_gcp": 8,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 200.1,
+  "frame": "MERCHANT_CHAMBER_TIRAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -1048.869774,
+   -55.494934,
+   960.0,
+   -222.276197,
+   -237.064573,
+   7020.806417,
+   -0.539991,
+   -0.575918,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.894807,
+   "pitch": 0.139822,
+   "h": 9.0,
+   "fx": 912.111051,
+   "fy": 912.111051,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.482448,
+   "pole_lng": 80.34366
+  },
+  "vlm_verdict": "marginal"
+ },
+ "MERCHANT CHAMBER TIRAHA _Box4": {
+  "site": "MERCHANT CHAMBER TIRAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 202.25,
+   "pitch": 8.0,
+   "fov": 115.0
+  },
+  "med_px": 69.3,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 200.1,
+  "frame": "MERCHANT_CHAMBER_TIRAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -739.222713,
+   -517.601117,
+   960.0,
+   -135.887582,
+   -332.226224,
+   4891.479221,
+   -0.299285,
+   -0.73171,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.529852,
+   "pitch": 0.139634,
+   "h": 9.0,
+   "fx": 611.595794,
+   "fy": 611.595794,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.482448,
+   "pole_lng": 80.34366
+  },
+  "vlm_verdict": "marginal"
+ },
+ "MOTI JHEEL CHAURAHA _BOX1": {
+  "site": "MOTI JHEEL CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 257.27,
+   "pitch": 11.37,
+   "fov": 55.51
+  },
+  "med_px": 36.9,
+  "snapped": 5,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 333.2,
+  "frame": "MOTI_JHEEL_CHAURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -743.65685,
+   885.828917,
+   960.0,
+   -93.222087,
+   -21.051527,
+   9609.248044,
+   -0.538793,
+   -0.121671,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.490293,
+   "pitch": 0.198508,
+   "h": 9.0,
+   "fx": 1824.343679,
+   "fy": 1824.343679,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.4668,
+   "pole_lng": 80.34748
+  },
+  "vlm_verdict": "marginal"
+ },
+ "MOTI JHEEL GATE CHAURAHA_BOX1": {
+  "site": "MOTI JHEEL GATE CHAURAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 285.93,
+   "pitch": 25.09,
+   "fov": 90.34
+  },
+  "med_px": 36.8,
+  "snapped": 3,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 178.6,
+  "frame": "MOTI_JHEEL_GATE_CHAURAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -75.213139,
+   151.494334,
+   960.0,
+   -10.623924,
+   3.032113,
+   2578.260932,
+   -0.114092,
+   0.032562,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.990402,
+   "pitch": 0.437917,
+   "h": 18.0,
+   "fx": 954.392071,
+   "fy": 954.392071,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.479118,
+   "pole_lng": 80.315267
+  },
+  "vlm_verdict": "bad"
+ },
+ "MOTI JHEEL GATE CHAURAHA_BOX2": {
+  "site": "MOTI JHEEL GATE CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 282.16,
+   "pitch": 8.93,
+   "fov": 91.6
+  },
+  "med_px": 27.6,
+  "snapped": 5,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 178.6,
+  "frame": "MOTI_JHEEL_GATE_CHAURAHA_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -522.816116,
+   796.280011,
+   960.0,
+   -271.869135,
+   58.589265,
+   6481.513135,
+   -0.691249,
+   0.148968,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.924648,
+   "pitch": 0.155858,
+   "h": 9.0,
+   "fx": 933.602582,
+   "fy": 933.602582,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.479118,
+   "pole_lng": 80.315267
+  },
+  "vlm_verdict": "marginal"
+ },
+ "NAND LAL CHAURAHA_BOX1": {
+  "site": "NAND LAL CHAURAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 60.74,
+   "pitch": 13.84,
+   "fov": 77.37
+  },
+  "med_px": 67.0,
+  "snapped": 4,
+  "n_gcp": 6,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 272.7,
+  "frame": "NAND_LAL_CHAURAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   650.116767,
+   -274.372146,
+   960.0,
+   96.317751,
+   53.953117,
+   5408.359551,
+   0.393605,
+   0.220481,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.060188,
+   "pitch": 0.241478,
+   "h": 9.0,
+   "fx": 1198.997709,
+   "fy": 1198.997709,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.447417,
+   "pole_lng": 80.309333
+  },
+  "vlm_verdict": "bad"
+ },
+ "NAND LAL CHAURAHA_BOX2": {
+  "site": "NAND LAL CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 48.96,
+   "pitch": 8.0,
+   "fov": 88.57
+  },
+  "med_px": 90.1,
+  "snapped": 4,
+  "n_gcp": 6,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 3.4,
+  "frame": "NAND_LAL_CHAURAHA_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   1088.414088,
+   -94.46475,
+   960.0,
+   239.532436,
+   208.484522,
+   7543.644403,
+   0.596347,
+   0.51905,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.854588,
+   "pitch": 0.139626,
+   "h": 9.0,
+   "fx": 984.298207,
+   "fy": 984.298207,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.447417,
+   "pole_lng": 80.309333
+  },
+  "vlm_verdict": "marginal"
+ },
+ "PAC MOD  CHAURAHA_BOX2": {
+  "site": "PAC MOD  CHAURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 57.82,
+   "pitch": 31.14,
+   "fov": 107.14
+  },
+  "med_px": 44.7,
+  "snapped": 7,
+  "n_gcp": 9,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 55.8,
+  "frame": "PAC_MOD_CHAURAHA_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   159.552796,
+   -24.103659,
+   960.0,
+   12.050802,
+   7.583259,
+   1712.466575,
+   0.107738,
+   0.067797,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.009129,
+   "pitch": 0.543569,
+   "h": 13.0,
+   "fx": 708.511446,
+   "fy": 708.511446,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.423283,
+   "pole_lng": 80.372333
+  },
+  "vlm_verdict": "good"
+ },
+ "PANKI MANDIR CCTV_Box4": {
+  "site": "PANKI MANDIR CCTV",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 10.38,
+   "pitch": 22.21,
+   "fov": 63.95
+  },
+  "med_px": 52.3,
+  "snapped": 4,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 261.9,
+  "frame": "PANKI_MANDIR_CCTV_Box4.jpg",
+  "frame_wh": [
+   2048,
+   1536
+  ],
+  "H_ground_to_px": [
+   363.158612,
+   129.626475,
+   1024.0,
+   3.343078,
+   18.243732,
+   4786.109953,
+   0.033965,
+   0.185352,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.181235,
+   "pitch": 0.387567,
+   "h": 13.0,
+   "fx": 1640.248665,
+   "fy": 1640.248665,
+   "cx": 1024.0,
+   "cy": 768.0,
+   "pole_lat": 26.472204,
+   "pole_lng": 80.303403
+  },
+  "vlm_verdict": "good"
+ },
+ "PASHUPATI NAGAR CHAURAHA_BOX1": {
+  "site": "PASHUPATI NAGAR CHAURAHA",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "PASHUPATI NAGAR CHAURAHA_BOX2": {
+  "site": "PASHUPATI NAGAR CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 157.76,
+   "pitch": 8.11,
+   "fov": 40.01
+  },
+  "med_px": 67.7,
+  "snapped": 5,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 142.3,
+  "frame": "PASHUPATI_NAGAR_CHAURAHA_BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -1639.706167,
+   -1479.330074,
+   960.0,
+   48.522224,
+   -118.687158,
+   19051.329996,
+   0.295176,
+   -0.72201,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.753502,
+   "pitch": 0.141495,
+   "h": 9.0,
+   "fx": 2636.881932,
+   "fy": 2636.881932,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.469393,
+   "pole_lng": 80.238033
+  },
+  "vlm_verdict": "marginal"
+ },
+ "POST-MARTAM HOUSE TIRAHA_BOX1": {
+  "site": "POST-MARTAM HOUSE TIRAHA",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 125.41,
+   "pitch": 11.83,
+   "fov": 82.18
+  },
+  "med_px": 224.4,
+  "snapped": 2,
+  "n_gcp": 6,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 71.8,
+  "frame": "POST-MARTAM_HOUSE_TIRAHA_BOX1.jpg",
+  "frame_wh": [
+   2048,
+   1536
+  ],
+  "H_ground_to_px": [
+   73.961667,
+   -833.434684,
+   1024.0,
+   225.68881,
+   -160.440803,
+   6374.18194,
+   0.432336,
+   -0.307345,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.188796,
+   "pitch": 0.206481,
+   "h": 9.0,
+   "fx": 1174.307318,
+   "fy": 1174.307318,
+   "cx": 1024.0,
+   "cy": 768.0,
+   "pole_lat": 26.370966,
+   "pole_lng": 79.945542
+  }
+ },
+ "POST-MARTAM HOUSE TIRAHA_BOX2": {
+  "site": "POST-MARTAM HOUSE TIRAHA",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "RAJEEV PETROL PUMP CHAURAHA_BOX1": {
+  "site": "RAJEEV PETROL PUMP CHAURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 179.46,
+   "pitch": 14.26,
+   "fov": 96.4
+  },
+  "med_px": 30.9,
+  "snapped": 4,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 324.2,
+  "frame": "RAJEEV_PETROL_PUMP_CHAURAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -383.057381,
+   -423.172194,
+   960.0,
+   1.324641,
+   -140.622932,
+   3915.839327,
+   0.004117,
+   -0.437007,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.132173,
+   "pitch": 0.248969,
+   "h": 9.0,
+   "fx": 858.28531,
+   "fy": 858.28531,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.487107,
+   "pole_lng": 80.322412
+  },
+  "vlm_verdict": "good"
+ },
+ "RAJEEV PETROL PUMP CHAURAHA_Box4": {
+  "site": "RAJEEV PETROL PUMP CHAURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 150.9,
+   "pitch": 8.05,
+   "fov": 115.0
+  },
+  "med_px": 63.9,
+  "snapped": 4,
+  "n_gcp": 6,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 138.4,
+  "frame": "RAJEEV_PETROL_PUMP_CHAURAHA_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -57.194592,
+   -894.991295,
+   960.0,
+   173.278404,
+   -311.298929,
+   4864.326815,
+   0.382091,
+   -0.686436,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.633673,
+   "pitch": 0.1405,
+   "h": 9.0,
+   "fx": 611.599445,
+   "fy": 611.599445,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.487107,
+   "pole_lng": 80.322412
+  },
+  "vlm_verdict": "good"
+ },
+ "RANI GHAT _BOX2": {
+  "site": "RANI GHAT",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 297.52,
+   "pitch": 8.0,
+   "fov": 100.79
+  },
+  "med_px": 150.1,
+  "snapped": 4,
+  "n_gcp": 8,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 264.9,
+  "frame": "RANI_GHAT__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -379.956777,
+   913.097184,
+   960.0,
+   -300.297146,
+   156.485226,
+   6191.920186,
+   -0.70106,
+   0.365323,
+   1.0
+  ],
+  "pose": {
+   "yaw": 5.192775,
+   "pitch": 0.139637,
+   "h": 9.0,
+   "fx": 794.38741,
+   "fy": 794.38741,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.491722,
+   "pole_lng": 80.324472
+  },
+  "vlm_verdict": "bad"
+ },
+ "RANI GHAT _Box4": {
+  "site": "RANI GHAT",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 176.42,
+   "pitch": 9.12,
+   "fov": 115.0
+  },
+  "med_px": 25.5,
+  "snapped": 8,
+  "n_gcp": 8,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 96.1,
+  "frame": "RANI_GHAT__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -386.414232,
+   -690.024304,
+   960.0,
+   19.112213,
+   -305.243996,
+   4350.237688,
+   0.043257,
+   -0.690864,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.079061,
+   "pitch": 0.159157,
+   "h": 9.0,
+   "fx": 611.599619,
+   "fy": 611.599619,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.491722,
+   "pole_lng": 80.324472
+  },
+  "vlm_verdict": "marginal"
+ },
+ "RAVE THREE MALL CHAURAHA _BOX1": {
+  "site": "RAVE THREE MALL CHAURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 228.42,
+   "pitch": 8.62,
+   "fov": 80.22
+  },
+  "med_px": 0.1,
+  "snapped": 3,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "medium",
+  "arm_bearing": 293.2,
+  "frame": "RAVE_THREE_MALL_CHAURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -1087.576446,
+   165.003733,
+   960.0,
+   -201.491049,
+   -178.782718,
+   8061.37087,
+   -0.548528,
+   -0.486709,
+   1.0
+  ],
+  "pose": {
+   "yaw": 3.986636,
+   "pitch": 0.150373,
+   "h": 9.0,
+   "fx": 1139.611302,
+   "fy": 1139.611302,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.490528,
+   "pole_lng": 80.327722
+  },
+  "vlm_verdict": "good"
+ },
+ "RAVE THREE MALL CHAURAHA _BOX2": {
+  "site": "RAVE THREE MALL CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 307.05,
+   "pitch": 8.02,
+   "fov": 114.93
+  },
+  "med_px": 84.7,
+  "snapped": 4,
+  "n_gcp": 6,
+  "kinds": "strict",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 293.2,
+  "frame": "RAVE_THREE_MALL_CHAURAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -310.292788,
+   845.047964,
+   960.0,
+   -285.445372,
+   215.454739,
+   4884.952448,
+   -0.629181,
+   0.474907,
+   1.0
+  ],
+  "pose": {
+   "yaw": 5.358956,
+   "pitch": 0.140029,
+   "h": 9.0,
+   "fx": 612.427573,
+   "fy": 612.427573,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.490528,
+   "pole_lng": 80.327722
+  },
+  "vlm_verdict": "marginal"
+ },
+ "SADBHAWANA CHAWKI CHAURAHA_BOX1": {
+  "site": "SADBHAWANA CHAWKI CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 108.43,
+   "pitch": 37.73,
+   "fov": 97.35
+  },
+  "med_px": 19.3,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 166.0,
+  "frame": "SADBHAWANA_CHAWKI_CHAURAHA_BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   41.158156,
+   -94.496471,
+   960.0,
+   -7.70619,
+   2.568718,
+   1630.938896,
+   0.068116,
+   -0.022705,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.892546,
+   "pitch": 0.658529,
+   "h": 18.0,
+   "fx": 844.114229,
+   "fy": 844.114229,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.472855,
+   "pole_lng": 80.344472
+  },
+  "vlm_verdict": "marginal"
+ },
+ "SADBHAWANA CHAWKI CHAURAHA_Box4": {
+  "site": "SADBHAWANA CHAWKI CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 110.18,
+   "pitch": 17.87,
+   "fov": 82.49
+  },
+  "med_px": 25.1,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 43.9,
+  "frame": "SADBHAWANA_CHAWKI_CHAURAHA_Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   173.747672,
+   -486.125698,
+   960.0,
+   60.433347,
+   -22.205298,
+   3935.176892,
+   0.323389,
+   -0.118824,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.922918,
+   "pitch": 0.311971,
+   "h": 9.0,
+   "fx": 1094.952648,
+   "fy": 1094.952648,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.472855,
+   "pole_lng": 80.344472
+  },
+  "vlm_verdict": "marginal"
+ },
+ "SAKET NAGAR  TIRAHA _BOX1": {
+  "site": "SAKET NAGAR  TIRAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 167.88,
+   "pitch": 8.0,
+   "fov": 82.84
+  },
+  "med_px": 9.6,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 151.5,
+  "frame": "SAKET_NAGAR_TIRAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -690.030078,
+   -924.409551,
+   960.0,
+   64.237295,
+   -299.200158,
+   8282.230109,
+   0.165956,
+   -0.772977,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.930106,
+   "pitch": 0.139627,
+   "h": 9.0,
+   "fx": 1088.107424,
+   "fy": 1088.107424,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.434058,
+   "pole_lng": 80.308537
+  },
+  "vlm_verdict": "good"
+ },
+ "SAKET NAGAR  TIRAHA _Box4": {
+  "site": "SAKET NAGAR  TIRAHA",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "SALES TAX CHAURAHA _Box4": {
+  "site": "SALES TAX CHAURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 53.29,
+   "pitch": 8.0,
+   "fov": 102.3
+  },
+  "med_px": 36.5,
+  "snapped": 5,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 110.1,
+  "frame": "SALES_TAX_CHAURAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   977.445592,
+   -41.192372,
+   960.0,
+   273.353756,
+   203.84007,
+   6041.904661,
+   0.633761,
+   0.472596,
+   1.0
+  ],
+  "pose": {
+   "yaw": 0.930052,
+   "pitch": 0.139631,
+   "h": 9.0,
+   "fx": 773.269463,
+   "fy": 773.269463,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.497261,
+   "pole_lng": 80.27884
+  },
+  "vlm_verdict": "good"
+ },
+ "SARSAIYA GHAT CHOURAHA _BOX1": {
+  "site": "SARSAIYA GHAT CHOURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 250.92,
+   "pitch": 8.03,
+   "fov": 105.82
+  },
+  "med_px": 119.9,
+  "snapped": 4,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "medium",
+  "arm_bearing": 212.1,
+  "frame": "SARSAIYA_GHAT_CHOURAHA__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -903.688293,
+   298.602168,
+   960.0,
+   -325.910668,
+   -112.720999,
+   5687.347322,
+   -0.744682,
+   -0.257559,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.379403,
+   "pitch": 0.140087,
+   "h": 9.0,
+   "fx": 725.828823,
+   "fy": 725.828823,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.479124,
+   "pole_lng": 80.358501
+  },
+  "vlm_verdict": "marginal"
+ },
+ "SARSAIYA GHAT CHOURAHA _BOX2": {
+  "site": "SARSAIYA GHAT CHOURAHA",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 263.98,
+   "pitch": 8.0,
+   "fov": 80.38
+  },
+  "med_px": 7.0,
+  "snapped": 4,
+  "n_gcp": 7,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 302.3,
+  "frame": "SARSAIYA_GHAT_CHOURAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -588.308084,
+   569.538781,
+   960.0,
+   -206.951142,
+   -21.8127,
+   8625.396131,
+   -0.544244,
+   -0.057363,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.607376,
+   "pitch": 0.139646,
+   "h": 13.0,
+   "fx": 1136.488984,
+   "fy": 1136.488984,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.479124,
+   "pole_lng": 80.358501
+  },
+  "vlm_verdict": "good"
+ },
+ "SHYAM NAGAR CHAURAHA _BOX1": {
+  "site": "SHYAM NAGAR CHAURAHA",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "SHYAM NAGAR CHAURAHA _BOX2": {
+  "site": "SHYAM NAGAR CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 283.16,
+   "pitch": 11.68,
+   "fov": 97.76
+  },
+  "med_px": 64.6,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 318.5,
+  "frame": "SHYAM_NAGAR_CHAURAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -397.778068,
+   565.447871,
+   960.0,
+   -191.99319,
+   44.89031,
+   4594.614347,
+   -0.523453,
+   0.12239,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.942075,
+   "pitch": 0.203821,
+   "h": 9.0,
+   "fx": 838.052669,
+   "fy": 838.052669,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.415083,
+   "pole_lng": 80.363667
+  },
+  "vlm_verdict": "marginal"
+ },
+ "SHYAM NAGAR CHAURAHA _Box4": {
+  "site": "SHYAM NAGAR CHAURAHA",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 362.95,
+   "pitch": 8.22,
+   "fov": 103.02
+  },
+  "med_px": 74.6,
+  "snapped": 3,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 222.2,
+  "frame": "SHYAM_NAGAR_CHAURAHA__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   630.093569,
+   706.611281,
+   960.0,
+   16.979274,
+   329.911448,
+   5821.607423,
+   0.039516,
+   0.767799,
+   1.0
+  ],
+  "pose": {
+   "yaw": 6.334606,
+   "pitch": 0.143529,
+   "h": 9.0,
+   "fx": 763.310858,
+   "fy": 763.310858,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.415083,
+   "pole_lng": 80.363667
+  },
+  "vlm_verdict": "marginal"
+ },
+ "TAAT MILL CHAURAHA ITMS Pole accidental  BOX1": {
+  "site": "TAAT MILL CHAURAHA ITMS Pole accidental",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 265.17,
+   "pitch": 37.33,
+   "fov": 72.39
+  },
+  "med_px": 33.1,
+  "snapped": 5,
+  "n_gcp": 6,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 31.8,
+  "frame": "TAAT_MILL_CHAURAHA_ITMS_Pole_accidental__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -79.806371,
+   113.859164,
+   960.0,
+   33.425264,
+   2.826299,
+   2260.048618,
+   -0.072584,
+   -0.006137,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.628034,
+   "pitch": 0.651563,
+   "h": 18.0,
+   "fx": 1311.836706,
+   "fy": 1311.836706,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.448472,
+   "pole_lng": 80.344085
+  },
+  "vlm_verdict": "marginal"
+ },
+ "TAFCO PARMAT CHAURAHA _Box4": {
+  "site": "TAFCO PARMAT CHAURAHA",
+  "grade": "needs_operator",
+  "reason": "too few usable GCPs"
+ },
+ "VANDE MATRAM _BOX1": {
+  "site": "VANDE MATRAM",
+  "grade": "auto_fit_ok",
+  "params": {
+   "yaw": 233.1,
+   "pitch": 8.0,
+   "fov": 101.66
+  },
+  "med_px": 39.6,
+  "snapped": 4,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 211.5,
+  "frame": "VANDE_MATRAM__BOX1.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -981.820058,
+   43.602249,
+   960.0,
+   -271.916594,
+   -204.156664,
+   6104.601805,
+   -0.632233,
+   -0.474684,
+   1.0
+  ],
+  "pose": {
+   "yaw": 4.068372,
+   "pitch": 0.139626,
+   "h": 9.0,
+   "fx": 782.053782,
+   "fy": 782.053782,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.417284,
+   "pole_lng": 80.322527
+  },
+  "vlm_verdict": "good"
+ },
+ "VANDE MATRAM _BOX2": {
+  "site": "VANDE MATRAM",
+  "grade": "needs_operator",
+  "params": {
+   "yaw": 312.78,
+   "pitch": 8.01,
+   "fov": 85.36
+  },
+  "med_px": 62.7,
+  "snapped": 3,
+  "n_gcp": 5,
+  "kinds": "pole_base+building_corner+other",
+  "pass": "rescue",
+  "match": "high",
+  "arm_bearing": 118.2,
+  "frame": "VANDE_MATRAM__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   7.335929,
+   1124.653,
+   960.0,
+   -228.23205,
+   211.168655,
+   7941.579031,
+   -0.579876,
+   0.536522,
+   1.0
+  ],
+  "pose": {
+   "yaw": 5.458973,
+   "pitch": 0.139729,
+   "h": 9.0,
+   "fx": 1040.999822,
+   "fy": 1040.999822,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.417284,
+   "pole_lng": 80.322527
+  },
+  "vlm_verdict": "bad"
+ },
+ "VANDE MATRAM _Box4": {
+  "site": "VANDE MATRAM",
+  "grade": "auto_fit_low_conf",
+  "params": {
+   "yaw": 109.38,
+   "pitch": 8.0,
+   "fov": 92.74
+  },
+  "med_px": 49.8,
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "high",
+  "arm_bearing": 118.2,
+  "frame": "VANDE_MATRAM__Box4.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   473.500642,
+   -941.108206,
+   960.0,
+   306.803776,
+   -107.926572,
+   7051.868555,
+   0.745794,
+   -0.262353,
+   1.0
+  ],
+  "pose": {
+   "yaw": 1.909054,
+   "pitch": 0.139627,
+   "h": 9.0,
+   "fx": 915.186611,
+   "fy": 915.186611,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.417284,
+   "pole_lng": 80.322527
+  },
+  "vlm_verdict": "marginal"
+ }
+}

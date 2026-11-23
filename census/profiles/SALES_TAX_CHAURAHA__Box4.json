@@ -1,121 +1,119 @@
 {
-  "scene_summary": "Daytime view of a T-junction off G.T. Road with a clear zebra crossing, a cycle rickshaw with two people mid-crossing, several parked cars on the far and right carriageway, and pedestrians near the junction.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Daytime view from G.T. Road of a curved T-junction with a clear zebra crossing, a cargo cycle-rickshaw and parked cars.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "t_junction",
+  "junction_arms_visible": 3,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "damaged",
+  "crosswalk_visible": true,
+  "crosswalk_condition": "clear",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "clear"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.62,
+  "usability_for_analytics": "good",
+  "issues": [
+   "cable_occlusion"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 392,
+   "y": 537,
+   "kind": "crosswalk_corner",
+   "desc": "near left corner of zebra crossing",
+   "confidence": "high"
   },
-  "road_geometry": {
-    "kind": "t_junction",
-    "junction_arms_visible": 3,
-    "lanes_main_carriageway": 2,
-    "divided": false,
-    "median_type": "none",
-    "service_lane_visible": true,
-    "footpath_visible": true,
-    "footpath_condition": "poor",
-    "crosswalk_visible": true,
-    "crosswalk_condition": "clear",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "clear"
+  {
+   "x": 1002,
+   "y": 600,
+   "kind": "crosswalk_corner",
+   "desc": "near right end of zebra crossing",
+   "confidence": "medium"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.62,
-    "usability_for_analytics": "good",
-    "issues": [
-      "cable_occlusion"
-    ]
+  {
+   "x": 612,
+   "y": 482,
+   "kind": "crosswalk_corner",
+   "desc": "far edge zebra stripe corner",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 404,
-      "y": 548,
-      "kind": "crosswalk_corner",
-      "desc": "near-left end of zebra crossing",
-      "confidence": "high"
-    },
-    {
-      "x": 629,
-      "y": 480,
-      "kind": "crosswalk_corner",
-      "desc": "far-left end of zebra at far kerb",
-      "confidence": "high"
-    },
-    {
-      "x": 984,
-      "y": 604,
-      "kind": "crosswalk_corner",
-      "desc": "right end of zebra beside cycle rickshaw",
-      "confidence": "medium"
-    },
-    {
-      "x": 1697,
-      "y": 690,
-      "kind": "pole_base",
-      "desc": "concrete base of sign pole on right shoulder",
-      "confidence": "high"
-    },
-    {
-      "x": 1403,
-      "y": 361,
-      "kind": "manhole",
-      "desc": "circular manhole cover on right carriageway",
-      "confidence": "medium"
-    },
-    {
-      "x": 1578,
-      "y": 512,
-      "kind": "kerb",
-      "desc": "kerb/road edge by parked white hatchback",
-      "confidence": "medium"
-    },
-    {
-      "x": 1862,
-      "y": 752,
-      "kind": "road_edge",
-      "desc": "right carriageway edge meeting unpaved shoulder",
-      "confidence": "medium"
-    },
-    {
-      "x": 238,
-      "y": 466,
-      "kind": "kerb",
-      "desc": "left kerb corner at start of fenced verge",
-      "confidence": "medium"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [],
-    "overlay_text_visible": "10-23-2026 Fri 11:28:27 | From G. T. Road"
+  {
+   "x": 1404,
+   "y": 361,
+   "kind": "manhole",
+   "desc": "circular manhole cover mid road",
+   "confidence": "high"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 6,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 0,
-      "cycle": 1,
-      "pedestrians": 3
-    },
-    "current_density": "free_flow",
-    "parked_vehicles_on_carriageway": true
+  {
+   "x": 1694,
+   "y": 674,
+   "kind": "pole_base",
+   "desc": "vertical sign pole concrete base",
+   "confidence": "high"
   },
-  "calibration_priority": "high",
-  "calibration_priority_reason": "Clear zebra crossing, pole base, manhole and kerb/road-edge points span the ground plane in good daylight.",
-  "_camera_id": "cmty6s9tg000ao3qajum3mvvw",
-  "_camera_name": "SALES TAX CHAURAHA _Box4",
-  "_lat": "26.497828",
-  "_lng": "80.279526",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "SALES_TAX_CHAURAHA__Box4.jpg",
-  "_captured_at": "2026-10-23T12:26:05+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 5599,
-    "prompt_tokens": 3498,
-    "total_tokens": 9097
+  {
+   "x": 1458,
+   "y": 512,
+   "kind": "kerb",
+   "desc": "right kerb where paving meets rubble",
+   "confidence": "medium"
+  },
+  {
+   "x": 1578,
+   "y": 205,
+   "kind": "road_edge",
+   "desc": "far kerb by parked beige car",
+   "confidence": "low"
+  },
+  {
+   "x": 506,
+   "y": 438,
+   "kind": "pole_base",
+   "desc": "yellow fence post base at kerb",
+   "confidence": "medium"
   }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:28:27 From G. T. Road"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 6,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 0,
+   "cycle": 1,
+   "pedestrians": 2
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "high",
+ "calibration_priority_reason": "clear zebra corners, manhole, pole base and kerbs give wide foreground-to-background spread",
+ "_camera_name": "SALES TAX CHAURAHA _Box4",
+ "_frame": "SALES_TAX_CHAURAHA__Box4.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4972611",
+ "_lng": "80.27883969999999",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: State GST Office (7.5km from centre)"
 }

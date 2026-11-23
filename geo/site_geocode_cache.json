@@ -1,0 +1,162 @@
+{
+ "BAKAR MANDI DHAL CHAURAHA": {
+  "provider": "google",
+  "name": "Bakar mandi Chauraha",
+  "address": "F8GM+323, Bakarmandi Rd, Bakarmandi, Colonelganj, Kanpur, Uttar Pradesh 208002, India",
+  "lat": 26.4751265,
+  "lng": 80.3325419,
+  "types": "historical_landmark,historical_place,point_of_interest,establishment"
+ },
+ "COCA COLA CHAURAHA": {
+  "provider": "google",
+  "name": "Cocacola Chauraha",
+  "address": "Cocacola Chauraha, Kanpur, Uttar Pradesh 208012, India",
+  "lat": 26.4721168,
+  "lng": 80.314521,
+  "types": "neighborhood,political"
+ },
+ "DAV COLLEGE": {
+  "provider": "google",
+  "name": "D. A. V. (Dayanand Anglo Vedic) College",
+  "address": "indian bank, 15/64, Green Park, Civil Lines, Kanpur, Uttar Pradesh 208001, India",
+  "lat": 26.480507700000004,
+  "lng": 80.3482737,
+  "types": "university,educational_institution,point_of_interest,establishment"
+ },
+ "GANGA BARRAGE ITMS Pole": {
+  "provider": "google",
+  "name": "Atal Ghat",
+  "address": "Ganga Barrage Rd, Kanpur, Katarijiyora Nawab Ganj, Uttar Pradesh 208002, India",
+  "lat": 26.5024868,
+  "lng": 80.318637,
+  "types": "tourist_attraction,park,point_of_interest,establishment"
+ },
+ "GAUSHALA PRATHAM": {
+  "provider": "google",
+  "name": "Kanpur Gaushala Society",
+  "address": "55/112, GAUSHALA BHAWAN, General Ganj, Kanpur, Uttar Pradesh 208001, India",
+  "lat": 26.4623295,
+  "lng": 80.35173549999999,
+  "types": "corporate_office,point_of_interest,establishment"
+ },
+ "GOL CHAURAHA": {
+  "provider": "google",
+  "name": "Gol Chauraha",
+  "address": "Gol Chauraha, Sarvodaya Nagar, Kanpur, Uttar Pradesh 208002, India",
+  "lat": 26.4796212,
+  "lng": 80.305905,
+  "types": "route"
+ },
+ "GREEN PARK CHAURAHA": {
+  "provider": "google",
+  "name": "Green Park",
+  "address": "C7GX+XVP, Vishwa Bank Colony, Barra World Bank, Barra, Kanpur, Uttar Pradesh 208027, India",
+  "lat": 26.4274724,
+  "lng": 80.299717,
+  "types": "park,point_of_interest,establishment"
+ },
+ "GUMTI NO.5 CHAURAHA": {
+  "provider": "google",
+  "name": "gumti no.5 chauraha",
+  "address": "120-409, 80 Feet Rd, Ashok Nagar, Harsh Nagar, Kanpur, Uttar Pradesh 208012, India",
+  "lat": 26.469109699999997,
+  "lng": 80.316914,
+  "types": "store,point_of_interest,establishment"
+ },
+ "GUTAIYA CROSSING TIRAHA": {
+  "provider": "google",
+  "name": "Rawatpur Crossing",
+  "address": "GSVM मेडिकल कॉलेज, Gutaiya, Rawat Pur, Kanpur, Uttar Pradesh 208002, India",
+  "lat": 26.482183,
+  "lng": 80.301194,
+  "types": "bus_stop,transit_stop,transit_station,point_of_interest,transportation_service,establishment"
+ },
+ "HALLET HOSPITAL GATE TIRAHA": {
+  "provider": "google",
+  "name": "Hallet Hospital Campus, New Buliding Block-C",
+  "address": "F8G6+8WG, Hallet Hospital Campus, Swaroop Nagar, Kanpur, Uttar Pradesh 208012, India",
+  "lat": 26.4752746,
+  "lng": 80.3120606,
+  "types": "health,point_of_interest,establishment"
+ },
+ "IMA TIRAHA": {
+  "provider": "google",
+  "name": "IMA Charitable Blood Bank",
+  "address": "Patkapur, Parade, Kanpur, Uttar Pradesh 208001, India",
+  "lat": 26.4732891,
+  "lng": 80.34706299999999,
+  "types": "health,point_of_interest,establishment"
+ },
+ "KARGIL PARK": {
+  "provider": "google",
+  "name": "Kaargil Park",
+  "address": "F8G8+GQ5, Colonelganj, Kanpur, Uttar Pradesh 208002, India",
+  "lat": 26.4762584,
+  "lng": 80.31698779999999,
+  "types": "park,point_of_interest,establishment"
+ },
+ "KIDWAI NAGAR SIDE NO.1 CHAURAHA": {
+  "provider": "google",
+  "name": "Side no-1 kidwai Nagar Kanpur",
+  "address": "48/4, Site No. 1, Juhi Kalan, Kidwai Nagar, Kanpur, Uttar Pradesh 208011, India",
+  "lat": 26.4352559,
+  "lng": 80.3269526,
+  "types": "hindu_temple,place_of_worship,point_of_interest,association_or_organization,establishment"
+ },
+ "MAHILA THANA TIRAHA": {
+  "provider": "google",
+  "name": "Mahila Thana",
+  "address": "near DM office, Akbarpur, Madarpur Tasadduk Ali, Uttar Pradesh 209101, India",
+  "lat": 26.3534041,
+  "lng": 79.9550944,
+  "types": "government_office,point_of_interest,establishment"
+ },
+ "POST-MARTAM HOUSE TIRAHA": {
+  "provider": "google",
+  "name": "Post Mortem House, Kanpur Dehat",
+  "address": "9WCW+96M, Unnamed Road, Akbarpur South, Akbarpur, Mustafabad, Uttar Pradesh 209101, India",
+  "lat": 26.370965599999998,
+  "lng": 79.94554169999999,
+  "types": "medical_center,hospital,health,service,point_of_interest,establishment"
+ },
+ "RAM BAGH CHAURAHA": {
+  "provider": "google",
+  "name": "chauraha",
+  "address": "Yateem khana, chauraha, 95/78, Yateem Khana Rd, Al Zahra, Ansari Nagar, chauraha, Kanpur, Uttar Pradesh 208001, India",
+  "lat": 26.4710651,
+  "lng": 80.3422427,
+  "types": "premise,street_address"
+ },
+ "SALES TAX CHAURAHA": {
+  "provider": "google",
+  "name": "State GST Office",
+  "address": "Off GT Road, Lakhanpur Rd, Lakhanpur, Khyora, Kanpur, Uttar Pradesh 208024, India",
+  "lat": 26.4972611,
+  "lng": 80.27883969999999,
+  "types": "point_of_interest,local_government_office,government_office,establishment"
+ },
+ "SARSAIYA GHAT CHOURAHA": {
+  "provider": "google",
+  "name": "Sarsaiya Ghat",
+  "address": "Kanpur, Uttar Pradesh 208001, India",
+  "lat": 26.479123899999998,
+  "lng": 80.3585006,
+  "types": "place_of_worship,point_of_interest,association_or_organization,establishment"
+ },
+ "SILVERTON TIRAHA": {
+  "provider": "google",
+  "name": "Silver India by HSM Jewels",
+  "address": "7/159A, Model Bakery lane, near Little Folks School, Khalasi Line, Swaroop Nagar, Kanpur, Uttar Pradesh 208002, India",
+  "lat": 26.485740699999997,
+  "lng": 80.3188521,
+  "types": "jewelry_store,gift_shop,manufacturer,service,point_of_interest,store,establishment"
+ },
+ "TAAT MILL CHAURAHA ITMS Pole accidental": {
+  "provider": "google",
+  "name": "Taat Mill Chauraha",
+  "address": "NH 25, Mirpur, Kanpur, Uttar Pradesh 208004, India",
+  "lat": 26.448471899999998,
+  "lng": 80.34408499999999,
+  "types": "bus_stop,transit_stop,transit_station,point_of_interest,transportation_service,establishment"
+ }
+}

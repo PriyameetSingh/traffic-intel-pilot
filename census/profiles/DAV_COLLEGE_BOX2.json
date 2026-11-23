@@ -1,125 +1,129 @@
 {
-  "scene_summary": "Daytime signalized urban street from MG College with parked SUV and scooters along an encroached footpath, moderate two-wheeler and pedestrian movement, and heavy overhead wire clutter plus foreground railing bars.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Signalised T-junction by MG College where a side approach waits at an amber signal while mixed traffic moves along the main road.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "haze"
+ },
+ "road_geometry": {
+  "kind": "t_junction",
+  "junction_arms_visible": 3,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": true,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.45,
+  "usability_for_analytics": "marginal",
+  "issues": [
+   "cable_occlusion",
+   "glare",
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 597,
+   "y": 870,
+   "kind": "pole_base",
+   "desc": "concrete utility pole base foreground",
+   "confidence": "high"
   },
-  "road_geometry": {
-    "kind": "mid_block",
-    "junction_arms_visible": 0,
-    "lanes_main_carriageway": 2,
-    "divided": false,
-    "median_type": "none",
-    "service_lane_visible": true,
-    "footpath_visible": true,
-    "footpath_condition": "encroached",
-    "crosswalk_visible": true,
-    "crosswalk_condition": "faded",
-    "traffic_signal_visible": true,
-    "road_markup_quality": "faded"
+  {
+   "x": 287,
+   "y": 812,
+   "kind": "pole_base",
+   "desc": "white pole base on left footpath",
+   "confidence": "high"
   },
-  "camera_view": {
-    "mount_height_hint": "building",
-    "tilt": "moderate",
-    "ground_plane_share": 0.5,
-    "usability_for_analytics": "marginal",
-    "issues": [
-      "cable_occlusion",
-      "glare",
-      "other"
-    ]
+  {
+   "x": 944,
+   "y": 740,
+   "kind": "pole_base",
+   "desc": "traffic signal pole base at junction",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 287,
-      "y": 838,
-      "kind": "pole_base",
-      "desc": "base of left foreground utility pole at footpath edge",
-      "confidence": "high"
-    },
-    {
-      "x": 599,
-      "y": 858,
-      "kind": "pole_base",
-      "desc": "base of central wire-laden utility pole",
-      "confidence": "high"
-    },
-    {
-      "x": 943,
-      "y": 742,
-      "kind": "pole_base",
-      "desc": "traffic signal pole base at road edge",
-      "confidence": "medium"
-    },
-    {
-      "x": 1245,
-      "y": 812,
-      "kind": "lane_marking_corner",
-      "desc": "corner of white edge line on carriageway",
-      "confidence": "medium"
-    },
-    {
-      "x": 1630,
-      "y": 700,
-      "kind": "crosswalk_corner",
-      "desc": "near corner of faded zebra crossing stripe",
-      "confidence": "medium"
-    },
-    {
-      "x": 1795,
-      "y": 535,
-      "kind": "kerb",
-      "desc": "right-side kerb and bollard line start",
-      "confidence": "low"
-    },
-    {
-      "x": 455,
-      "y": 705,
-      "kind": "road_edge",
-      "desc": "left kerb where footpath meets carriageway",
-      "confidence": "medium"
-    },
-    {
-      "x": 375,
-      "y": 560,
-      "kind": "building_corner",
-      "desc": "corner of red masonry boundary wall",
-      "confidence": "medium"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "billboard"
-    ],
-    "overlay_text_visible": "10-23-2026 Fri 11:26:18 ; From MG College"
+  {
+   "x": 905,
+   "y": 815,
+   "kind": "lane_marking_corner",
+   "desc": "near end of solid white stop line",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 2,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 8,
-      "cycle": 2,
-      "pedestrians": 7
-    },
-    "current_density": "moderate",
-    "parked_vehicles_on_carriageway": true
+  {
+   "x": 660,
+   "y": 798,
+   "kind": "kerb",
+   "desc": "left footpath kerb at road edge",
+   "confidence": "medium"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "several fixed poles, signal base, kerb and faded crosswalk span the frame, but foreground railing bars, wire clutter and glare reduce clean landmark visibility.",
-  "_camera_id": "cmty6ie9t002lo3fipp1dk3k7",
-  "_camera_name": "DAV COLLEGE_BOX2",
-  "_lat": "26.479927",
-  "_lng": "80.34959",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "DAV_COLLEGE_BOX2.jpg",
-  "_captured_at": "2026-10-23T11:38:08+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 4046,
-    "prompt_tokens": 3498,
-    "total_tokens": 7544
+  {
+   "x": 1090,
+   "y": 588,
+   "kind": "kerb",
+   "desc": "stone wall base meets carriageway",
+   "confidence": "medium"
+  },
+  {
+   "x": 1308,
+   "y": 662,
+   "kind": "lane_marking_corner",
+   "desc": "white edge line by white SUV",
+   "confidence": "medium"
+  },
+  {
+   "x": 1622,
+   "y": 704,
+   "kind": "lane_marking_corner",
+   "desc": "faded dashed marking far carriageway",
+   "confidence": "low"
+  },
+  {
+   "x": 1768,
+   "y": 548,
+   "kind": "other",
+   "desc": "nearest divider bollard base right",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "trees",
+   "billboard"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:26:18 From MG College"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 1,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 5,
+   "cycle": 2,
+   "pedestrians": 6
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "usable spread of pole bases, kerbs and faded line corners foreground-to-background, but heavy cable and foreground-railing occlusion plus haze reduce landmark reliability",
+ "_camera_name": "DAV COLLEGE_BOX2",
+ "_frame": "DAV_COLLEGE_BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.480507700000004",
+ "_lng": "80.3482737",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: D. A. V. (Dayanand Anglo Vedic) College (3.8km from centre)"
 }

@@ -1,0 +1,91 @@
+site,camera,from_label,geo_name,geo_provider,bearing_deg,dist_km,flag,usability,calib_priority
+ALLENGANJ,ALLENGANJ_BOX1,Rave 3,Rave 3,google,21.9,0.83,ok,good,high
+ALLENGANJ,ALLENGANJ_BOX2,Chunni ganj,Chunni Ganj,google,124.9,1.4,ok,marginal,medium
+ALLENGANJ,ALLENGANJ_Box4,Rajeev petrol pump,"Bharat Petroleum, Petrol Pump -Rajiv Motors Tilak Nagar",google,315.9,0.87,ok,good,medium
+ASHOK NAGAR CHAURAHA,ASHOK NAGAR CHAURAHA _BOX1,Lenin Park,Lenin Park,google,139.8,0.77,ok,marginal,medium
+ASHOK NAGAR CHAURAHA,ASHOK NAGAR CHAURAHA _BOX2,Gurudrawar Back,Gurudwara Sri Guru Teg Bahadur Ji,google,94.9,2.93,ok,marginal,medium
+BANNS MANDI CHAURAHA,BANNS MANDI CHAURAHA_BOX1,Moolganj,Mulganj,google,19.4,0.8,ok,marginal,medium
+BANNS MANDI CHAURAHA,BANNS MANDI CHAURAHA_BOX2,Hamraz MRKT(Back,New Hamraj Market,google,132.9,0.29,ok,good,high
+BARRA BYPAS CHAURAHA,BARRA BYPAS CHAURAHA _BOX1,Govind Nagar,Govind Nagar,google,7.0,2.42,ok,good,high
+BARRA BYPAS CHAURAHA,BARRA BYPAS CHAURAHA _BOX2,Khadepur,Khadepur Colony Lane,google,187.9,2.39,ok,good,high
+BARRA BYPAS CHAURAHA,BARRA BYPAS CHAURAHA _Box4,Etawa,Etawah,google,287.5,133.13,far_bearing_only,good,medium
+BHAIRO GHAT (KHALASI LINE),BHAIRO GHAT (KHALASI LINE) _BOX1,Khalasi Line,Khalasi Line,google,260.4,1.23,ok,marginal,medium
+BHAIRO GHAT (KHALASI LINE),BHAIRO GHAT (KHALASI LINE) _BOX2,Bhairo Ghat,Bhairav Ghat Kanpur,google,326.5,0.58,ok,marginal,medium
+BHAIRO GHAT (KHALASI LINE),BHAIRO GHAT (KHALASI LINE) _Box4,Tafco,Tannery & Footwear Corporation Of India Ltd.,google,197.4,7.36,far_bearing_only,marginal,medium
+BITHOOR ROAD TIRAHA (On VMSB Pole),BITHOOR ROAD TIRAHA (On VMSB Pole)_BOX1,Kalyanpur,Kalyanpur,google,324.6,1.06,ok,good,medium
+CHANDRIKA DEVI MANDIR,CHANDRIKA DEVI MANDIR_BOX1,Anwerganj,Anwarganj,google,221.3,0.79,ok,poor,low
+CHANDRIKA DEVI MANDIR,CHANDRIKA DEVI MANDIR_BOX2,Halim College,Halim Muslim PG College,google,30.4,0.35,ok,marginal,medium
+CHAWLA MARKET CHAURAHA,CHAWLA MARKET CHAURAHA _BOX2,Param Purwa,Param Purwa Juhi,google,91.0,1.61,ok,good,high
+COLONEL GANJ TIRAHA,COLONEL GANJ TIRAHA _BOX1,Gwaltoli,Gwaltoli,google,348.2,0.8,ok,marginal,medium
+COLONEL GANJ TIRAHA,COLONEL GANJ TIRAHA _BOX2,Bakarmandi,Bakarmandi,google,189.0,0.68,ok,marginal,high
+COLONEL GANJ TIRAHA,COLONEL GANJ TIRAHA _Box4,Lal Imli,Lal Imli Mill,google,97.7,0.33,ok,good,high
+DBS TIRAHA,DBS TIRAHA_BOX1,Colony,Colony Lane,google,109.3,9.64,far_bearing_only,marginal,medium
+DBS TIRAHA,DBS TIRAHA_BOX2,Chawala,"Dr.Gaurav Chawla- MBBS, MD – Medicine, DM – Gastroenterology",google,344.4,2.22,ok,poor,low
+DBS TIRAHA,DBS TIRAHA_Box4,DBS College,Dayanand Brajendra Swarup College,google,262.6,0.15,ok,marginal,medium
+DEEP TAKIES TIRAHA,DEEP TAKIES TIRAHA_BOX1,Nand Lal,R.LALA JUGAL KISHORE AND SONS JEWELLERS,google,6.3,0.54,ok,good,high
+DEEP TAKIES TIRAHA,DEEP TAKIES TIRAHA_Box4,Saket Nagar,Saket Nagar,google,159.1,1.02,ok,good,medium
+EIDGAH CHAURAHA,EIDGAH CHAURAHA _BOX1,Bajaria Thana,Police Station -Thana Bajaria,google,119.5,0.52,ok,marginal,medium
+EIDGAH CHAURAHA,EIDGAH CHAURAHA _BOX2,Harsh Nagar,Harsh Nagar,google,254.8,1.18,ok,marginal,medium
+EIDGAH CHAURAHA,EIDGAH CHAURAHA _Box4,KD Palace,Hotel Kd Palace,google,16.9,0.79,ok,marginal,medium
+GAUSHALA PRATHAM,GAUSHALA PRATHAM_BOX1,DEEP TIRAHA,DEEP TRADING,google,,,no_pole_gps,marginal,medium
+GAUSHALA PRATHAM,GAUSHALA PRATHAM_BOX2,NAUBASTA,Naubasta,google,,,no_pole_gps,good,high
+HALIM COLLEGE CHAURAHA,HALIM COLLEGE CHAURAHA _BOX1,Rupam Chauraha,Rupam Chauraha,google,27.3,0.27,ok,marginal,medium
+HALIM COLLEGE CHAURAHA,HALIM COLLEGE CHAURAHA _Box4,Bansmandi,Bansmandi,google,169.8,0.82,ok,good,medium
+HARSH NAGAR TIRAHA,HARSH NAGAR TIRAHA_BOX1,Eidgah,Badi Eidgah,google,111.8,0.37,ok,good,high
+HARSH NAGAR TIRAHA,HARSH NAGAR TIRAHA_BOX2,Coca Cola,Hindustan Coca Cola Beverages P Ltd,google,270.9,10.94,far_bearing_only,marginal,medium
+HARSH NAGAR TIRAHA,HARSH NAGAR TIRAHA_Box4,Motijheel,Moti Jheel,google,266.4,1.09,ok,good,medium
+HARVANSH RAI CHOWK,HARVANSH RAI CHOWK_BOX2,fazalganj,Fazalganj,google,219.1,0.74,ok,marginal,medium
+HARVANSH RAI CHOWK,HARVANSH RAI CHOWK_Box4,mariyampur,Mariampur Multi Speciality Hospital,google,302.7,0.24,ok,marginal,medium
+IIT GATE TIRAHA,IIT GATE TIRAHA _BOX1,IIT Campus,"IIT, Campus",google,254.3,1.08,ok,marginal,medium
+IIT GATE TIRAHA,IIT GATE TIRAHA _BOX2,Kalyanpur,Kalyanpur,google,264.2,0.02,ok,good,high
+IIT GATE TIRAHA,IIT GATE TIRAHA _Box4,Mandhana,Mandhana,google,334.8,5.56,far_bearing_only,good,high
+IMA TIRAHA,IMA TIRAHA _BOX1,Sadbhawna Chowki,Police Chowki - Hiraman Purwa,google,211.4,0.7,ok,marginal,medium
+IMA TIRAHA,IMA TIRAHA _Box4,Kotwali Chauraha,Thana Kotwali,google,102.6,0.42,ok,good,high
+KABADI CHAURAHA,KABADI CHAURAHA_BOX1,Darshan Purwa,Darshan Purwa,google,102.1,0.86,ok,good,high
+KABADI CHAURAHA,KABADI CHAURAHA_Box4,Harwansh Rai Cho,Dr. Harivansh Rai Bachchan Mahavidyalaya,google,275.9,19.84,far_bearing_only,marginal,medium
+KALYANPUR CROSSING,KALYANPUR CROSSING_BOX1,Panki,Panki,google,201.7,3.72,far_bearing_only,good,high
+KALYANPUR CROSSING,KALYANPUR CROSSING_BOX2,IIT,Indian Institute of Technology Kanpur,google,299.5,2.43,ok,good,high
+KALYANPUR CROSSING,KALYANPUR CROSSING_Box4,Rawatpur,Rawat Pur,google,111.7,4.91,far_bearing_only,good,medium
+KARSET CHAURAHA (PARADE CHAURAHA),KARSET CHAURAHA (PARADE CHAURAHA)_BOX1,Sadbhawana,Sadbhavna Mandir.,google,219.2,4.39,far_bearing_only,good,high
+KARSET CHAURAHA (PARADE CHAURAHA),KARSET CHAURAHA (PARADE CHAURAHA)_BOX2,MG College,MG College,google,13.3,0.68,ok,good,medium
+KARSET CHAURAHA (PARADE CHAURAHA),KARSET CHAURAHA (PARADE CHAURAHA)_Box4,Bada Chauraha,"Bada Chauraha, The Mall Road, Kanpur, Kanpur Nagar, Uttar Pradesh, 208012, India",nominatim,103.1,0.79,ok,good,high
+KHOYA MANDI TIRAHA,KHOYA MANDI TIRAHA_BOX1,Rakhimandi,Rakhi Market (राखी मंडी),google,26.5,0.32,ok,marginal,medium
+KHOYA MANDI TIRAHA,KHOYA MANDI TIRAHA_BOX2,Juhi Depo,Juhi Depot chauraha,google,318.1,0.26,ok,good,high
+MARIYAMPUR CHAURAHA,MARIYAMPUR CHAURAHA _BOX1,Fazalganj,Fazalganj,google,205.2,0.77,ok,good,medium
+MERCHANT CHAMBER TIRAHA,MERCHANT CHAMBER TIRAHA _BOX1,Green Park,Green Park,google,84.9,0.32,ok,good,high
+MERCHANT CHAMBER TIRAHA,MERCHANT CHAMBER TIRAHA _BOX2,Tafco,Tannery & Footwear Corporation Of India Ltd.,google,209.3,7.12,far_bearing_only,good,high
+MERCHANT CHAMBER TIRAHA,MERCHANT CHAMBER TIRAHA _Box4,Silverton,Hotel Silver Palace,google,165.7,2.72,ok,marginal,medium
+MOTI JHEEL CHAURAHA,MOTI JHEEL CHAURAHA _BOX1,Swarup Nagar,Swaroop Nagar,google,311.2,3.55,far_bearing_only,good,high
+MOTI JHEEL CHAURAHA,MOTI JHEEL CHAURAHA _BOX2,Kargil Park,Kaargil Park,google,289.1,3.21,far_bearing_only,good,high
+MOTI JHEEL CHAURAHA,MOTI JHEEL CHAURAHA _Box4,Motijheel Gate,Motijheel,google,284.5,3.46,far_bearing_only,good,medium
+MOTI JHEEL GATE CHAURAHA,MOTI JHEEL GATE CHAURAHA_BOX1,…let' partly occluded by a vehicle,Real Price Car,google,175.2,5.93,far_bearing_only,marginal,medium
+MOTI JHEEL GATE CHAURAHA,MOTI JHEEL GATE CHAURAHA_BOX2,Harsh Nagar,Harsh Nagar,google,181.8,0.69,ok,good,high
+NAND LAL CHAURAHA,NAND LAL CHAURAHA_BOX1,CTI,"National Skill Training Institute, Kanpur",google,277.8,1.5,ok,marginal,medium
+NAND LAL CHAURAHA,NAND LAL CHAURAHA_BOX2,Chawala Market,Near Chawla Market,google,15.6,0.18,ok,good,high
+PAC MOD  CHAURAHA,PAC MOD  CHAURAHA_BOX1,Ramadevi,Ramadevi,google,132.9,1.92,ok,good,high
+PAC MOD  CHAURAHA,PAC MOD  CHAURAHA_BOX2,Manoj Hotel,HOTEL MANOJ INTERNATIONAL,google,34.4,0.04,ok,good,high
+PANDU NAGAR CHAURAHA,PANDU NAGAR CHAURAHA _BOX1,Gopala Tiraha,Gopala,google,351.3,3.82,far_bearing_only,marginal,medium
+PANDU NAGAR CHAURAHA,PANDU NAGAR CHAURAHA _Box4,ITI Tiraha,i t i tiraha,google,342.6,7.18,far_bearing_only,good,high
+PANKI MANDIR CCTV,PANKI MANDIR CCTV_BOX1,Bhatia Tirah,Bhatia Trading Company,google,126.8,0.75,ok,marginal,medium
+PANKI MANDIR CCTV,PANKI MANDIR CCTV_Box4,Power House,Panki Power House,google,260.5,6.28,far_bearing_only,good,high
+PASHUPATI NAGAR CHAURAHA,PASHUPATI NAGAR CHAURAHA_BOX1,Yashoda Nagar,Yashoda Nagar,google,126.7,12.27,far_bearing_only,good,medium
+PASHUPATI NAGAR CHAURAHA,PASHUPATI NAGAR CHAURAHA_BOX2,Naubasta,Naubasta,google,134.6,10.7,far_bearing_only,marginal,medium
+RAJEEV PETROL PUMP CHAURAHA,RAJEEV PETROL PUMP CHAURAHA_BOX1,Rani Ghat,Rani Ghat,google,354.6,0.99,ok,good,high
+RAJEEV PETROL PUMP CHAURAHA,RAJEEV PETROL PUMP CHAURAHA_Box4,allenganj,Allenganj,google,160.7,0.3,ok,good,high
+RANI GHAT,RANI GHAT _BOX2,Rajeev Petrol Pu,"Bharat Petroleum, Petrol Pump -Rajiv Motors Tilak Nagar",google,261.9,0.62,ok,marginal,medium
+RANI GHAT,RANI GHAT _Box4,Company Bagh,Company Bagh,google,121.2,4.14,far_bearing_only,good,high
+RAVE THREE MALL CHAURAHA,RAVE THREE MALL CHAURAHA _BOX1,Ghat,Atal Ghat,google,325.8,1.61,ok,good,high
+RAVE THREE MALL CHAURAHA,RAVE THREE MALL CHAURAHA _BOX2,Rani Ghat,Rani Ghat,google,314.4,0.87,ok,good,high
+SADBHAWANA CHAWKI CHAURAHA,SADBHAWANA CHAWKI CHAURAHA_BOX1,Pared,Parade,google,139.5,0.4,ok,good,medium
+SADBHAWANA CHAWKI CHAURAHA,SADBHAWANA CHAWKI CHAURAHA_Box4,IMA,IMA Street,google,75.3,0.26,ok,marginal,medium
+SAKET NAGAR  TIRAHA,SAKET NAGAR  TIRAHA _BOX1,Keshav Nagar,Keshav Nagar,google,145.3,0.82,ok,good,medium
+SAKET NAGAR  TIRAHA,SAKET NAGAR  TIRAHA _BOX2,Sachan Guest Hou,Sachan House,google,198.4,2.37,ok,marginal,medium
+SAKET NAGAR  TIRAHA,SAKET NAGAR  TIRAHA _Box4,Deep Talkies,PVR Deep Cinema,google,11.0,0.73,ok,good,medium
+SHYAM NAGAR CHAURAHA,SHYAM NAGAR CHAURAHA _BOX1,Sujat Ganj (COD),Shujat ganj Kanpur,google,328.9,1.99,ok,marginal,medium
+SHYAM NAGAR CHAURAHA,SHYAM NAGAR CHAURAHA _Box4,PAC Mode,PAC Mod,google,211.6,1.33,ok,good,high
+SWARUP NAGAR CHAURAHA-1,SWARUP NAGAR CHAURAHA-1 _BOX1,Co,CO Sadar Office Kanpur nagar,google,137.5,17.84,far_bearing_only,poor,low
+SWARUP NAGAR CHAURAHA-1,SWARUP NAGAR CHAURAHA-1 _BOX2,madhuraj,Madhuraj Hospital Private Limited,google,105.1,0.68,ok,marginal,medium
+TAFCO PARMAT CHAURAHA,TAFCO PARMAT CHAURAHA _Box4,Rave3,Rave 3,google,299.4,1.35,ok,marginal,medium
+VANDE MATRAM,VANDE MATRAM _BOX1,Pasupati Nagar,Pashupati Nagar,google,197.3,0.58,ok,marginal,medium
+VANDE MATRAM,VANDE MATRAM _BOX2,Yashoda Highway,Yashoda Nagar Road,google,137.3,2.02,ok,marginal,medium
+VANDE MATRAM,VANDE MATRAM _Box4,Dhanush chauraha,Shri Ram Dhanush Chauraha,google,115.9,0.49,ok,good,medium

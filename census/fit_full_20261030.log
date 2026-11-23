@@ -1,0 +1,96 @@
+  [1/90] ALLENGANJ_BOX1                     auto_fit_ok    med=   19.3px snap=5/6 yaw=345.14
+  [3/90] ALLENGANJ_Box4                     auto_fit_ok    med=   10.5px snap=5/6 yaw=313.96
+  [4/90] ASHOK NAGAR CHAURAHA _BOX1         auto_fit_ok    med=   60.4px snap=4/6 yaw=185.98
+  [5/90] ASHOK NAGAR CHAURAHA _BOX2         auto_fit_ok    med=   55.9px snap=5/6 yaw=160.95
+  [6/90] BANNS MANDI CHAURAHA_BOX1          auto_fit_ok    med=    9.9px snap=4/4 yaw=154.28
+  [7/90] BARRA BYPAS CHAURAHA _BOX1         auto_fit_ok    med=   48.1px snap=4/4 yaw=49.17
+  [8/90] BARRA BYPAS CHAURAHA _BOX2         needs_operator med=  228.5px snap=3/6 yaw=227.65
+  [9/90] BARRA BYPAS CHAURAHA _Box4         auto_fit_ok    med=   57.4px snap=3/5 yaw=31.35
+  [15/90] COLONEL GANJ TIRAHA _Box4          needs_operator med=  401.1px snap=2/5 yaw=78.11
+  [16/90] DAV COLLEGE_BOX2                   needs_operator med=  487.4px snap=0/4 yaw=266.46
+  [19/90] DEEP TAKIES TIRAHA_BOX1            auto_fit_ok    med=   12.3px snap=5/6 yaw=124.26
+  [21/90] EIDGAH CHAURAHA _BOX1              needs_operator med=  211.9px snap=2/5 yaw=54.15
+  [22/90] EIDGAH CHAURAHA _BOX2              auto_fit_ok    med=    0.0px snap=5/5 yaw=256.52
+  [24/90] GANGA BARRAGE ITMS Pole  BOX2      auto_fit_ok    med=   29.1px snap=4/6 yaw=323.88
+  [26/90] GAUSHALA PRATHAM_BOX2              auto_fit_ok    med=   35.5px snap=4/5 yaw=249.38
+  [27/90] GAUSHALA PRATHAM_Box4              auto_fit_ok    med=    1.2px snap=5/5 yaw=103.21
+  [28/90] GOL CHAURAHA _BOX2                 auto_fit_ok    med=   18.6px snap=4/4 yaw=355.79
+  [29/90] GREEN PARK CHAURAHA_BOX1           needs_operator med=  272.9px snap=1/5 yaw=43.02
+  [31/90] GUMTI NO.5 CHAURAHA _Box4          needs_operator med=  657.6px snap=0/4 yaw=63.98
+  [32/90] GUTAIYA CROSSING TIRAHA _BOX2      auto_fit_ok    med=   34.2px snap=3/5 yaw=133.51
+  [33/90] GUTAIYA CROSSING TIRAHA _Box4      needs_operator med=  213.8px snap=2/4 yaw=124.86
+  [37/90] HARSH NAGAR TIRAHA_BOX1            auto_fit_ok    med=   34.4px snap=5/6 yaw=8.75
+  [38/90] HARVANSH RAI CHOWK_Box4            auto_fit_ok    med=   25.5px snap=5/5 yaw=173.75
+  [39/90] IIT GATE TIRAHA _BOX1              needs_operator med=  199.8px snap=2/4 yaw=253.83
+  [40/90] IIT GATE TIRAHA _BOX2              auto_fit_ok    med=   12.9px snap=4/4 yaw=280.89
+  [41/90] IIT GATE TIRAHA _Box4              auto_fit_ok    med=   77.5px snap=6/6 yaw=265.69
+  [42/90] IMA TIRAHA _Box4                   needs_operator med=  145.6px snap=2/4 yaw=173.92
+  [43/90] KABADI CHAURAHA_Box4               auto_fit_ok    med=   10.8px snap=4/4 yaw=248.56
+  [44/90] KALYANPUR CROSSING_BOX2            needs_operator med=  541.0px snap=0/4 yaw=142.96
+  [45/90] KALYANPUR CROSSING_Box4            needs_operator med=  473.0px snap=0/5 yaw=142.96
+  [46/90] KARGIL PARK _BOX1                  auto_fit_ok    med=   66.4px snap=3/4 yaw=119.72
+  [53/90] KHOYA MANDI TIRAHA_BOX2            needs_operator med=  235.6px snap=3/6 yaw=40.52
+  [56/90] MERCHANT CHAMBER TIRAHA _BOX1      needs_operator med=  174.0px snap=2/4 yaw=233.0
+  [57/90] MERCHANT CHAMBER TIRAHA _BOX2      needs_operator med=  177.2px snap=3/6 yaw=223.32
+  [58/90] MERCHANT CHAMBER TIRAHA _Box4      needs_operator med=  312.0px snap=1/5 yaw=241.1
+  [59/90] MOTI JHEEL CHAURAHA _BOX1          auto_fit_ok    med=   36.9px snap=5/5 yaw=257.27
+  [60/90] MOTI JHEEL GATE CHAURAHA_BOX1      auto_fit_ok    med=   36.8px snap=3/4 yaw=285.93
+  [64/90] PAC MOD  CHAURAHA_BOX2             auto_fit_ok    med=   44.7px snap=7/9 yaw=57.82
+  [67/90] PASHUPATI NAGAR CHAURAHA_BOX2      needs_operator med=  203.9px snap=2/4 yaw=149.19
+  [68/90] POST-MARTAM HOUSE TIRAHA_BOX1      needs_operator med=  439.4px snap=1/5 yaw=109.83
+  [70/90] RAJEEV PETROL PUMP CHAURAHA_BOX1   auto_fit_ok    med=   30.9px snap=4/5 yaw=179.46
+  [72/90] RANI GHAT _BOX2                    needs_operator med=  195.3px snap=2/4 yaw=299.97
+  [73/90] RANI GHAT _Box4                    auto_fit_ok    med=   25.5px snap=8/8 yaw=176.42
+  [74/90] RAVE THREE MALL CHAURAHA _BOX1     auto_fit_ok    med=    0.1px snap=3/4 yaw=228.42
+  [75/90] RAVE THREE MALL CHAURAHA _BOX2     needs_operator med=  678.8px snap=0/6 yaw=211.81
+  [76/90] SADBHAWANA CHAWKI CHAURAHA_BOX1    needs_operator med=  388.4px snap=1/4 yaw=125.52
+  [78/90] SAKET NAGAR  TIRAHA _BOX1          auto_fit_ok    med=    9.6px snap=4/4 yaw=167.88
+  [80/90] SALES TAX CHAURAHA _Box4           auto_fit_ok    med=   36.5px snap=5/5 yaw=53.29
+  [84/90] SHYAM NAGAR CHAURAHA _BOX2         auto_fit_ok    med=   64.6px snap=3/5 yaw=283.16
+  [85/90] SHYAM NAGAR CHAURAHA _Box4         auto_fit_ok    med=   74.6px snap=3/4 yaw=362.95
+  [89/90] VANDE MATRAM _BOX2                 needs_operator med=  194.1px snap=2/4 yaw=309.94
+  [90/90] VANDE MATRAM _Box4                 auto_fit_ok    med=   49.8px snap=4/4 yaw=109.38
+  [rescue] ALLENGANJ_BOX2                             auto_fit_ok    med=   23.8px snap=6/7
+  [rescue] BARRA BYPAS CHAURAHA _BOX2                 auto_fit_ok    med=   33.5px snap=4/7
+  [rescue] CHANDRIKA DEVI MANDIR_BOX2                 needs_operator med=  424.9px snap=1/5
+  [rescue] COLONEL GANJ TIRAHA _BOX1                  auto_fit_ok    med=    6.4px snap=3/5
+  [rescue] COLONEL GANJ TIRAHA _Box4                  auto_fit_ok    med=   30.2px snap=4/5
+  [rescue] DBS TIRAHA_BOX1                            auto_fit_ok    med=   69.2px snap=3/4
+  [rescue] DBS TIRAHA_Box4                            auto_fit_ok    med=   43.3px snap=4/4
+  [rescue] DEEP TAKIES TIRAHA_Box4                    auto_fit_ok    med=    5.6px snap=5/5
+  [rescue] EIDGAH CHAURAHA _BOX1                      auto_fit_ok    med=   54.4px snap=4/7
+  [rescue] EIDGAH CHAURAHA _Box4                      auto_fit_ok    med=  124.2px snap=4/6
+  [rescue] GREEN PARK CHAURAHA_BOX1                   auto_fit_ok    med=   13.5px snap=7/8
+  [rescue] GREEN PARK CHAURAHA_Box4                   auto_fit_ok    med=   39.5px snap=3/5
+  [rescue] GUMTI NO.5 CHAURAHA _Box4                  needs_operator med=  609.4px snap=0/5
+  [rescue] GUTAIYA CROSSING TIRAHA _Box4              auto_fit_ok    med=  104.5px snap=3/5
+  [rescue] HALIM COLLEGE CHAURAHA _BOX1               needs_operator med=  207.5px snap=1/4
+  [rescue] HALLET HOSPITAL GATE TIRAHA_BOX1           auto_fit_ok    med=   12.0px snap=4/4
+  [rescue] HALLET HOSPITAL GATE TIRAHA_Box4           auto_fit_ok    med=   62.1px snap=7/7
+  [rescue] IIT GATE TIRAHA _BOX1                      auto_fit_ok    med=   46.7px snap=3/4
+  [rescue] IMA TIRAHA _Box4                           auto_fit_ok    med=   49.7px snap=3/5
+  [rescue] KALYANPUR CROSSING_BOX2                    auto_fit_ok    med=   66.2px snap=6/7
+  [rescue] KALYANPUR CROSSING_Box4                    needs_operator med=  207.6px snap=1/5
+  [rescue] KARGIL PARK _Box4                          auto_fit_ok    med=   29.3px snap=3/4
+  [rescue] KHOYA MANDI TIRAHA_BOX1                    auto_fit_ok    med=   37.3px snap=6/7
+  [rescue] KHOYA MANDI TIRAHA_BOX2                    auto_fit_ok    med=  120.7px snap=3/6
+  [rescue] MARIYAMPUR CHAURAHA _BOX1                  needs_operator med=  511.9px snap=0/5
+  [rescue] MERCHANT CHAMBER TIRAHA _BOX2              auto_fit_ok    med=   67.4px snap=7/8
+  [rescue] MERCHANT CHAMBER TIRAHA _Box4              auto_fit_ok    med=   69.3px snap=3/5
+  [rescue] MOTI JHEEL GATE CHAURAHA_BOX2              auto_fit_ok    med=   27.6px snap=5/5
+  [rescue] NAND LAL CHAURAHA_BOX1                     auto_fit_ok    med=   67.0px snap=4/6
+  [rescue] NAND LAL CHAURAHA_BOX2                     auto_fit_ok    med=   90.1px snap=4/6
+  [rescue] PANKI MANDIR CCTV_Box4                     auto_fit_ok    med=   52.3px snap=4/5
+  [rescue] PASHUPATI NAGAR CHAURAHA_BOX2              auto_fit_ok    med=   67.7px snap=5/7
+  [rescue] POST-MARTAM HOUSE TIRAHA_BOX1              needs_operator med=  224.4px snap=2/6
+  [rescue] RAJEEV PETROL PUMP CHAURAHA_Box4           auto_fit_ok    med=   63.9px snap=4/6
+  [rescue] RANI GHAT _BOX2                            needs_operator med=  150.1px snap=4/8
+  [rescue] RAVE THREE MALL CHAURAHA _BOX2             auto_fit_ok    med=   84.7px snap=4/6
+  [rescue] SADBHAWANA CHAWKI CHAURAHA_BOX1            auto_fit_ok    med=   19.3px snap=3/5
+  [rescue] SADBHAWANA CHAWKI CHAURAHA_Box4            auto_fit_ok    med=   25.1px snap=4/4
+  [rescue] SARSAIYA GHAT CHOURAHA _BOX1               auto_fit_ok    med=  119.9px snap=4/7
+  [rescue] SARSAIYA GHAT CHOURAHA _BOX2               auto_fit_ok    med=    7.0px snap=4/7
+  [rescue] TAAT MILL CHAURAHA ITMS Pole accidental  BOX1 auto_fit_ok    med=   33.1px snap=5/6
+  [rescue] VANDE MATRAM _BOX1                         auto_fit_ok    med=   39.6px snap=4/5
+  [rescue] VANDE MATRAM _BOX2                         auto_fit_ok    med=   62.7px snap=3/5
+[fit] auto_ok=67 rescued=36 needs_op=23 -> C:\Users\PriyameetSinghArora\Desktop\census\geo\overlay_fit.json

@@ -1,0 +1,257 @@
+{
+ "ALLENGANJ": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4852888,
+  "junction_lng": 80.3244183
+ },
+ "ASHOK NAGAR CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4709647,
+  "junction_lng": 80.3198443
+ },
+ "BANNS MANDI CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4616805,
+  "junction_lng": 80.3416237
+ },
+ "BARRA BYPAS CHAURAHA": {
+  "crossings": [],
+  "signals": [
+   {
+    "lat": 26.4275438,
+    "lng": 80.3063679,
+    "from_junction_m": 0.0
+   },
+   {
+    "lat": 26.427776,
+    "lng": 80.3064728,
+    "from_junction_m": 27.9
+   },
+   {
+    "lat": 26.4277358,
+    "lng": 80.3065603,
+    "from_junction_m": 28.7
+   },
+   {
+    "lat": 26.4274864,
+    "lng": 80.3064844,
+    "from_junction_m": 13.2
+   }
+  ],
+  "junction_lat": 26.4275438,
+  "junction_lng": 80.3063679
+ },
+ "BHAIRO GHAT (KHALASI LINE)": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4896046,
+  "junction_lng": 80.3306367
+ },
+ "BITHOOR ROAD TIRAHA (On VMSB Pole)": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.5030892,
+  "junction_lng": 80.253863
+ },
+ "CHANDRIKA DEVI MANDIR": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4625852,
+  "junction_lng": 80.3341988
+ },
+ "CHAWLA MARKET CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4491906,
+  "junction_lng": 80.3093846
+ },
+ "COLONEL GANJ TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.477686,
+  "junction_lng": 80.3359149
+ },
+ "DBS TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4525107,
+  "junction_lng": 80.3095045
+ },
+ "DEEP TAKIES TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4410306,
+  "junction_lng": 80.3096969
+ },
+ "EIDGAH CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4757416,
+  "junction_lng": 80.3264686
+ },
+ "HALIM COLLEGE CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4659037,
+  "junction_lng": 80.3364425
+ },
+ "HARSH NAGAR TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.476203,
+  "junction_lng": 80.3249526
+ },
+ "HARVANSH RAI CHOWK": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4635648,
+  "junction_lng": 80.3086709
+ },
+ "IIT GATE TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.5108222,
+  "junction_lng": 80.2469595
+ },
+ "IMA TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4728086,
+  "junction_lng": 80.3468751
+ },
+ "KABADI CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4645396,
+  "junction_lng": 80.31163
+ },
+ "KALYANPUR CROSSING": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.5010108,
+  "junction_lng": 80.2550485
+ },
+ "KARSET CHAURAHA (PARADE CHAURAHA)": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4742632,
+  "junction_lng": 80.3448257
+ },
+ "KHOYA MANDI TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4417858,
+  "junction_lng": 80.3232241
+ },
+ "MARIYAMPUR CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.465419,
+  "junction_lng": 80.3065113
+ },
+ "MERCHANT CHAMBER TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.482407,
+  "junction_lng": 80.3436117
+ },
+ "MOTI JHEEL CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4665795,
+  "junction_lng": 80.3472792
+ },
+ "MOTI JHEEL GATE CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.47911,
+  "junction_lng": 80.3150751
+ },
+ "NAND LAL CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4474336,
+  "junction_lng": 80.3093668
+ },
+ "PAC MOD  CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4234026,
+  "junction_lng": 80.3724696
+ },
+ "PANDU NAGAR CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4130825,
+  "junction_lng": 80.3253968
+ },
+ "PANKI MANDIR CCTV": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4729082,
+  "junction_lng": 80.3035249
+ },
+ "PASHUPATI NAGAR CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4693609,
+  "junction_lng": 80.2380439
+ },
+ "RAJEEV PETROL PUMP CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4870611,
+  "junction_lng": 80.3223851
+ },
+ "RANI GHAT": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4916739,
+  "junction_lng": 80.3245233
+ },
+ "RAVE THREE MALL CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4897434,
+  "junction_lng": 80.3271782
+ },
+ "SADBHAWANA CHAWKI CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4728403,
+  "junction_lng": 80.3445008
+ },
+ "SAKET NAGAR  TIRAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4331747,
+  "junction_lng": 80.3085244
+ },
+ "SHYAM NAGAR CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4152037,
+  "junction_lng": 80.3635811
+ },
+ "SWARUP NAGAR CHAURAHA-1": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4811155,
+  "junction_lng": 80.3110189
+ },
+ "TAFCO PARMAT CHAURAHA": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4863048,
+  "junction_lng": 80.3393857
+ },
+ "VANDE MATRAM": {
+  "crossings": [],
+  "signals": [],
+  "junction_lat": 26.4174407,
+  "junction_lng": 80.3220617
+ }
+}

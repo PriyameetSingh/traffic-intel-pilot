@@ -1,125 +1,129 @@
 {
-  "scene_summary": "Elevated daytime view along a divided urban arterial with a signalised junction far ahead, queued traffic on the near carriageway, parked vehicles along the right verge and large hoardings on the left footpath.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Elevated CCTV view along a divided urban arterial in Kanpur with queued traffic on the near carriageway, parked vehicles lining the right side and political billboards on the left footpath.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 2,
+  "divided": true,
+  "median_type": "metal",
+  "service_lane_visible": true,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": true,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "building",
+  "tilt": "moderate",
+  "ground_plane_share": 0.45,
+  "usability_for_analytics": "marginal",
+  "issues": [
+   "cable_occlusion",
+   "overgrown",
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1049,
+   "y": 530,
+   "kind": "other",
+   "desc": "far nose of red-white median bollards",
+   "confidence": "medium"
   },
-  "road_geometry": {
-    "kind": "mid_block",
-    "junction_arms_visible": 0,
-    "lanes_main_carriageway": 4,
-    "divided": true,
-    "median_type": "kerb",
-    "service_lane_visible": true,
-    "footpath_visible": true,
-    "footpath_condition": "encroached",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": true,
-    "road_markup_quality": "faded"
+  {
+   "x": 1036,
+   "y": 836,
+   "kind": "other",
+   "desc": "near base of last median bollard",
+   "confidence": "high"
   },
-  "camera_view": {
-    "mount_height_hint": "building",
-    "tilt": "moderate",
-    "ground_plane_share": 0.55,
-    "usability_for_analytics": "marginal",
-    "issues": [
-      "cable_occlusion",
-      "overgrown",
-      "other"
-    ]
+  {
+   "x": 1783,
+   "y": 724,
+   "kind": "pole_base",
+   "desc": "right footpath vertical pole base",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 452,
-      "y": 530,
-      "kind": "pole_base",
-      "desc": "base of large billboard support post on left footpath",
-      "confidence": "medium"
-    },
-    {
-      "x": 705,
-      "y": 470,
-      "kind": "road_edge",
-      "desc": "left kerb line where footpath meets carriageway",
-      "confidence": "medium"
-    },
-    {
-      "x": 1055,
-      "y": 560,
-      "kind": "kerb",
-      "desc": "start of red-white delineator median posts",
-      "confidence": "medium"
-    },
-    {
-      "x": 1050,
-      "y": 825,
-      "kind": "kerb",
-      "desc": "base of median delineator posts lower centre",
-      "confidence": "high"
-    },
-    {
-      "x": 1005,
-      "y": 880,
-      "kind": "manhole",
-      "desc": "dark manhole/road patch in left lane near bottom centre",
-      "confidence": "low"
-    },
-    {
-      "x": 1500,
-      "y": 905,
-      "kind": "lane_marking_corner",
-      "desc": "right carriageway lane line near bottom edge",
-      "confidence": "medium"
-    },
-    {
-      "x": 1778,
-      "y": 725,
-      "kind": "pole_base",
-      "desc": "base of vertical utility/signal pole on right verge",
-      "confidence": "high"
-    },
-    {
-      "x": 1860,
-      "y": 560,
-      "kind": "building_corner",
-      "desc": "corner of right boundary wall/hoarding line",
-      "confidence": "medium"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "billboard"
-    ],
-    "overlay_text_visible": "10-23-2026 Fri 11:28:32; From Greenpark"
+  {
+   "x": 453,
+   "y": 539,
+   "kind": "pole_base",
+   "desc": "left billboard front support pole base",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 14,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 5,
-      "cycle": 0,
-      "pedestrians": 3
-    },
-    "current_density": "moderate",
-    "parked_vehicles_on_carriageway": true
+  {
+   "x": 716,
+   "y": 424,
+   "kind": "pole_base",
+   "desc": "white pole base at left path edge",
+   "confidence": "medium"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "Several fixed landmarks (billboard posts, median delineators, poles, wall corners) span mid-to-far field, but heavy cable occlusion, left foliage and a large foreground parapet remove much of the near ground plane.",
-  "_camera_id": "cmty6s90n0005o3qam2udqpga",
-  "_camera_name": "SARSAIYA GHAT CHOURAHA _BOX2",
-  "_lat": "26.477018",
-  "_lng": "80.356314",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "SARSAIYA_GHAT_CHOURAHA__BOX2.jpg",
-  "_captured_at": "2026-10-23T12:25:43+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 6883,
-    "prompt_tokens": 3498,
-    "total_tokens": 10381
+  {
+   "x": 1622,
+   "y": 690,
+   "kind": "kerb",
+   "desc": "right kerb by standing traffic officer",
+   "confidence": "medium"
+  },
+  {
+   "x": 654,
+   "y": 560,
+   "kind": "road_edge",
+   "desc": "left footpath kerb meets carriageway",
+   "confidence": "medium"
+  },
+  {
+   "x": 1238,
+   "y": 624,
+   "kind": "manhole",
+   "desc": "dark manhole patch beside white SUV",
+   "confidence": "low"
+  },
+  {
+   "x": 905,
+   "y": 185,
+   "kind": "road_edge",
+   "desc": "distant left road edge near far scooter",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard",
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:28:32 From Greenpark"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 18,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 4,
+   "cycle": 0,
+   "pedestrians": 2
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "median bollard line plus several pole and kerb bases give mid-to-far spread, but the near carriageway is blocked by a foreground parapet and cables with overgrowth clutter clean GCPs",
+ "_camera_name": "SARSAIYA GHAT CHOURAHA _BOX2",
+ "_frame": "SARSAIYA_GHAT_CHOURAHA__BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.479123899999998",
+ "_lng": "80.3585006",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Sarsaiya Ghat (4.2km from centre)"
 }

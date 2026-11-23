@@ -1,124 +1,120 @@
 {
-  "scene_summary": "Busy daytime four-arm chauraha in a commercial area with mixed traffic, a central median pole, concrete barriers and heavy two-wheeler parking on the right.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Busy divided four-arm chauraha in a commercial area with mixed traffic, a central utility pole, concrete barriers and a foreground zebra crossing.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "four_arm_chauraha",
+  "junction_arms_visible": 4,
+  "lanes_main_carriageway": 4,
+  "divided": true,
+  "median_type": "concrete",
+  "service_lane_visible": true,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": true,
+  "crosswalk_condition": "clear",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.62,
+  "usability_for_analytics": "good",
+  "issues": [
+   "cable_occlusion"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 556,
+   "y": 1012,
+   "kind": "crosswalk_corner",
+   "desc": "zebra crossing far edge right end",
+   "confidence": "medium"
   },
-  "road_geometry": {
-    "kind": "four_arm_chauraha",
-    "junction_arms_visible": 4,
-    "lanes_main_carriageway": 4,
-    "divided": true,
-    "median_type": "concrete_barrier",
-    "service_lane_visible": true,
-    "footpath_visible": true,
-    "footpath_condition": "encroached",
-    "crosswalk_visible": true,
-    "crosswalk_condition": "clear",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "faded"
+  {
+   "x": 1290,
+   "y": 884,
+   "kind": "kerb",
+   "desc": "foreground yellow black barrier nose",
+   "confidence": "high"
   },
-  "camera_view": {
-    "mount_height_hint": "high_mast",
-    "tilt": "moderate",
-    "ground_plane_share": 0.78,
-    "usability_for_analytics": "good",
-    "issues": [
-      "cable_occlusion"
-    ]
+  {
+   "x": 1494,
+   "y": 918,
+   "kind": "kerb",
+   "desc": "joint of two concrete road barriers",
+   "confidence": "high"
   },
-  "gcp_candidates": [
-    {
-      "x": 115,
-      "y": 1040,
-      "kind": "crosswalk_corner",
-      "desc": "bottom-left zebra crossing corner",
-      "confidence": "high"
-    },
-    {
-      "x": 600,
-      "y": 1075,
-      "kind": "crosswalk_corner",
-      "desc": "bottom zebra stripe corner near e-rickshaw",
-      "confidence": "high"
-    },
-    {
-      "x": 1295,
-      "y": 885,
-      "kind": "kerb",
-      "desc": "yellow-black concrete barrier corner",
-      "confidence": "high"
-    },
-    {
-      "x": 1730,
-      "y": 985,
-      "kind": "road_edge",
-      "desc": "right concrete barrier and road edge corner",
-      "confidence": "high"
-    },
-    {
-      "x": 820,
-      "y": 760,
-      "kind": "pole_base",
-      "desc": "central utility pole base at median",
-      "confidence": "high"
-    },
-    {
-      "x": 905,
-      "y": 540,
-      "kind": "kerb",
-      "desc": "raised median kerb corner by the pole",
-      "confidence": "medium"
-    },
-    {
-      "x": 180,
-      "y": 300,
-      "kind": "building_corner",
-      "desc": "left building front corner at street edge",
-      "confidence": "medium"
-    },
-    {
-      "x": 1235,
-      "y": 795,
-      "kind": "manhole",
-      "desc": "dark manhole patch on right carriageway",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "commercial",
-    "notable_fixed_objects": [
-      "billboard",
-      "stalls_encroaching"
-    ],
-    "overlay_text_visible": "10-23-2026 Fri 11:26:11; From Motijheel"
+  {
+   "x": 820,
+   "y": 748,
+   "kind": "pole_base",
+   "desc": "central utility pole base at divider",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 9,
-      "bus_or_truck": 2,
-      "auto_rickshaw": 2,
-      "two_wheeler": 18,
-      "cycle": 2,
-      "pedestrians": 12
-    },
-    "current_density": "moderate",
-    "parked_vehicles_on_carriageway": true
+  {
+   "x": 892,
+   "y": 598,
+   "kind": "kerb",
+   "desc": "striped median kerb nose by pole",
+   "confidence": "high"
   },
-  "calibration_priority": "high",
-  "calibration_priority_reason": "Clear day with many fixed landmarks (zebra corners, concrete barriers, pole base, building corner) well spread across a large ground plane.",
-  "_camera_id": "cmty6ih23002wo3fir9g56867",
-  "_camera_name": "COCA COLA CHAURAHA_BOX2",
-  "_lat": "26.471917",
-  "_lng": "80.313944",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "COCA_COLA_CHAURAHA_BOX2.jpg",
-  "_captured_at": "2026-10-23T11:37:22+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 3564,
-    "prompt_tokens": 3498,
-    "total_tokens": 7062
+  {
+   "x": 948,
+   "y": 396,
+   "kind": "lane_marking_corner",
+   "desc": "white lane line start mid road",
+   "confidence": "medium"
+  },
+  {
+   "x": 662,
+   "y": 262,
+   "kind": "road_edge",
+   "desc": "far left arm intersection corner",
+   "confidence": "medium"
+  },
+  {
+   "x": 1338,
+   "y": 318,
+   "kind": "road_edge",
+   "desc": "right kerb corner at far arm",
+   "confidence": "medium"
   }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:26:11 From Motijheel"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 9,
+   "bus_or_truck": 2,
+   "auto_rickshaw": 2,
+   "two_wheeler": 22,
+   "cycle": 3,
+   "pedestrians": 12
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "high",
+ "calibration_priority_reason": "clear static kerbs, barrier joints, crosswalk and pole base spread foreground to background",
+ "_camera_name": "COCA COLA CHAURAHA_BOX2",
+ "_frame": "COCA_COLA_CHAURAHA_BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4721168",
+ "_lng": "80.314521",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Cocacola Chauraha (3.0km from centre)"
 }

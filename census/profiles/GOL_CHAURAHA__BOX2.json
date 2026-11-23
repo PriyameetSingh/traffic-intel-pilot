@@ -1,131 +1,119 @@
 {
-  "scene_summary": "Daytime elevated view of a curved undivided urban road with auto-rickshaws, a motorcycle and pedestrians near shops and a mural wall.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Daytime CCTV view of an undivided Kanpur road curving toward Motijheel, with auto-rickshaws, a motorcycle and pedestrians beside shops and a mural wall.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 2,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.6,
+  "usability_for_analytics": "good",
+  "issues": []
+ },
+ "gcp_candidates": [
+  {
+   "x": 1548,
+   "y": 624,
+   "kind": "kerb",
+   "desc": "right footpath kerb beside standing pedestrians",
+   "confidence": "medium"
   },
-  "road_geometry": {
-    "kind": "mid_block",
-    "junction_arms_visible": 0,
-    "lanes_main_carriageway": 2,
-    "divided": false,
-    "median_type": "none",
-    "service_lane_visible": false,
-    "footpath_visible": true,
-    "footpath_condition": "encroached",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "faded"
+  {
+   "x": 1432,
+   "y": 556,
+   "kind": "road_edge",
+   "desc": "right road edge at curve",
+   "confidence": "medium"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.72,
-    "usability_for_analytics": "good",
-    "issues": [
-      "glare"
-    ]
+  {
+   "x": 1248,
+   "y": 372,
+   "kind": "road_edge",
+   "desc": "right road edge mid-distance",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 1548,
-      "y": 628,
-      "kind": "kerb",
-      "desc": "right footpath kerb corner near the two standing men",
-      "confidence": "high"
-    },
-    {
-      "x": 1436,
-      "y": 548,
-      "kind": "road_edge",
-      "desc": "right carriageway edge where footpath begins",
-      "confidence": "medium"
-    },
-    {
-      "x": 1765,
-      "y": 596,
-      "kind": "pole_base",
-      "desc": "sign pole base at right shop front",
-      "confidence": "medium"
-    },
-    {
-      "x": 1618,
-      "y": 196,
-      "kind": "building_corner",
-      "desc": "right side building column corner",
-      "confidence": "medium"
-    },
-    {
-      "x": 612,
-      "y": 470,
-      "kind": "road_edge",
-      "desc": "left edge of paved carriageway at shoulder",
-      "confidence": "medium"
-    },
-    {
-      "x": 252,
-      "y": 512,
-      "kind": "kerb",
-      "desc": "base of mural wall on left",
-      "confidence": "medium"
-    },
-    {
-      "x": 430,
-      "y": 392,
-      "kind": "other",
-      "desc": "fixed metal barricade railing base on left shoulder",
-      "confidence": "medium"
-    },
-    {
-      "x": 838,
-      "y": 262,
-      "kind": "road_edge",
-      "desc": "start of painted edge line on the curve",
-      "confidence": "low"
-    },
-    {
-      "x": 1110,
-      "y": 128,
-      "kind": "pole_base",
-      "desc": "yellow utility pole base by the wall",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "billboard",
-      "stalls_encroaching"
-    ],
-    "overlay_text_visible": "10-23-2026 Fri 11:26:32 ; To Motijheel"
+  {
+   "x": 1100,
+   "y": 232,
+   "kind": "road_edge",
+   "desc": "right road edge toward background",
+   "confidence": "low"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 0,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 4,
-      "two_wheeler": 2,
-      "cycle": 0,
-      "pedestrians": 4
-    },
-    "current_density": "free_flow",
-    "parked_vehicles_on_carriageway": true
+  {
+   "x": 884,
+   "y": 248,
+   "kind": "kerb",
+   "desc": "left carriageway edge below mural wall",
+   "confidence": "medium"
   },
-  "calibration_priority": "high",
-  "calibration_priority_reason": "Clear view with multiple fixed kerbs, wall base, building corners and pole bases spanning the curved carriageway.",
-  "_camera_id": "cmty6j1w40048o3fiuw4vauoo",
-  "_camera_name": "GOL CHAURAHA _BOX2",
-  "_lat": "26.479987",
-  "_lng": "80.305942",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "GOL_CHAURAHA__BOX2.jpg",
-  "_captured_at": "2026-10-23T11:42:48+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 4436,
-    "prompt_tokens": 3498,
-    "total_tokens": 7934
+  {
+   "x": 636,
+   "y": 330,
+   "kind": "kerb",
+   "desc": "left edge where paving meets dirt shoulder",
+   "confidence": "medium"
+  },
+  {
+   "x": 1760,
+   "y": 596,
+   "kind": "building_corner",
+   "desc": "right shop front corner at footpath",
+   "confidence": "medium"
+  },
+  {
+   "x": 296,
+   "y": 500,
+   "kind": "pole_base",
+   "desc": "base of fixed signboard frame left",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "billboard",
+   "stalls_encroaching",
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:26:32 To Motijheel"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 1,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 3,
+   "two_wheeler": 2,
+   "cycle": 2,
+   "pedestrians": 3
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "fair kerb/road-edge and building-corner spread mid-to-background but no lane markings or crosswalk and foreground GCPs are vehicle-occluded",
+ "_camera_name": "GOL CHAURAHA _BOX2",
+ "_frame": "GOL_CHAURAHA__BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4796212",
+ "_lng": "80.305905",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Gol Chauraha (4.2km from centre)"
 }

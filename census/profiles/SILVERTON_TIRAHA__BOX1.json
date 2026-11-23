@@ -1,122 +1,113 @@
 {
-  "scene_summary": "Daytime divided urban road near MG College with light two-wheeler traffic, a kerbed/planted median, heavy tree shadows and overhanging branches partly occluding the far junction.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Elevated CCTV view along a divided urban arterial toward a busy four-arm junction by MG College, with two-wheelers on both carriageways and trees overhanging the road.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "haze"
+ },
+ "road_geometry": {
+  "kind": "four_arm_chauraha",
+  "junction_arms_visible": 4,
+  "lanes_main_carriageway": 2,
+  "divided": true,
+  "median_type": "concrete",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.6,
+  "usability_for_analytics": "good",
+  "issues": [
+   "overgrown",
+   "glare"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1310,
+   "y": 665,
+   "kind": "manhole",
+   "desc": "round manhole cover in right carriageway",
+   "confidence": "high"
   },
-  "road_geometry": {
-    "kind": "mid_block",
-    "junction_arms_visible": 0,
-    "lanes_main_carriageway": 2,
-    "divided": true,
-    "median_type": "kerb",
-    "service_lane_visible": false,
-    "footpath_visible": true,
-    "footpath_condition": "poor",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "faded"
+  {
+   "x": 1612,
+   "y": 650,
+   "kind": "pole_base",
+   "desc": "tall utility pole concrete base right verge",
+   "confidence": "high"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.8,
-    "usability_for_analytics": "good",
-    "issues": [
-      "overgrown",
-      "glare"
-    ]
+  {
+   "x": 188,
+   "y": 500,
+   "kind": "pole_base",
+   "desc": "left roadside sign pole base by wall",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 1310,
-      "y": 666,
-      "kind": "manhole",
-      "desc": "round manhole cover centre of right carriageway",
-      "confidence": "high"
-    },
-    {
-      "x": 1609,
-      "y": 652,
-      "kind": "pole_base",
-      "desc": "base of large utility pole on right verge",
-      "confidence": "high"
-    },
-    {
-      "x": 742,
-      "y": 1040,
-      "kind": "kerb",
-      "desc": "yellow-black median kerb near bottom edge",
-      "confidence": "medium"
-    },
-    {
-      "x": 853,
-      "y": 506,
-      "kind": "other",
-      "desc": "red-white delineator post at median edge",
-      "confidence": "medium"
-    },
-    {
-      "x": 612,
-      "y": 500,
-      "kind": "manhole",
-      "desc": "faint circular cover/patch on left carriageway",
-      "confidence": "low"
-    },
-    {
-      "x": 205,
-      "y": 512,
-      "kind": "pole_base",
-      "desc": "sign pole base on left footpath by boundary wall",
-      "confidence": "medium"
-    },
-    {
-      "x": 977,
-      "y": 318,
-      "kind": "kerb",
-      "desc": "median kerb corner where paved brick strip begins",
-      "confidence": "medium"
-    },
-    {
-      "x": 1448,
-      "y": 205,
-      "kind": "pole_base",
-      "desc": "lighting pole base on far junction island",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [],
-    "overlay_text_visible": "10-23-2026 Fri 11:28:35 ; From MG College"
+  {
+   "x": 851,
+   "y": 548,
+   "kind": "other",
+   "desc": "red white delineator post base on median",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 1,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 11,
-      "cycle": 0,
-      "pedestrians": 2
-    },
-    "current_density": "free_flow",
-    "parked_vehicles_on_carriageway": false
+  {
+   "x": 1098,
+   "y": 280,
+   "kind": "kerb",
+   "desc": "far median nose at junction mouth",
+   "confidence": "medium"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "enough fixed landmarks (manhole, poles, kerb, delineator) with good depth span, but overgrown branches and harsh shadows occlude the far field and left side.",
-  "_camera_id": "cmty6soer001go3qa6ugy86u0",
-  "_camera_name": "SILVERTON TIRAHA _BOX1",
-  "_lat": "26.478705",
-  "_lng": "80.341847",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "SILVERTON_TIRAHA__BOX1.jpg",
-  "_captured_at": "2026-10-23T12:31:22+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 7859,
-    "prompt_tokens": 3498,
-    "total_tokens": 11357
+  {
+   "x": 1450,
+   "y": 205,
+   "kind": "pole_base",
+   "desc": "far junction pole base on island",
+   "confidence": "medium"
+  },
+  {
+   "x": 690,
+   "y": 1060,
+   "kind": "kerb",
+   "desc": "near median striped kerb at frame bottom",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "mixed",
+  "notable_fixed_objects": [
+   "trees"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:28:35 From MG College"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 1,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 10,
+   "cycle": 1,
+   "pedestrians": 3
+  },
+  "current_density": "moderate",
+  "parked_vehicles_on_carriageway": false
+ },
+ "calibration_priority": "high",
+ "calibration_priority_reason": "well-spread fixed points (manhole, pole bases, median kerb and far nose) from foreground to background",
+ "_camera_name": "SILVERTON TIRAHA _BOX1",
+ "_frame": "SILVERTON_TIRAHA__BOX1.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.485740699999997",
+ "_lng": "80.3188521",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Silver India by HSM Jewels (4.2km from centre)"
 }

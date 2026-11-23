@@ -1,124 +1,120 @@
 {
-  "scene_summary": "Daytime elevated view of a busy urban carriageway by DAV College with dense parked two-wheelers on the left, moving cars and motorcycles, and a utility pole/cabinet with heavy cabling on the right.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Busy undivided urban carriageway outside DAV College with heavy two-wheeler parking encroaching the left side and mixed moving traffic on the right.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "mid_block",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 4,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "faded"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "moderate",
+  "ground_plane_share": 0.55,
+  "usability_for_analytics": "good",
+  "issues": [
+   "cable_occlusion"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 1470,
+   "y": 1072,
+   "kind": "kerb",
+   "desc": "striped kerb at bottom right frame edge",
+   "confidence": "medium"
   },
-  "road_geometry": {
-    "kind": "mid_block",
-    "junction_arms_visible": 0,
-    "lanes_main_carriageway": 3,
-    "divided": false,
-    "median_type": "none",
-    "service_lane_visible": true,
-    "footpath_visible": true,
-    "footpath_condition": "encroached",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "faded"
+  {
+   "x": 1532,
+   "y": 770,
+   "kind": "kerb",
+   "desc": "yellow black kerb mid right roadside",
+   "confidence": "high"
   },
-  "camera_view": {
-    "mount_height_hint": "medium_pole",
-    "tilt": "moderate",
-    "ground_plane_share": 0.75,
-    "usability_for_analytics": "marginal",
-    "issues": [
-      "cable_occlusion",
-      "other"
-    ]
+  {
+   "x": 1608,
+   "y": 512,
+   "kind": "kerb",
+   "desc": "kerb tangent where right road bends",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 1502,
-      "y": 1008,
-      "kind": "kerb",
-      "desc": "yellow-black painted right kerb near bottom edge",
-      "confidence": "high"
-    },
-    {
-      "x": 1578,
-      "y": 742,
-      "kind": "kerb",
-      "desc": "yellow-black painted right kerb mid-frame",
-      "confidence": "high"
-    },
-    {
-      "x": 1418,
-      "y": 852,
-      "kind": "road_edge",
-      "desc": "white edge line where it meets the right kerb",
-      "confidence": "medium"
-    },
-    {
-      "x": 1762,
-      "y": 624,
-      "kind": "building_corner",
-      "desc": "lower corner of electrical cabinet on right pole",
-      "confidence": "high"
-    },
-    {
-      "x": 1868,
-      "y": 690,
-      "kind": "pole_base",
-      "desc": "base of rusty utility pole at right edge",
-      "confidence": "medium"
-    },
-    {
-      "x": 690,
-      "y": 588,
-      "kind": "manhole",
-      "desc": "dark rectangular road patch / likely manhole mid-carriageway",
-      "confidence": "low"
-    },
-    {
-      "x": 452,
-      "y": 468,
-      "kind": "road_edge",
-      "desc": "boundary between left parking bay and carriageway",
-      "confidence": "medium"
-    },
-    {
-      "x": 1010,
-      "y": 1040,
-      "kind": "lane_marking_corner",
-      "desc": "faded lane-line joint lower center near foreground vehicle",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "billboard"
-    ],
-    "overlay_text_visible": "23-10-2026 Fri 11:27:46 ; From DAV College"
+  {
+   "x": 1346,
+   "y": 1078,
+   "kind": "road_edge",
+   "desc": "white edge line meets bottom frame",
+   "confidence": "medium"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 5,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 80,
-      "cycle": 0,
-      "pedestrians": 12
-    },
-    "current_density": "moderate",
-    "parked_vehicles_on_carriageway": true
+  {
+   "x": 1566,
+   "y": 540,
+   "kind": "lane_marking_corner",
+   "desc": "white edge line upper right carriageway",
+   "confidence": "medium"
   },
-  "calibration_priority": "medium",
-  "calibration_priority_reason": "Fixed kerb line, utility pole/cabinet and road edges give usable spread GCPs, but diagonal cables, a foreground banner/car roof and faded lane paint limit precision.",
-  "_camera_id": "cmty6ki660089o3fibdpal9zb",
-  "_camera_name": "MAHILA THANA TIRAHA _BOX2",
-  "_lat": "26.478526",
-  "_lng": "80.352453",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "MAHILA_THANA_TIRAHA__BOX2.jpg",
-  "_captured_at": "2026-10-23T12:21:11+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 7737,
-    "prompt_tokens": 3498,
-    "total_tokens": 11235
+  {
+   "x": 368,
+   "y": 822,
+   "kind": "lane_marking_corner",
+   "desc": "faded transverse line left carriageway",
+   "confidence": "medium"
+  },
+  {
+   "x": 664,
+   "y": 588,
+   "kind": "manhole",
+   "desc": "dark rectangular patch in roadway",
+   "confidence": "low"
+  },
+  {
+   "x": 1078,
+   "y": 684,
+   "kind": "lane_marking_corner",
+   "desc": "faded lane line junction mid foreground",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "billboard",
+   "trees"
+  ],
+  "overlay_text_visible": "23-10-2026 Fri 11:27:46 From DAV College"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 5,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 50,
+   "cycle": 1,
+   "pedestrians": 10
+  },
+  "current_density": "heavy",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "medium",
+ "calibration_priority_reason": "distinct striped kerb and edge-line GCPs spread foreground to background, but right-side cable clutter and faded markings reduce reliability",
+ "_camera_name": "MAHILA THANA TIRAHA _BOX2",
+ "_frame": "MAHILA_THANA_TIRAHA__BOX2.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.3534041",
+ "_lng": "79.9550944",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: Mahila Thana (39.0km from centre)"
 }

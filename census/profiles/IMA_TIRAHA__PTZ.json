@@ -1,123 +1,105 @@
 {
-  "scene_summary": "A fixed traffic camera looks toward a street/junction but the lower ~80% of the frame is blocked by a close foreground wall/parapet with vertical colored panels, leaving only a narrow strip of roadway visible at the top.",
-  "captured_conditions": {
-    "time_of_day": "day",
-    "visibility": "clear"
+ "scene_summary": "Steep downward traffic view of a Kanpur roadside with parked two-wheelers and a car on the far side, but a severe vertical column-smear artifact corrupts roughly the lower four-fifths of the frame.",
+ "captured_conditions": {
+  "time_of_day": "day",
+  "visibility": "clear"
+ },
+ "road_geometry": {
+  "kind": "other",
+  "junction_arms_visible": 0,
+  "lanes_main_carriageway": 0,
+  "divided": false,
+  "median_type": "none",
+  "service_lane_visible": false,
+  "footpath_visible": true,
+  "footpath_condition": "encroached",
+  "crosswalk_visible": false,
+  "crosswalk_condition": "none",
+  "traffic_signal_visible": false,
+  "road_markup_quality": "none"
+ },
+ "camera_view": {
+  "mount_height_hint": "medium_pole",
+  "tilt": "steep",
+  "ground_plane_share": 0.8,
+  "usability_for_analytics": "poor",
+  "issues": [
+   "other"
+  ]
+ },
+ "gcp_candidates": [
+  {
+   "x": 170,
+   "y": 140,
+   "kind": "kerb",
+   "desc": "roadside kerb line beside blue barrel cluster",
+   "confidence": "medium"
   },
-  "road_geometry": {
-    "kind": "other",
-    "junction_arms_visible": 0,
-    "lanes_main_carriageway": 0,
-    "divided": false,
-    "median_type": "none",
-    "service_lane_visible": false,
-    "footpath_visible": false,
-    "footpath_condition": "unclear",
-    "crosswalk_visible": false,
-    "crosswalk_condition": "none",
-    "traffic_signal_visible": false,
-    "road_markup_quality": "none"
+  {
+   "x": 480,
+   "y": 188,
+   "kind": "manhole",
+   "desc": "small dark circular feature on asphalt",
+   "confidence": "low"
   },
-  "camera_view": {
-    "mount_height_hint": "building",
-    "tilt": "moderate",
-    "ground_plane_share": 0.15,
-    "usability_for_analytics": "poor",
-    "issues": [
-      "other"
-    ]
+  {
+   "x": 1080,
+   "y": 55,
+   "kind": "kerb",
+   "desc": "far kerb beneath parked motorcycle and car",
+   "confidence": "medium"
   },
-  "gcp_candidates": [
-    {
-      "x": 1168,
-      "y": 208,
-      "kind": "building_corner",
-      "desc": "top-left corner of beige foreground parapet wall",
-      "confidence": "medium"
-    },
-    {
-      "x": 1832,
-      "y": 252,
-      "kind": "building_corner",
-      "desc": "right edge where foreground wall meets visible road",
-      "confidence": "low"
-    },
-    {
-      "x": 300,
-      "y": 255,
-      "kind": "road_edge",
-      "desc": "left road edge at foreground occlusion boundary",
-      "confidence": "low"
-    },
-    {
-      "x": 485,
-      "y": 190,
-      "kind": "manhole",
-      "desc": "dark circular patch/drain on asphalt strip",
-      "confidence": "low"
-    },
-    {
-      "x": 835,
-      "y": 35,
-      "kind": "pole_base",
-      "desc": "base of vertical post near standing pedestrians at top edge",
-      "confidence": "low"
-    },
-    {
-      "x": 1310,
-      "y": 55,
-      "kind": "road_edge",
-      "desc": "far road edge/shoulder by parked scooter",
-      "confidence": "low"
-    },
-    {
-      "x": 170,
-      "y": 140,
-      "kind": "kerb",
-      "desc": "left roadside line near blue barrels",
-      "confidence": "low"
-    },
-    {
-      "x": 720,
-      "y": 245,
-      "kind": "road_edge",
-      "desc": "asphalt edge running along top of foreground wall",
-      "confidence": "low"
-    }
-  ],
-  "scene_context": {
-    "land_use": "mixed",
-    "notable_fixed_objects": [
-      "stalls_encroaching"
-    ],
-    "overlay_text_visible": "10-23-2026 Fri 11:29:57"
+  {
+   "x": 1330,
+   "y": 45,
+   "kind": "road_edge",
+   "desc": "far road edge adjacent to white car",
+   "confidence": "low"
   },
-  "traffic_snapshot": {
-    "vehicles_visible": {
-      "car": 0,
-      "bus_or_truck": 0,
-      "auto_rickshaw": 0,
-      "two_wheeler": 2,
-      "cycle": 0,
-      "pedestrians": 3
-    },
-    "current_density": "free_flow",
-    "parked_vehicles_on_carriageway": true
+  {
+   "x": 1240,
+   "y": 200,
+   "kind": "building_corner",
+   "desc": "right structure corner meeting road surface",
+   "confidence": "low"
   },
-  "calibration_priority": "low",
-  "calibration_priority_reason": "Frame is mostly occluded by a foreground parapet; only a thin road strip is visible with no lane spans and few reliable fixed landmarks, so calibration would be unreliable.",
-  "_camera_id": "cmty6jhdf005do3fi7uunklsu",
-  "_camera_name": "IMA TIRAHA _PTZ",
-  "_lat": "26.472905",
-  "_lng": "80.346855",
-  "_ward": "",
-  "_zone": "",
-  "_frame": "IMA_TIRAHA__PTZ.jpg",
-  "_captured_at": "2026-10-23T12:00:26+0530",
-  "_model": "kimi-k2.6",
-  "_usage": {
-    "completion_tokens": 3603,
-    "prompt_tokens": 3498,
-    "total_tokens": 7101
+  {
+   "x": 700,
+   "y": 120,
+   "kind": "road_edge",
+   "desc": "asphalt edge below standing pedestrian group",
+   "confidence": "low"
   }
+ ],
+ "scene_context": {
+  "land_use": "commercial",
+  "notable_fixed_objects": [
+   "stalls_encroaching"
+  ],
+  "overlay_text_visible": "10-23-2026 Fri 11:29:57"
+ },
+ "traffic_snapshot": {
+  "vehicles_visible": {
+   "car": 1,
+   "bus_or_truck": 0,
+   "auto_rickshaw": 0,
+   "two_wheeler": 3,
+   "cycle": 0,
+   "pedestrians": 4
+  },
+  "current_density": "light",
+  "parked_vehicles_on_carriageway": true
+ },
+ "calibration_priority": "low",
+ "calibration_priority_reason": "severe vertical column-smear confines usable landmarks to a narrow top strip, yielding poor foreground-to-background spread and mostly low-confidence kerb points",
+ "_camera_name": "IMA TIRAHA _PTZ",
+ "_frame": "IMA_TIRAHA__PTZ.jpg",
+ "_captured_at": "2026-10-23",
+ "_model": "kimi-k2.6",
+ "_lat": "26.4732891",
+ "_lng": "80.34706299999999",
+ "_ward": "",
+ "_zone": "",
+ "_pole_est": true,
+ "_pole_est_via": "site-name geocode: IMA Charitable Blood Bank (3.0km from centre)"
 }
