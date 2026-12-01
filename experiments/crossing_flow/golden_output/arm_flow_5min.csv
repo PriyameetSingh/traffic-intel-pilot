@@ -1,0 +1,7 @@
+bin_start,bin_end,camera_view,cam,arm_id,movement,vehicle_class,rollup,config_version,event_count
+2026-10-30T12:30:00+05:30,2026-10-30T12:35:00+05:30,SYNTHETIC_CAMERA_PRESET_0,SYNTHETIC,North,entry,car,personal,synthetic-v1,1
+2026-10-30T12:30:00+05:30,2026-10-30T12:35:00+05:30,SYNTHETIC_CAMERA_PRESET_0,SYNTHETIC,North,entry,truck,goods,synthetic-v1,1
+2026-10-30T12:30:00+05:30,2026-10-30T12:35:00+05:30,SYNTHETIC_CAMERA_PRESET_0,SYNTHETIC,North,entry,unknown,unknown,synthetic-v1,1
+2026-10-30T12:30:00+05:30,2026-10-30T12:35:00+05:30,SYNTHETIC_CAMERA_PRESET_0,SYNTHETIC,South,exit,car,personal,synthetic-v1,1
+2026-10-30T12:30:00+05:30,2026-10-30T12:35:00+05:30,SYNTHETIC_CAMERA_PRESET_0,SYNTHETIC,South,exit,motorcycle,personal,synthetic-v1,1
+2026-10-30T12:30:00+05:30,2026-10-30T12:35:00+05:30,SYNTHETIC_CAMERA_PRESET_0,SYNTHETIC,South,exit,unknown,unknown,synthetic-v1,1

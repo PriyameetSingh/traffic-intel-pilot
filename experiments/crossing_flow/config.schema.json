@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/crossing-flow-config.schema.json",
+  "title": "Offline image-space crossing-flow configuration",
+  "type": "object",
+  "required": ["schema_version", "config_version", "camera_view", "author", "reviewer", "source_frame_reference", "bin_timezone", "max_observation_gap_seconds", "max_turn_seconds", "min_observed_span_px", "movement_roi", "class_vote", "class_rollups", "provenance", "gates"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "config_version": {"type": "string", "minLength": 1},
+    "camera_view": {"type": "string", "minLength": 1},
+    "input_cameras": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "author": {"type": "string", "minLength": 1},
+    "reviewer": {"type": "string", "minLength": 1},
+    "source_frame_reference": {"type": "string", "minLength": 1},
+    "bin_timezone": {"type": "string", "pattern": "^[+-](0[0-9]|1[0-4]):[0-5][0-9]$"},
+    "max_observation_gap_seconds": {"type": "number", "exclusiveMinimum": 0},
+    "max_turn_seconds": {"type": "number", "exclusiveMinimum": 0},
+    "min_observed_span_px": {"type": "number", "minimum": 0},
+    "movement_roi": {"type": "array", "minItems": 3, "items": {"$ref": "#/$defs/point"}},
+    "allow_u_turn": {"type": "boolean", "default": false},
+    "class_vote": {
+      "type": "object",
+      "required": ["min_confidence", "min_total_weight", "min_winner_fraction"],
+      "properties": {
+        "min_confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "min_total_weight": {"type": "number", "exclusiveMinimum": 0},
+        "min_winner_fraction": {"type": "number", "exclusiveMinimum": 0, "maximum": 1}
+      }
+    },
+    "class_rollups": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
+    "provenance": {"type": "object", "additionalProperties": {"type": ["string", "number", "boolean", "null"]}},
+    "gates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["gate_id", "arm_id", "movement", "start", "end", "inward_sign", "hysteresis_px"],
+        "properties": {
+          "gate_id": {"type": "string", "minLength": 1},
+          "arm_id": {"type": "string", "minLength": 1},
+          "movement": {"enum": ["entry", "exit"]},
+          "start": {"$ref": "#/$defs/point"},
+          "end": {"$ref": "#/$defs/point"},
+          "inward_sign": {"enum": [-1, 1]},
+          "hysteresis_px": {"type": "number", "minimum": 0}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "point": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {"type": "number"}
+    }
+  }
+}

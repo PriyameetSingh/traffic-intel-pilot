@@ -1,0 +1,3 @@
+bin_start,bin_end,camera_view,cam,entry_arm,exit_arm,vehicle_class,rollup,config_version,turn_count
+2026-10-30T12:30:00+05:30,2026-10-30T12:45:00+05:30,SYNTHETIC_CAMERA_PRESET_0,SYNTHETIC,North,South,car,personal,synthetic-v1,1
+2026-10-30T12:30:00+05:30,2026-10-30T12:45:00+05:30,SYNTHETIC_CAMERA_PRESET_0,SYNTHETIC,North,South,unknown,unknown,synthetic-v1,1

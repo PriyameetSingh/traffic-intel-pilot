@@ -1,0 +1,38 @@
+{
+  "camera_view": "SYNTHETIC_CAMERA_PRESET_0",
+  "code_sha256": {
+    "__init__.py": "8ca333cd30eb86d7c9c04710b3158ab768d2d7d1cb1b5cdb18b8656d10814265",
+    "cli.py": "a3b594f3a867ef323b1480fae19722383382d0348291d7968d0afe3c85493462",
+    "config.py": "8022920b4fe2d6c82eb4e73004526845f81c2e80d42d81c81fdaab3e78ba4c58",
+    "engine.py": "3bb99cf87e3f29c61d8ab2c9bab3768ddc384fd79da5404dd5a75ce1c24031bf",
+    "flows.py": "f321990fde2b8e03d774def5855e4b3a0c4358abb807f0c6b19e6351140a30bb",
+    "overlay.py": "e7b9ff7f12970a76785ea37d52e5ae7d3b6185fb94fb3d25f3c5c6cd95263af7"
+  },
+  "code_version": "crossing-flow-pr1.0.0",
+  "completed_turn_count": 2,
+  "config_file": "config.example.json",
+  "config_sha256": "c32a350e0cc738f9dc291a1c751e162bb194d3a69faddc61368079f75be830e7",
+  "config_version": "synthetic-v1",
+  "core_engine_dependencies": [
+    "stdlib"
+  ],
+  "coverage_gap_track_count": 1,
+  "crossing_event_count": 6,
+  "incomplete_track_count": 4,
+  "input_file": "golden_tracks.jsonl",
+  "input_rows": 18,
+  "input_rows_per_second": 14953.175244,
+  "input_sha256": "42c0fc2dc25e772fa5d6c63d9fec176bdafb44b8c4a2871bcd0745c0fa07b05a",
+  "output_sha256": {
+    "arm_flow_5min.csv": "b8b5afd52ec66f810e4b802a55792e5f027e0103d81dedc74cd0709760556ffe",
+    "crossing_events.jsonl": "c088b043e421ad5889c7bb8830ef1eb9d97513ae026c9a25d4804de406085941",
+    "incomplete_tracks.jsonl": "42235077b5aaf8dca0768ff2a17a6bc8ca311d267a4a77b2639dd43c76c64d80",
+    "turn_flow_15min.csv": "c8de30266a92d30ce8f5cf51dcaf0fd000d55338fb94982a8381194a46173ee6"
+  },
+  "platform": "Linux",
+  "python_version": "3.12.3",
+  "run_status": "ok",
+  "schema_version": "1.0",
+  "track_count": 6,
+  "wall_time_seconds": 0.001204
+}

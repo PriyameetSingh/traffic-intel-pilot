@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "config_version": "iit-gate-box2-proposal-v1",
+  "camera_view": "IIT_GATE_TIRAHA__BOX2__wzyld3",
+  "input_cameras": ["IIT GATE TIRAHA _BOX2"],
+  "author": "Hermes calibration-derived proposal",
+  "reviewer": "PENDING_HUMAN_REVIEW",
+  "source_frame_reference": "census/frames/IIT_GATE_TIRAHA__BOX2.jpg",
+  "bin_timezone": "+05:30",
+  "max_observation_gap_seconds": 2.0,
+  "max_turn_seconds": 30.0,
+  "min_observed_span_px": 5.0,
+  "movement_roi": [[0, 0], [1919, 0], [1919, 1079], [0, 1079]],
+  "allow_u_turn": false,
+  "class_vote": {
+    "min_confidence": 0.25,
+    "min_total_weight": 0.5,
+    "min_winner_fraction": 0.5
+  },
+  "class_rollups": {
+    "person": "other",
+    "bicycle": "personal",
+    "motorcycle": "personal",
+    "two_wheeler": "personal",
+    "car": "personal",
+    "hatchback": "personal",
+    "sedan": "personal",
+    "suv": "personal",
+    "muv": "personal",
+    "auto_rickshaw": "passenger",
+    "three_wheeler": "passenger",
+    "bus": "passenger",
+    "mini_bus": "passenger",
+    "tempo_traveller": "passenger",
+    "lcv": "goods",
+    "truck": "goods",
+    "unknown": "unknown"
+  },
+  "provenance": {
+    "model_version": "yolo11n.pt-existing-e1-run",
+    "tracker_version": "bytetrack.yaml-existing-e1-run",
+    "calibration_version": "analytics.sqlite:IIT GATE TIRAHA _BOX2:auto_fit_ok:good:med_fit_px=12.9",
+    "dataset_version": "e0_capture/20261030T123154+0530:existing-e1-track-smoke",
+    "gate_derivation": "radial ground-plane guides projected through H_ground_to_px; main-road r=40m halfwidth=25m; NH34 r=25m halfwidth=12m",
+    "validation_status": "PROPOSAL_SMOKE_ONLY_NOT_COUNT_ACCURACY",
+    "validation_note": "Endpoints are calibration-derived, not human-reviewed against imagery. VLM image review timed out. No operational count or accuracy claim."
+  },
+  "gates": [
+    {
+      "gate_id": "main_road_entry",
+      "arm_id": "IIT Kanpur Main Road",
+      "movement": "entry",
+      "start": [-408.3, 680.3],
+      "end": [1251.9, 519.4],
+      "inward_sign": 1,
+      "hysteresis_px": 3.0
+    },
+    {
+      "gate_id": "main_road_exit",
+      "arm_id": "IIT Kanpur Main Road",
+      "movement": "exit",
+      "start": [-408.3, 680.3],
+      "end": [1251.9, 519.4],
+      "inward_sign": 1,
+      "hysteresis_px": 3.0
+    },
+    {
+      "gate_id": "nh34_318_entry",
+      "arm_id": "NH34@318",
+      "movement": "entry",
+      "start": [1198.7, 731.0],
+      "end": [2905.2, 1234.1],
+      "inward_sign": 1,
+      "hysteresis_px": 3.0
+    },
+    {
+      "gate_id": "nh34_318_exit",
+      "arm_id": "NH34@318",
+      "movement": "exit",
+      "start": [1198.7, 731.0],
+      "end": [2905.2, 1234.1],
+      "inward_sign": 1,
+      "hysteresis_px": 3.0
+    }
+  ]
+}

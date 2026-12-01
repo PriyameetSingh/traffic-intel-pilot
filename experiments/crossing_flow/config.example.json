@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "config_version": "synthetic-v1",
+  "camera_view": "SYNTHETIC_CAMERA_PRESET_0",
+  "author": "synthetic-test",
+  "reviewer": "synthetic-test",
+  "source_frame_reference": "synthetic://golden-frame",
+  "bin_timezone": "+05:30",
+  "max_observation_gap_seconds": 2.0,
+  "max_turn_seconds": 30.0,
+  "min_observed_span_px": 0.0,
+  "movement_roi": [[0, 0], [640, 0], [640, 360], [0, 360]],
+  "allow_u_turn": false,
+  "class_vote": {
+    "min_confidence": 0.25,
+    "min_total_weight": 0.5,
+    "min_winner_fraction": 0.5
+  },
+  "class_rollups": {
+    "car": "personal",
+    "motorcycle": "personal",
+    "auto_rickshaw": "passenger",
+    "bus": "passenger",
+    "truck": "goods",
+    "unknown": "unknown"
+  },
+  "provenance": {
+    "model_version": "synthetic-detector-v1",
+    "tracker_version": "synthetic-tracker-v1",
+    "calibration_version": "not-used-image-space",
+    "dataset_version": "golden-synthetic-v1"
+  },
+  "gates": [
+    {
+      "gate_id": "north_in",
+      "arm_id": "North",
+      "movement": "entry",
+      "start": [0, 100],
+      "end": [200, 100],
+      "inward_sign": 1,
+      "hysteresis_px": 5.0
+    },
+    {
+      "gate_id": "south_out",
+      "arm_id": "South",
+      "movement": "exit",
+      "start": [0, 200],
+      "end": [200, 200],
+      "inward_sign": -1,
+      "hysteresis_px": 5.0
+    }
+  ]
+}
