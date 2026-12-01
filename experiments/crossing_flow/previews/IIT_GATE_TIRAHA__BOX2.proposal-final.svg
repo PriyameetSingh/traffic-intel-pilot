@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="context-stroke"/></marker></defs>
+<rect width="1920" height="1080" fill="#111827"/>
+<image href="/home/iitk-user/dev/traffic-intel-pilot/census/frames/IIT_GATE_TIRAHA__BOX2.jpg" x="0" y="0" width="1920" height="1080" preserveAspectRatio="none" opacity="0.75"/>
+<rect x="0" y="0" width="100%" height="106" fill="#111827" fill-opacity="0.9"/>
+<text data-role="overlay-title" x="18" y="28" fill="white" font-family="monospace" font-size="22">IIT_GATE_TIRAHA__BOX2__wzyld3 | iit-gate-box2-proposal-v1</text>
+<text data-role="legend" x="18" y="58" fill="white" font-family="monospace" font-size="18">green = entry toward junction | orange = exit away from junction | dashed = hysteresis</text>
+<text data-role="legend" x="18" y="86" fill="white" font-family="monospace" font-size="18">paired lines are separated only for readability; data-source-* preserves physical gate geometry</text>
+<polygon data-role="movement-roi" points="0,0 1919,0 1919,1079 0,1079" fill="#60a5fa" fill-opacity="0.06" stroke="#60a5fa" stroke-dasharray="8 5"/>
+<line data-role="hysteresis" data-gate-id="main_road_entry" x1="-409.361" y1="669.351" x2="1250.839" y2="508.451" data-source-x1="-408.589" data-source-y1="677.314" data-source-x2="1251.611" data-source-y2="516.414" stroke="#22c55e" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="hysteresis" data-gate-id="main_road_entry" x1="-408.782" y1="675.323" x2="1251.418" y2="514.423" data-source-x1="-408.011" data-source-y1="683.286" data-source-x2="1252.189" data-source-y2="522.386" stroke="#22c55e" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="gate" data-gate-id="main_road_entry" x1="-409.072" y1="672.337" x2="1251.128" y2="511.437" data-source-x1="-408.3" data-source-y1="680.3" data-source-x2="1251.9" data-source-y2="519.4" data-display-offset-x="-0.772" data-display-offset-y="-7.963" stroke="#22c55e" stroke-width="3"/>
+<line data-role="direction" data-gate-id="main_road_entry" x1="625.564" y1="572.065" x2="631.352" y2="631.785" stroke="#22c55e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="629.635" y="552.158" text-anchor="start" fill="#22c55e" stroke="#111827" stroke-width="3" paint-order="stroke" font-family="monospace" font-size="18">main_road_entry | IIT Kanpur Main Road entry</text>
+<line data-role="hysteresis" data-gate-id="main_road_exit" x1="-407.818" y1="685.277" x2="1252.382" y2="524.377" data-source-x1="-408.589" data-source-y1="677.314" data-source-x2="1251.611" data-source-y2="516.414" stroke="#f97316" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="hysteresis" data-gate-id="main_road_exit" x1="-407.239" y1="691.249" x2="1252.961" y2="530.349" data-source-x1="-408.011" data-source-y1="683.286" data-source-x2="1252.189" data-source-y2="522.386" stroke="#f97316" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="gate" data-gate-id="main_road_exit" x1="-407.528" y1="688.263" x2="1252.672" y2="527.363" data-source-x1="-408.3" data-source-y1="680.3" data-source-x2="1251.9" data-source-y2="519.4" data-display-offset-x="0.772" data-display-offset-y="7.963" stroke="#f97316" stroke-width="3"/>
+<line data-role="direction" data-gate-id="main_road_exit" x1="626.336" y1="588.065" x2="620.548" y2="528.344" stroke="#f97316" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="634.265" y="607.971" text-anchor="start" fill="#f97316" stroke="#111827" stroke-width="3" paint-order="stroke" font-family="monospace" font-size="18">main_road_exit | IIT Kanpur Main Road exit</text>
+<line data-role="hysteresis" data-gate-id="nh34_318_entry" x1="1201.811" y1="720.449" x2="2908.311" y2="1223.549" data-source-x1="1199.548" data-source-y1="728.122" data-source-x2="2906.048" data-source-y2="1231.222" stroke="#22c55e" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="hysteresis" data-gate-id="nh34_318_entry" x1="1200.114" y1="726.204" x2="2906.614" y2="1229.304" data-source-x1="1197.852" data-source-y1="733.878" data-source-x2="2904.352" data-source-y2="1236.978" stroke="#22c55e" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="gate" data-gate-id="nh34_318_entry" x1="1200.962" y1="723.327" x2="2907.462" y2="1226.427" data-source-x1="1198.7" data-source-y1="731" data-source-x2="2905.2" data-source-y2="1234.1" data-display-offset-x="2.262" data-display-offset-y="-7.673" stroke="#22c55e" stroke-width="3"/>
+<line data-role="direction" data-gate-id="nh34_318_entry" x1="1560.481" y1="829.318" x2="1543.514" y2="886.869" stroke="#22c55e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1572.137" y="810.134" text-anchor="start" fill="#22c55e" stroke="#111827" stroke-width="3" paint-order="stroke" font-family="monospace" font-size="18">nh34_318_entry | NH34@318 entry</text>
+<line data-role="hysteresis" data-gate-id="nh34_318_exit" x1="1197.286" y1="735.796" x2="2903.786" y2="1238.896" data-source-x1="1199.548" data-source-y1="728.122" data-source-x2="2906.048" data-source-y2="1231.222" stroke="#f97316" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="hysteresis" data-gate-id="nh34_318_exit" x1="1195.589" y1="741.551" x2="2902.089" y2="1244.651" data-source-x1="1197.852" data-source-y1="733.878" data-source-x2="2904.352" data-source-y2="1236.978" stroke="#f97316" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="gate" data-gate-id="nh34_318_exit" x1="1196.438" y1="738.673" x2="2902.938" y2="1241.773" data-source-x1="1198.7" data-source-y1="731" data-source-x2="2905.2" data-source-y2="1234.1" data-display-offset-x="-2.262" data-display-offset-y="7.673" stroke="#f97316" stroke-width="3"/>
+<line data-role="direction" data-gate-id="nh34_318_exit" x1="1558.219" y1="845.332" x2="1575.186" y2="787.781" stroke="#f97316" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1558.563" y="864.515" text-anchor="start" fill="#f97316" stroke="#111827" stroke-width="3" paint-order="stroke" font-family="monospace" font-size="18">nh34_318_exit | NH34@318 exit</text>
+</svg>
