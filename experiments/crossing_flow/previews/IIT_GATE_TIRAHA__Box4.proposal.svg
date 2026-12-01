@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="context-stroke"/></marker></defs>
+<rect width="1920" height="1080" fill="#111827"/>
+<image href="/home/iitk-user/dev/traffic-intel-pilot/e0_capture/evaluation_windows/IIT_GATE_20261031T103854_138S/box4_eval_30s.jpg" x="0" y="0" width="1920" height="1080" preserveAspectRatio="none" opacity="0.75"/>
+<rect x="0" y="0" width="100%" height="106" fill="#111827" fill-opacity="0.9"/>
+<text data-role="overlay-title" x="18" y="28" fill="white" font-family="monospace" font-size="22">IIT_GATE_TIRAHA__Box4__cv96vl | iit-gate-box4-nh34-image-proposal-v1</text>
+<text data-role="legend" x="18" y="58" fill="white" font-family="monospace" font-size="18">green = entry toward junction | orange = exit away from junction | dashed = hysteresis</text>
+<text data-role="legend" x="18" y="86" fill="white" font-family="monospace" font-size="18">paired lines are separated only for readability; data-source-* preserves physical gate geometry</text>
+<polygon data-role="movement-roi" points="0,0 1919,0 1919,1079 0,1079" fill="#60a5fa" fill-opacity="0.06" stroke="#60a5fa" stroke-dasharray="8 5"/>
+<line data-role="hysteresis" data-gate-id="nh34_box4_entry" x1="994.577" y1="587.939" x2="1530.077" y2="743.939" data-source-x1="992.339" data-source-y1="595.62" data-source-x2="1527.839" data-source-y2="751.62" stroke="#22c55e" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="hysteresis" data-gate-id="nh34_box4_entry" x1="992.898" y1="593.7" x2="1528.398" y2="749.7" data-source-x1="990.661" data-source-y1="601.38" data-source-x2="1526.161" data-source-y2="757.38" stroke="#22c55e" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="gate" data-gate-id="nh34_box4_entry" x1="993.738" y1="590.819" x2="1529.238" y2="746.819" data-source-x1="991.5" data-source-y1="598.5" data-source-x2="1527" data-source-y2="754.5" data-display-offset-x="2.238" data-display-offset-y="-7.681" stroke="#22c55e" stroke-width="3"/>
+<line data-role="direction" data-gate-id="nh34_box4_entry" x1="1261.488" y1="668.819" x2="1244.706" y2="726.425" stroke="#22c55e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1273.081" y="649.617" text-anchor="start" fill="#22c55e" stroke="#111827" stroke-width="3" paint-order="stroke" font-family="monospace" font-size="18">nh34_box4_entry | NH34@318 entry</text>
+<line data-role="hysteresis" data-gate-id="nh34_box4_exit" x1="990.102" y1="603.3" x2="1525.602" y2="759.3" data-source-x1="992.339" data-source-y1="595.62" data-source-x2="1527.839" data-source-y2="751.62" stroke="#f97316" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="hysteresis" data-gate-id="nh34_box4_exit" x1="988.423" y1="609.061" x2="1523.923" y2="765.061" data-source-x1="990.661" data-source-y1="601.38" data-source-x2="1526.161" data-source-y2="757.38" stroke="#f97316" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<line data-role="gate" data-gate-id="nh34_box4_exit" x1="989.262" y1="606.181" x2="1524.762" y2="762.181" data-source-x1="991.5" data-source-y1="598.5" data-source-x2="1527" data-source-y2="754.5" data-display-offset-x="-2.238" data-display-offset-y="7.681" stroke="#f97316" stroke-width="3"/>
+<line data-role="direction" data-gate-id="nh34_box4_exit" x1="1257.012" y1="684.181" x2="1273.794" y2="626.575" stroke="#f97316" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1257.419" y="703.383" text-anchor="start" fill="#f97316" stroke="#111827" stroke-width="3" paint-order="stroke" font-family="monospace" font-size="18">nh34_box4_exit | NH34@318 exit</text>
+</svg>

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "config_version": "iit-gate-box4-nh34-image-proposal-v1",
+  "camera_view": "IIT_GATE_TIRAHA__Box4__cv96vl",
+  "input_cameras": ["IIT GATE TIRAHA _Box4"],
+  "author": "kimi-k2.6 image-space proposal; Hermes scaled 1280x720 to 1920x1080",
+  "reviewer": "PENDING_HUMAN_REVIEW",
+  "source_frame_reference": "e0_capture/evaluation_windows/IIT_GATE_20261031T103854_138S/box4_eval_30s.jpg",
+  "bin_timezone": "+05:30",
+  "max_observation_gap_seconds": 2.0,
+  "max_turn_seconds": 30.0,
+  "min_observed_span_px": 5.0,
+  "movement_roi": [[0, 0], [1919, 0], [1919, 1079], [0, 1079]],
+  "allow_u_turn": false,
+  "class_vote": {
+    "min_confidence": 0.25,
+    "min_total_weight": 0.5,
+    "min_winner_fraction": 0.5
+  },
+  "class_rollups": {
+    "person": "other",
+    "bicycle": "personal",
+    "motorcycle": "personal",
+    "two_wheeler": "personal",
+    "car": "personal",
+    "hatchback": "personal",
+    "sedan": "personal",
+    "suv": "personal",
+    "muv": "personal",
+    "auto_rickshaw": "passenger",
+    "three_wheeler": "passenger",
+    "bus": "passenger",
+    "mini_bus": "passenger",
+    "tempo_traveller": "passenger",
+    "lcv": "goods",
+    "truck": "goods",
+    "unknown": "unknown"
+  },
+  "provenance": {
+    "calibration_version": "not-used-image-space; calibration-derived radial candidates rejected by VLM",
+    "dataset_version": "IIT_GATE_20261031T103854_138S matched engineering window",
+    "gate_derivation": "VLM proposal from scaled coordinates [661,399] to [1018,503], multiplied by 1.5; finite visible asphalt segment only",
+    "coverage_scope": "Only the visible finite gate and observed track paths; offscreen/lane coverage unknown; no BOX2 count summation or cross-camera identity assumed",
+    "validation_status": "PROPOSAL_VLM_SECOND_REVIEW_PENDING_NOT_COUNT_ACCURACY"
+  },
+  "gates": [
+    {
+      "gate_id": "nh34_box4_entry",
+      "arm_id": "NH34@318",
+      "movement": "entry",
+      "start": [991.5, 598.5],
+      "end": [1527.0, 754.5],
+      "inward_sign": 1,
+      "hysteresis_px": 3.0
+    },
+    {
+      "gate_id": "nh34_box4_exit",
+      "arm_id": "NH34@318",
+      "movement": "exit",
+      "start": [991.5, 598.5],
+      "end": [1527.0, 754.5],
+      "inward_sign": 1,
+      "hysteresis_px": 3.0
+    }
+  ]
+}
