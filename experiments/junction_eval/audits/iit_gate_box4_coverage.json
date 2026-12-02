@@ -1,0 +1,1601 @@
+{
+  "manifest_path": "e0_capture/manifest.jsonl",
+  "schema_version": "junction-coverage-audit-v1",
+  "warnings": [
+    {
+      "line": 1099,
+      "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__PTZ__m8cjsc/seg_0055.ts",
+      "reason": "segment_close_without_open"
+    }
+  ],
+  "windows": [
+    {
+      "actual_close": "2026-10-30T12:29:08.738+05:30",
+      "cameras": [
+        {
+          "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+          "camera_name": "IIT GATE TIRAHA _Box4",
+          "camera_view": "IIT_GATE_TIRAHA__Box4__cv96vl",
+          "closed_segment_union_seconds": 17.99,
+          "closed_segments": [
+            {
+              "path": "e0_capture/20261030T122835+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0000.ts",
+              "size_bytes": 2574096,
+              "wall_close": "2026-10-30T12:28:55.746+05:30",
+              "wall_duration_seconds": 8.001,
+              "wall_open": "2026-10-30T12:28:47.745+05:30"
+            },
+            {
+              "path": "e0_capture/20261030T122835+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0001.ts",
+              "size_bytes": 1662672,
+              "wall_close": "2026-10-30T12:29:06.564+05:30",
+              "wall_duration_seconds": 10.817,
+              "wall_open": "2026-10-30T12:28:55.747+05:30"
+            }
+          ],
+          "coverage_ratio": 0.5996666666666666,
+          "gaps": [
+            {
+              "duration_seconds": 12.009,
+              "end": "2026-10-30T12:28:47.745000+05:30",
+              "start": "2026-10-30T12:28:35.736000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-30T12:28:55.747000+05:30",
+              "start": "2026-10-30T12:28:55.746000+05:30"
+            }
+          ],
+          "planned_close": "2026-10-30T12:29:05.736000+05:30",
+          "planned_duration_seconds": 30.0,
+          "planned_open": "2026-10-30T12:28:35.736+05:30",
+          "stream_deaths": [],
+          "stream_dir": "e0_capture/20261030T122835+0530/IIT_GATE_TIRAHA__Box4__cv96vl",
+          "stream_reconnects": [],
+          "stream_started_at": "2026-10-30T12:28:35.737+05:30",
+          "unclosed_segments": []
+        }
+      ],
+      "planned_close": "2026-10-30T12:29:05.736000+05:30",
+      "planned_duration_seconds": 30.0,
+      "planned_minutes": 0.5,
+      "window": "e0_capture/20261030T122835+0530",
+      "window_open": "2026-10-30T12:28:35.736+05:30"
+    },
+    {
+      "actual_close": "2026-10-30T16:02:15.038+05:30",
+      "cameras": [
+        {
+          "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+          "camera_name": "IIT GATE TIRAHA _Box4",
+          "camera_view": "IIT_GATE_TIRAHA__Box4__cv96vl",
+          "closed_segment_union_seconds": 10789.988,
+          "closed_segments": [
+            {
+              "path": "e0_capture/20261030T123154+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0000.ts",
+              "size_bytes": 18424000,
+              "wall_close": "2026-10-30T15:31:55.503+05:30",
+              "wall_duration_seconds": 10791.168,
+              "wall_open": "2026-10-30T12:32:04.335+05:30"
+            }
+          ],
+          "coverage_ratio": 0.9990729629629629,
+          "gaps": [
+            {
+              "duration_seconds": 10.012,
+              "end": "2026-10-30T12:32:04.335000+05:30",
+              "start": "2026-10-30T12:31:54.323000+05:30"
+            }
+          ],
+          "planned_close": "2026-10-30T15:31:54.323000+05:30",
+          "planned_duration_seconds": 10800.0,
+          "planned_open": "2026-10-30T12:31:54.323+05:30",
+          "stream_deaths": [],
+          "stream_dir": "e0_capture/20261030T123154+0530/IIT_GATE_TIRAHA__Box4__cv96vl",
+          "stream_reconnects": [],
+          "stream_started_at": "2026-10-30T12:31:54.329+05:30",
+          "unclosed_segments": []
+        }
+      ],
+      "planned_close": "2026-10-30T15:31:54.323000+05:30",
+      "planned_duration_seconds": 10800.0,
+      "planned_minutes": 180.0,
+      "window": "e0_capture/20261030T123154+0530",
+      "window_open": "2026-10-30T12:31:54.323+05:30"
+    },
+    {
+      "actual_close": "2026-10-30T16:31:06.399+05:30",
+      "cameras": [
+        {
+          "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+          "camera_name": "IIT GATE TIRAHA _Box4",
+          "camera_view": "IIT_GATE_TIRAHA__Box4__cv96vl",
+          "closed_segment_union_seconds": 225.997,
+          "closed_segments": [
+            {
+              "path": "e0_capture/20261030T162703+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0000.ts",
+              "size_bytes": 9946704,
+              "wall_close": "2026-10-30T16:28:07.398+05:30",
+              "wall_duration_seconds": 50.005,
+              "wall_open": "2026-10-30T16:27:17.393+05:30"
+            },
+            {
+              "path": "e0_capture/20261030T162703+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0001.ts",
+              "size_bytes": 8250756,
+              "wall_close": "2026-10-30T16:29:13.405+05:30",
+              "wall_duration_seconds": 66.007,
+              "wall_open": "2026-10-30T16:28:07.398+05:30"
+            },
+            {
+              "path": "e0_capture/20261030T162703+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0002.ts",
+              "size_bytes": 6977056,
+              "wall_close": "2026-10-30T16:30:11.411+05:30",
+              "wall_duration_seconds": 58.006,
+              "wall_open": "2026-10-30T16:29:13.405+05:30"
+            },
+            {
+              "path": "e0_capture/20261030T162703+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0003.ts",
+              "size_bytes": 8087008,
+              "wall_close": "2026-10-30T16:31:03.663+05:30",
+              "wall_duration_seconds": 52.252,
+              "wall_open": "2026-10-30T16:30:11.411+05:30"
+            }
+          ],
+          "coverage_ratio": 0.9416541666666667,
+          "gaps": [
+            {
+              "duration_seconds": 14.003,
+              "end": "2026-10-30T16:27:17.393000+05:30",
+              "start": "2026-10-30T16:27:03.390000+05:30"
+            }
+          ],
+          "planned_close": "2026-10-30T16:31:03.390000+05:30",
+          "planned_duration_seconds": 240.0,
+          "planned_open": "2026-10-30T16:27:03.390+05:30",
+          "stream_deaths": [],
+          "stream_dir": "e0_capture/20261030T162703+0530/IIT_GATE_TIRAHA__Box4__cv96vl",
+          "stream_reconnects": [],
+          "stream_started_at": "2026-10-30T16:27:03.391+05:30",
+          "unclosed_segments": []
+        }
+      ],
+      "planned_close": "2026-10-30T16:31:03.390000+05:30",
+      "planned_duration_seconds": 240.0,
+      "planned_minutes": 4.0,
+      "window": "e0_capture/20261030T162703+0530",
+      "window_open": "2026-10-30T16:27:03.390+05:30"
+    },
+    {
+      "actual_close": "2026-10-31T13:00:42.184+05:30",
+      "cameras": [
+        {
+          "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+          "camera_name": "IIT GATE TIRAHA _Box4",
+          "camera_view": "IIT_GATE_TIRAHA__Box4__cv96vl",
+          "closed_segment_union_seconds": 10791.983,
+          "closed_segments": [
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0000.ts",
+              "size_bytes": 38303872,
+              "wall_close": "2026-10-31T10:05:44.869+05:30",
+              "wall_duration_seconds": 298.032,
+              "wall_open": "2026-10-31T10:00:46.837+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0001.ts",
+              "size_bytes": 40147964,
+              "wall_close": "2026-10-31T10:10:46.901+05:30",
+              "wall_duration_seconds": 302.032,
+              "wall_open": "2026-10-31T10:05:44.869+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0002.ts",
+              "size_bytes": 5499376,
+              "wall_close": "2026-10-31T10:11:42.907+05:30",
+              "wall_duration_seconds": 56.006,
+              "wall_open": "2026-10-31T10:10:46.901+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0003.ts",
+              "size_bytes": 4895332,
+              "wall_close": "2026-10-31T10:12:41.917+05:30",
+              "wall_duration_seconds": 59.01,
+              "wall_open": "2026-10-31T10:11:42.907+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0004.ts",
+              "size_bytes": 1822096,
+              "wall_close": "2026-10-31T10:13:39.926+05:30",
+              "wall_duration_seconds": 58.009,
+              "wall_open": "2026-10-31T10:12:41.917+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0005.ts",
+              "size_bytes": 25857520,
+              "wall_close": "2026-10-31T10:17:26.952+05:30",
+              "wall_duration_seconds": 227.026,
+              "wall_open": "2026-10-31T10:13:39.926+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0006.ts",
+              "size_bytes": 4521212,
+              "wall_close": "2026-10-31T10:18:46.963+05:30",
+              "wall_duration_seconds": 80.01,
+              "wall_open": "2026-10-31T10:17:26.953+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0007.ts",
+              "size_bytes": 6734536,
+              "wall_close": "2026-10-31T10:20:27.973+05:30",
+              "wall_duration_seconds": 101.01,
+              "wall_open": "2026-10-31T10:18:46.963+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0008.ts",
+              "size_bytes": 43417284,
+              "wall_close": "2026-10-31T10:26:16.014+05:30",
+              "wall_duration_seconds": 348.041,
+              "wall_open": "2026-10-31T10:20:27.973+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0009.ts",
+              "size_bytes": 32729860,
+              "wall_close": "2026-10-31T10:31:23.048+05:30",
+              "wall_duration_seconds": 307.034,
+              "wall_open": "2026-10-31T10:26:16.014+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0010.ts",
+              "size_bytes": 15460368,
+              "wall_close": "2026-10-31T10:34:33.067+05:30",
+              "wall_duration_seconds": 190.019,
+              "wall_open": "2026-10-31T10:31:23.048+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0011.ts",
+              "size_bytes": 4598104,
+              "wall_close": "2026-10-31T10:36:14.079+05:30",
+              "wall_duration_seconds": 101.011,
+              "wall_open": "2026-10-31T10:34:33.068+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0012.ts",
+              "size_bytes": 37155568,
+              "wall_close": "2026-10-31T10:41:12.111+05:30",
+              "wall_duration_seconds": 298.032,
+              "wall_open": "2026-10-31T10:36:14.079+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0013.ts",
+              "size_bytes": 17483060,
+              "wall_close": "2026-10-31T10:44:42.140+05:30",
+              "wall_duration_seconds": 210.029,
+              "wall_open": "2026-10-31T10:41:12.111+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0014.ts",
+              "size_bytes": 39091780,
+              "wall_close": "2026-10-31T10:49:42.175+05:30",
+              "wall_duration_seconds": 300.035,
+              "wall_open": "2026-10-31T10:44:42.140+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0015.ts",
+              "size_bytes": 18249912,
+              "wall_close": "2026-10-31T10:53:29.203+05:30",
+              "wall_duration_seconds": 227.028,
+              "wall_open": "2026-10-31T10:49:42.175+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0016.ts",
+              "size_bytes": 40146836,
+              "wall_close": "2026-10-31T10:58:25.232+05:30",
+              "wall_duration_seconds": 296.029,
+              "wall_open": "2026-10-31T10:53:29.203+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0017.ts",
+              "size_bytes": 30894980,
+              "wall_close": "2026-10-31T11:04:16.276+05:30",
+              "wall_duration_seconds": 351.043,
+              "wall_open": "2026-10-31T10:58:25.233+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0018.ts",
+              "size_bytes": 9744416,
+              "wall_close": "2026-10-31T11:06:37.294+05:30",
+              "wall_duration_seconds": 141.017,
+              "wall_open": "2026-10-31T11:04:16.277+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0019.ts",
+              "size_bytes": 39079184,
+              "wall_close": "2026-10-31T11:11:43.331+05:30",
+              "wall_duration_seconds": 306.037,
+              "wall_open": "2026-10-31T11:06:37.294+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0020.ts",
+              "size_bytes": 7547824,
+              "wall_close": "2026-10-31T11:14:04.352+05:30",
+              "wall_duration_seconds": 141.021,
+              "wall_open": "2026-10-31T11:11:43.331+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0021.ts",
+              "size_bytes": 7120500,
+              "wall_close": "2026-10-31T11:16:25.369+05:30",
+              "wall_duration_seconds": 141.017,
+              "wall_open": "2026-10-31T11:14:04.352+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0022.ts",
+              "size_bytes": 16175520,
+              "wall_close": "2026-10-31T11:20:45.400+05:30",
+              "wall_duration_seconds": 260.031,
+              "wall_open": "2026-10-31T11:16:25.369+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0023.ts",
+              "size_bytes": 942068,
+              "wall_close": "2026-10-31T11:34:32.491+05:30",
+              "wall_duration_seconds": 827.09,
+              "wall_open": "2026-10-31T11:20:45.401+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0024.ts",
+              "size_bytes": 38971272,
+              "wall_close": "2026-10-31T11:39:34.529+05:30",
+              "wall_duration_seconds": 302.038,
+              "wall_open": "2026-10-31T11:34:32.491+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0025.ts",
+              "size_bytes": 33830412,
+              "wall_close": "2026-10-31T11:45:07.577+05:30",
+              "wall_duration_seconds": 333.048,
+              "wall_open": "2026-10-31T11:39:34.529+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0026.ts",
+              "size_bytes": 32862964,
+              "wall_close": "2026-10-31T12:13:00.775+05:30",
+              "wall_duration_seconds": 1673.198,
+              "wall_open": "2026-10-31T11:45:07.577+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0027.ts",
+              "size_bytes": 46970296,
+              "wall_close": "2026-10-31T12:18:02.814+05:30",
+              "wall_duration_seconds": 302.039,
+              "wall_open": "2026-10-31T12:13:00.775+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0028.ts",
+              "size_bytes": 39408372,
+              "wall_close": "2026-10-31T12:40:18.982+05:30",
+              "wall_duration_seconds": 1336.168,
+              "wall_open": "2026-10-31T12:18:02.814+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0029.ts",
+              "size_bytes": 36822996,
+              "wall_close": "2026-10-31T12:45:12.024+05:30",
+              "wall_duration_seconds": 293.041,
+              "wall_open": "2026-10-31T12:40:18.983+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0030.ts",
+              "size_bytes": 11573844,
+              "wall_close": "2026-10-31T12:47:53.046+05:30",
+              "wall_duration_seconds": 161.022,
+              "wall_open": "2026-10-31T12:45:12.024+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0031.ts",
+              "size_bytes": 14198512,
+              "wall_close": "2026-10-31T12:51:00.075+05:30",
+              "wall_duration_seconds": 187.029,
+              "wall_open": "2026-10-31T12:47:53.046+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0032.ts",
+              "size_bytes": 6100788,
+              "wall_close": "2026-10-31T12:53:05.091+05:30",
+              "wall_duration_seconds": 125.015,
+              "wall_open": "2026-10-31T12:51:00.076+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0033.ts",
+              "size_bytes": 13627180,
+              "wall_close": "2026-10-31T12:55:54.111+05:30",
+              "wall_duration_seconds": 169.02,
+              "wall_open": "2026-10-31T12:53:05.091+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0034.ts",
+              "size_bytes": 9005576,
+              "wall_close": "2026-10-31T12:58:25.131+05:30",
+              "wall_duration_seconds": 151.02,
+              "wall_open": "2026-10-31T12:55:54.111+05:30"
+            },
+            {
+              "path": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl/seg_0035.ts",
+              "size_bytes": 20736964,
+              "wall_close": "2026-10-31T13:00:40.515+05:30",
+              "wall_duration_seconds": 135.383,
+              "wall_open": "2026-10-31T12:58:25.132+05:30"
+            }
+          ],
+          "coverage_ratio": 0.9992576851851852,
+          "gaps": [
+            {
+              "duration_seconds": 8.009,
+              "end": "2026-10-31T10:00:46.837000+05:30",
+              "start": "2026-10-31T10:00:38.828000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-31T10:17:26.953000+05:30",
+              "start": "2026-10-31T10:17:26.952000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-31T10:34:33.068000+05:30",
+              "start": "2026-10-31T10:34:33.067000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-31T10:58:25.233000+05:30",
+              "start": "2026-10-31T10:58:25.232000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-31T11:04:16.277000+05:30",
+              "start": "2026-10-31T11:04:16.276000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-31T11:20:45.401000+05:30",
+              "start": "2026-10-31T11:20:45.400000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-31T12:40:18.983000+05:30",
+              "start": "2026-10-31T12:40:18.982000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-31T12:51:00.076000+05:30",
+              "start": "2026-10-31T12:51:00.075000+05:30"
+            },
+            {
+              "duration_seconds": 0.001,
+              "end": "2026-10-31T12:58:25.132000+05:30",
+              "start": "2026-10-31T12:58:25.131000+05:30"
+            }
+          ],
+          "planned_close": "2026-10-31T13:00:38.828000+05:30",
+          "planned_duration_seconds": 10800.0,
+          "planned_open": "2026-10-31T10:00:38.828+05:30",
+          "stream_deaths": [
+            {
+              "attempt": 1,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:11:24.904+05:30"
+            },
+            {
+              "attempt": 2,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:12:14.910+05:30"
+            },
+            {
+              "attempt": 3,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:13:11.920+05:30"
+            },
+            {
+              "attempt": 4,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:16:55.946+05:30"
+            },
+            {
+              "attempt": 5,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:18:04.957+05:30"
+            },
+            {
+              "attempt": 6,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:19:42.968+05:30"
+            },
+            {
+              "attempt": 7,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:25:28.006+05:30"
+            },
+            {
+              "attempt": 8,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:30:28.041+05:30"
+            },
+            {
+              "attempt": 9,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:33:31.059+05:30"
+            },
+            {
+              "attempt": 10,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:35:11.071+05:30"
+            },
+            {
+              "attempt": 11,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:43:34.129+05:30"
+            },
+            {
+              "attempt": 12,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T10:52:16.194+05:30"
+            },
+            {
+              "attempt": 13,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T11:03:03.267+05:30"
+            },
+            {
+              "attempt": 14,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T11:05:26.284+05:30"
+            },
+            {
+              "attempt": 15,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T11:12:47.339+05:30"
+            },
+            {
+              "attempt": 16,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T11:15:10.358+05:30"
+            },
+            {
+              "attempt": 17,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T11:18:25.384+05:30"
+            },
+            {
+              "attempt": 18,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T11:19:40.393+05:30"
+            },
+            {
+              "attempt": 19,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:20:55.402+05:30"
+            },
+            {
+              "attempt": 20,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:22:10.409+05:30"
+            },
+            {
+              "attempt": 21,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:23:25.416+05:30"
+            },
+            {
+              "attempt": 22,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:24:40.423+05:30"
+            },
+            {
+              "attempt": 23,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:25:55.430+05:30"
+            },
+            {
+              "attempt": 24,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:27:10.439+05:30"
+            },
+            {
+              "attempt": 25,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:28:25.447+05:30"
+            },
+            {
+              "attempt": 26,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:29:40.457+05:30"
+            },
+            {
+              "attempt": 27,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:30:55.464+05:30"
+            },
+            {
+              "attempt": 28,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:32:10.474+05:30"
+            },
+            {
+              "attempt": 29,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:33:25.482+05:30"
+            },
+            {
+              "attempt": 30,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T11:43:52.563+05:30"
+            },
+            {
+              "attempt": 31,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T11:49:17.604+05:30"
+            },
+            {
+              "attempt": 32,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:50:32.614+05:30"
+            },
+            {
+              "attempt": 33,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:51:47.623+05:30"
+            },
+            {
+              "attempt": 34,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:53:02.632+05:30"
+            },
+            {
+              "attempt": 35,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:54:17.640+05:30"
+            },
+            {
+              "attempt": 36,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:55:32.648+05:30"
+            },
+            {
+              "attempt": 37,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:56:47.657+05:30"
+            },
+            {
+              "attempt": 38,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:58:02.666+05:30"
+            },
+            {
+              "attempt": 39,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T11:59:17.673+05:30"
+            },
+            {
+              "attempt": 40,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:00:32.683+05:30"
+            },
+            {
+              "attempt": 41,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:01:47.692+05:30"
+            },
+            {
+              "attempt": 42,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:03:02.700+05:30"
+            },
+            {
+              "attempt": 43,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:04:17.710+05:30"
+            },
+            {
+              "attempt": 44,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:05:32.719+05:30"
+            },
+            {
+              "attempt": 45,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:06:47.727+05:30"
+            },
+            {
+              "attempt": 46,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:08:02.736+05:30"
+            },
+            {
+              "attempt": 47,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:09:17.746+05:30"
+            },
+            {
+              "attempt": 48,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:10:32.757+05:30"
+            },
+            {
+              "attempt": 49,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:11:47.765+05:30"
+            },
+            {
+              "attempt": 50,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T12:22:54.854+05:30"
+            },
+            {
+              "attempt": 51,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:24:09.864+05:30"
+            },
+            {
+              "attempt": 52,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:25:24.875+05:30"
+            },
+            {
+              "attempt": 53,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:26:39.885+05:30"
+            },
+            {
+              "attempt": 54,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:27:54.894+05:30"
+            },
+            {
+              "attempt": 55,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:29:09.903+05:30"
+            },
+            {
+              "attempt": 56,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:30:24.911+05:30"
+            },
+            {
+              "attempt": 57,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:31:39.921+05:30"
+            },
+            {
+              "attempt": 58,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:32:54.929+05:30"
+            },
+            {
+              "attempt": 59,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:34:09.938+05:30"
+            },
+            {
+              "attempt": 60,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:35:24.947+05:30"
+            },
+            {
+              "attempt": 61,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:36:39.955+05:30"
+            },
+            {
+              "attempt": 62,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:37:54.965+05:30"
+            },
+            {
+              "attempt": 63,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 146,
+              "wall": "2026-10-31T12:39:09.974+05:30"
+            },
+            {
+              "attempt": 64,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T12:43:57.013+05:30"
+            },
+            {
+              "attempt": 65,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T12:46:36.035+05:30"
+            },
+            {
+              "attempt": 66,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T12:49:45.063+05:30"
+            },
+            {
+              "attempt": 67,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T12:51:52.084+05:30"
+            },
+            {
+              "attempt": 68,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T12:54:39.102+05:30"
+            },
+            {
+              "attempt": 69,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_died",
+              "name": "IIT GATE TIRAHA _Box4",
+              "rc": 0,
+              "wall": "2026-10-31T12:57:12.120+05:30"
+            }
+          ],
+          "stream_dir": "e0_capture/20261031T100038+0530/IIT_GATE_TIRAHA__Box4__cv96vl",
+          "stream_reconnects": [
+            {
+              "attempt": 2,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 3,
+              "wall": "2026-10-31T10:11:34.906+05:30"
+            },
+            {
+              "attempt": 3,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 4,
+              "wall": "2026-10-31T10:12:29.912+05:30"
+            },
+            {
+              "attempt": 4,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 5,
+              "wall": "2026-10-31T10:13:31.922+05:30"
+            },
+            {
+              "attempt": 5,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 6,
+              "wall": "2026-10-31T10:17:20.950+05:30"
+            },
+            {
+              "attempt": 6,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 7,
+              "wall": "2026-10-31T10:18:34.960+05:30"
+            },
+            {
+              "attempt": 7,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 8,
+              "wall": "2026-10-31T10:20:17.971+05:30"
+            },
+            {
+              "attempt": 8,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 9,
+              "wall": "2026-10-31T10:26:08.009+05:30"
+            },
+            {
+              "attempt": 9,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 10,
+              "wall": "2026-10-31T10:31:13.045+05:30"
+            },
+            {
+              "attempt": 10,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 11,
+              "wall": "2026-10-31T10:34:21.065+05:30"
+            },
+            {
+              "attempt": 11,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 12,
+              "wall": "2026-10-31T10:36:06.075+05:30"
+            },
+            {
+              "attempt": 12,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 14,
+              "wall": "2026-10-31T10:44:34.136+05:30"
+            },
+            {
+              "attempt": 13,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 16,
+              "wall": "2026-10-31T10:53:21.200+05:30"
+            },
+            {
+              "attempt": 14,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 18,
+              "wall": "2026-10-31T11:04:08.272+05:30"
+            },
+            {
+              "attempt": 15,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 19,
+              "wall": "2026-10-31T11:06:31.291+05:30"
+            },
+            {
+              "attempt": 16,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 21,
+              "wall": "2026-10-31T11:13:52.348+05:30"
+            },
+            {
+              "attempt": 17,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 22,
+              "wall": "2026-10-31T11:16:15.364+05:30"
+            },
+            {
+              "attempt": 18,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 23,
+              "wall": "2026-10-31T11:19:30.390+05:30"
+            },
+            {
+              "attempt": 19,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:20:45.397+05:30"
+            },
+            {
+              "attempt": 20,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:22:00.406+05:30"
+            },
+            {
+              "attempt": 21,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:23:15.414+05:30"
+            },
+            {
+              "attempt": 22,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:24:30.420+05:30"
+            },
+            {
+              "attempt": 23,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:25:45.428+05:30"
+            },
+            {
+              "attempt": 24,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:27:00.438+05:30"
+            },
+            {
+              "attempt": 25,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:28:15.445+05:30"
+            },
+            {
+              "attempt": 26,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:29:30.454+05:30"
+            },
+            {
+              "attempt": 27,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:30:45.462+05:30"
+            },
+            {
+              "attempt": 28,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:32:00.470+05:30"
+            },
+            {
+              "attempt": 29,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:33:15.479+05:30"
+            },
+            {
+              "attempt": 30,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 24,
+              "wall": "2026-10-31T11:34:30.488+05:30"
+            },
+            {
+              "attempt": 31,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 26,
+              "wall": "2026-10-31T11:44:57.573+05:30"
+            },
+            {
+              "attempt": 32,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T11:50:22.610+05:30"
+            },
+            {
+              "attempt": 33,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T11:51:37.619+05:30"
+            },
+            {
+              "attempt": 34,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T11:52:52.628+05:30"
+            },
+            {
+              "attempt": 35,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T11:54:07.637+05:30"
+            },
+            {
+              "attempt": 36,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T11:55:22.645+05:30"
+            },
+            {
+              "attempt": 37,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T11:56:37.655+05:30"
+            },
+            {
+              "attempt": 38,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T11:57:52.663+05:30"
+            },
+            {
+              "attempt": 39,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T11:59:07.671+05:30"
+            },
+            {
+              "attempt": 40,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:00:22.680+05:30"
+            },
+            {
+              "attempt": 41,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:01:37.689+05:30"
+            },
+            {
+              "attempt": 42,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:02:52.697+05:30"
+            },
+            {
+              "attempt": 43,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:04:07.706+05:30"
+            },
+            {
+              "attempt": 44,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:05:22.715+05:30"
+            },
+            {
+              "attempt": 45,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:06:37.725+05:30"
+            },
+            {
+              "attempt": 46,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:07:52.733+05:30"
+            },
+            {
+              "attempt": 47,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:09:07.743+05:30"
+            },
+            {
+              "attempt": 48,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:10:22.753+05:30"
+            },
+            {
+              "attempt": 49,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:11:37.763+05:30"
+            },
+            {
+              "attempt": 50,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 27,
+              "wall": "2026-10-31T12:12:52.772+05:30"
+            },
+            {
+              "attempt": 51,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:23:59.859+05:30"
+            },
+            {
+              "attempt": 52,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:25:14.870+05:30"
+            },
+            {
+              "attempt": 53,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:26:29.881+05:30"
+            },
+            {
+              "attempt": 54,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:27:44.890+05:30"
+            },
+            {
+              "attempt": 55,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:28:59.900+05:30"
+            },
+            {
+              "attempt": 56,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:30:14.909+05:30"
+            },
+            {
+              "attempt": 57,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:31:29.918+05:30"
+            },
+            {
+              "attempt": 58,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:32:44.926+05:30"
+            },
+            {
+              "attempt": 59,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:33:59.934+05:30"
+            },
+            {
+              "attempt": 60,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:35:14.943+05:30"
+            },
+            {
+              "attempt": 61,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:36:29.953+05:30"
+            },
+            {
+              "attempt": 62,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:37:44.961+05:30"
+            },
+            {
+              "attempt": 63,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:38:59.971+05:30"
+            },
+            {
+              "attempt": 64,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 29,
+              "wall": "2026-10-31T12:40:14.981+05:30"
+            },
+            {
+              "attempt": 65,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 30,
+              "wall": "2026-10-31T12:45:02.022+05:30"
+            },
+            {
+              "attempt": 66,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 31,
+              "wall": "2026-10-31T12:47:41.043+05:30"
+            },
+            {
+              "attempt": 67,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 32,
+              "wall": "2026-10-31T12:50:50.071+05:30"
+            },
+            {
+              "attempt": 68,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 33,
+              "wall": "2026-10-31T12:52:57.089+05:30"
+            },
+            {
+              "attempt": 69,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 34,
+              "wall": "2026-10-31T12:55:44.108+05:30"
+            },
+            {
+              "attempt": 70,
+              "camera_id": "cmty6jm0n005vo3fiapcv96vl",
+              "kind": "stream_reconnect",
+              "name": "IIT GATE TIRAHA _Box4",
+              "resume_at_segment": 35,
+              "wall": "2026-10-31T12:58:17.129+05:30"
+            }
+          ],
+          "stream_started_at": "2026-10-31T10:00:38.833+05:30",
+          "unclosed_segments": []
+        }
+      ],
+      "planned_close": "2026-10-31T13:00:38.828000+05:30",
+      "planned_duration_seconds": 10800.0,
+      "planned_minutes": 180.0,
+      "window": "e0_capture/20261031T100038+0530",
+      "window_open": "2026-10-31T10:00:38.828+05:30"
+    }
+  ]
+}

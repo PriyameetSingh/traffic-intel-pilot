@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/junction-ground-truth-event-v1.schema.json",
+  "title": "Independent junction crossing/turn ground-truth event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "event_id", "camera_view", "gate_id", "arm_id",
+    "direction", "class", "observed_crossing", "review", "provenance"
+  ],
+  "properties": {
+    "schema_version": {"const": "junction-ground-truth-event-v1"},
+    "event_id": {"type": "string", "minLength": 1},
+    "camera_id": {"type": "string", "minLength": 1},
+    "camera_view": {"type": "string", "minLength": 1},
+    "gate_id": {"type": "string", "minLength": 1},
+    "arm_id": {"type": "string", "minLength": 1},
+    "direction": {"enum": ["entry", "exit"]},
+    "class": {"type": "string", "minLength": 1},
+    "observed_crossing": {
+      "oneOf": [
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["timestamp"],
+          "properties": {"timestamp": {"type": "string", "format": "date-time"}}
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["start", "end"],
+          "properties": {
+            "start": {"type": "string", "format": "date-time"},
+            "end": {"type": "string", "format": "date-time"}
+          }
+        }
+      ]
+    },
+    "review": {
+      "type": "object", "additionalProperties": false,
+      "required": ["state"],
+      "properties": {
+        "state": {"enum": ["pending", "reviewed", "insufficient_evidence", "rejected"]},
+        "reviewer": {"type": ["string", "null"]},
+        "reviewed_at": {"type": "string", "format": "date-time"},
+        "notes": {"type": "string"}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["method", "evidence"],
+      "properties": {
+        "method": {"const": "independent_video_review"},
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["segment_path"],
+            "properties": {
+              "segment_path": {"type": "string", "minLength": 1},
+              "media_time_seconds": {"type": "number", "minimum": 0},
+              "media_review_interval_seconds": {
+                "type": "object",
+                "properties": {"start": {"type": "number", "minimum": 0}, "end": {"type": "number", "minimum": 0}}
+              },
+              "tolerance_seconds": {"type": "number", "minimum": 0},
+              "notes": {"type": "string"}
+            }
+          }
+        },
+        "review_protocol_version": {"type": "string"},
+        "notes": {"type": "string"}
+      }
+    },
+    "origin_arm": {"type": "string", "minLength": 1},
+    "exit_arm": {"type": "string", "minLength": 1},
+    "origin_camera_view": {"type": "string", "minLength": 1},
+    "exit_camera_view": {"type": "string", "minLength": 1},
+    "association_review": {
+      "type": "object",
+      "required": ["state", "reviewer"],
+      "properties": {
+        "state": {"enum": ["pending", "reviewed", "insufficient_evidence", "rejected"]},
+        "reviewer": {"type": ["string", "null"]},
+        "reviewed_at": {"type": "string", "format": "date-time"},
+        "evidence_event_ids": {"type": "array", "items": {"type": "string"}},
+        "notes": {"type": "string"}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"review": {"properties": {"state": {"const": "reviewed"}}}}},
+      "then": {
+        "properties": {
+          "review": {"required": ["reviewer"], "properties": {"reviewer": {"type": "string", "minLength": 1}}},
+          "provenance": {"properties": {"evidence": {"minItems": 1}}}
+        }
+      }
+    },
+    {
+      "if": {"required": ["origin_camera_view", "exit_camera_view"]},
+      "then": true
+    }
+  ]
+}
