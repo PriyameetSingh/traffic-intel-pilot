@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "mode": "source_pts",
+  "assumption": "Full 30-minute substream102 capture. Each segment uses continuous media PTS + its own recorder segment_open wall anchor; no camera NTP trust. Final audit: 89,248 decoded frames across both cameras, zero unreadable streams/zero nonmonotonic PTS, maximum PTS gap 0.08s. Exact per-segment expected frame counts are recorded from completed-file ffprobe/OpenCV review.",
+  "segments": {
+    "seg_0000.ts": {
+      "start_ts": "2026-12-02T13:36:10.143+05:30",
+      "fps": 25.0,
+      "expected_frames": 7550
+    },
+    "seg_0001.ts": {
+      "start_ts": "2026-12-02T13:41:14.166+05:30",
+      "fps": 25.0,
+      "expected_frames": 7500
+    },
+    "seg_0002.ts": {
+      "start_ts": "2026-12-02T13:46:12.190+05:30",
+      "fps": 25.0,
+      "expected_frames": 2306
+    },
+    "seg_0003.ts": {
+      "start_ts": "2026-12-02T13:48:08.202+05:30",
+      "fps": 25.0,
+      "expected_frames": 7550
+    },
+    "seg_0004.ts": {
+      "start_ts": "2026-12-02T13:53:10.223+05:30",
+      "fps": 25.0,
+      "expected_frames": 7500
+    },
+    "seg_0005.ts": {
+      "start_ts": "2026-12-02T13:58:10.249+05:30",
+      "fps": 25.0,
+      "expected_frames": 7500
+    },
+    "seg_0006.ts": {
+      "start_ts": "2026-12-02T14:03:10.275+05:30",
+      "fps": 25.0,
+      "expected_frames": 4495
+    }
+  }
+}

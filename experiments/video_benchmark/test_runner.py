@@ -124,6 +124,35 @@ class ReplayTests(unittest.TestCase):
         self.assertEqual(1, len(metrics["timestamp_gaps"]))
         self.assertEqual(0.2, metrics["timestamp_gaps"][0]["seconds"])
 
+    def test_cross_segment_timestamp_regressions_are_reported_without_repairing_tracks(self):
+        from experiments.video_benchmark.runner import replay
+
+        second = self.directory / "seg_0001.ts"
+        second.write_bytes(b"synthetic")
+        timing = json.loads(self.timing_path.read_text(encoding="utf-8"))
+        timing["segments"]["seg_0001.ts"] = {
+            "start_ts": "2026-10-30T11:59:58.600+05:30", "fps": 20.0,
+        }
+        self.timing_path.write_text(json.dumps(timing), encoding="utf-8")
+        config = self.config("regressions")
+        config.videos = [self.video, second]
+        config.timing = TimingPlan.load(self.timing_path)
+        cv2 = FakeCV2({
+            str(self.video): {"fps": 20.0, "frames": [{"detections": []}, {"detections": []}]},
+            str(second): {"fps": 20.0, "frames": [{"detections": []}, {"detections": []}]},
+        })
+
+        metrics = replay(config, model=self.fake_model(), cv2_module=cv2)
+
+        self.assertEqual([{
+            "from_ts": "2026-10-30T12:00:00.050+05:30",
+            "to_ts": "2026-10-30T11:59:58.600+05:30",
+            "seconds": -1.45,
+            "video": str(second),
+        }], metrics["timestamp_regressions"])
+        self.assertEqual(4, metrics["frames"]["source"])
+        self.assertEqual([], metrics["timestamp_gaps"])
+
     def test_raw_frame_stage_metrics_and_latency_percentiles_are_recorded(self):
         from experiments.video_benchmark.runner import replay
 

@@ -19,6 +19,7 @@ Strict vertical-slice `unittest` development was used. Each numbered slice had a
 | 13 | First inference and cold-to-first-observation | cold/warm test: `KeyError: first_inference_seconds` | 1 pass |
 | 14 | Reject remote/missing/non-TS inputs | local-input test: 3 subtests failed, no `ValueError` | all 3 CLI tests pass after migrating old fixture to local files |
 | 15 | Early EOF versus declared `expected_frames` | early-EOF test: `KeyError: decode_early_eof` | all 6 replay tests pass |
+| 16 | Multi-segment backward wall-clock audit | `KeyError: timestamp_regressions` on a second segment whose media PTS reset makes its coarse wall anchor precede the prior timestamp | corrected-clock fixture: 1 pass; full PR2 suite: 17/17 pass; no detector, tracker, or timestamp repair |
 
 Common command prefix above: `.venv/bin/python -m unittest`, from the repository root. Fully qualified focused tests used `experiments.video_benchmark.<module>.<TestCase>.<test>`.
 

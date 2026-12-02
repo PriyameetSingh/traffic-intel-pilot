@@ -67,6 +67,8 @@ def replay(config, model, cv2_module, monotonic=time.perf_counter):
     first_observation_from_start = None
     timestamp_gaps = []
     previous_timestamp = None
+    previous_source_timestamp = None
+    timestamp_regressions = []
     gap_threshold_seconds = 1.5 / config.target_fps
     with (
         (config.output_dir / "tracks.jsonl").open("w", encoding="utf-8", newline="\n") as tracks_file,
@@ -92,6 +94,16 @@ def replay(config, model, cv2_module, monotonic=time.perf_counter):
                     pts_ms = capture.get(cv2_module.CAP_PROP_POS_MSEC)
                     source_seconds, timestamp_source = segment_clock.relative_seconds(frame_index, fps, pts_ms)
                     timestamp = segment_clock.start_ts + timedelta(seconds=source_seconds)
+                    if previous_source_timestamp is not None:
+                        delta_seconds = (timestamp - previous_source_timestamp).total_seconds()
+                        if delta_seconds < -0.001:
+                            timestamp_regressions.append({
+                                "from_ts": previous_source_timestamp.isoformat(timespec="milliseconds"),
+                                "to_ts": timestamp.isoformat(timespec="milliseconds"),
+                                "seconds": round(delta_seconds, 6),
+                                "video": str(video),
+                            })
+                    previous_source_timestamp = timestamp
                     raw = {
                         "video": str(video), "frame_index": frame_index,
                         "source_seconds": source_seconds, "ts": timestamp.isoformat(timespec="milliseconds"),
@@ -162,6 +174,7 @@ def replay(config, model, cv2_module, monotonic=time.perf_counter):
     counts["processing_drops"] = counts["scheduled"] - counts["processed"]
     metrics = {
         "frames": counts, "errors": errors, "timestamp_gaps": timestamp_gaps,
+        "timestamp_regressions": timestamp_regressions,
         "latency_ms": {"inference": latency_summary(inference_ms), "observation": latency_summary(observation_ms)},
         "first_inference_seconds": inference_ms[0] / 1000.0 if inference_ms else None,
         "first_observation_from_replay_start_seconds": first_observation_from_start,

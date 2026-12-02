@@ -63,7 +63,11 @@ Copy the timing example and replace every segment entry. A key may be the exact 
 - Optional `expected_frames` distinguishes clean EOF from early EOF and records missing decode frames.
 - Every `start_ts` must include a UTC offset. Missing segment entries are errors. File mtime is never read.
 
-Validate PTS behavior and `timestamp_gaps` before interpreting event bins. Source-frame/median-wall alignment is only as sound as the supplied recorder anchor and stated FPS/PTS assumptions.
+Validate PTS behavior, `timestamp_gaps`, and `timestamp_regressions` before interpreting event bins. Source-frame/median-wall alignment is only as sound as the supplied recorder anchor and stated FPS/PTS assumptions.
+
+For multi-segment input, `timestamp_regressions` records every backward wall-clock jump beyond 1 ms with the source video and timestamps. This is an audit field, not automatic correction or silent media stitching. Recorder `segment_open` commonly reflects coarse file-discovery time, not an exact first-frame epoch; do not manufacture continuity across reconnects or overwrite uncertain wall times just because each file's internal PTS is clean.
+
+Cold/warm replay reproducibility does not by itself certify wall-clock alignment or flow accuracy.
 
 ## Artifacts
 
