@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "config_version": "iit-gate-box2-proposal-sub102-v1",
+  "camera_view": "IIT_GATE_TIRAHA__BOX2__wzyld3__SUB102",
+  "input_cameras": [
+    "IIT GATE TIRAHA _BOX2"
+  ],
+  "author": "Hermes calibration-derived proposal",
+  "reviewer": "PENDING_HUMAN_REVIEW",
+  "source_frame_reference": "e0_capture/substream102_probe_20261202T133333/box2_102_frame15s.jpg",
+  "bin_timezone": "+05:30",
+  "max_observation_gap_seconds": 2.0,
+  "max_turn_seconds": 30.0,
+  "min_observed_span_px": 1.833,
+  "movement_roi": [
+    [
+      0,
+      0
+    ],
+    [
+      703,
+      0
+    ],
+    [
+      703,
+      575
+    ],
+    [
+      0,
+      575
+    ]
+  ],
+  "allow_u_turn": false,
+  "class_vote": {
+    "min_confidence": 0.25,
+    "min_total_weight": 0.5,
+    "min_winner_fraction": 0.5
+  },
+  "class_rollups": {
+    "person": "other",
+    "bicycle": "personal",
+    "motorcycle": "personal",
+    "two_wheeler": "personal",
+    "car": "personal",
+    "hatchback": "personal",
+    "sedan": "personal",
+    "suv": "personal",
+    "muv": "unmapped",
+    "van": "unmapped",
+    "Hatchback": "personal",
+    "Sedan": "personal",
+    "SUV": "personal",
+    "MUV": "unmapped",
+    "Van": "unmapped",
+    "Three-wheeler": "passenger",
+    "Two-wheeler": "personal",
+    "LCV": "goods",
+    "Mini-bus": "passenger",
+    "Tempo-traveller": "passenger",
+    "Bus": "passenger",
+    "Truck": "goods",
+    "Others": "unmapped",
+    "Other": "unmapped",
+    "auto_rickshaw": "passenger",
+    "three_wheeler": "passenger",
+    "bus": "passenger",
+    "mini_bus": "passenger",
+    "tempo_traveller": "passenger",
+    "lcv": "goods",
+    "truck": "goods",
+    "unknown": "unknown"
+  },
+  "provenance": {
+    "model_version": "yolo11n.pt-existing-e1-run",
+    "tracker_version": "bytetrack.yaml-existing-e1-run",
+    "calibration_version": "analytics.sqlite:IIT GATE TIRAHA _BOX2:auto_fit_ok:good:med_fit_px=12.9",
+    "dataset_version": "e0_capture/20261030T123154+0530:existing-e1-track-smoke",
+    "gate_derivation": "radial ground-plane guides projected through H_ground_to_px; main-road r=40m halfwidth=25m; NH34 r=25m halfwidth=12m",
+    "validation_status": "SUBSTREAM_GATE_VLM_REVIEW_PENDING_NOT_ACCURACY",
+    "validation_note": "Endpoints are calibration-derived, not human-reviewed against imagery. VLM image review timed out. No operational count or accuracy claim.",
+    "rescaled_from_config_version": "iit-gate-box2-proposal-v2",
+    "input_stream": "Hikvision /Streaming/Channels/102",
+    "source_resolution": [
+      704,
+      576
+    ],
+    "coordinate_transform": "display-config x*704/1920, y*576/1080"
+  },
+  "gates": [
+    {
+      "gate_id": "main_road_entry",
+      "arm_id": "IIT Kanpur Main Road",
+      "movement": "entry",
+      "start": [
+        -149.71,
+        362.827
+      ],
+      "end": [
+        459.03,
+        277.013
+      ],
+      "inward_sign": 1,
+      "hysteresis_px": 1.1
+    },
+    {
+      "gate_id": "main_road_exit",
+      "arm_id": "IIT Kanpur Main Road",
+      "movement": "exit",
+      "start": [
+        -149.71,
+        362.827
+      ],
+      "end": [
+        459.03,
+        277.013
+      ],
+      "inward_sign": 1,
+      "hysteresis_px": 1.1
+    },
+    {
+      "gate_id": "nh34_318_entry",
+      "arm_id": "NH34@318",
+      "movement": "entry",
+      "start": [
+        439.523,
+        389.867
+      ],
+      "end": [
+        1065.24,
+        658.187
+      ],
+      "inward_sign": 1,
+      "hysteresis_px": 1.1
+    },
+    {
+      "gate_id": "nh34_318_exit",
+      "arm_id": "NH34@318",
+      "movement": "exit",
+      "start": [
+        439.523,
+        389.867
+      ],
+      "end": [
+        1065.24,
+        658.187
+      ],
+      "inward_sign": 1,
+      "hysteresis_px": 1.1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "mode": "source_pts",
+  "assumption": "Hikvision substream 102. Source PTS is continuous media-relative time anchored to recorder segment_open wall clock (host timezone IST, no camera NTP trust). 2026-12-02 quality audit: 7550 decoded frames, zero early EOF, zero decode open failures, zero nonmonotonic PTS, maximum PTS gap 0.041s. PTS values are used, not synthetic frame-index pacing.",
+  "segments": {
+    "seg_0000.ts": {
+      "start_ts": "2026-12-02T13:36:10.143+05:30",
+      "fps": 25.0,
+      "expected_frames": 7550
+    }
+  }
+}

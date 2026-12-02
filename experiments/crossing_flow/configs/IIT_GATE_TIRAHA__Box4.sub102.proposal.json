@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "config_version": "iit-gate-box4-nh34-image-proposal-sub102-v1",
+  "camera_view": "IIT_GATE_TIRAHA__Box4__cv96vl__SUB102",
+  "input_cameras": [
+    "IIT GATE TIRAHA _Box4"
+  ],
+  "author": "kimi-k2.6 image-space proposal; Hermes scaled 1280x720 to 1920x1080",
+  "reviewer": "PENDING_HUMAN_REVIEW",
+  "source_frame_reference": "e0_capture/substream102_probe_20261202T133333/box4_102_frame15s.jpg",
+  "bin_timezone": "+05:30",
+  "max_observation_gap_seconds": 2.0,
+  "max_turn_seconds": 30.0,
+  "min_observed_span_px": 1.667,
+  "movement_roi": [
+    [
+      0,
+      0
+    ],
+    [
+      639,
+      0
+    ],
+    [
+      639,
+      479
+    ],
+    [
+      0,
+      479
+    ]
+  ],
+  "allow_u_turn": false,
+  "class_vote": {
+    "min_confidence": 0.25,
+    "min_total_weight": 0.5,
+    "min_winner_fraction": 0.5
+  },
+  "class_rollups": {
+    "person": "other",
+    "bicycle": "personal",
+    "motorcycle": "personal",
+    "two_wheeler": "personal",
+    "car": "personal",
+    "hatchback": "personal",
+    "sedan": "personal",
+    "suv": "personal",
+    "muv": "unmapped",
+    "van": "unmapped",
+    "Hatchback": "personal",
+    "Sedan": "personal",
+    "SUV": "personal",
+    "MUV": "unmapped",
+    "Van": "unmapped",
+    "Three-wheeler": "passenger",
+    "Two-wheeler": "personal",
+    "LCV": "goods",
+    "Mini-bus": "passenger",
+    "Tempo-traveller": "passenger",
+    "Bus": "passenger",
+    "Truck": "goods",
+    "Others": "unmapped",
+    "Other": "unmapped",
+    "auto_rickshaw": "passenger",
+    "three_wheeler": "passenger",
+    "bus": "passenger",
+    "mini_bus": "passenger",
+    "tempo_traveller": "passenger",
+    "lcv": "goods",
+    "truck": "goods",
+    "unknown": "unknown"
+  },
+  "provenance": {
+    "calibration_version": "not-used-image-space; calibration-derived radial candidates rejected by VLM",
+    "dataset_version": "IIT_GATE_20261031T103854_138S matched engineering window",
+    "gate_derivation": "VLM proposal from scaled coordinates [661,399] to [1018,503], multiplied by 1.5; finite visible asphalt segment only",
+    "coverage_scope": "Only the visible finite gate and observed track paths; offscreen/lane coverage unknown; no BOX2 count summation or cross-camera identity assumed",
+    "validation_status": "SUBSTREAM_GATE_VLM_REVIEW_PENDING_NOT_ACCURACY",
+    "rescaled_from_config_version": "iit-gate-box4-nh34-image-proposal-v2",
+    "input_stream": "Hikvision /Streaming/Channels/102",
+    "source_resolution": [
+      640,
+      480
+    ],
+    "coordinate_transform": "display-config x*640/1920, y*480/1080"
+  },
+  "gates": [
+    {
+      "gate_id": "nh34_box4_entry",
+      "arm_id": "NH34@318",
+      "movement": "entry",
+      "start": [
+        330.5,
+        266.0
+      ],
+      "end": [
+        509.0,
+        335.333
+      ],
+      "inward_sign": 1,
+      "hysteresis_px": 1.0
+    },
+    {
+      "gate_id": "nh34_box4_exit",
+      "arm_id": "NH34@318",
+      "movement": "exit",
+      "start": [
+        330.5,
+        266.0
+      ],
+      "end": [
+        509.0,
+        335.333
+      ],
+      "inward_sign": 1,
+      "hysteresis_px": 1.0
+    }
+  ]
+}
