@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "models": {
+    "coco": {
+      "classes": {
+        "0": {"model_label": "person", "operational_class": "person", "rollup": "other"},
+        "1": {"model_label": "bicycle", "operational_class": "bicycle", "rollup": "personal"},
+        "2": {"model_label": "car", "operational_class": "car", "rollup": "personal"},
+        "3": {"model_label": "motorcycle", "operational_class": "motorcycle", "rollup": "personal"},
+        "5": {"model_label": "bus", "operational_class": "bus", "rollup": "passenger"},
+        "7": {"model_label": "truck", "operational_class": "truck", "rollup": "goods"}
+      }
+    },
+    "uvh26": {
+      "classes": {
+        "0": {"model_label": "Hatchback", "operational_class": "hatchback", "rollup": "personal"},
+        "1": {"model_label": "Sedan", "operational_class": "sedan", "rollup": "personal"},
+        "2": {"model_label": "SUV", "operational_class": "suv", "rollup": "personal"},
+        "3": {"model_label": "MUV", "operational_class": "muv", "rollup": null},
+        "4": {"model_label": "Bus", "operational_class": "bus", "rollup": "passenger"},
+        "5": {"model_label": "Truck", "operational_class": "truck", "rollup": "goods"},
+        "6": {"model_label": "Three-wheeler", "operational_class": "three_wheeler", "rollup": "passenger"},
+        "7": {"model_label": "Two-wheeler", "operational_class": "two_wheeler", "rollup": "personal"},
+        "8": {"model_label": "LCV", "operational_class": "lcv", "rollup": "goods"},
+        "9": {"model_label": "Mini-bus", "operational_class": "mini_bus", "rollup": "passenger"},
+        "10": {"model_label": "tempo-traveller", "operational_class": "tempo_traveller", "rollup": "passenger"},
+        "11": {"model_label": "bicycle", "operational_class": "bicycle", "rollup": "personal"},
+        "12": {"model_label": "Van", "operational_class": "van", "rollup": null},
+        "13": {"model_label": "Others", "operational_class": null, "rollup": null}
+      }
+    }
+  }
+}

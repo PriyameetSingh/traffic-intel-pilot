@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "mode": "frame_index",
+  "assumption": "The declared recorder segment_open timestamp is the wall-clock anchor for decoded source frame zero; frames use the explicit constant source FPS.",
+  "segments": {
+    "seg_0000.ts": {
+      "start_ts": "2026-10-30T12:31:54.000+05:30",
+      "fps": 20.0,
+      "expected_frames": 200
+    },
+    "seg_0001.ts": {
+      "start_ts": "2026-10-30T12:32:04.000+05:30",
+      "fps": 20.0
+    }
+  }
+}

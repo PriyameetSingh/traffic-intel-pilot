@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "mode": "frame_index",
+  "assumption": "ENGINEERING_SMOKE_ONLY: normalized evaluation clip; declared wall anchor 2026-10-31T10:38:54+05:30 at decoded frame zero and constant 20fps. Source H264 damage, duplicated frames, and seek offsets prevent independent wall-time verification. Do not use event bins as traffic truth.",
+  "segments": {
+    "box2_120s.ts": {
+      "start_ts": "2026-10-31T10:38:54.000+05:30",
+      "fps": 20.0,
+      "expected_frames": 2315
+    }
+  }
+}
