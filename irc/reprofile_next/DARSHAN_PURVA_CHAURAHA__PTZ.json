@@ -49,14 +49,14 @@
   "pavement_visibility": {},
   "gcp_candidates": [],
   "traffic_snapshot": {},
-  "notes": "Severe horizontal motion blur and multiple cable-like occlusions prevent reliable identification of the junction node, road arms, carriageway geometry, markings, signs, signals, pavement features, or fixed ground-control points. The large yellow blurred region near the bottom cannot be reliably classified as a vehicle or another object. Traffic counts and density are therefore omitted rather than guessed. No camera-name or location text is legible beyond the timestamp."
+  "notes": "Severe horizontal motion blur and streaking prevent reliable delineation of the carriageway, junction node, arms, road furniture, markings, or moving objects. Several cable-like lines cross the view, but their exact count and relationship to the carriageway are not assessable. No independently assessable arm or reliable fixed GCP can be identified. Empty groups indicate insufficient usable detail rather than confirmed absence; no vehicle count or traffic density is asserted."
  },
  "review_status": "not_eligible",
  "validation_errors": [
   "traffic_snapshot: 'current_density' is a required property",
   "traffic_snapshot: 'vehicles_visible' is a required property"
  ],
- "raw_response": "{\"view_meta\":{\"time_of_day\":\"day\",\"visibility\":\"poor\",\"overlay_text\":\"10-16-2026 Fri 16:02:44\",\"usability_for_analytics\":\"poor\",\"issues\":[\"blur\",\"cable_occlusion\"]},\"road_view\":{\"A1_junction_type\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A2_arms_visible\":{\"state\":\"present\",\"value\":0,\"confidence\":\"low\"},\"A6_control\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A7_channelised\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A8_grade_separated\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A11_land_use\":{\"state\":\"not_visible\",\"confidence\":\"low\"}},\"arm_items\":[],\"ped_NMT_pt\":{},\"markings\":{},\"signs_signals\":{},\"kerbside_safety\":{},\"pavement_visibility\":{},\"gcp_candidates\":[],\"traffic_snapshot\":{},\"notes\":\"Severe horizontal motion blur and multiple cable-like occlusions prevent reliable identification of the junction node, road arms, carriageway geometry, markings, signs, signals, pavement features, or fixed ground-control points. The large yellow blurred region near the bottom cannot be reliably classified as a vehicle or another object. Traffic counts and density are therefore omitted rather than guessed. No camera-name or location text is legible beyond the timestamp.\"}",
+ "raw_response": "{\"view_meta\":{\"time_of_day\":\"day\",\"visibility\":\"poor\",\"overlay_text\":\"10-16-2026 Fri 16:02:44\",\"usability_for_analytics\":\"poor\",\"issues\":[\"blur\",\"cable_occlusion\"]},\"road_view\":{\"A1_junction_type\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A2_arms_visible\":{\"state\":\"present\",\"value\":0,\"confidence\":\"low\"},\"A6_control\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A7_channelised\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A8_grade_separated\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A11_land_use\":{\"state\":\"not_visible\",\"confidence\":\"low\"}},\"arm_items\":[],\"ped_NMT_pt\":{},\"markings\":{},\"signs_signals\":{},\"kerbside_safety\":{},\"pavement_visibility\":{},\"gcp_candidates\":[],\"traffic_snapshot\":{},\"notes\":\"Severe horizontal motion blur and streaking prevent reliable delineation of the carriageway, junction node, arms, road furniture, markings, or moving objects. Several cable-like lines cross the view, but their exact count and relationship to the carriageway are not assessable. No independently assessable arm or reliable fixed GCP can be identified. Empty groups indicate insufficient usable detail rather than confirmed absence; no vehicle count or traffic density is asserted.\"}",
  "schema": "camera_profile.schema.json",
  "prompt_sha256": "5811fb3d632446a2559f23ae8b6ab054c99353df11fc62588d332b95aaf92d5c",
  "response": {
@@ -66,46 +66,46 @@
     "model": "kimi-k2.6",
     "status": "invalid_response",
     "response_model": "kimi-k2.6",
-    "response_id": "chatcmpl-b48f0d175b8eec07",
+    "response_id": "chatcmpl-804514897b8a8a96",
     "finish_reason": "stop",
     "usage": {
-     "completion_tokens": 4424,
+     "completion_tokens": 1426,
      "prompt_tokens": 5948,
-     "total_tokens": 10372,
+     "total_tokens": 7374,
      "completion_tokens_details": {
-      "reasoning_tokens": 4116
+      "reasoning_tokens": 1234
      }
     },
-    "raw_length": 1281,
+    "raw_length": 701,
     "validation_error_count": 2,
     "validation_errors": [
      "traffic_snapshot: 'current_density' is a required property",
      "traffic_snapshot: 'vehicles_visible' is a required property"
     ],
-    "latency_seconds": 88.799
+    "latency_seconds": 23.02
    },
    {
     "attempt": 2,
     "model": "kimi-k3",
     "status": "invalid_response",
     "response_model": "kimi-k3",
-    "response_id": "chatcmpl-bddaf8c2d25a1756",
+    "response_id": "chatcmpl-8446ddd4ec16b040",
     "finish_reason": "stop",
     "usage": {
-     "completion_tokens": 4175,
+     "completion_tokens": 4931,
      "prompt_tokens": 5948,
-     "total_tokens": 10123,
+     "total_tokens": 10879,
      "completion_tokens_details": {
-      "reasoning_tokens": 3894
+      "reasoning_tokens": 4645
      }
     },
-    "raw_length": 1182,
+    "raw_length": 1188,
     "validation_error_count": 2,
     "validation_errors": [
      "traffic_snapshot: 'current_density' is a required property",
      "traffic_snapshot: 'vehicles_visible' is a required property"
     ],
-    "latency_seconds": 67.98
+    "latency_seconds": 75.205
    }
   ],
   "validation_errors": [
@@ -114,8 +114,8 @@
   ],
   "last_error": "response validation failed (2 errors)"
  },
- "latency_seconds": 157.882,
- "extracted_at": "2026-11-10T08:11:22.710000+00:00",
+ "latency_seconds": 100.013,
+ "extracted_at": "2026-11-10T08:19:14.995286+00:00",
  "frame": {
   "path": "census/frames/DARSHAN_PURVA_CHAURAHA__PTZ.jpg",
   "width": 1920,

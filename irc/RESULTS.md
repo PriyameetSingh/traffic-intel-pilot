@@ -1,12 +1,12 @@
 # IRC work results
 
-_Updated: 2026-11-10T08:17:34.907926+00:00 · phase: **one_bounded_recovery_after_success**_
+_Updated: 2026-11-10T08:27:01.328621+00:00 · phase: **completed_bounded_work**_
 
 ## Bounded staging
 
 |Scope|Result|
 |---|---|
-|New profile statuses|{"error": 1, "invalid": 1, "ok": 8}|
+|New profile statuses|{"invalid": 1, "ok": 9}|
 |Independent comparisons|10/10 received: {"error": 4, "invalid": 1, "ok": 5}|
 |Legacy 175 `ok` profiles|All fail the stricter contract; see `irc/validation_report.json`|
 |Fleet migration|Not approved or launched|

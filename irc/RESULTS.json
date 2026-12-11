@@ -1,27 +1,435 @@
 {
- "updated_at": "2026-11-10T08:17:34.907926+00:00",
+ "updated_at": "2026-11-10T08:27:01.328621+00:00",
  "started_at": "2026-11-10T08:08:44.596036+00:00",
- "phase": "one_bounded_recovery_after_success",
- "run_status": "running",
+ "phase": "completed_bounded_work",
+ "run_status": "completed_bounded_work",
  "scope": "ten-frame staging and independent comparisons; no fleet rollout",
  "human_signoff": false,
  "ready_for_fleet_reprofile": false,
  "legacy_profiles_untouched": true,
  "smoke_directory": "irc/reprofile_next",
  "smoke_counts": {
-  "error": 1,
-  "ok": 8,
+  "ok": 9,
   "invalid": 1
  },
- "smoke_elapsed_seconds": 530.309,
+ "smoke_elapsed_seconds": 1096.731,
  "smoke_profiles": [
   {
    "camera": "IIT_GATE_TIRAHA__Box4",
    "capture_time": "2026-10-16T16:04:19.799994+05:30",
-   "model": null,
-   "status": "error",
-   "profile": null,
-   "error": "TimeoutError: The read operation timed out",
+   "model": "kimi-k3",
+   "status": "ok",
+   "profile": {
+    "view_meta": {
+     "time_of_day": "day",
+     "visibility": "haze",
+     "overlay_text": "From Mandhana",
+     "usability_for_analytics": "good",
+     "issues": [
+      "cable_occlusion",
+      "other"
+     ]
+    },
+    "road_view": {
+     "A1_junction_type": {
+      "state": "not_visible",
+      "confidence": "high"
+     },
+     "A2_arms_visible": {
+      "state": "present",
+      "value": 1,
+      "confidence": "med"
+     },
+     "A6_control": {
+      "state": "not_visible",
+      "confidence": "high"
+     },
+     "A7_channelised": {
+      "state": "present",
+      "value": true,
+      "confidence": "high"
+     },
+     "A8_grade_separated": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "A11_land_use": {
+      "state": "present",
+      "value": "commercial",
+      "confidence": "high"
+     }
+    },
+    "arm_items": [
+     {
+      "arm_label": "nearest/center: main approach with parallel left service road",
+      "B1_carriageway": {
+       "state": "present",
+       "value": "divided",
+       "confidence": "med"
+      },
+      "B2_lanes_per_direction": {
+       "state": "present",
+       "value": 2,
+       "confidence": "med"
+      },
+      "B4_lane_use": {
+       "state": "present",
+       "value": "shared",
+       "confidence": "med"
+      },
+      "B8_median": {
+       "state": "present",
+       "value": "planted",
+       "confidence": "high"
+      },
+      "B9_median_opening": {
+       "state": "not_visible",
+       "confidence": "med"
+      },
+      "B11_service_road": {
+       "state": "present",
+       "value": "two_way",
+       "confidence": "med"
+      },
+      "B12_shoulder": {
+       "state": "present",
+       "value": "unpaved, condition poor",
+       "confidence": "med"
+      }
+     }
+    ],
+    "ped_NMT_pt": {
+     "D1_footpath": {
+      "state": "absent",
+      "confidence": "med"
+     },
+     "D3_footpath_surface": {
+      "state": "absent",
+      "confidence": "med"
+     },
+     "D4_footpath_continuous_side_roads": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "D5_kerb_ramps": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "D6_tactile_paving": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "D14_ped_refuge": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "D15_ped_signal": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "D16_fob_subway": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "D17_ped_railing": {
+      "state": "absent",
+      "confidence": "med"
+     },
+     "E1_cycle_track": {
+      "state": "absent",
+      "confidence": "med"
+     },
+     "E2_bus_stop": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "E3_bus_shelter": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "E5_auto_taxi_stand": {
+      "state": "not_visible",
+      "confidence": "high"
+     },
+     "E6_metro_access": {
+      "state": "not_visible",
+      "confidence": "med"
+     }
+    },
+    "markings": {
+     "F1_centre_line": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "F2_lane_lines": {
+      "state": "present",
+      "value": "present_faded",
+      "confidence": "med"
+     },
+     "F3_edge_lines": {
+      "state": "present",
+      "value": "one_side, clear",
+      "confidence": "med"
+     },
+     "F4_no_overtaking_double": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "F5_stop_line": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "F6_give_way_line": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "F8_hatch_chevron": {
+      "state": "absent",
+      "confidence": "med"
+     },
+     "F9_direction_arrows": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "F10_word_messages": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "F11_kerb_painting": {
+      "state": "present",
+      "value": "black_yellow, faded",
+      "confidence": "high"
+     },
+     "F12_parking_bays": {
+      "state": "absent",
+      "confidence": "med"
+     },
+     "F13_bus_stop_lane_marking": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "F14_cycle_lane_marking": {
+      "state": "absent",
+      "confidence": "med"
+     },
+     "F16_speed_hump_marking": {
+      "state": "not_visible",
+      "confidence": "low"
+     },
+     "F17_keep_clear_box": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "F18_object_markers": {
+      "state": "present",
+      "value": "red-white diagonal pier-protection marker at P-6",
+      "confidence": "high"
+     },
+     "F19_colour_correct": {
+      "state": "present",
+      "value": "white",
+      "confidence": "med"
+     },
+     "F20_overall_condition": {
+      "state": "present",
+      "value": "faded, est 50% worn",
+      "confidence": "low"
+     }
+    },
+    "signs_signals": {
+     "G1_regulatory_signs": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "G2_warning_signs": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "G3_direction_gantry": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "G6_signal_heads": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "G8_vms_sign": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "G9_enforcement_camera": {
+      "state": "not_visible",
+      "confidence": "med"
+     }
+    },
+    "kerbside_safety": {
+     "H1_on_street_parking": {
+      "state": "present",
+      "value": "parallel, right side and left service-road edge",
+      "confidence": "med"
+     },
+     "H3_parked_now": {
+      "state": "present",
+      "value": "6 two-wheelers, 2 cars, 2 auto-rickshaws, 1 truck clearly parked",
+      "confidence": "low"
+     },
+     "H5_parking_illegal_zone": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "H7_stalls_hawkers": {
+      "state": "present",
+      "value": "3, service_road left frontage",
+      "confidence": "med"
+     },
+     "H9_offstreet_parking_access": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "I2_crash_barrier": {
+      "state": "present",
+      "value": "rigid pier-protection barrier at P-6",
+      "confidence": "med"
+     },
+     "I3_bollards_delineators": {
+      "state": "absent",
+      "confidence": "med"
+     },
+     "I4_median_fence": {
+      "state": "absent",
+      "confidence": "high"
+     },
+     "I5_workzone_barricades": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "I6_street_lighting": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "I7_high_mast": {
+      "state": "not_visible",
+      "confidence": "med"
+     }
+    },
+    "pavement_visibility": {
+     "J1_surface_type": {
+      "state": "present",
+      "value": "bituminous",
+      "confidence": "high"
+     },
+     "J2_surface_defects": {
+      "state": "present",
+      "value": "edge_break",
+      "confidence": "low"
+     },
+     "J3_utility_covers": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "J4_drain_inlets": {
+      "state": "not_visible",
+      "confidence": "med"
+     },
+     "J5_waterlogging": {
+      "state": "absent",
+      "confidence": "high"
+     },
+     "K2_sight_obstructions": {
+      "state": "present",
+      "value": "parked, hoardings, stalls, vegetation, piers",
+      "confidence": "high"
+     },
+     "K5_visibility_condition": {
+      "state": "present",
+      "value": "haze",
+      "confidence": "med"
+     },
+     "M1_overhead_cables_poles": {
+      "state": "present",
+      "value": "2 poles, at least 2 overhead cables, in_carriageway n",
+      "confidence": "low"
+     },
+     "M2_billboards": {
+      "state": "present",
+      "value": "at least 4, pier/median mounted and left frontage",
+      "confidence": "med"
+     },
+     "M3_trees": {
+      "state": "present",
+      "value": "at least 6, encroaching n",
+      "confidence": "low"
+     },
+     "M4_boundary_walls": {
+      "state": "not_visible",
+      "confidence": "med"
+     }
+    },
+    "gcp_candidates": [
+     {
+      "x": 177,
+      "y": 687,
+      "kind": "other",
+      "desc": "fixed P-6 pier-protection base corner",
+      "confidence": "med"
+     },
+     {
+      "x": 1096,
+      "y": 158,
+      "kind": "other",
+      "desc": "lower-left corner of fixed pier advertisement frame",
+      "confidence": "high"
+     },
+     {
+      "x": 1415,
+      "y": 86,
+      "kind": "other",
+      "desc": "lower-left corner of small fixed advertisement frame",
+      "confidence": "med"
+     },
+     {
+      "x": 1248,
+      "y": 286,
+      "kind": "kerb",
+      "desc": "planted median nose beside central pier",
+      "confidence": "med"
+     },
+     {
+      "x": 819,
+      "y": 491,
+      "kind": "kerb",
+      "desc": "black-yellow service-road median kerb corner",
+      "confidence": "med"
+     },
+     {
+      "x": 1508,
+      "y": 797,
+      "kind": "road_edge",
+      "desc": "right paved edge and white line at unpaved verge",
+      "confidence": "med"
+     },
+     {
+      "x": 694,
+      "y": 127,
+      "kind": "building_corner",
+      "desc": "left service-road shop roof corner",
+      "confidence": "low"
+     }
+    ],
+    "traffic_snapshot": {
+     "vehicles_visible": {
+      "car": 17,
+      "bus_or_truck": 4,
+      "auto_rickshaw": 4,
+      "two_wheeler": 21,
+      "cycle": 0,
+      "pedestrians": 19
+     },
+     "current_density": "moderate"
+    },
+    "notes": "The junction node is not shown; only one corridor approach is assessable. Elevated-structure piers, including P-6, are visible, but the deck and structure type are outside the frame. The main-arm right verge is unpaved and no formal footpath is discernible there; the left frontage is substantially occluded by stalls, vehicles, and the pier. Transverse white markings near the white van and motorcycle cannot be reliably classified as zebra, stop, or rumble markings. Traffic counts are approximate for distant and partly occluded objects. Parked counts include only clearly stationary kerbside vehicles; the status of the far-right vehicle queue is unresolved. Absence observations apply only to visible main-arm coverage. A cable crosses the right side of the view, and the left edge has pier occlusion and vignetting."
+   },
+   "review_status": "pending",
    "schema": "camera_profile.schema.json",
    "prompt_sha256": "5811fb3d632446a2559f23ae8b6ab054c99353df11fc62588d332b95aaf92d5c",
    "response": {
@@ -31,20 +439,32 @@
       "model": "kimi-k2.6",
       "status": "request_error",
       "error": "TimeoutError: The read operation timed out",
-      "latency_seconds": 301.223
+      "latency_seconds": 301.222
      },
      {
       "attempt": 2,
       "model": "kimi-k3",
-      "status": "request_error",
-      "error": "TimeoutError: The read operation timed out",
-      "latency_seconds": 301.214
+      "status": "valid",
+      "response_model": "kimi-k3",
+      "response_id": "chatcmpl-a6f923c9e7ad602f",
+      "finish_reason": "stop",
+      "usage": {
+       "completion_tokens": 20356,
+       "prompt_tokens": 5948,
+       "total_tokens": 26304,
+       "completion_tokens_details": {
+        "reasoning_tokens": 18522
+       }
+      },
+      "raw_length": 7390,
+      "validation_error_count": 0,
+      "latency_seconds": 264.069
      }
     ],
-    "last_error": "TimeoutError: The read operation timed out"
+    "validation_errors": []
    },
-   "latency_seconds": 604.063,
-   "extracted_at": "2026-11-10T07:59:42.721235+00:00",
+   "latency_seconds": 566.316,
+   "extracted_at": "2026-11-10T08:27:01.298759+00:00",
    "frame": {
     "path": "census/frames/IIT_GATE_TIRAHA__Box4.jpg",
     "width": 1920,
@@ -2409,14 +2829,14 @@
     "pavement_visibility": {},
     "gcp_candidates": [],
     "traffic_snapshot": {},
-    "notes": "Severe horizontal motion blur and multiple cable-like occlusions prevent reliable identification of the junction node, road arms, carriageway geometry, markings, signs, signals, pavement features, or fixed ground-control points. The large yellow blurred region near the bottom cannot be reliably classified as a vehicle or another object. Traffic counts and density are therefore omitted rather than guessed. No camera-name or location text is legible beyond the timestamp."
+    "notes": "Severe horizontal motion blur and streaking prevent reliable delineation of the carriageway, junction node, arms, road furniture, markings, or moving objects. Several cable-like lines cross the view, but their exact count and relationship to the carriageway are not assessable. No independently assessable arm or reliable fixed GCP can be identified. Empty groups indicate insufficient usable detail rather than confirmed absence; no vehicle count or traffic density is asserted."
    },
    "review_status": "not_eligible",
    "validation_errors": [
     "traffic_snapshot: 'current_density' is a required property",
     "traffic_snapshot: 'vehicles_visible' is a required property"
    ],
-   "raw_response": "{\"view_meta\":{\"time_of_day\":\"day\",\"visibility\":\"poor\",\"overlay_text\":\"10-16-2026 Fri 16:02:44\",\"usability_for_analytics\":\"poor\",\"issues\":[\"blur\",\"cable_occlusion\"]},\"road_view\":{\"A1_junction_type\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A2_arms_visible\":{\"state\":\"present\",\"value\":0,\"confidence\":\"low\"},\"A6_control\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A7_channelised\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A8_grade_separated\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A11_land_use\":{\"state\":\"not_visible\",\"confidence\":\"low\"}},\"arm_items\":[],\"ped_NMT_pt\":{},\"markings\":{},\"signs_signals\":{},\"kerbside_safety\":{},\"pavement_visibility\":{},\"gcp_candidates\":[],\"traffic_snapshot\":{},\"notes\":\"Severe horizontal motion blur and multiple cable-like occlusions prevent reliable identification of the junction node, road arms, carriageway geometry, markings, signs, signals, pavement features, or fixed ground-control points. The large yellow blurred region near the bottom cannot be reliably classified as a vehicle or another object. Traffic counts and density are therefore omitted rather than guessed. No camera-name or location text is legible beyond the timestamp.\"}",
+   "raw_response": "{\"view_meta\":{\"time_of_day\":\"day\",\"visibility\":\"poor\",\"overlay_text\":\"10-16-2026 Fri 16:02:44\",\"usability_for_analytics\":\"poor\",\"issues\":[\"blur\",\"cable_occlusion\"]},\"road_view\":{\"A1_junction_type\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A2_arms_visible\":{\"state\":\"present\",\"value\":0,\"confidence\":\"low\"},\"A6_control\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A7_channelised\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A8_grade_separated\":{\"state\":\"not_visible\",\"confidence\":\"low\"},\"A11_land_use\":{\"state\":\"not_visible\",\"confidence\":\"low\"}},\"arm_items\":[],\"ped_NMT_pt\":{},\"markings\":{},\"signs_signals\":{},\"kerbside_safety\":{},\"pavement_visibility\":{},\"gcp_candidates\":[],\"traffic_snapshot\":{},\"notes\":\"Severe horizontal motion blur and streaking prevent reliable delineation of the carriageway, junction node, arms, road furniture, markings, or moving objects. Several cable-like lines cross the view, but their exact count and relationship to the carriageway are not assessable. No independently assessable arm or reliable fixed GCP can be identified. Empty groups indicate insufficient usable detail rather than confirmed absence; no vehicle count or traffic density is asserted.\"}",
    "schema": "camera_profile.schema.json",
    "prompt_sha256": "5811fb3d632446a2559f23ae8b6ab054c99353df11fc62588d332b95aaf92d5c",
    "response": {
@@ -2426,46 +2846,46 @@
       "model": "kimi-k2.6",
       "status": "invalid_response",
       "response_model": "kimi-k2.6",
-      "response_id": "chatcmpl-b48f0d175b8eec07",
+      "response_id": "chatcmpl-804514897b8a8a96",
       "finish_reason": "stop",
       "usage": {
-       "completion_tokens": 4424,
+       "completion_tokens": 1426,
        "prompt_tokens": 5948,
-       "total_tokens": 10372,
+       "total_tokens": 7374,
        "completion_tokens_details": {
-        "reasoning_tokens": 4116
+        "reasoning_tokens": 1234
        }
       },
-      "raw_length": 1281,
+      "raw_length": 701,
       "validation_error_count": 2,
       "validation_errors": [
        "traffic_snapshot: 'current_density' is a required property",
        "traffic_snapshot: 'vehicles_visible' is a required property"
       ],
-      "latency_seconds": 88.799
+      "latency_seconds": 23.02
      },
      {
       "attempt": 2,
       "model": "kimi-k3",
       "status": "invalid_response",
       "response_model": "kimi-k3",
-      "response_id": "chatcmpl-bddaf8c2d25a1756",
+      "response_id": "chatcmpl-8446ddd4ec16b040",
       "finish_reason": "stop",
       "usage": {
-       "completion_tokens": 4175,
+       "completion_tokens": 4931,
        "prompt_tokens": 5948,
-       "total_tokens": 10123,
+       "total_tokens": 10879,
        "completion_tokens_details": {
-        "reasoning_tokens": 3894
+        "reasoning_tokens": 4645
        }
       },
-      "raw_length": 1182,
+      "raw_length": 1188,
       "validation_error_count": 2,
       "validation_errors": [
        "traffic_snapshot: 'current_density' is a required property",
        "traffic_snapshot: 'vehicles_visible' is a required property"
       ],
-      "latency_seconds": 67.98
+      "latency_seconds": 75.205
      }
     ],
     "validation_errors": [
@@ -2474,8 +2894,8 @@
     ],
     "last_error": "response validation failed (2 errors)"
    },
-   "latency_seconds": 157.882,
-   "extracted_at": "2026-11-10T08:11:22.710000+00:00",
+   "latency_seconds": 100.013,
+   "extracted_at": "2026-11-10T08:19:14.995286+00:00",
    "frame": {
     "path": "census/frames/DARSHAN_PURVA_CHAURAHA__PTZ.jpg",
     "width": 1920,
