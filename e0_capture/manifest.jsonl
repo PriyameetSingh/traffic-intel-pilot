@@ -1101,3 +1101,55 @@
 {"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0035.ts", "wall": "2026-10-31T13:00:40.515+05:30", "size_bytes": 20736964}
 {"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "stream_stop", "wall": "2026-10-31T13:00:40.515+05:30", "attempts": 70}
 {"kind": "window_close", "wall": "2026-10-31T13:00:42.184+05:30"}
+{"kind": "window_open", "wall": "2026-12-02T13:27:36.397+05:30", "window": "e0_capture/20261202T132736+0530", "minutes": 2.0, "cams": ["cmty6jkgo005po3figgwzyld3", "cmty6jm0n005vo3fiapcv96vl"]}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "stream_start", "wall": "2026-12-02T13:27:36.397+05:30", "dir": "e0_capture/20261202T132736+0530/IIT_GATE_TIRAHA__BOX2__wzyld3"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "stream_start", "wall": "2026-12-02T13:27:36.397+05:30", "dir": "e0_capture/20261202T132736+0530/IIT_GATE_TIRAHA__Box4__cv96vl"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0000.ts", "wall": "2026-12-02T13:27:44.398+05:30"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "stream_died", "wall": "2026-12-02T13:27:50.399+05:30", "rc": 183, "attempt": 1}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "stream_reconnect", "attempt": 2, "wall": "2026-12-02T13:28:00.400+05:30", "resume_at_segment": 1}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0000.ts", "wall": "2026-12-02T13:28:00.400+05:30"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0000.ts", "wall": "2026-12-02T13:28:14.401+05:30", "size_bytes": 0}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0001.ts", "wall": "2026-12-02T13:28:14.401+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0000.ts", "wall": "2026-12-02T13:28:48.403+05:30", "size_bytes": 10249760}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0001.ts", "wall": "2026-12-02T13:28:48.404+05:30"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0001.ts", "wall": "2026-12-02T13:29:06.405+05:30", "size_bytes": 5504452}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0002.ts", "wall": "2026-12-02T13:29:06.405+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0001.ts", "wall": "2026-12-02T13:29:36.671+05:30", "size_bytes": 7877012}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "stream_stop", "wall": "2026-12-02T13:29:36.671+05:30", "attempts": 1}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0002.ts", "wall": "2026-12-02T13:29:37.172+05:30", "size_bytes": 3873928}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "stream_stop", "wall": "2026-12-02T13:29:37.172+05:30", "attempts": 2}
+{"kind": "window_close", "wall": "2026-12-02T13:29:39.401+05:30"}
+{"kind": "window_open", "wall": "2026-12-02T13:36:08.142+05:30", "window": "e0_capture/20261202T133608+0530", "minutes": 30.0, "cams": ["cmty6jkgo005po3figgwzyld3", "cmty6jm0n005vo3fiapcv96vl"]}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "stream_start", "wall": "2026-12-02T13:36:08.142+05:30", "dir": "e0_capture/20261202T133608+0530/IIT_GATE_TIRAHA__BOX2__wzyld3"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "stream_start", "wall": "2026-12-02T13:36:08.142+05:30", "dir": "e0_capture/20261202T133608+0530/IIT_GATE_TIRAHA__Box4__cv96vl"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0000.ts", "wall": "2026-12-02T13:36:10.143+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0000.ts", "wall": "2026-12-02T13:36:10.143+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0000.ts", "wall": "2026-12-02T13:41:14.166+05:30", "size_bytes": 26839632}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0001.ts", "wall": "2026-12-02T13:41:14.166+05:30"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0000.ts", "wall": "2026-12-02T13:41:18.166+05:30", "size_bytes": 27373364}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0001.ts", "wall": "2026-12-02T13:41:18.167+05:30"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0001.ts", "wall": "2026-12-02T13:46:12.190+05:30", "size_bytes": 21615676}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0002.ts", "wall": "2026-12-02T13:46:12.190+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0001.ts", "wall": "2026-12-02T13:46:12.190+05:30", "size_bytes": 25728740}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0002.ts", "wall": "2026-12-02T13:46:12.190+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "stream_died", "wall": "2026-12-02T13:47:56.198+05:30", "rc": 0, "attempt": 1}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "stream_reconnect", "attempt": 2, "wall": "2026-12-02T13:48:06.200+05:30", "resume_at_segment": 3}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0002.ts", "wall": "2026-12-02T13:48:08.202+05:30", "size_bytes": 8922668}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0003.ts", "wall": "2026-12-02T13:48:08.202+05:30"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0002.ts", "wall": "2026-12-02T13:51:10.214+05:30", "size_bytes": 24875032}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0003.ts", "wall": "2026-12-02T13:51:10.214+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0003.ts", "wall": "2026-12-02T13:53:10.223+05:30", "size_bytes": 26411744}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0004.ts", "wall": "2026-12-02T13:53:10.223+05:30"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0003.ts", "wall": "2026-12-02T13:56:10.239+05:30", "size_bytes": 29087548}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0004.ts", "wall": "2026-12-02T13:56:10.239+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0004.ts", "wall": "2026-12-02T13:58:10.249+05:30", "size_bytes": 23110652}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0005.ts", "wall": "2026-12-02T13:58:10.249+05:30"}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0004.ts", "wall": "2026-12-02T14:01:10.263+05:30", "size_bytes": 20211128}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_open", "file": "seg_0005.ts", "wall": "2026-12-02T14:01:10.263+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0005.ts", "wall": "2026-12-02T14:03:10.275+05:30", "size_bytes": 25803564}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_open", "file": "seg_0006.ts", "wall": "2026-12-02T14:03:10.275+05:30"}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "segment_close", "file": "seg_0006.ts", "wall": "2026-12-02T14:06:08.454+05:30", "size_bytes": 16497564}
+{"camera_id": "cmty6jkgo005po3figgwzyld3", "name": "IIT GATE TIRAHA _BOX2", "kind": "stream_stop", "wall": "2026-12-02T14:06:08.454+05:30", "attempts": 2}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "segment_close", "file": "seg_0005.ts", "wall": "2026-12-02T14:06:08.654+05:30", "size_bytes": 23630472}
+{"camera_id": "cmty6jm0n005vo3fiapcv96vl", "name": "IIT GATE TIRAHA _Box4", "kind": "stream_stop", "wall": "2026-12-02T14:06:08.654+05:30", "attempts": 1}
+{"kind": "window_close", "wall": "2026-12-02T14:06:11.196+05:30"}
