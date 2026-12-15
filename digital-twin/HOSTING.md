@@ -17,6 +17,16 @@ The second command checks tile byte sizes and replay assets, then creates a fres
 
 This procedure only stages files locally. Use a separate deployment decision for live feeds or a public, media-free version.
 
+## Shared VMS deployment at /digital-twin/
+
+VMS owns port 8080. The HTTPS gateway forwards to the existing VMS web container. The standalone `kanpur-digital-twin` container publishes no host ports. It runs on the VMS Docker network with read-only content mounts. Every page, data file, tile and recording requires a successful GET to the existing VMS session endpoint. All signed-in users have access. Sign-in responses must use HTML even for video URLs.
+
+The running service uses `deploy/twin.nginx.conf`. The VMS web include `services/web/frontdoor-locations.conf` contains the extra locations from `deploy/frontdoor.inc`. Preserve these in future VMS builds. A recreation from an older image needs the include reapplied and tested before graceful reload. The VMS project is a separate checkout.
+
+For a new release, stage the verified data as above. From the frontend folder build the subpath shell into a fresh output directory using the Vite API with `build.copyPublicDir=false` and `build.sourcemap=false`. Exclude source maps. In the server's private deployment folder, mount the shell at `/srv/digital-twin` and the verified release at `/srv/releases/<release>`. The shell's data, shared and favicon.svg links resolve to the matching files under `../releases/<release>/`. Keep both mounts read-only. Compare SHA-256 manifests before switching versions.
+
+Verify anonymous HTTP 401 for the page, tile manifest and MP4 ranges through HTTPS. Verify authenticated playback, timeline seeking and camera locations in a VMS browser session. To roll back the route, remove only the added locations in both the live include and its VMS source, run `nginx -t` in the VMS web container, gracefully reload and verify the main VMS site. Keep the private service and data until rollback has been verified.
+
 ## Full generator and upload service on Linux
 
 For the IT team deploying DigiTwin Generator on an institute or on-premises Linux server. It assumes you're comfortable with systemd, nginx (or Apache) and TLS certificates. Tested with Node.js 24.19. Anything marked **estimate** has not been measured on a Linux server.
