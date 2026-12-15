@@ -1,4 +1,5 @@
 import './city-traffic-simulation.css';
+import './kanpur-presentation.css';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { setTopbarCity } from './Topbar.js';
@@ -18,12 +19,12 @@ function make(tag, className, text) {
 }
 
 /** Full-page, separate concept mode. No observed run is coupled to this clock. */
-export async function mountCityTrafficSimulation({ baseUrl = 'data/simulation', fetchImpl = fetch } = {}) {
+export async function mountCityTrafficSimulation({ baseUrl = 'data/simulation', fetchImpl = fetch, recorded = false, offlineMap = false, initialSite } = {}) {
   const root = make('main', 'city-simulation');
-  root.innerHTML = '<p class="city-simulation__loading" role="status">Loading Kanpur synthetic scenario…</p>';
+  root.append(make('p', 'city-simulation__loading', recorded ? 'Loading Kanpur camera locations…' : 'Loading Kanpur simulation…'));
   document.body.append(root);
   document.body.classList.add('is-city-simulation');
-  setTopbarCity('Kanpur · Scenario demo');
+  setTopbarCity(recorded ? 'Camera map' : 'City simulation');
   const abort = new AbortController();
   let map = null;
   let disposeView = () => {};
@@ -35,14 +36,14 @@ export async function mountCityTrafficSimulation({ baseUrl = 'data/simulation', 
     if (data.schema_version !== 'kanpur-synthetic-traffic-v1' || data.status !== 'synthetic_demo_not_observed') {
       throw new Error('Unsupported scenario data. No observed data is substituted.');
     }
-    ({ map, dispose: disposeView } = buildDashboard(root, data));
+    ({ map, dispose: disposeView } = buildDashboard(root, data, { recorded, offlineMap, initialSite, fetchImpl }));
   } catch (error) {
     if (error.name === 'AbortError') return { dispose() {} };
     root.replaceChildren();
     const panel = make('section', 'city-simulation__error');
     panel.append(make('h1', '', 'The synthetic scenario could not load'), make('p', '', error.message));
     const retry = make('a', 'city-simulation__button', 'Try again');
-    retry.href = '?simulation=kanpur';
+    retry.href = location.search || '?';
     const note = make('p', 'city-simulation__muted', 'Check the local scenario file, then retry. The observed UVH replays are unaffected.');
     panel.append(note, retry);
     root.append(panel);
@@ -59,7 +60,7 @@ export async function mountCityTrafficSimulation({ baseUrl = 'data/simulation', 
   };
 }
 
-function buildDashboard(root, data) {
+function buildDashboard(root, data, { recorded, offlineMap, initialSite, fetchImpl }) {
   let minute = 9 * 60 + 24;
   let speed = 240;
   let playing = false;
@@ -68,6 +69,7 @@ function buildDashboard(root, data) {
   let lastRenderedMinute = null;
   let selectedId = data.sites.find((site) => site.observed_replay === 'allenganj')?.id ?? data.sites.find((site) => site.lat !== null)?.id;
   let filter = '';
+  if (data.sites.some(site => site.id === initialSite && site.lat !== null)) selectedId = initialSite;
   const markers = new Map();
   const initial = citySnapshot(data, minute);
   const daily = cityDailySeries(data);
@@ -139,9 +141,66 @@ function buildDashboard(root, data) {
     <dialog class="city-simulation__dialog" data-dialog aria-labelledby="simulationModelTitle"><div class="city-simulation__dialog-heading"><div><span class="city-simulation__eyebrow">OPEN ABOUT THE SCENARIO</span><h2 id="simulationModelTitle">Assumptions, not measurements</h2></div><button class="city-simulation__icon-button" type="button" data-close-dialog aria-label="Close model explanation">×</button></div><p>${data.notice}</p><dl><div><dt>Camera conditions</dt><dd>All ${data.sites.length} supplied locations are modeled as online with clear visibility, stable calibration, and complete detections. This is an ideal-capture premise, not a coverage audit.</dd></div><div><dt>Vehicle proportions</dt><dd>Derived from the final class of tracks in four full-duration UVH26 runs: IITK BOX2 and Allenganj BOX1, BOX2, and Box4. The short failed-source preview and all COCO runs are excluded.</dd></div><div><dt>Estimated volumes</dt><dd>Each junction has a deterministic assumed base volume of 700–2,300 passages/hour, varied by an illustrative morning/evening demand curve. UVH tracks per hour are not treated as vehicle counts.</dd></div><div><dt>Load status</dt><dd>Estimated flow is divided by a flat 2,400 passages/hour assumed capacity. Green &lt;70%, amber 70–90%, red ≥90%. These are display bands, not operational congestion or signal performance.</dd></div><div><dt>Two locations off the map</dt><dd><strong>BARADEVI</strong> and <strong>GAUSHALA PRATHAM</strong> were supplied without latitude and longitude. They remain in the source registry without invented estimates.</dd></div></dl><div class="city-simulation__model-sources"><h3>Original UVH sources retained separately</h3>${data.sources.map((source) => `<div><span>${source.run_id}</span><code>${source.camera}</code><span>${number.format(source.tracks)} source tracks · ${(source.duration_ms / 60000).toFixed(1)} min</span></div>`).join('')}</div><p class="city-simulation__section-note">Reproducible fixture: <code>python experiments/digital_twin/build_kanpur_synthetic_demo.py</code></p></dialog>`;
 
   const $ = (selector) => root.querySelector(selector);
+  const controls = make('div', 'kanpur-map-controls');
+  controls.innerHTML = '<label><input type="checkbox" data-pins checked> Camera locations</label>' +
+    (recorded ? '<label><input type="checkbox" data-replays-only> Recorded junctions only</label>' :
+      '<label><input type="checkbox" data-intensity checked> Traffic intensity</label>') +
+    (offlineMap ? '<label><input type="checkbox" data-roads> Roads</label><label><input type="checkbox" data-wards> Ward boundaries</label><span data-map-status role="status"></span>' : '');
+  $('.city-simulation__map-toolbar').after(controls);
+  if (offlineMap) $('.city-simulation__footer span:last-child').textContent = 'Local Kanpur Municipal Corporation map layers';
+  if (recorded) {
+    root.classList.add('kanpur-recorded-map');
+    $('.city-simulation__eyebrow').textContent = 'KANPUR · CAMERA DIRECTORY';
+    $('h1').textContent = 'Camera locations';
+    $('.city-simulation__purpose').textContent = 'Explore registered camera sites and recorded junction research.';
+    $('.city-simulation__demo-badge').textContent = 'RECORDED DATA';
+    $('[data-assumptions]').hidden = true;
+    $('.city-simulation__header-actions a').href = '?simulation=kanpur';
+    $('.city-simulation__header-actions a').textContent = 'City simulation';
+    $('.city-simulation__map-toolbar > div > span').textContent = initial.mapped + ' mapped locations';
+    $('#kanpurSimulationMap').setAttribute('aria-label', 'Registered camera locations');
+    $('.city-simulation__map-caption').hidden = true;
+    $('.city-simulation__footer span:first-child').textContent = 'CAMERA REGISTRY · RECORDED JUNCTION RESEARCH';
+    $('.city-simulation__inspector').setAttribute('aria-label', 'Selected camera location');
+  }
   const map = L.map($('#kanpurSimulationMap'), { zoomControl: false, preferCanvas: true, minZoom: 10, maxZoom: 18, attributionControl: true });
   L.control.zoom({ position: 'bottomright' }).addTo(map);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  if (offlineMap) {
+    const geography = L.featureGroup().addTo(map);
+    const wards = L.featureGroup();
+    map.createPane('localGeography').style.zIndex = '350';
+    const addGeography = async (name, style, layer) => {
+      try {
+        const response = await fetchImpl('data/kanpur/' + name, { signal });
+        if (!response.ok) throw new Error(String(response.status));
+        const geometry = await response.json();
+        if (!signal.aborted) L.geoJSON(geometry, { pane: 'localGeography', style, interactive: false }).addTo(layer);
+      } catch {
+        if (!signal.aborted) $('[data-map-status]').textContent = 'Some local map layers are unavailable.';
+      }
+    };
+    for (const [name, color, weight, fillOpacity] of [
+      ['Kanpur_city_boundaries.geojson', '#567986', 1, .07],
+      ['water.geojson', '#417a9b', 1, .5],
+      ['railways.geojson', '#69777c', .6, 0],
+    ]) void addGeography(name, { color, weight, fillOpacity }, geography);
+    $('[data-wards]').addEventListener('change', event => {
+      if (event.target.checked) wards.addTo(map);
+      else wards.remove();
+    }, { signal });
+    void addGeography('kmc_wards.geojson', { color: '#7baabe', weight: 1, fillOpacity: .06 }, wards);
+    const roads = L.featureGroup();
+    let roadsRequested = false;
+    $('[data-roads]').addEventListener('change', event => {
+      if (event.target.checked) {
+        roads.addTo(map);
+        if (!roadsRequested) {
+          roadsRequested = true;
+          void addGeography('kmc_roads.geojson', { color: '#607986', weight: .6, fillOpacity: .25 }, roads);
+        }
+      } else roads.remove();
+    }, { signal });
+  } else L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '© OpenStreetMap contributors', maxZoom: 18,
   }).addTo(map);
   const renderer = L.canvas({ padding: 0.4 });
@@ -149,11 +208,30 @@ function buildDashboard(root, data) {
   const fitCity = () => map.fitBounds(bounds, { padding: [38, 38] });
   fitCity();
   const selectionRing = L.circleMarker([26.485343, 80.324388], { radius: 15, color: '#e8f2fa', weight: 1.5, fill: false, dashArray: '3 4', interactive: false, renderer }).addTo(map);
+  const pins = L.layerGroup().addTo(map);
+  $('[data-pins]').addEventListener('change', event => {
+    if (event.target.checked) pins.addTo(map);
+    else pins.remove();
+    selectionRing.setStyle({ opacity: event.target.checked ? 1 : 0 });
+  }, { signal });
+  function refreshPins() {
+    const intensity = $('[data-intensity]')?.checked ?? false;
+    const replaysOnly = $('[data-replays-only]')?.checked ?? false;
+    for (const { marker, estimate } of markers.values()) {
+      const color = intensity ? estimate.color : '#58c5b0';
+      marker.setStyle({ color, fillColor: color });
+      marker.setRadius(intensity ? radiusFor(estimate) : 5);
+      if (!replaysOnly || estimate.observed_replay) pins.addLayer(marker);
+      else pins.removeLayer(marker);
+    }
+  }
+  $('[data-intensity]')?.addEventListener('change', refreshPins, { signal });
+  $('[data-replays-only]')?.addEventListener('change', refreshPins, { signal });
   for (const site of initial.junctions) {
     const marker = L.circleMarker([site.lat, site.lon], {
       radius: 7, color: site.color, weight: 1.5, opacity: 0.95,
       fillColor: site.color, fillOpacity: 0.65, bubblingMouseEvents: false, renderer,
-    }).addTo(map);
+    }).addTo(pins);
     marker.bindTooltip(site.name, { direction: 'top', offset: [0, -7], opacity: 1, className: 'city-simulation__map-tooltip' });
     marker.on('click', () => select(site.id));
     marker.on('mouseover', () => marker.setRadius(marker.getRadius() + 2));
@@ -190,10 +268,11 @@ function buildDashboard(root, data) {
       button.setAttribute('aria-pressed', String(site.id === selectedId));
       const name = make('span', 'city-simulation__location-row-name', `${String(site.index).padStart(3, '0')} · ${site.name}`);
       button.title = site.name;
-      const value = make('span', 'city-simulation__location-row-value', marker ? number.format(marker.estimate.flow_per_hour) : 'No coordinates');
+      const description = recorded ? (site.observed_replay ? 'Replay' : 'Mapped') : number.format(marker?.estimate.flow_per_hour ?? 0);
+      const value = make('span', 'city-simulation__location-row-value', marker ? description : 'No coordinates');
       if (marker) {
         const dot = make('i');
-        dot.style.setProperty('--site-color', marker.estimate.color);
+        dot.style.setProperty('--site-color', recorded ? '#58c5b0' : marker.estimate.color);
         button.append(dot, name, value);
         button.addEventListener('click', () => select(site.id, true), { signal });
       } else {
@@ -232,6 +311,9 @@ function buildDashboard(root, data) {
       return row;
     }));
     const link = $('[data-replay-link]');
+    if (recorded) $('.city-simulation__provenance').textContent = selected.observed_replay
+      ? 'Recorded camera research is available for this junction.'
+      : 'Registered camera location. Recorded replay unavailable.';
     link.hidden = !selected.observed_replay;
     if (selected.observed_replay) {
       link.href = `?traffic=${encodeURIComponent(selected.observed_replay)}`;
@@ -246,9 +328,8 @@ function buildDashboard(root, data) {
     for (const estimate of snapshot.junctions) {
       const item = markers.get(estimate.id);
       item.estimate = estimate;
-      item.marker.setStyle({ color: estimate.color, fillColor: estimate.color });
-      if (item.marker.getRadius() !== radiusFor(estimate)) item.marker.setRadius(radiusFor(estimate));
     }
+    refreshPins();
     $('[data-clock]').textContent = formatSimulatedTime(minute);
     $('[data-time]').value = Math.floor(minute);
     $('[data-high]').replaceChildren(document.createTextNode(snapshot.bands.high), make('small', '', 'locations'));
@@ -266,7 +347,7 @@ function buildDashboard(root, data) {
     }));
     renderDirectory();
     renderInspector();
-    renderProfile();
+    if (!recorded) renderProfile();
   }
 
   function renderProfile() {
@@ -349,10 +430,10 @@ function buildDashboard(root, data) {
     dialog.showModal();
   }, { signal });
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); }, { signal });
-  const resize = new ResizeObserver(renderProfile);
+  const resize = new ResizeObserver(() => { if (!recorded) renderProfile(); });
   resize.observe($('.city-simulation__location-panel'));
   render();
-  requestAnimationFrame(() => { map.invalidateSize(); fitCity(); renderProfile(); });
+  requestAnimationFrame(() => { map.invalidateSize(); fitCity(); if (!recorded) renderProfile(); });
   return {
     map,
     dispose() { stop(); resize.disconnect(); abort.abort(); },

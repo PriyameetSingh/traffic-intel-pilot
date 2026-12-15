@@ -54,7 +54,7 @@ function mapLayer(engine) {
       ctx.fillText(arms[i],256,60,470);
       rows.forEach((r,j)=>{
         ctx.fillStyle=colors[j]; ctx.font='bold 46px system-ui';
-        ctx.fillText((j?'OUT ':'IN ')+r.count,128+256*j,127,234);
+        ctx.fillText((j?'OUT ':'IN ')+r.count+(r.unit ?? ''),128+256*j,127,234);
         arrows[j].scale.x=1+2*Math.sqrt(r.count/Math.max(...rows.map(x=>x.count),1));
         arrows[j].visible=r.count>0;
         arrows[j].material.opacity=route?(route[j]===i?1:.12):active?1:.25;
@@ -98,6 +98,8 @@ export async function mountFlows(engine, baseUrl) {
     <section data-turns hidden></section>
     <section data-summary>
     <label>Approach<select data-arm><option value="">All approaches</option></select></label>
+    <label>Map metric<select data-metric><option value="count">Directional counts</option><option value="pcu">Illustrative PCU</option></select></label>
+    <label><input type="checkbox" data-show-mix checked> Vehicle mix</label>
     <div data-totals aria-live="polite"></div>
     <div data-arms></div>
     <label>Vehicle mix<select data-mix><option value="entry">Entering</option><option value="exit">Exiting</option></select></label>
@@ -138,6 +140,8 @@ export async function mountFlows(engine, baseUrl) {
     get('arms').innerHTML='<div><b>Approach</b><b>In</b><b>Out</b></div>'+arms.map(a=>
       `<div style="opacity:${!arm||arm===a?1:.55}"><span>${a}</span>${rows.filter(r=>r.arm===a).map(r=>'<span>'+r.count+'</span>').join('')}</div>`).join('');
     const mix=totals[get('mix').value==='entry'?0:1];
+    get('bars').hidden=!get('show-mix').checked;
+    get('mix').parentElement.hidden=!get('show-mix').checked;
     get('bars').replaceChildren();
     for(const [label,n] of Object.entries(mix.classes).sort((a,b)=>b[1]-a[1])){
       const row=document.createElement('div');
@@ -149,7 +153,8 @@ export async function mountFlows(engine, baseUrl) {
       get('bars').append(row);
     }
     get('note').textContent=(totals.some(t=>t.partial)?'Partial coverage. ':'')+'Illustrative PCU subtotals exclude '+totals[0].excluded+' entering and '+totals[1].excluded+' exiting vehicles.';
-    draw(rows,arm);
+    const pcuMode=get('metric').value==='pcu';
+    draw(pcuMode ? rows.map(row => ({ ...row, count: Number(row.pcu.toFixed(1)), unit: ' PCU' })) : rows,arm);
   }
   root.addEventListener('change',update);
   update();

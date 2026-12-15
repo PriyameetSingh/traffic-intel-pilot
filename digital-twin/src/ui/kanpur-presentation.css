@@ -1,0 +1,49 @@
+.is-kanpur-presentation .topnav {
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: thin;
+}
+
+.is-kanpur-presentation .crumb__city,
+.is-kanpur-presentation .topbar__right,
+.is-kanpur-presentation [data-crossing-editor],
+.is-kanpur-presentation .city-simulation [hidden] {
+  display: none;
+}
+
+.kanpur-map-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  padding: 10px 16px;
+  background: #12202a;
+  color: #e5edf1;
+}
+
+.kanpur-map-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.is-kanpur-presentation .city-simulation__map {
+  background: #15252e;
+}
+
+.kanpur-recorded-map .city-simulation__stats,
+.kanpur-recorded-map .city-simulation__ideal,
+.kanpur-recorded-map .city-simulation__assumption,
+.kanpur-recorded-map .city-simulation__mix-panel,
+.kanpur-recorded-map .city-simulation__timeline,
+.kanpur-recorded-map .city-simulation__location-tag,
+.kanpur-recorded-map .city-simulation__flow,
+.kanpur-recorded-map .city-simulation__load-label,
+.kanpur-recorded-map .city-simulation__load-track,
+.kanpur-recorded-map .city-simulation__load-note,
+.kanpur-recorded-map .city-simulation__local-mix,
+.kanpur-recorded-map .city-simulation__profile,
+.kanpur-recorded-map .city-simulation__legend,
+.kanpur-recorded-map .city-simulation__tooltip-hint {
+  display: none;
+}

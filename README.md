@@ -10,13 +10,15 @@ Operational replay is **proposal analytics**, not accepted traffic measurement. 
 
 ## Run the digital twin
 
+The [commissioner walkthrough](docs/municipal/COMMISSIONER-DEMO.md) covers the default Kanpur presentation, its research labels and the local rehearsal sequence.
+
 Requirements:
 
 - **Node.js 24 or newer** for the web viewer.
 - **Python 3.10+** for exporter/calibration/test tooling (standard-library scripts need no extra Python packages).
 - **ffmpeg and ffprobe on PATH** only when preparing new MP4 derivatives; prebuilt local media needs neither.
 
-On Windows, run **`START-DIGITAL-TWIN.bat`** from the repository root. It checks Node, installs the locked frontend dependencies if needed, and opens <http://127.0.0.1:5173/?traffic>.
+On Windows, run **`START-DIGITAL-TWIN.bat`** from the repository root. It checks Node, installs the locked frontend dependencies if needed, and opens <http://127.0.0.1:5173/?demo=1>.
 
 Equivalent shell commands:
 
@@ -28,7 +30,8 @@ npm.cmd run dev -- --host 127.0.0.1
 
 Direct replay links:
 
-- Junction launcher: <http://127.0.0.1:5173/?traffic>
+- Commissioner presentation: <http://127.0.0.1:5173/?demo=1>
+- Engineering junction launcher: <http://127.0.0.1:5173/?traffic>
 - IITK Gate: <http://127.0.0.1:5173/?traffic=iitk-gate>
 - Allenganj: <http://127.0.0.1:5173/?traffic=allenganj>
 

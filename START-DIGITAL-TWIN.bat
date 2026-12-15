@@ -11,6 +11,6 @@ if not exist "node_modules" (
   if errorlevel 1 exit /b 1
 )
 
-echo DigiTwin: http://127.0.0.1:5173/?traffic
-start "" "http://127.0.0.1:5173/?traffic"
+echo Kanpur Digital Twin: http://127.0.0.1:5173/?demo=1
+start "" "http://127.0.0.1:5173/?demo=1"
 call npm.cmd run dev -- --host 127.0.0.1

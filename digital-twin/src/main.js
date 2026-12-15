@@ -26,16 +26,26 @@ import { makeViewCodec, parseViewParam, formatViewParam, readableUrl } from './e
 //     float over a live scene.
 // ===================================================================
 const params = new URLSearchParams(location.search);
+const presentation = params.get('demo') === '1' || !params.size;
 
 // The AirawatOS top bar is shared by every mode below, content and chrome
 // alike -- its Upload / My cities links are plain <a href>s, so it needs
 // nothing from the engine.
 mountTopbar();
+if (presentation) {
+  const { mountKanpurPresentation } = await import('./ui/KanpurPresentation.js');
+  mountKanpurPresentation(params);
+}
 
-if (params.has('simulation') && params.get('simulation') !== '3d') {
+if ((presentation && !params.has('traffic') && !params.has('simulation')) ||
+    (params.has('simulation') && params.get('simulation') !== '3d')) {
   // Lightweight synthetic concept mode: no observed runs and no 3D engine.
   const { mountCityTrafficSimulation } = await import('./ui/CityTrafficSimulationView.js');
-  await mountCityTrafficSimulation();
+  await mountCityTrafficSimulation({
+    recorded: !params.has('simulation'),
+    offlineMap: presentation,
+    initialSite: params.get('site'),
+  });
 } else if (params.has('admin') && params.has('logs')) {
   // The build log viewer. Separate from opening the city in the viewer:
   // that needs a build that actually succeeded, so a city that's failed on
@@ -141,7 +151,7 @@ async function bootViewer() {
     // The built-in city. Its weather settings come from the server, like every
     // uploaded city's (WEATHER_API_KEY in server/.env); without a server, or
     // without a key there, it is shown without live weather.
-    const site = await apiClient.getSite().catch(() => null);
+    const site = presentation ? null : await apiClient.getSite().catch(() => null);
     return { cityConfig: { ...kanpurConfig, weather: site?.weather ?? null }, adminCity: null };
   }
 
@@ -235,6 +245,9 @@ async function bootViewer() {
             const response = await fetch(`${baseUrl}/manifest.json`);
             if (!response.ok) throw new Error(`Replay manifest returned HTTP ${response.status}.`);
             const manifest = await response.json();
+            if (presentation && trafficId === 'iitk-gate') {
+              manifest.runs = manifest.runs?.filter(run => run.camera === 'IIT GATE TIRAHA _BOX2');
+            }
             if (manifest.schema_version !== 'iitk-traffic-replay-v1' || !manifest.runs?.length) {
               throw new Error('Unsupported or empty replay manifest.');
             }
