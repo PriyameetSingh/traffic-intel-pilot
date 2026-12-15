@@ -6,7 +6,7 @@ Source baseline [ce6d4b0](https://github.com/PriyameetSingh/traffic-intel-pilot/
 
 ## First municipal deliverable
 
-Give a traffic engineer a repeatable 15-minute survey of one junction. For each approach, show how many vehicles entered and exited, the vehicle classes, equivalent passenger car units (PCU) where supported, which turns can be verified, and exactly how much of the interval was observable. An engineer must be able to trace a disputed value back to the counting line, source time, review decision and evidence.
+Give a traffic engineer a repeatable 15-minute survey of one junction. For each approach, show how many vehicles entered and exited, the vehicle classes, equivalent passenger car units (PCU) where supported, and exactly how much of the interval was observable. An engineer must be able to trace a disputed value back to the counting line, source time, review decision and evidence.
 
 Start with **Allenganj in daylight**, then repeat on a second geometry at IIT Gate. Expand to five monitored junctions and one connected corridor only when evidence supports the respective measurements. The first deployment is read-only and runs alongside the existing video management system (VMS).
 
@@ -27,22 +27,25 @@ Start with **Allenganj in daylight**, then repeat on a second geometry at IIT Ga
 - The [IIT Gate BOX2 smoke test](../../experiments/crossing_flow/SMOKE-RESULTS.md) produced 101 candidate crossings including pedestrians, one paired turn and a 191-second timestamp gap. The December IIT BOX1 capture failed integrity review. Reacquire that view before quantitative use.
 - The local spot review covered 29 selected moving objects, with 25 correct UVH classifications. It sampled single frames and cannot establish event recall, turn accuracy or PCU accuracy. The [independent evaluation tools](../../experiments/junction_eval/README.md) require reviewed events. No citywide accuracy or live capacity has been established.
 
-## Proposed 90-day pilot
+## Milestones in priority order
 
-The schedule starts at kickoff. These are planning ranges. Each stage ends with a review of the evidence. A failed metric stays unavailable while independently qualified metrics can advance.
+Each milestone closes with a documented, tested, committed and pushed result, including the supported scope, review evidence and open exceptions. Qualified directional surveys can advance while unsupported metrics remain unavailable.
 
-| Window | Lead roles | Deliverable | Decision to advance |
+| Priority | Milestone | Evidence required to advance |
 | --- | --- | --- | --- |
-| Days 1–15 | Data engineer, traffic engineer, independent reviewers | Allenganj source audit, reviewed gates, two consecutive 15-minute bins, directional counts and an initial PCU comparison if factors are ready | Reproduce results from a frozen input manifest. Qualify each direction and class on independent video. Record gaps and unresolved movements. |
-| Days 16–30 | Analytics and viewer engineers | Survey export, map arrows, evidence drill-down, PCU method display and turn matrix. Repeat the workflow at IIT Gate using qualified views. | Engineer reconciles exported rows with map totals and evidence. Publish only supported turns. Rework camera geometry where needed. |
-| Days 31–60 | Field team, QA, infrastructure engineer | Five junctions including a three-arm junction, four-arm junction, arterial, mixed market and difficult view. Include connected sites. Run peak, off-peak and night comparisons, concurrency tests and missing-site experiments. | Scope the supported conditions per view. Demonstrate cost and sustained throughput. Decide whether corridor estimates improve on historical baselines. |
-| Days 61–90 | ICCC operator, municipal sponsor, engineering lead | Authorized read-only shadow pilot, daily surveys, weekly exceptions, one before/after study and a rollout cost model | Sponsor reproduces a report, resolves a bad camera, identifies an unavailable turn and distinguishes an estimate. Record go, limited rollout or rework by capability. |
+| 1 | Independently validate Allenganj directional counts from original daylight video | Freeze the lines, intervals and reference tally before scoring. Confirm direction and visibility, record gaps and assess both directions and supported vehicle classes for two 15-minute bins. Record the scope of any partial review. |
+| 2 | Finalize PCU analytics and municipal survey reports | Reconcile qualified 15-minute rows, map totals and exports with the evidence. Approve versioned factors and score against independently classified reference PCU. |
+| 3 | Replicate at IIT Gate | Qualify the source views and geometry, reacquire ineligible coverage where needed and repeat the independent count and survey workflow. |
+| 4 | Expand to five connected junctions | Verify the directed links and sightlines in the field. Collect synchronized surveys and document the supported peak, off-peak and night conditions for each view. |
+| 5 | Build aggregate flow estimation and interpolation | Compare outage, missing-arm and whole-site estimates against historical baselines on held-out data. Publish calibrated uncertainty and abstain where evidence is insufficient. |
+| 6 | Revisit individual turning movements | Verify complete trajectories with a wide view or independent association evidence. Score turns and unresolved share separately from directional totals. |
+| 7 | Benchmark infrastructure and prepare the live pilot | Verify sustained throughput and recovery at the declared load. Prepare authorized read-only shadow operation, report handoff and a rollout cost model. |
 
 ### First release experience
 
 1. Pick a date, time range, junction and vehicle class. Start with **measured only**. The map shows the age and coverage of each approach. Missing data has an explicit reason.
 2. Switch between vehicles and PCU. Arrow width encodes the selected unit with a visible scale. Arrows point along the named road in each direction. A click opens the count, class breakdown, evidence and exceptions.
-3. Open the turning diagram or matrix. Rows are incoming arms and columns are outgoing arms. Show unmatched entries, unobserved movements and verified U-turns separately. Allow the user to inspect the contributing clips.
+3. After the turning movement milestone, open a matrix with incoming arms as rows and outgoing arms as columns. Show unmatched entries, unobserved movements and verified U-turns separately. Allow the user to inspect the contributing clips.
 4. Compare peak hours, weekdays and weekends, historical growth or matched before/after periods. Restrict comparisons to comparable coverage, direction, geometry and factor versions. Disclose roadworks, weather and event-day differences.
 5. Export a survey with interval counts, totals, quality, methods and exclusions. Estimates require explicit inclusion and separate columns. The optional 3D overlay loads for the selected site and can be switched off independently of reporting.
 

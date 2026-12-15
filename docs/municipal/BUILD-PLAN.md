@@ -2,7 +2,7 @@
 
 [Roadmap](ROADMAP.md) · [Original crossing and compute protocol](../../CROSSING-FLOW-COMPUTE-PLAN.md) · [Digital twin handoff](../../AI-VMS-DIGITAL-TWIN-RND-HANDOFF.md)
 
-This is the proposed build order after the December 15 snapshot. Work packages describe future outputs unless explicitly identified as existing. Preserve the offline E2/E3 evaluation conventions. The first implementation task is P0. A short recording can establish feasibility and expose defects. Operational acceptance needs independent reference data and representative dates.
+This is the proposed build order after the December 15 snapshot. Work packages describe future outputs unless explicitly identified as existing. Preserve the offline E2/E3 evaluation conventions. P0 is the source-audit prerequisite. The next milestone is independent Allenganj video validation in P1. A short recording can establish feasibility and expose defects. Operational acceptance needs independent reference data and representative dates.
 
 ## P0 · Freeze a reviewable Allenganj window
 
@@ -29,7 +29,7 @@ This is the proposed build order after the December 15 snapshot. Work packages d
 - Review the entire declared interval from video independently of model results, including times without detections. A second reviewer resolves disagreements. Use the [evaluation schema](../../experiments/junction_eval/ground_truth.schema.json) and [scorer](../../experiments/junction_eval/README.md). Include independent counts at class, direction and aggregate vehicle levels.
 - Produce a complete calendar of expected 5-minute arm bins and roll up three valid bins into a 15-minute survey row. Use IST and half-open intervals. The existing analyzer omits empty bins. Distinguish reviewed zeros, gaps and disabled gates before aggregation. Assign a junction arrival total using entries only.
 
-**Exit** — reconciled events, overlay previews, classified directional counts, coverage and an error report for each arm and direction. Use the same workflow on independently qualified IIT Gate views. Preserve the [operator correction](../../geo/overlay_fit_operator.json) for BOX2. The damaged BOX1 preview is ineligible.
+**Exit** — reconciled events, overlay previews, classified directional counts, coverage and an error report for each arm and direction. Record the scope of any partial video review and leave unqualified bins unavailable.
 
 ## P2 · Passenger car units
 
@@ -42,28 +42,20 @@ This is the proposed build order after the December 15 snapshot. Work packages d
 3. Sum four complete adjacent 15-minute bins for actual hourly PCU. A single 15-minute value times four is an equivalent hourly rate. Label it separately. Compute the peak hour over complete rolling 60-minute windows. Compare the same direction, method, coverage and scope.
 4. Independently apply the same approved factors to manually classified counts. Score PCU error separately from raw count accuracy. Test duplicate factors, class mismatch, unknowns, zero truth, time boundaries, gaps and version changes. Do not apply the demo's nominal capacity to a real junction.
 
-**Exit** — a reviewer can reproduce every published PCU from raw class counts, versioned factors and interval boundaries. Missing factors block PCU while preserving qualified counts.
+**Exit** — a reviewer can reproduce every published PCU from raw class counts, versioned factors and interval boundaries. Missing factors block PCU while preserving qualified counts. Deliver a printable municipal survey and UTF-8 CSV with the factor and coverage manifest. Reconcile map arrows, survey totals and evidence drill-down for supported intervals.
 
-## P3 · Turning movement counts (E3) and user interface
+## P3 · Replicate at IIT Gate
 
-**Allenganj pilot** — open `?traffic=allenganj&flows=1&turns=1`. The exporter reconciles all 3,249 kept events with the five-minute survey. The 1,471 entries and 1,778 exits have no verified cross-arm association. Evidence cells remain unavailable. Select a cell to highlight its gates. Scenario mode adds a gold connector and hypothetical trip counts. CSV exports distinguish the two modes.
+Apply the P0–P2 workflow to original IIT Gate recordings. Independently qualify coverage, gates, classes and directional counts before generating surveys. Preserve the [operator correction](../../geo/overlay_fit_operator.json) for BOX2. The damaged December BOX1 preview is ineligible. Reacquire it if required for survey scope. Record which arms and conditions the survey covers.
 
-For each five-minute slice the scenario excludes U-turns, assumes all entries leave within that slice and distributes the entry total across exits in proportion to their observed counts using largest-remainder rounding. This leaves 307 excess exits outside the half-hour scenario. With three fixed row totals and three balanced column totals, choosing Rave 3 to Chunni Ganj determines all other off-diagonal cells. The slider interpolates between the nonnegative integer limits in each slice. The midpoint is illustrative. For example, Rajeev Petrol Pump to Chunni Ganj ranges from 383 to 638 trips, with 510 at the midpoint. These limits depend on the assumptions and cannot quantify detection error or substitute for independently verified turns.
+## P4 · Expand to five connected junctions
 
-Rebuild using the [survey export](../../experiments/crossing_flow/PCU.md) with the original refined logs present. Run `node digital-twin/scripts/test-turns.mjs` from the repository root. A wide junction view or reviewed cross-camera associations, timing validation and confirmation of permitted movements remain necessary for E3 acceptance.
+Select five junctions whose directed links form a connected study network. Confirm lane and side-road connectivity, camera ownership, source clocks and coverage in the field. Collect synchronized peak, off-peak and night surveys with repeated dates. Publish the eligible conditions by view and reserve full time blocks and sites for P5 holdouts.
 
-**Owner** — vision and viewer engineers. Depends on P1. P2 can proceed in parallel.
 
-- A completed movement has one confirmed incoming gate followed by one confirmed outgoing gate for a continuous, unambiguous trajectory within the declared time limit. Validate permitted movements with a traffic engineer. U-turns require an explicit rule. Attribute a turn to its exit bin, retain both timestamps, and handle boundary carry-in and carry-out.
-- Classify supported pairs as left, through, right or U-turn from the reviewed directed road graph. Keep entry-only, exit-only, ambiguous, fragmented and cross-camera-unresolved observations visible. Report completion share over eligible entries. Independent cameras showing an entry and an exit do not establish a pair. Use reviewed association evidence or a suitable wide view.
-- Add a measured-flow view to the [dashboard](../../digital-twin/src/ui/CityTrafficSimulationView.js). Keep map arrows lightweight. Reuse the [replay](../../digital-twin/src/ui/TrafficReplayView.js) for evidence and the optional vehicle toggle. Link site → interval → arm → event → source frame. Test seeking, switching, hidden overlays, missing payloads and consistent units across map, table and export.
-- Reconcile turn rows to attributable entry cohorts and exit counts including unresolved records, overlaps and window edges. Display unsupported cells as unavailable. Report completed turns and their denominator together.
+## P5 · Estimate and interpolate aggregate corridor flows
 
-**Exit** — a reviewer can reconstruct a selected cell from its paired events. Release arm counts independently when visibility prevents accurate turns.
-
-## P4 · Estimate missing flows on a connected corridor
-
-**Owner** — transportation modeler. Depends on validated P1 data, graph review and sufficient recordings across dates.
+**Owner** — transportation modeler. Depends on P4, validated directional measurements, graph review and sufficient recordings across dates.
 
 Begin with Allenganj and Rajeev Petrol Pump, whose candidate opposing arms share OSM way 44135015. Check the Rave Three link on 44135085, the Chunni Ganj approach and a possible extension toward Rani Ghat. Rave Three's candidate junction is about 103 m from its listed pole. Check location, direction, one-way rules, divided carriageways, side roads, service lanes and signal storage in the field. [Site arms](../../geo/site_arms.json) · [Camera bearings](../../geo/arm_bearings.csv)
 
@@ -80,7 +72,24 @@ Validate on 5–10 connected, synchronized sites when available. Mask continuous
 
 Rank temporary counts, repairs, repositioning and new cameras by rerunning holdouts with each candidate measurement available. Estimate benefit across priority corridors relative to cost. Report sensitivity to assumptions. Retrain or withdraw predictions when observed errors drift, a road closes, inputs go stale or coverage changes materially.
 
-## P5 · Pilot operations and scale
+## P6 · Individual turning movement counts (E3)
+
+**Allenganj pilot** — open `?traffic=allenganj&flows=1&turns=1`. The exporter reconciles all 3,249 kept events with the five-minute survey. The 1,471 entries and 1,778 exits have no verified cross-arm association. Evidence cells remain unavailable. Select a cell to highlight its gates. Scenario mode adds a gold connector and hypothetical trip counts. CSV exports distinguish the two modes.
+
+For each five-minute slice the scenario excludes U-turns, assumes all entries leave within that slice and distributes the entry total across exits in proportion to their observed counts using largest-remainder rounding. This leaves 307 excess exits outside the half-hour scenario. With three fixed row totals and three balanced column totals, choosing Rave 3 to Chunni Ganj determines all other off-diagonal cells. The slider interpolates between the nonnegative integer limits in each slice. The midpoint is illustrative. For example, Rajeev Petrol Pump to Chunni Ganj ranges from 383 to 638 trips, with 510 at the midpoint. These limits depend on the assumptions and cannot quantify detection error or substitute for independently verified turns.
+
+Rebuild using the [survey export](../../experiments/crossing_flow/PCU.md) with the original refined logs present. Run `node digital-twin/scripts/test-turns.mjs` from the repository root. A wide junction view or reviewed cross-camera associations, timing validation and confirmation of permitted movements remain necessary for E3 acceptance.
+
+**Owner** — vision and viewer engineers. Depends on P1 and independent complete-path evidence. Schedule after P5.
+
+- A completed movement has one confirmed incoming gate followed by one confirmed outgoing gate for a continuous, unambiguous trajectory within the declared time limit. Validate permitted movements with a traffic engineer. U-turns require an explicit rule. Attribute a turn to its exit bin, retain both timestamps, and handle boundary carry-in and carry-out.
+- Classify supported pairs as left, through, right or U-turn from the reviewed directed road graph. Keep entry-only, exit-only, ambiguous, fragmented and cross-camera-unresolved observations visible. Report completion share over eligible entries. Independent cameras showing an entry and an exit do not establish a pair. Use reviewed association evidence or a suitable wide view.
+- Add a measured-flow view to the [dashboard](../../digital-twin/src/ui/CityTrafficSimulationView.js). Keep map arrows lightweight. Reuse the [replay](../../digital-twin/src/ui/TrafficReplayView.js) for evidence and the optional vehicle toggle. Link site → interval → arm → event → source frame. Test seeking, switching, hidden overlays, missing payloads and consistent units across map, table and export.
+- Reconcile turn rows to attributable entry cohorts and exit counts including unresolved records, overlaps and window edges. Display unsupported cells as unavailable. Report completed turns and their denominator together.
+
+**Exit** — a reviewer can reconstruct a selected cell from its paired events. Release arm counts independently when visibility prevents accurate turns.
+
+## P7 · Benchmark infrastructure and prepare the live pilot
 
 **Owner** — infrastructure engineer with the ICCC operator. Depends on P1 and explicit access to a pilot environment.
 
