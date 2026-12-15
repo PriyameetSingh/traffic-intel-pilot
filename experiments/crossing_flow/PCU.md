@@ -13,6 +13,10 @@ Choose a new output filename for each scenario. The report embeds both configura
 
 ## Demonstration result
 
+Open `?traffic=allenganj&flows=1` on the digital twin server. The survey is separate from the segment 16 replay. Arrows represent approach crossings, with no vehicle association across arms. Select an approach and direction to inspect its class mix. The full survey, two quarters and six five-minute windows are aggregated from five-minute rows only.
+
+After generating the demo report, run `python experiments/digital_twin/export_allenganj_flows.py` from the repository root to refresh the aggregate map data. Run `node digital-twin/scripts/test-approach-flows.mjs` to verify the frozen totals and all nine windows. The map export contains no raw tracks or footage.
+
 | Direction | Proposals | Converted | Excluded | Observed subtotal in PCU |
 | --- | ---: | ---: | ---: | ---: |
 | Entry | 1,471 | 1,404 | 67 | 1,078.3 |

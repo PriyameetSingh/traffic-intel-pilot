@@ -245,8 +245,13 @@ async function bootViewer() {
               makeViewCodec(cityConfig.origin).fromGeo(manifest.default_view),
               { animate: false },
             );
-            const { default: mountTrafficReplay } = await import('./ui/TrafficReplayView.js');
-            await mountTrafficReplay({ engine, manifest, baseUrl });
+            if (trafficId === 'allenganj' && params.get('flows') === '1') {
+              const { mountFlows } = await import('./ui/ApproachFlowView.js');
+              await mountFlows(engine, baseUrl);
+            } else {
+              const { default: mountTrafficReplay } = await import('./ui/TrafficReplayView.js');
+              await mountTrafficReplay({ engine, manifest, baseUrl });
+            }
           } catch (err) {
             fatal('Could not start the traffic replay', err.message ?? String(err));
             return;

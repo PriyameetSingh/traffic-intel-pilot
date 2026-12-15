@@ -89,6 +89,11 @@ export default async function mountTrafficReplay({ engine, manifest, baseUrl, fe
   const $ = (selector) => root.querySelector(selector);
   $('[data-title]').textContent = manifest.title || manifest.id || 'IITK Gate traffic replay';
   const demoSite = { allenganj: 'kanpur-002', 'iitk-gate': 'kanpur-051' }[manifest.id];
+  if (manifest.id === 'allenganj') {
+    const link = el('a', '', 'View directional counts & PCU · 13:00–13:30 IST');
+    link.href = '?traffic=allenganj&flows=1';
+    $('[data-site]').parentElement.before(link);
+  }
   $('[data-synthetic]').href = demoSite ? `?simulation=3d&site=${demoSite}` : '?simulation=3d';
   $('[data-close]').addEventListener('click', () => { root.hidden = true; }, { signal });
   const siteSelect = $('[data-site]');

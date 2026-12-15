@@ -34,7 +34,8 @@ export async function mountSyntheticTraffic3D({ engine, initialSite }) {
     </div>
     <p class="traffic-replay__source-note" data-status role="status"></p>
     <p class="traffic-replay__provenance">Vehicles follow illustrative paths within mapped road polygons. Demand assumes ideal camera conditions and uses vehicle proportions from the four original UVH runs. Speed and direction are illustrative.</p>
-    <a data-dashboard href="?simulation=kanpur">City dashboard</a> · <a data-replay href="?traffic">Observed replays</a>`;
+    <a data-dashboard href="?simulation=kanpur">City dashboard</a> · <a data-replay href="?traffic">Observed replays</a>
+    <a data-flows href="?traffic=allenganj&flows=1">Directional counts &amp; PCU</a>`;
   document.body.append(panel);
   const $ = (key) => panel.querySelector(`[data-${key}]`);
   const selector = $('site');
@@ -85,6 +86,7 @@ export async function mountSyntheticTraffic3D({ engine, initialSite }) {
     $('vehicles').textContent = `3D vehicles: ${layer ? 'On' : 'Off'}`;
     $('status').textContent = paths.length ? `${paths.length} illustrative driving paths at this junction` : 'No suitable road paths are available at this junction.';
     $('replay').href = site.observed_replay ? `?traffic=${encodeURIComponent(site.observed_replay)}` : '?traffic';
+    $('flows').hidden = site.observed_replay !== 'allenganj';
     if (layer) {
       elapsed = 0;
       layer.load(makeSyntheticVehicleRun(estimate, paths, data.class_mix, origin));

@@ -1,0 +1,703 @@
+{
+  "policy": "allenganj-illustration",
+  "version": "1",
+  "calendar": "b60eb8f0a2639e730fb6328372689323228713ea2e37dbcb92879b863a148330",
+  "rows": [
+    {
+      "start": "2026-12-09T13:00:00+05:30",
+      "arm": "Rave 3",
+      "movement": "entry",
+      "count": 82,
+      "pcu": "52.8",
+      "excluded": 6,
+      "lostMs": 92,
+      "classes": {
+        "Hatchback": 4,
+        "SUV": 14,
+        "Sedan": 6,
+        "Three-wheeler": 4,
+        "Two-wheeler": 46,
+        "bicycle": 2,
+        "unknown": 6
+      }
+    },
+    {
+      "start": "2026-12-09T13:05:00+05:30",
+      "arm": "Rave 3",
+      "movement": "entry",
+      "count": 68,
+      "pcu": "45.4",
+      "excluded": 1,
+      "lostMs": 223,
+      "classes": {
+        "Hatchback": 9,
+        "LCV": 1,
+        "SUV": 5,
+        "Sedan": 5,
+        "Three-wheeler": 2,
+        "Two-wheeler": 44,
+        "bicycle": 1,
+        "unknown": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:10:00+05:30",
+      "arm": "Rave 3",
+      "movement": "entry",
+      "count": 70,
+      "pcu": "44.3",
+      "excluded": 5,
+      "lostMs": 319,
+      "classes": {
+        "LCV": 1,
+        "SUV": 10,
+        "Sedan": 6,
+        "Three-wheeler": 4,
+        "Two-wheeler": 43,
+        "bicycle": 1,
+        "unknown": 5
+      }
+    },
+    {
+      "start": "2026-12-09T13:15:00+05:30",
+      "arm": "Rave 3",
+      "movement": "entry",
+      "count": 65,
+      "pcu": "49.2",
+      "excluded": 2,
+      "lostMs": 257,
+      "classes": {
+        "Hatchback": 4,
+        "LCV": 5,
+        "SUV": 8,
+        "Sedan": 5,
+        "Three-wheeler": 6,
+        "Two-wheeler": 34,
+        "bicycle": 1,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:20:00+05:30",
+      "arm": "Rave 3",
+      "movement": "entry",
+      "count": 71,
+      "pcu": "45.1",
+      "excluded": 2,
+      "lostMs": 222,
+      "classes": {
+        "Hatchback": 6,
+        "LCV": 1,
+        "SUV": 6,
+        "Sedan": 3,
+        "Three-wheeler": 3,
+        "Two-wheeler": 50,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:25:00+05:30",
+      "arm": "Rave 3",
+      "movement": "entry",
+      "count": 61,
+      "pcu": "41.5",
+      "excluded": 2,
+      "lostMs": 191,
+      "classes": {
+        "Hatchback": 5,
+        "SUV": 8,
+        "Sedan": 4,
+        "Three-wheeler": 5,
+        "Two-wheeler": 36,
+        "bicycle": 1,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:00:00+05:30",
+      "arm": "Rave 3",
+      "movement": "exit",
+      "count": 52,
+      "pcu": "37.2",
+      "excluded": 0,
+      "lostMs": 92,
+      "classes": {
+        "Hatchback": 9,
+        "LCV": 2,
+        "MUV": 2,
+        "SUV": 4,
+        "Sedan": 2,
+        "Three-wheeler": 1,
+        "Two-wheeler": 32
+      }
+    },
+    {
+      "start": "2026-12-09T13:05:00+05:30",
+      "arm": "Rave 3",
+      "movement": "exit",
+      "count": 54,
+      "pcu": "36.8",
+      "excluded": 0,
+      "lostMs": 223,
+      "classes": {
+        "Hatchback": 4,
+        "LCV": 1,
+        "SUV": 5,
+        "Sedan": 3,
+        "Three-wheeler": 4,
+        "Two-wheeler": 37
+      }
+    },
+    {
+      "start": "2026-12-09T13:10:00+05:30",
+      "arm": "Rave 3",
+      "movement": "exit",
+      "count": 56,
+      "pcu": "41.9",
+      "excluded": 1,
+      "lostMs": 319,
+      "classes": {
+        "Hatchback": 10,
+        "LCV": 3,
+        "MUV": 3,
+        "SUV": 6,
+        "Sedan": 1,
+        "Three-wheeler": 2,
+        "Two-wheeler": 29,
+        "bicycle": 1,
+        "unknown": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:15:00+05:30",
+      "arm": "Rave 3",
+      "movement": "exit",
+      "count": 57,
+      "pcu": "44.1",
+      "excluded": 0,
+      "lostMs": 257,
+      "classes": {
+        "Hatchback": 7,
+        "LCV": 1,
+        "MUV": 2,
+        "SUV": 12,
+        "Sedan": 2,
+        "Three-wheeler": 3,
+        "Two-wheeler": 28,
+        "Van": 1,
+        "bicycle": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:20:00+05:30",
+      "arm": "Rave 3",
+      "movement": "exit",
+      "count": 71,
+      "pcu": "50.9",
+      "excluded": 0,
+      "lostMs": 222,
+      "classes": {
+        "Hatchback": 14,
+        "LCV": 2,
+        "SUV": 5,
+        "Sedan": 5,
+        "Three-wheeler": 2,
+        "Two-wheeler": 42,
+        "bicycle": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:25:00+05:30",
+      "arm": "Rave 3",
+      "movement": "exit",
+      "count": 57,
+      "pcu": "35.5",
+      "excluded": 4,
+      "lostMs": 191,
+      "classes": {
+        "Hatchback": 7,
+        "SUV": 3,
+        "Sedan": 1,
+        "Three-wheeler": 5,
+        "Two-wheeler": 36,
+        "bicycle": 1,
+        "unknown": 4
+      }
+    },
+    {
+      "start": "2026-12-09T13:00:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "entry",
+      "count": 60,
+      "pcu": "47.5",
+      "excluded": 2,
+      "lostMs": 108,
+      "classes": {
+        "Hatchback": 7,
+        "LCV": 1,
+        "MUV": 2,
+        "SUV": 6,
+        "Sedan": 6,
+        "Three-wheeler": 10,
+        "Two-wheeler": 26,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:05:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "entry",
+      "count": 74,
+      "pcu": "57.0",
+      "excluded": 2,
+      "lostMs": 78,
+      "classes": {
+        "Hatchback": 4,
+        "LCV": 3,
+        "SUV": 6,
+        "Sedan": 5,
+        "Three-wheeler": 15,
+        "Two-wheeler": 38,
+        "bicycle": 1,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:10:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "entry",
+      "count": 66,
+      "pcu": "52.4",
+      "excluded": 5,
+      "lostMs": 230,
+      "classes": {
+        "Hatchback": 8,
+        "LCV": 5,
+        "SUV": 5,
+        "Sedan": 7,
+        "Three-wheeler": 7,
+        "Two-wheeler": 27,
+        "Van": 2,
+        "unknown": 5
+      }
+    },
+    {
+      "start": "2026-12-09T13:15:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "entry",
+      "count": 60,
+      "pcu": "49.1",
+      "excluded": 1,
+      "lostMs": 21,
+      "classes": {
+        "Hatchback": 9,
+        "LCV": 2,
+        "MUV": 1,
+        "SUV": 13,
+        "Sedan": 1,
+        "Three-wheeler": 8,
+        "Two-wheeler": 24,
+        "bicycle": 1,
+        "unknown": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:20:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "entry",
+      "count": 66,
+      "pcu": "54.6",
+      "excluded": 0,
+      "lostMs": 294,
+      "classes": {
+        "Hatchback": 9,
+        "LCV": 5,
+        "SUV": 8,
+        "Sedan": 5,
+        "Three-wheeler": 8,
+        "Two-wheeler": 30,
+        "bicycle": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:25:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "entry",
+      "count": 58,
+      "pcu": "46.5",
+      "excluded": 4,
+      "lostMs": 146,
+      "classes": {
+        "Hatchback": 6,
+        "LCV": 1,
+        "MUV": 1,
+        "SUV": 7,
+        "Sedan": 7,
+        "Three-wheeler": 10,
+        "Two-wheeler": 21,
+        "Van": 1,
+        "unknown": 4
+      }
+    },
+    {
+      "start": "2026-12-09T13:00:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "exit",
+      "count": 140,
+      "pcu": "112.1",
+      "excluded": 4,
+      "lostMs": 108,
+      "classes": {
+        "Hatchback": 14,
+        "LCV": 4,
+        "MUV": 4,
+        "SUV": 13,
+        "Sedan": 8,
+        "Three-wheeler": 23,
+        "Truck": 1,
+        "Two-wheeler": 66,
+        "Van": 2,
+        "bicycle": 1,
+        "unknown": 4
+      }
+    },
+    {
+      "start": "2026-12-09T13:05:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "exit",
+      "count": 139,
+      "pcu": "105.2",
+      "excluded": 2,
+      "lostMs": 78,
+      "classes": {
+        "Hatchback": 10,
+        "LCV": 4,
+        "MUV": 1,
+        "SUV": 11,
+        "Sedan": 8,
+        "Three-wheeler": 21,
+        "Two-wheeler": 74,
+        "Van": 3,
+        "bicycle": 5,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:10:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "exit",
+      "count": 134,
+      "pcu": "103.9",
+      "excluded": 1,
+      "lostMs": 230,
+      "classes": {
+        "Hatchback": 13,
+        "LCV": 5,
+        "MUV": 2,
+        "SUV": 14,
+        "Sedan": 8,
+        "Three-wheeler": 17,
+        "Two-wheeler": 70,
+        "Van": 2,
+        "bicycle": 2,
+        "unknown": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:15:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "exit",
+      "count": 132,
+      "pcu": "103.0",
+      "excluded": 2,
+      "lostMs": 21,
+      "classes": {
+        "Hatchback": 11,
+        "LCV": 6,
+        "MUV": 1,
+        "SUV": 17,
+        "Sedan": 7,
+        "Three-wheeler": 20,
+        "Two-wheeler": 63,
+        "bicycle": 5,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:20:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "exit",
+      "count": 124,
+      "pcu": "92.9",
+      "excluded": 1,
+      "lostMs": 294,
+      "classes": {
+        "Hatchback": 15,
+        "LCV": 2,
+        "MUV": 1,
+        "SUV": 9,
+        "Sedan": 7,
+        "Three-wheeler": 17,
+        "Two-wheeler": 68,
+        "bicycle": 3,
+        "tempo-traveller": 1,
+        "unknown": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:25:00+05:30",
+      "arm": "Chunni Ganj",
+      "movement": "exit",
+      "count": 125,
+      "pcu": "89.2",
+      "excluded": 3,
+      "lostMs": 146,
+      "classes": {
+        "Hatchback": 9,
+        "MUV": 3,
+        "SUV": 14,
+        "Sedan": 8,
+        "Three-wheeler": 16,
+        "Two-wheeler": 70,
+        "bicycle": 2,
+        "unknown": 3
+      }
+    },
+    {
+      "start": "2026-12-09T13:00:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "entry",
+      "count": 106,
+      "pcu": "85.5",
+      "excluded": 4,
+      "lostMs": 25,
+      "classes": {
+        "Hatchback": 5,
+        "LCV": 1,
+        "MUV": 1,
+        "SUV": 17,
+        "Sedan": 2,
+        "Three-wheeler": 25,
+        "Truck": 1,
+        "Two-wheeler": 49,
+        "Van": 1,
+        "unknown": 4
+      }
+    },
+    {
+      "start": "2026-12-09T13:05:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "entry",
+      "count": 102,
+      "pcu": "69.9",
+      "excluded": 8,
+      "lostMs": 224,
+      "classes": {
+        "Hatchback": 5,
+        "LCV": 1,
+        "SUV": 11,
+        "Sedan": 4,
+        "Three-wheeler": 17,
+        "Two-wheeler": 55,
+        "bicycle": 1,
+        "unknown": 8
+      }
+    },
+    {
+      "start": "2026-12-09T13:10:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "entry",
+      "count": 124,
+      "pcu": "90.7",
+      "excluded": 7,
+      "lostMs": 315,
+      "classes": {
+        "Hatchback": 4,
+        "LCV": 4,
+        "MUV": 1,
+        "SUV": 11,
+        "Sedan": 9,
+        "Three-wheeler": 21,
+        "Two-wheeler": 64,
+        "Van": 1,
+        "bicycle": 2,
+        "unknown": 7
+      }
+    },
+    {
+      "start": "2026-12-09T13:15:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "entry",
+      "count": 114,
+      "pcu": "86.2",
+      "excluded": 5,
+      "lostMs": 257,
+      "classes": {
+        "Hatchback": 9,
+        "LCV": 3,
+        "SUV": 20,
+        "Sedan": 6,
+        "Three-wheeler": 16,
+        "Two-wheeler": 54,
+        "bicycle": 1,
+        "unknown": 5
+      }
+    },
+    {
+      "start": "2026-12-09T13:20:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "entry",
+      "count": 101,
+      "pcu": "73.5",
+      "excluded": 6,
+      "lostMs": 274,
+      "classes": {
+        "Hatchback": 3,
+        "LCV": 2,
+        "MUV": 1,
+        "SUV": 14,
+        "Sedan": 6,
+        "Three-wheeler": 15,
+        "Two-wheeler": 51,
+        "bicycle": 2,
+        "tempo-traveller": 1,
+        "unknown": 6
+      }
+    },
+    {
+      "start": "2026-12-09T13:25:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "entry",
+      "count": 123,
+      "pcu": "87.1",
+      "excluded": 5,
+      "lostMs": 137,
+      "classes": {
+        "Hatchback": 6,
+        "SUV": 15,
+        "Sedan": 10,
+        "Three-wheeler": 18,
+        "Two-wheeler": 67,
+        "bicycle": 2,
+        "unknown": 5
+      }
+    },
+    {
+      "start": "2026-12-09T13:00:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "exit",
+      "count": 111,
+      "pcu": "86.2",
+      "excluded": 0,
+      "lostMs": 25,
+      "classes": {
+        "Hatchback": 10,
+        "LCV": 2,
+        "MUV": 2,
+        "SUV": 11,
+        "Sedan": 5,
+        "Three-wheeler": 21,
+        "Two-wheeler": 60
+      }
+    },
+    {
+      "start": "2026-12-09T13:05:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "exit",
+      "count": 107,
+      "pcu": "81.9",
+      "excluded": 1,
+      "lostMs": 224,
+      "classes": {
+        "Hatchback": 9,
+        "LCV": 3,
+        "SUV": 15,
+        "Sedan": 6,
+        "Three-wheeler": 12,
+        "Truck": 1,
+        "Two-wheeler": 60,
+        "unknown": 1
+      }
+    },
+    {
+      "start": "2026-12-09T13:10:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "exit",
+      "count": 104,
+      "pcu": "78.6",
+      "excluded": 2,
+      "lostMs": 315,
+      "classes": {
+        "Hatchback": 6,
+        "LCV": 2,
+        "SUV": 10,
+        "Sedan": 3,
+        "Three-wheeler": 18,
+        "Truck": 1,
+        "Two-wheeler": 60,
+        "Van": 1,
+        "bicycle": 1,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:15:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "exit",
+      "count": 90,
+      "pcu": "65.7",
+      "excluded": 3,
+      "lostMs": 257,
+      "classes": {
+        "Hatchback": 6,
+        "LCV": 2,
+        "SUV": 8,
+        "Sedan": 4,
+        "Three-wheeler": 16,
+        "Two-wheeler": 49,
+        "bicycle": 2,
+        "unknown": 3
+      }
+    },
+    {
+      "start": "2026-12-09T13:20:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "exit",
+      "count": 111,
+      "pcu": "85.2",
+      "excluded": 2,
+      "lostMs": 274,
+      "classes": {
+        "Hatchback": 10,
+        "LCV": 4,
+        "MUV": 1,
+        "SUV": 15,
+        "Sedan": 5,
+        "Three-wheeler": 16,
+        "Two-wheeler": 58,
+        "unknown": 2
+      }
+    },
+    {
+      "start": "2026-12-09T13:25:00+05:30",
+      "arm": "Rajeev Petrol Pump",
+      "movement": "exit",
+      "count": 114,
+      "pcu": "91.0",
+      "excluded": 1,
+      "lostMs": 137,
+      "classes": {
+        "Hatchback": 8,
+        "LCV": 1,
+        "MUV": 1,
+        "SUV": 12,
+        "Sedan": 9,
+        "Three-wheeler": 25,
+        "Two-wheeler": 55,
+        "Van": 1,
+        "bicycle": 1,
+        "unknown": 1
+      }
+    }
+  ]
+}

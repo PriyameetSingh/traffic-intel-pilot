@@ -1,0 +1,19 @@
+.approach-flow h2 { margin: 10px 0 0; font-size: 22px; }
+.approach-flow p { margin: 5px 0 12px; color: #bdcfdd; }
+.approach-flow label { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 8px 0; }
+.approach-flow select { width: 63%; min-width: 0; }
+.approach-flow [data-totals] { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+.approach-flow [data-totals] div { background: #203744; border-radius: 9px; padding: 10px 13px; }
+.approach-flow [data-totals] strong { display: block; font-size: 26px; }
+.approach-flow [data-totals] b { color: #22dfbd; }
+.approach-flow [data-totals] div+div b { color: #ff9945; }
+.approach-flow [data-arms] div, .approach-flow [data-bars] div { display: grid; grid-template-columns: 1fr 60px 60px; padding: 3px 0; text-align: right; align-items: center; font-variant-numeric: tabular-nums; }
+.approach-flow [data-arms] div { border-bottom: 1px solid #ffffff22; }
+.approach-flow [data-bars] div { grid-template-columns: 120px 1fr 48px; }
+.approach-flow [data-bars] meter { width: 100%; }
+.approach-flow [data-bars] meter::-webkit-meter-optimum-value { background: #48b9d9; }
+.approach-flow [data-arms] div :first-child,.approach-flow [data-bars] span { text-align: left; }
+.approach-flow [data-note] { color: #ffda91; margin-top: 14px; }
+.approach-flow summary { cursor: pointer; }
+.approach-flow footer { margin-top: 12px; }
+@media(max-width:700px){.approach-flow.traffic-replay { top:auto; bottom:8px; max-height:44vh; right:8px; width:calc(100vw - 16px); }}
