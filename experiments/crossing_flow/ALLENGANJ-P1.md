@@ -61,6 +61,27 @@ The 86 duplicate pairs form 84 groups. Chunni Ganj cases 43–45 are the three p
 
 The local review desk contains a separate flags.html and flags.json for this run. These AI findings are separate from human decisions. No counts were changed. Reviewing a selected subset cannot reveal all missed vehicles or establish accuracy.
 
+## Conservative replay experiment
+
+The separate replay reproduces the original event IDs, times, classes, movements and crossing positions before applying the existing nearby-pair screen. Suppression requires at least three shared track frames and median box IoU of at least 0.80. Prefer a known class, then more eligible observations, higher winning weight and stable event ID. Only a direct match to a retained event qualifies. Every suppressed event records its retained partner. Neither the original run nor the browser review decisions change.
+
+| Approach | Original in / out | Retained in / out | Suppressed |
+| --- | ---: | ---: | ---: |
+| Rave 3 | 426 / 351 | 417 / 347 | 13 |
+| Chunni Ganj | 399 / 804 | 384 / 794 | 25 |
+| Rajeev Petrol Pump | 689 / 645 | 670 / 637 | 27 |
+| Total | 1514 / 1800 | 1471 / 1778 | 65 |
+
+All 65 direct suppression links were among the 86 AI-flagged duplicate pairs. The other 21 links were left intact. Pairs can share IDs. This comparison uses the same footage and is not an independent accuracy estimate. The Chunni Ganj imbalance persists.
+
+For each event, compare the median signed contact-point distance in the 750 ms before confirmation with the median from confirmation through 750 ms afterward. Require at least three observations on each side and both medians beyond the gate dead band in the expected direction. Keep all direction warnings for review. Of 3,249 retained proposals, 2,949 passed, 174 had weak motion and 126 lacked samples. At least one event was flagged in 19 of 23 suspected false reversals and one unresolved pair. Four suspected false reversals passed both checks. Inspect occlusions before using this rule to reject any movement.
+
+Run from the repository root with a fresh output path. The calendar contains both five-minute and quarter-hour rows. Filter by minutes before summing. The kept and suppressed logs, pair evidence and summary are local.
+
+```powershell
+python -m experiments.crossing_flow.refine_counts --report local-captures/allenganj-review-window.json --metrics local-captures/replay-inputs-20261210/ALLENGANJ_CURRENT_RESULTS/artifacts/full/ALLENGANJ --baseline local-captures/allenganj-p1-v1/proposals --output local-captures/allenganj-refined-v1
+```
+
 ## Reproduce locally
 
 Use the [P0 inputs and audit command](../junction_eval/ALLENGANJ-REVIEW-WINDOW.md#reproduce-the-audit). Extract the matching original `tracks.jsonl` beside each `frame_metrics.jsonl` under `<view>__ch101/uvh26/cold/` in the ignored local cache. Run from the repository root with Python 3.10+. The optional `--previews` switch requires FFmpeg on PATH and Pillow. Leave it out for standard-library counting. Always choose a new output directory.
