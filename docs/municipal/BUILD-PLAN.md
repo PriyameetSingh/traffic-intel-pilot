@@ -6,6 +6,8 @@ This is the proposed build order after the December 15 snapshot. Work packages d
 
 ## P0 · Freeze a reviewable Allenganj window
 
+**Implementation update, December 15** — the [offline audit and run record](../../experiments/junction_eval/ALLENGANJ-REVIEW-WINDOW.md) select December 9, 13:00–13:30 IST for manual review. Clock alignment, camera geometry and independent event labels are pending.
+
 **Owner** — data engineer. **Inputs** — local December 9 daylight capture manifest and segments, timing configurations, and UVH26 cold-run frame metrics for BOX1 (Rave 3), BOX2 (Chunni Ganj) and Box4 (Rajeev Petrol Pump). Exclude the moving PTZ preset. All three pairs of original frame metrics and tracks are present in the local Allenganj results archive. Check the extracted cache before use.
 
 1. Read the multi-feed JSON manifest and reconcile per-camera identifiers, segment paths, sizes, frame counts, time zones and timing configuration. The earlier [coverage reader](../../experiments/junction_eval/coverage.py) consumes recorder JSONL. Keep that interface intact.
