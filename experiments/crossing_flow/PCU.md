@@ -6,7 +6,7 @@ Use the [refined P1 calendar](ALLENGANJ-P1.md#conservative-replay-experiment) fr
 
 ```powershell
 python -m experiments.crossing_flow.pcu --calendar local-captures/allenganj-refined-v1/calendar.csv --policy experiments/crossing_flow/pcu.demo.json --mapping experiments/crossing_flow/pcu.uvh26.json --output local-captures/allenganj-pcu-demo-v1.json
-python -m unittest discover -s experiments/crossing_flow -p "test_*.py"
+python -m unittest discover -s experiments/crossing_flow -t .
 ```
 
 Choose a new output filename for each scenario. The report embeds both configurations and their hashes, the source calendar hash, gate versions, coverage, original class counts, class contributions and exclusion reasons. Decimal amounts are serialized as strings. Follow the calendar back to the kept P1 event logs by camera, gate, movement and half-open time interval.

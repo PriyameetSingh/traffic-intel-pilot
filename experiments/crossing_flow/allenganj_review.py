@@ -93,8 +93,11 @@ def draw_frame(capture, interval, stamp, config):
     from PIL import Image, ImageDraw
 
     offset = interval["media_start_s"] + (stamp - millis(interval["start"])) / 1000
-    cmd = ["ffmpeg", "-loglevel", "error", "-ss", str(offset), "-i",
-           str(capture / interval["segment_path"]), "-frames:v", "1",
+    # Decode in file order so the frame uses the same segment-relative PTS
+    # as the audit. Seeking into MPEG-TS can land after the requested frame.
+    cmd = ["ffmpeg", "-loglevel", "error", "-i",
+           str(capture / interval["segment_path"]), "-map", "0:v:0", "-an",
+           "-vf", f"select=gte(t\\,{offset:.3f})", "-frames:v", "1",
            "-f", "image2pipe", "-vcodec", "png", "-"]
     frame = Image.open(io.BytesIO(subprocess.check_output(cmd))).convert("RGB")
     if list(frame.size) != config["frame_wh"]:

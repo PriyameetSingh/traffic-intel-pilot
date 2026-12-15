@@ -19,7 +19,7 @@ This is the proposed build order after the December 15 snapshot. Work packages d
 
 ## P1 · Directed crossing counts (E2)
 
-**Implementation update, December 15** — the [Allenganj pilot](../../experiments/crossing_flow/ALLENGANJ-P1.md) produced offline directional proposals, classified calendars, clock and gate previews, and a separate blind review queue. Check BOX2 visibility and possible duplicate tracks first. Independent counts, camera approval and scoring remain open.
+**Implementation update, December 15** — the [independent video spot review](../../experiments/crossing_flow/ALLENGANJ-VIDEO-REVIEW.md) covers 30 seconds on each original view. Chunni Ganj foliage obscures inbound crossings. Full-bin independent counts, camera approval and scoring remain open. The [Allenganj pilot](../../experiments/crossing_flow/ALLENGANJ-P1.md) records model proposals separately.
 
 **Owner** — vision engineer with traffic engineer and independent reviewer. Depends on P0.
 

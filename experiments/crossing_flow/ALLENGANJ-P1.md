@@ -2,6 +2,8 @@
 
 **December 15, 2026 · P1 in review · Offline UVH26 cold run**
 
+See the [independent source-video spot review](ALLENGANJ-VIDEO-REVIEW.md) for the first visual tally and its separate comparison with these proposals.
+
 The [P0 audit](../junction_eval/ALLENGANJ-REVIEW-WINDOW.md) selected December 9, 13:00–13:30 IST. The three fixed views produced **1,514 proposed entries and 1,800 proposed exits**. These are unverified line crossings. A vehicle can appear once on approach and again on departure. Only the entry column contributes to the proposed arrival total. No unique vehicle, turn, accuracy, PCU or citywide estimate is certified.
 
 ## Results and interpretation
@@ -88,8 +90,8 @@ Use the [P0 inputs and audit command](../junction_eval/ALLENGANJ-REVIEW-WINDOW.m
 
 ```powershell
 python -m experiments.crossing_flow.allenganj_counts --report local-captures/allenganj-review-window.json --capture local-captures/ALLENGANJ_20261209_SYNCED_CAPTURE_DAY/ALLENGANJ_20261209_SYNCED_CAPTURE --metrics local-captures/replay-inputs-20261210/ALLENGANJ_CURRENT_RESULTS/artifacts/full/ALLENGANJ --previews --output local-captures/allenganj-p1-v1
-python -m unittest discover -s experiments/crossing_flow -p "test_*.py"
-python -m unittest discover -s experiments/junction_eval -p "test_*.py"
+python -m unittest discover -s experiments/crossing_flow -t .
+python -m unittest discover -s experiments/junction_eval -t .
 ```
 
 For an independently prepared packet use `--review-only` and omit `--metrics`. This mode reads the P0 report, source media and gate configurations only. It creates no prediction files. Keep CCTV, contact sheets, track logs and reviewer records in controlled local storage.
