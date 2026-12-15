@@ -104,9 +104,9 @@ export async function mountFlows(engine, baseUrl, { integrated = false } = {}) {
     <label><input type="checkbox" data-show-mix checked> Vehicle mix</label>
     <div data-totals aria-live="polite"></div>
     <div data-arms></div>
+    <p data-note></p>
     <label>Vehicle mix<select data-mix><option value="entry">Entering</option><option value="exit">Exiting</option></select></label>
     <div data-bars></div>
-    <p data-note></p>
     <details><summary>How to read these numbers</summary>
     Arrow direction shows travel relative to the junction. Width compares directions within an approach.
     These are filtered camera proposals. One trip can appear on two approaches. PCU subtotals use illustrative factors and exclude unknowns. No missing time is extrapolated.
@@ -138,9 +138,10 @@ export async function mountFlows(engine, baseUrl, { integrated = false } = {}) {
     const arm=get('arm').value;
     const active=rows.filter(r=>!arm||r.arm===arm);
     const totals=['entry','exit'].map(m=>combine(active.filter(r=>r.movement===m)));
-    get('totals').innerHTML=totals.map((t,j)=>`<div><b>${j?'Exiting':'Entering'}</b><strong>${format(t.count)}</strong>${format(t.pcu)} PCU</div>`).join('');
-    get('arms').innerHTML='<div><b>Approach</b><b>In</b><b>Out</b></div>'+arms.map(a=>
-      `<div style="opacity:${!arm||arm===a?1:.55}"><span>${a}</span>${rows.filter(r=>r.arm===a).map(r=>'<span>'+r.count+'</span>').join('')}</div>`).join('');
+    const pcuMode=get('metric').value==='pcu';
+    get('totals').innerHTML=totals.map((t,j)=>`<div><b>${j?'Exiting':'Entering'}</b><strong>${pcuMode ? format(t.pcu)+' PCU' : format(t.count)}</strong>${pcuMode ? format(t.count)+' vehicles' : format(t.pcu)+' PCU'}</div>`).join('');
+    get('arms').innerHTML='<div><b>Approach'+(pcuMode?' · PCU':'')+'</b><b>In</b><b>Out</b></div>'+arms.map(a=>
+      `<div style="opacity:${!arm||arm===a?1:.55}"><span>${a}</span>${rows.filter(r=>r.arm===a).map(r=>'<span>'+(pcuMode?format(r.pcu):r.count)+'</span>').join('')}</div>`).join('');
     const mix=totals[get('mix').value==='entry'?0:1];
     get('bars').hidden=!get('show-mix').checked;
     get('mix').parentElement.hidden=!get('show-mix').checked;
@@ -155,7 +156,6 @@ export async function mountFlows(engine, baseUrl, { integrated = false } = {}) {
       get('bars').append(row);
     }
     get('note').textContent=(totals.some(t=>t.partial)?'Partial coverage. ':'')+'Illustrative PCU subtotals exclude '+totals[0].excluded+' entering and '+totals[1].excluded+' exiting vehicles.';
-    const pcuMode=get('metric').value==='pcu';
     draw(pcuMode ? rows.map(row => ({ ...row, count: Number(row.pcu.toFixed(1)), unit: ' PCU' })) : rows,arm);
   }
   root.addEventListener('change',update);

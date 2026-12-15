@@ -44,7 +44,8 @@ export async function mountKanpurPresentation(engine, params) {
   sidebar.id = 'kt-sidebar';
   const section = (title, ids) => `<section><h3>${title}</h3><div>${ids.map(id =>
     `<button data-mode="${id}">${labels[id]}</button>`).join('')}</div></section>`;
-  sidebar.innerHTML = `<nav aria-label="Map layers">
+  sidebar.innerHTML = `<header class="kt-overview" aria-label="Network coverage"></header>
+  <nav aria-label="Map layers">
     ${section('City map', ['cameras','city','cars'])}
     ${section('Recorded junctions', ['allenganj','iitk-gate'])}
     ${section('Allenganj survey · provisional', ['count','pcu','turns'])}
@@ -78,6 +79,8 @@ export async function mountKanpurPresentation(engine, params) {
       <h2 data-title></h2>
       <strong data-flow></strong> passages / hour
       <p data-bands></p>
+      <div class="kt-scale" data-scale><i></i><i></i><i></i></div>
+      <div class="kt-ticks">Assumed capacity <span>70% busy · 90% high</span></div>
       </div>
       <section data-network>
         <label><input type="checkbox" data-motion checked> Moving vehicles</label>
@@ -113,10 +116,15 @@ export async function mountKanpurPresentation(engine, params) {
       get('circles').checked = false;
     }
     if (id === 'cameras') get('recorded').checked = false;
+    if (id === 'cameras') warmReplays();
     switchMode(id);
   });
   let snapshot = citySnapshot(data, 564);
   const sites = snapshot.junctions;
+  sidebar.querySelector('.kt-overview').innerHTML = [
+    [sites.length,'Mapped sites'],[sites.filter(s => s.observed_replay).length,'Replay sites'],
+    [snapshot.unmapped,'Unmapped']
+  ].map(([n, label]) => `<div><b>${n}</b>${label}</div>`).join('');
   const byId = id => sites.find(s => s.id === id);
   const recorded = id => sites.find(s => s.observed_replay === id);
   const { camera, cameraRig: rig, scheduler, cityConfig: { origin } } = engine;
@@ -164,7 +172,10 @@ export async function mountKanpurPresentation(engine, params) {
     project();
   }
   function fly(view, animate = true) {
-    rig.setView({...view, ...(flat && {headingDeg:0, tiltDeg:0})}, {animate});
+    rig.setView({...view, ...(flat && {headingDeg:0, tiltDeg:0})}, {
+      animate:animate && !matchMedia('(prefers-reduced-motion: reduce)').matches,
+      cinematic:true,
+    });
     scheduler.markDirty();
     project();
   }
@@ -172,7 +183,7 @@ export async function mountKanpurPresentation(engine, params) {
     overview = true;
     focused = null;
     const aspect = Math.max(.5, (innerWidth - (innerWidth>700 ? 330 : 0))/innerHeight);
-    const distance = Math.max(z.span, x.span/aspect) * 1.65;
+    const distance = Math.max(z.span, x.span/aspect) * (mode === 'city' ? 2.12 : 1.65);
     fly({x:x.center, z:z.center, distance, headingDeg:0, tiltDeg:27}, animate);
   }
   window.addEventListener('resize', () => {
@@ -219,6 +230,11 @@ export async function mountKanpurPresentation(engine, params) {
     get('local-minute').value = minute;
     get('local-time').querySelector('output').textContent = get('time').textContent;
     get('flow').textContent = number(metric.flow_per_hour);
+    Array.from(get('scale').children).forEach((bar,i) => {
+      const band = ['flowing','busy','high'][i];
+      bar.style.flex = String(snapshot.bands[band]);
+      bar.style.background = FLOW_BANDS[band].color;
+    });
     get('mix').replaceChildren(...metric.class_volumes.map(entry => {
       const row = document.createElement('div');
       row.textContent = entry.label;
@@ -276,7 +292,7 @@ export async function mountKanpurPresentation(engine, params) {
         }
       }
       const distance = rig.getView().distance;
-      cityTraffic.roads.material.linewidth = Math.min(7, 2.4 + 1100/distance);
+      cityTraffic.roads.material.linewidth = Math.min(7, 3.3 + 1100/distance);
       if (!cityTraffic.group.visible) { last = now; return false; }
       cityTraffic.update((now-last)/1000, camera, distance, innerHeight);
       last = now;
@@ -318,9 +334,8 @@ export async function mountKanpurPresentation(engine, params) {
     project();
   }
   const manifests = new Map();
-  async function showRecorded(site, token) {
+  async function loadManifest(site) {
     const id = site.observed_replay;
-    const baseUrl = 'data/traffic/' + id;
     if (!manifests.has(id)) {
       const manifest = await json('traffic/' + id + '/manifest');
       if (id === 'iitk-gate') {
@@ -331,33 +346,62 @@ export async function mountKanpurPresentation(engine, params) {
           manifest.status === 'calibration_rejected') throw Error('No usable replay at this junction.');
       manifests.set(id, manifest);
     }
+    return manifests.get(id);
+  }
+  function preparePlayer(id, manifest) {
+    const baseUrl = 'data/traffic/' + id;
+    let entry = players.get(id);
+    if (!entry) {
+      const scene = new Group();
+      scene.visible = false;
+      engine.scene.add(scene);
+      entry = {scene};
+      players.set(id, entry);
+      const replayEngine = Object.create(engine, {scene:{value:scene}});
+      entry.ready = mountTrafficReplay({
+        engine:replayEngine, manifest, baseUrl, integrated:true,
+        onPanel: root => { entry.root = root; root.remove(); },
+      }).then(player => { entry.player = player; }).catch(error => {
+        entry.root?.remove();
+        scene.removeFromParent();
+        players.delete(id);
+        throw error;
+      });
+    }
+    return entry;
+  }
+  async function warmReplays() {
+    // Reuse the same paused media and track objects when a stop opens.
+    for (const id of ['allenganj','iitk-gate']) {
+      if (!document.body.classList.contains('kt-touring')) break;
+      try { await preparePlayer(id, await loadManifest(recorded(id))).ready; }
+      catch { /* Allow the normal view to retry and report any failure. */ }
+    }
+  }
+  async function showRecorded(site, token) {
+    const id = site.observed_replay;
+    const baseUrl = 'data/traffic/' + id;
+    const manifest = await loadManifest(site);
     if (token !== generation) return;
-    const manifest = manifests.get(id);
     if (focused !== site.id || rig.getView().distance > 400) fly(codec.fromGeo(manifest.default_view));
     focused = site.id;
     if (mode === id) {
       // Keep each clip, timeline and all its scene objects together, even
       // if a different layer is selected while the first run is loading.
-      let entry = players.get(id);
-      if (!entry) {
-        const scene = new Group();
-        engine.scene.add(scene);
-        entry = {scene};
-        players.set(id, entry);
-        const replayEngine = Object.create(engine, {scene:{value:scene}});
-        entry.ready = mountTrafficReplay({
-          engine:replayEngine, manifest, baseUrl, integrated:true,
-          onPanel: root => { entry.root = root; },
-        }).then(player => { entry.player = player; }).catch(error => {
-          entry.root?.remove();
-          scene.removeFromParent();
-          players.delete(id);
-          throw error;
-        });
-      }
+      const entry = preparePlayer(id, manifest);
       entry.scene.visible = true;
       if (!entry.root.isConnected) document.body.append(entry.root);
       await entry.ready;
+      if (token === generation && document.body.classList.contains('kt-touring')) {
+        const videos = [...entry.root.querySelectorAll('video[src]')];
+        const start = () => {
+          if (token !== generation || !document.body.classList.contains('kt-touring')) return;
+          if (videos.length && videos.every(v => v.readyState >= 2) && !entry.player.playing)
+            entry.root.querySelector('[data-play]').click();
+        };
+        for (const v of videos) if (v.readyState < 2) v.addEventListener('loadeddata', start, {once:true});
+        start();
+      }
     } else {
       if (!survey) {
         survey = mountFlows(engine, baseUrl, {integrated:true}).then(view => {
@@ -406,7 +450,12 @@ export async function mountKanpurPresentation(engine, params) {
       if (mode === 'closure') {
         selected = recorded('allenganj');
         focused = null;
-        closure ??= closureView(engine,sidebar,selected,data.class_mix);
+        if (!closure) {
+          const center = codec.fromGeo(selected);
+          const neighbors = sites.map((site,i) => ({site, d:Math.hypot(points[i].x-center.x,points[i].z-center.z)}))
+            .filter(item => item.site.id !== selected.id).sort((a,b) => a.d-b.d).slice(0,2);
+          closure = closureView(engine,sidebar,selected,data.class_mix,neighbors.map(item => item.site));
+        }
         stopAnimation = closure.start();
         fly({x:796,z:3908,distance:145,headingDeg:0,tiltDeg:32},animate);
         return;
@@ -416,8 +465,8 @@ export async function mountKanpurPresentation(engine, params) {
         directory();
         if (mode === 'city') renderDemand();
         else {
-          get('coverage').textContent = sites.length + ' mapped · ' + snapshot.unmapped + ' without coordinates';
-          get('note').textContent = 'Orange pins open recorded junctions. Blue pins show registered locations.';
+          get('coverage').innerHTML = '<i></i> Registered <i></i> With replay';
+          get('note').textContent = 'Select a site to inspect it. Orange pins open recorded footage.';
           paintPins();
         }
         if (target) choose(target);

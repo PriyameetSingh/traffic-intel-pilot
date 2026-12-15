@@ -1,23 +1,21 @@
 # Kanpur Digital Twin commissioner demo
 
-Use [the local presentation](http://127.0.0.1:5173/?demo=1) on the laptop with the replay bundles. `START-DIGITAL-TWIN.bat` launches the same view. Keep the presentation on loopback. One map stays open throughout. Use **2D** for a north-up overhead view or **3D** to tilt and rotate. **Reset** returns to the citywide camera layer in 3D.
+Sign in to [VMS](https://vms.airawat.org/) and open [Kanpur Digital Twin](https://vms.airawat.org/digital-twin/) in the same browser. On the demonstration laptop, run `START-KANPUR-OFFLINE.bat` in advance as a backup. It serves the private build on [loopback](http://127.0.0.1:4198/?demo=1). Leave its terminal open and close it after presenting.
 
-## Five-minute walkthrough
+## Three-minute walkthrough
 
-Press **Full screen**, then **Start tour**. Advance with **Next** at your own pace. Use **Back** to revisit a step and **Finish** to restore the camera map. Playback stays under presenter control. The evening step automatically enables road colors at 18:00. Use the browser fullscreen shortcut if the embedded browser hides the fullscreen button.
-
-Select a camera pin or a junction estimate to inspect a site. The inspector separates the available recordings and provisional survey from the simulated hourly profile and vehicle mix. **Explore on map** keeps the selected site and opens the demand timeline. At Allenganj, **Survey & PCU** opens the 9 December survey.
+Press **Full screen**, then **Start tour**. The tour prepares both recordings in the background. Use **Next**, **Back** or the left and right arrows outside form controls. **Finish** returns to the city map. Use **End tour** to explore IIT Gate, turning evidence or individual sites. Use **Reset** before restarting.
 
 | Time | Screen | Speaking cue |
 | --- | --- | --- |
-| 0:00–0:40 | Cameras | “This is our research view of Kanpur. The registry has 131 locations, with 129 mapped. The network gives us places to validate traffic observations.” Switch between 2D and 3D. Choose Recorded junctions only and click the Allenganj pin. |
-| 0:40–1:40 | Allenganj | “Recorded footage and reconstructed vehicle tracks show how camera observations can be placed on a junction map.” Play the clip and toggle the 3D vehicles. The replay shows one recorded segment. |
-| 1:40–2:40 | Counts and PCU | “A separate half-hour survey on 9 December shows provisional entry and exit proposals by approach and vehicle class. Passenger car units illustrate how we could compare the load from different vehicle types.” Select a 15-minute interval, then click PCU. The survey layers always focus on Allenganj. |
-| 2:40–3:20 | Turning movements | “The evidence view shows which trips are unresolved. The scenario shows how a turn matrix could behave under stated assumptions.” Open Scenario and move the slider. |
-| 3:20–4:00 | IIT Gate | “Here is the recorded BOX2 replay at a different junction. Its geometry and detector outputs are still being evaluated.” |
-| 4:00–4:25 | Demo flows | “These colors illustrate demand relative to an assumed capacity. They change as the simulated day progresses.” Enable Road congestion, choose Morning, select 30 sec / day and press Play day. Choose Evening to pause at 18:00. |
-| 4:25–4:45 | What if · Road closure | Close the road. At 18:00, the assumed alternate capacity of 350 passages per hour leaves 94 unserved. Increase capacity to 500 to absorb the balance. “This illustrates how we could compare options before commissioning a field study.” |
-| 4:45–5:00 | Reset | “The proposed next step is a five-junction pilot, beginning with independent directional counts and a read-only live integration.” |
+| 0:00-0:30 | Camera network | Of 131 registered locations, 129 are mapped. The two orange pins have recordings in this demo. Switch between 2D and 3D. |
+| 0:30-1:00 | Evening traffic | These road colors illustrate assumed demand. Compare Midday and Evening. Zoom in for individual vehicles. |
+| 1:00-2:00 | Allenganj | Follow the three recordings alongside the reconstructed tracks. The alignment is approximate. Pause or scrub to inspect a moment. |
+| 2:00-2:15 | Counts | The separate 9 December survey shows provisional entries and exits by approach. Choose a 15-minute interval. |
+| 2:15-2:30 | PCU | Passenger car units weight different vehicle types. The selected interval stays the same. Mention excluded classes. |
+| 2:30-3:00 | Road closure | Close the direct road. At 18:00, 350 passages per hour on the alternate leaves 94 unserved. Raise capacity to 500. Ask which five junctions to validate in the field. |
+
+The two nearby sites illustrate a hypothetical equal split of diverted traffic. Their proximity does not establish route connectivity. The alternate road selector reverses which path is unavailable.
 
 ## Likely questions
 

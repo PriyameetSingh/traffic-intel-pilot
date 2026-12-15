@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { LineSegments2 } from 'three/addons/lines/LineSegments2.js';
 import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js';
 import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { vehicleGeometry } from './vehicleGeometry.js';
 import { CLASS_STYLES } from './TrafficReplayLayer.js';
 
 // One distance clock for the whole map. Each lane loops within its polygon.
@@ -39,47 +39,6 @@ export function poseAt(path, distance, pose) {
   pose.z = z+(v-z)*t;
   pose.angle = Math.atan2(u-x,v-z);
   return pose;
-}
-
-function model(id) {
-  const {size:[w,h,l],color} = CLASS_STYLES[id];
-  const parts = [];
-  function box(width,height,length,x,y,z,paint) {
-    const g = new THREE.BoxGeometry(width,height,length).translate(x,y,z);
-    const colors = new Float32Array(g.attributes.position.count*3);
-    const tint = new THREE.Color(paint);
-    for (let i=0;i<colors.length;i+=3) tint.toArray(colors,i);
-    g.setAttribute('color', new THREE.BufferAttribute(colors,3));
-    parts.push(g);
-  }
-  const dark = 0x162d42;
-  const bike = id === 'motorcycle' || id === 'bicycle';
-  if (bike) {
-    box(w*.7,h*.36,l*.78,0,h*.4,0,color);
-    box(w*.85,h*.42,l*.22,0,h*.73,0,dark);
-    box(.34,.32,.36,0,h,.07,0xf8ede1);
-  } else {
-    box(w,h*.47,l,0,h*.355,0,color);
-    const cabin = id === 'truck' ? .28 : id === 'car' ? .57 : .91;
-    const offset = id === 'truck' ? .35 : -.04;
-    box(w*.89,h*.37,l*cabin,0,h*.77,l*offset,dark);
-    box(w*.87,h*.085,l*cabin*.73,0,h*.955,l*offset,color);
-    if (id === 'truck') box(w,h*.48,l*.67,0,h*.74,-l*.165,0xdee6ef);
-    for (const side of [-1,1]) {
-      box(w*.19,.17,.06,side*w*.32,h*.37,l*.5,0xfff9be);
-      box(w*.22,.18,.06,side*w*.32,h*.37,-l*.5,0xe32818);
-    }
-  }
-  const r = Math.min(.48, l*.135,.32*h);
-  for (const side of bike ? [0] : [-1,1]) {
-    for (const end of [-1,1]) {
-      const wheel = new THREE.CylinderGeometry(r,r,.22,10).rotateZ(Math.PI/2)
-        .translate(side*(w/2-.08),r,end*l*.325);
-      wheel.setAttribute('color', new THREE.BufferAttribute(new Float32Array(wheel.attributes.position.count*3).fill(.024),3));
-      parts.push(wheel);
-    }
-  }
-  return mergeGeometries(parts);
 }
 
 function batch(geometry, material, capacity, name) {
@@ -137,7 +96,7 @@ export class CityVehicleLayer {
     this.traces.renderOrder = 101;
     this.group.add(this.traces);
     this.models = mix.map(({id}) => {
-      const mesh = batch(model(id),new THREE.MeshLambertMaterial({vertexColors:true}),limit,id);
+      const mesh = batch(vehicleGeometry(id, CLASS_STYLES[id]),new THREE.MeshLambertMaterial({vertexColors:true}),limit,id);
       this.group.add(mesh);
       return mesh;
     });

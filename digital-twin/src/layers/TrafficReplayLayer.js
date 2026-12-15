@@ -1,3 +1,4 @@
+import { vehicleGeometry } from './vehicleGeometry.js';
 import * as THREE from 'three';
 import { makeProjector } from '../workers/geo-utils.js';
 import { DEFAULT_MAX_INTERPOLATION_GAP_MS, sampleTrack } from '../controllers/TrafficReplayMath.js';
@@ -59,10 +60,14 @@ export class TrafficReplayLayer {
     const classes = run.classes?.length ? run.classes : ['unknown'];
     for (let classIndex = 0; classIndex < classes.length; classIndex++) {
       const name = classes[classIndex];
-      const style = CLASS_STYLES[canonicalTrafficClass(name)];
+      const id = canonicalTrafficClass(name);
+      const style = CLASS_STYLES[id];
+      const detailed = !['person','pedestrian','unknown'].includes(id);
+      const [w,h,l] = style.size;
       const mesh = new THREE.InstancedMesh(
-        new THREE.BoxGeometry(1, 1, 1),
-        new THREE.MeshLambertMaterial({ color: style.color }),
+        detailed ? vehicleGeometry(id, style).translate(0,-h/2,0).scale(1/w,1/h,1/l)
+          : new THREE.BoxGeometry(1, 1, 1),
+        new THREE.MeshLambertMaterial(detailed ? {vertexColors:true} : {color:style.color}),
         Math.max(1, this.tracks.length),
       );
       mesh.name = `replay-class-${name}`;

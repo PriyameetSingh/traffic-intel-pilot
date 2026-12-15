@@ -5,7 +5,7 @@ const choose = mode => find('[data-mode="' + mode + '"]').click();
 async function until(label, ready) {
   const deadline = performance.now() + 90000;
   while (!ready()) {
-    if (performance.now() > deadline) throw Error('Timed out waiting for ' + label);
+    if (performance.now() > deadline) throw Error('Timed out waiting for ' + label + ' ' + find('[data-note]')?.textContent);
     await new Promise(resolve => setTimeout(resolve, 150));
   }
 }
@@ -92,6 +92,9 @@ if (!find('[data-result]').textContent.includes('94 unserved')) throw Error('Clo
 find('[data-capacity]').value = 500;
 find('[data-capacity]').dispatchEvent(new Event('input',{bubbles:true}));
 if (!find('[data-result]').textContent.includes('· 0 unserved')) throw Error('Diversion mismatch');
+find('[data-road]').value = '1';
+find('[data-road]').dispatchEvent(new Event('input',{bubbles:true}));
+if (find('[data-neighbors]').children.length !== 2 || !find('[data-result]').textContent.includes('178 diverted')) throw Error('Side road diversion mismatch');
 find('[data-before]').click();
 if (!find('[data-result]').textContent.includes('spare')) throw Error('Baseline not restored');
 choose('reset');
@@ -99,7 +102,7 @@ if (closure.visible) throw Error('Closure persisted');
 await until('reset', () => !vehicles().visible && !pins.hidden && visiblePins() === 129);
 if (engine !== window.__twinEngine || pins !== find('.kt-pins')) throw Error('Map replaced');
 find('[data-tour]').click();
-for (const mode of ['cameras','allenganj','count','pcu','turns','iitk-gate','city','closure']) {
+for (const mode of ['cameras','city','allenganj','count','pcu','closure']) {
   await until('tour '+mode, () => find('[data-mode="'+mode+'"]').getAttribute('aria-pressed') === 'true' &&
     !engine.cameraRig.flyDestination);
   if (mode === 'city' && (!roads.visible || find('[data-minute]').value !== '1080')) throw Error('Evening view missed');

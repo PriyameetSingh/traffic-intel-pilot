@@ -100,6 +100,10 @@ export default async function mountTrafficReplay({ engine, manifest, baseUrl, fe
   const siteSelect = $('[data-site]');
   if (integrated) {
     siteSelect.parentElement.hidden = true;
+    $('.traffic-replay__offline').textContent = 'Recorded footage · approximate 3D alignment';
+    $('.traffic-replay__notice').textContent = 'EXPERIMENTAL TRACKS · COUNTS UNVALIDATED';
+    $('[data-title]').textContent = manifest.id === 'allenganj' ? 'Allenganj' : 'IIT Gate';
+    $('[data-video]').preload = 'auto';
     root.querySelectorAll('a[href^="?"], [data-top], [data-junction], [data-close]').forEach(node => node.hidden = true);
   }
   siteSelect.replaceChildren(new Option(manifest.title || manifest.id, manifest.id));
@@ -341,7 +345,7 @@ export default async function mountTrafficReplay({ engine, manifest, baseUrl, fe
       const media = el('video');
       media.muted = true;
       media.playsInline = true;
-      media.preload = 'metadata';
+      media.preload = integrated ? 'auto' : 'metadata';
       media.setAttribute('aria-label', run.label);
       media.addEventListener('loadedmetadata', () => syncVideo(media, offsetMs, true), { once: true });
       media.addEventListener('error', () => { count.textContent = 'Video unavailable'; });
@@ -476,6 +480,7 @@ export default async function mountTrafficReplay({ engine, manifest, baseUrl, fe
     selectRun: loadRun,
     seek,
     get currentRun() { return currentRun; },
+    get playing() { return clock.playing; },
     get timeMs() { return clock.timeMs; },
     dispose() {
       if (disposed) return;

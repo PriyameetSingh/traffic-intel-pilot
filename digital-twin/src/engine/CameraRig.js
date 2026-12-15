@@ -68,7 +68,7 @@ export class CameraRig {
   }
 
   /** Moves to a getView()-shaped view -- instantly, or with the same 900 ms tween as a search fly-to (which also pre-loads the destination's building tiles). */
-  setView({ x, z, distance, headingDeg, tiltDeg }, { animate = true } = {}) {
+  setView({ x, z, distance, headingDeg, tiltDeg }, { animate = true, cinematic = false } = {}) {
     const toTarget = new THREE.Vector3(x, 0, z);
     const current = this.getView();
     const s = new THREE.Spherical(
@@ -78,7 +78,9 @@ export class CameraRig {
     );
     const toPos = toTarget.clone().add(new THREE.Vector3().setFromSpherical(s));
     if (animate) {
-      this._flyState = { fromTarget: this.orbit.target.clone(), toTarget, fromPos: this.camera.position.clone(), toPos, start: performance.now(), duration: 900 };
+      const span = this.orbit.target.distanceTo(toTarget);
+      const lift = cinematic && span > 500 ? Math.min(3000, span*.24) : 0;
+      this._flyState = { fromTarget: this.orbit.target.clone(), toTarget, fromPos: this.camera.position.clone(), toPos, start: performance.now(), duration: lift ? 1650 : 900, lift };
     } else {
       this._flyState = null;
       this.orbit.target.copy(toTarget);
@@ -98,6 +100,7 @@ export class CameraRig {
     const e = t < 0.5 ? 2 * t * t : 1 - ((-2 * t + 2) ** 2) / 2; // ease-in-out-quad
     this.orbit.target.lerpVectors(this._flyState.fromTarget, this._flyState.toTarget, e);
     this.camera.position.lerpVectors(this._flyState.fromPos, this._flyState.toPos, e);
+    if (this._flyState.lift) this.camera.position.y += 4*e*(1-e)*this._flyState.lift;
     if (t >= 1) { this._flyState = null; return false; }
     return true;
   }
