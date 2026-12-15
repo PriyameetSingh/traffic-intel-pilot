@@ -4,6 +4,8 @@ Use [the local presentation](http://127.0.0.1:5173/?demo=1) on the laptop with t
 
 ## Five-minute walkthrough
 
+Press **Full screen**, then **Start tour**. Advance with **Next** at your own pace. Use **Back** to revisit a step and **Finish** to restore the camera map. Playback stays under presenter control. The evening step automatically enables road colors at 18:00. Use the browser fullscreen shortcut if the embedded browser hides the fullscreen button.
+
 Select a camera pin or a junction estimate to inspect a site. The inspector separates the available recordings and provisional survey from the simulated hourly profile and vehicle mix. **Explore on map** keeps the selected site and opens the demand timeline. At Allenganj, **Survey & PCU** opens the 9 December survey.
 
 | Time | Screen | Speaking cue |

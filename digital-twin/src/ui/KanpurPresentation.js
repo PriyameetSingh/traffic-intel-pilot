@@ -8,6 +8,7 @@ import mountTrafficReplay from './TrafficReplayView.js';
 import { mountFlows } from './ApproachFlowView.js';
 import { junctionInspector } from './JunctionInspector.js';
 import { closureView } from './ClosureView.js';
+import { mountPresenter } from './Presenter.js';
 
 const labels = {
   cameras: 'Cameras', allenganj: 'Allenganj', 'iitk-gate': 'IIT Gate', closure: 'What if · Road closure',
@@ -33,6 +34,9 @@ async function json(path) {
 
 export async function mountKanpurPresentation(engine, params) {
   const nav = document.querySelector('.topnav');
+  nav.setAttribute('aria-label','Kanpur map controls');
+  document.querySelector('.brand .logo').textContent = 'VMS';
+  document.querySelector('.brand').title = 'Kanpur Digital Twin';
   nav.innerHTML = Object.entries({'2d':'2D', '3d':'3D', reset:'Reset'}).map(
     ([id, label]) => `<button class="navbtn" data-mode="${id}">${label}</button>`).join('');
   nav.insertAdjacentHTML('afterbegin','<button class="navbtn" data-layers aria-expanded="true" aria-controls="kt-sidebar">Layers</button>');
@@ -70,9 +74,11 @@ export async function mountKanpurPresentation(engine, params) {
     </section>
     <section data-scenario hidden>
       <small>SIMULATED · ASSUMED DEMAND</small>
+      <div data-summary-metric>
       <h2 data-title></h2>
       <strong data-flow></strong> passages / hour
       <p data-bands></p>
+      </div>
       <section data-network>
         <label><input type="checkbox" data-motion checked> Moving vehicles</label>
         <label><input type="checkbox" data-load> Road congestion</label>
@@ -92,13 +98,23 @@ export async function mountKanpurPresentation(engine, params) {
     `;
   const pins = document.createElement('div');
   pins.className = 'kt-pins';
-  sidebar.append(panel);
   document.body.append(pins, sidebar, timeline);
   const get = name => panel.querySelector('[data-' + name + ']') ?? timeline.querySelector('[data-' + name + ']');
   get('note').textContent = 'Loading camera locations…';
   const data = await json('simulation/kanpur-ideal-demo');
   const inspect = junctionInspector(sidebar, data.class_mix, (id,site) => switchMode(id,true,site));
   sidebar.append(panel);
+  const present = mountPresenter(nav, id => {
+    if (sidebar.hidden) nav.querySelector('[data-layers]').click();
+    if (id === 'city') {
+      get('minute').value = '1080';
+      get('load').checked = true;
+      get('motion').checked = true;
+      get('circles').checked = false;
+    }
+    if (id === 'cameras') get('recorded').checked = false;
+    switchMode(id);
+  });
   let snapshot = citySnapshot(data, 564);
   const sites = snapshot.junctions;
   const byId = id => sites.find(s => s.id === id);
@@ -165,7 +181,8 @@ export async function mountKanpurPresentation(engine, params) {
   });
   rig.orbit.addEventListener('start', () => { overview = false; });
   function highlight() {
-    for (const button of document.querySelectorAll('[data-mode]')) {
+    present(mode);
+    for (const button of document.querySelectorAll('.topnav [data-mode], #kt-sidebar [data-mode]')) {
       button.setAttribute('aria-pressed', String([mode, flat?'2d':'3d'].includes(button.dataset.mode)));
     }
   }
@@ -466,6 +483,7 @@ export async function mountKanpurPresentation(engine, params) {
       fly({...rig.getView(), tiltDeg:overview?27:55});
       highlight();
     } else if (id === 'reset') {
+      present('reset');
       flat = false;
       rig.orbit.enableRotate = true;
       get('minute').value = '564';

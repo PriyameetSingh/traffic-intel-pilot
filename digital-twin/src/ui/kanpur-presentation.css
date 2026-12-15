@@ -80,8 +80,7 @@ body:has(.kt-day:not([hidden])) #controlsHint { display:none }
 .kt-closure th:first-child { text-align:left }
 .kt-closure td,.kt-closure th { padding:4px 0; border-bottom:1px solid #425462 }
 .kt-closure [data-result] { color:#ffd381; font-weight:600 }
-.kt-focused [data-scenario] { font-size:0 }
-.kt-focused [data-scenario] > :is(small,h2,strong,details,[data-bands]) { display:none }
+.kt-focused [data-scenario] > :is(small,[data-summary-metric],details) { display:none }
 .kt-focused [data-network] { font-size:13px }
 @media(max-width:940px){
   .kt-day [data-at] { display:none }
@@ -90,4 +89,21 @@ body:has(.kt-day:not([hidden])) #controlsHint { display:none }
   #kt-sidebar { top:56px; max-height:39dvh; width:min(292px,calc(100vw - 28px)); z-index:35 }
   .kt-day { left:50%; width:calc(100vw - 24px); padding:10px }
   .is-kanpur-presentation .crumb { display:none }
+}
+.is-kanpur-presentation .topbar { background:#101e29; color:#f1f7fa; border-bottom:1px solid #355362 }
+.is-kanpur-presentation .topbar .crumb { font:600 15px system-ui; color:#eaf3f7 }
+.is-kanpur-presentation .brand .spark { background:#5de2cc; box-shadow:0 0 0 4px #55cebb20 }
+.is-kanpur-presentation .topnav { flex:1; align-items:center }
+.is-kanpur-presentation .topnav .navbtn { background:#213443; color:#edf6fa; border:1px solid #415562; padding:7px 12px }
+.is-kanpur-presentation .topnav .navbtn:is([aria-pressed=true],[data-tour],[data-next]) { background:#14534f; border-color:#58d6bf }
+.is-kanpur-presentation .topnav .navbtn:hover { border-color:#c9eae4 }
+.kt-presenter { margin-left:auto; display:flex; gap:7px; align-items:center }
+.kt-presenter [hidden] { display:none!important }
+.kt-presenter [data-step] { font:600 13px system-ui; color:#acebdc; padding:0 6px }
+.kt-presenter button:disabled { opacity:.45 }
+.is-kanpur-presentation #controlsHint { display:none }
+.is-kanpur-presentation button:focus-visible { outline:2px solid #ffd381; outline-offset:1px }
+@media(max-width:1050px) {
+  .is-kanpur-presentation .topnav .navbtn { padding:6px 8px }
+  .is-kanpur-presentation .topbar:has([data-step]:not([hidden])) .crumb { display:none }
 }

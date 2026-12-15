@@ -98,4 +98,12 @@ choose('reset');
 if (closure.visible) throw Error('Closure persisted');
 await until('reset', () => !vehicles().visible && !pins.hidden && visiblePins() === 129);
 if (engine !== window.__twinEngine || pins !== find('.kt-pins')) throw Error('Map replaced');
+find('[data-tour]').click();
+for (const mode of ['cameras','allenganj','count','pcu','turns','iitk-gate','city','closure']) {
+  await until('tour '+mode, () => find('[data-mode="'+mode+'"]').getAttribute('aria-pressed') === 'true' &&
+    !engine.cameraRig.flyDestination);
+  if (mode === 'city' && (!roads.visible || find('[data-minute]').value !== '1080')) throw Error('Evening view missed');
+  find('[data-next]').click();
+}
+if (!find('[data-step]').hidden || !find('[data-mode=cameras][aria-pressed=true]')) throw Error('Tour did not finish');
 console.log('Kanpur presentation passed');
