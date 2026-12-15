@@ -3,6 +3,7 @@ import { makeViewCodec } from '../embed/viewParam.js';
 import { citySnapshot, formatSimulatedTime, FLOW_BANDS } from '../controllers/CityTrafficSimulation.js';
 import { LOOP_MS, makeSyntheticVehicleRun } from '../controllers/SyntheticVehicleRun.js';
 import { TrafficReplayLayer } from '../layers/TrafficReplayLayer.js';
+import { CityVehicleLayer } from '../layers/CityVehicleLayer.js';
 import mountTrafficReplay from './TrafficReplayView.js';
 import { mountFlows } from './ApproachFlowView.js';
 
@@ -44,6 +45,10 @@ export async function mountKanpurPresentation(engine, params) {
       <h2 data-title></h2>
       <strong data-flow></strong> passages / hour
       <p data-bands></p>
+      <section data-network>
+        <label><input type="checkbox" data-circles> Show junction estimates</label>
+        <p data-speed></p>
+      </section>
       <label>Time of day · <output data-time></output>
         <input type="range" min="0" max="1439" value="564" data-minute>
       </label>
@@ -78,7 +83,7 @@ export async function mountKanpurPresentation(engine, params) {
   engine.fog.near = 32000;
   engine.fog.far = 57000;
   let flat = false, mode, selected = byId(params.get('site')), generation = 0;
-  let survey, vehicles, routes, stopAnimation, focused, overview = true;
+  let survey, vehicles, routes, cityTraffic, stopAnimation, focused, overview = true;
   const players = new Map();
   const pinsBySite = sites.map((site, i) => {
     const button = document.createElement('button');
@@ -146,10 +151,10 @@ export async function mountKanpurPresentation(engine, params) {
     overview = false;
     focused = site.id;
     get('find').value = site.id;
-    get('drive').hidden = mode === 'cars';
+    get('drive').hidden = mode !== 'cameras';
     if (mode === 'cameras') get('note').textContent = site.name + ' · Registered location. No recording available.';
     else renderDemand();
-    fly(codec.fromGeo({...site, distance:mode==='cars'?290:750, heading:345, tilt:50}));
+    fly(codec.fromGeo({...site, distance:mode==='cameras'?750:215, heading:345, tilt:50}));
   }
 
   function renderDemand() {
@@ -178,10 +183,36 @@ export async function mountKanpurPresentation(engine, params) {
       const paths = routes.sites[local.id] ?? [];
       vehicles.load(makeSyntheticVehicleRun(local, paths, data.class_mix, origin));
       get('note').textContent = paths.length ? 'Illustrative paths and speeds · simulated vehicles' : 'No mapped driving paths here.';
-    } else {
-      get('note').textContent = 'Circle size shows hourly flow. Color shows load. Select a circle to inspect a junction.';
+    } else if (mode === 'city') {
+      cityTraffic?.setDemand(snapshot);
+      get('note').textContent = local && cityTraffic && !cityTraffic.hasRoadNear(codec.fromGeo(local))
+        ? 'No simulated road within 200 m of this site. Zoom out or choose another junction.'
+        : 'Zoom in or choose a junction to see vehicles. Moving marks show modeled load. Vehicles loop on individual road segments.';
       paintPins();
     }
+  }
+  async function animateCity(token) {
+    if (!cityTraffic) {
+      get('speed').textContent = 'Loading road paths…';
+      const network = await json('simulation/kanpur-city-routes');
+      if (token !== generation) return;
+      if (network.schema_version !== 1 || network.origin.lat !== origin.lat || network.origin.lon !== origin.lon)
+        throw Error('Incompatible city routes.');
+      cityTraffic = new CityVehicleLayer(engine.scene, network.roads, points, data.class_mix);
+    }
+    renderDemand();
+    cityTraffic.group.visible = true;
+    let last = performance.now();
+    stopAnimation = engine.registerTween(() => {
+      const now = performance.now();
+      if (now-last < 1000/30) return false;
+      cityTraffic.update((now-last)/1000, camera, rig.getView().distance, innerHeight);
+      last = now;
+      const speed = cityTraffic.speedFactor;
+      const label = speed > 1.05 ? 'Map playback · ' + speed.toFixed(1) + '×' : 'Map playback · 1×';
+      if (get('speed').textContent !== label) get('speed').textContent = label;
+      return true;
+    });
   }
   function paintPins() {
     pins.classList.toggle('is-demo', mode === 'city');
@@ -264,16 +295,18 @@ export async function mountKanpurPresentation(engine, params) {
     stopAnimation?.();
     stopAnimation = null;
     if (vehicles) vehicles.group.visible = false;
+    if (cityTraffic) cityTraffic.group.visible = false;
     highlight();
     overview = false;
-    pins.hidden = !['city','cameras'].includes(mode);
-    panel.hidden = pins.hidden && mode !== 'cars';
+    pins.hidden = mode !== 'cameras' && !(mode === 'city' && get('circles').checked);
+    panel.hidden = !['city','cameras','cars'].includes(mode);
+    get('network').hidden = mode !== 'city';
     get('registry').hidden = mode !== 'cameras';
     get('scenario').hidden = mode === 'cameras';
     get('drive').hidden = true;
     frame();
     try {
-      if (!pins.hidden) {
+      if (mode === 'city' || mode === 'cameras') {
         selected = null;
         directory();
         if (mode === 'city') renderDemand();
@@ -283,6 +316,7 @@ export async function mountKanpurPresentation(engine, params) {
           paintPins();
         }
         fit(animate);
+        if (mode === 'city') await animateCity(token);
         return;
       }
       if (mode === 'cars') {
@@ -319,6 +353,7 @@ export async function mountKanpurPresentation(engine, params) {
   }
 
   get('recorded').onchange = () => { directory(); project(); };
+  get('circles').onchange = () => { pins.hidden = !get('circles').checked; project(); };
   get('find').onchange = event => choose(byId(event.target.value));
   get('drive').onclick = () => switchMode('cars');
   get('minute').oninput = renderDemand;
@@ -335,6 +370,7 @@ export async function mountKanpurPresentation(engine, params) {
       rig.orbit.enableRotate = true;
       get('minute').value = '564';
       get('recorded').checked = false;
+      get('circles').checked = false;
       switchMode('cameras', false);
     } else switchMode(id);
   };

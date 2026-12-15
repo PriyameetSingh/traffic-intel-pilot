@@ -11,7 +11,7 @@ Use [the local presentation](http://127.0.0.1:5173/?demo=1) on the laptop with t
 | 1:40–2:40 | Counts and PCU | “A separate half-hour survey on 9 December shows provisional entry and exit proposals by approach and vehicle class. Passenger car units illustrate how we could compare the load from different vehicle types.” Select a 15-minute interval, then click PCU. The survey layers always focus on Allenganj. |
 | 2:40–3:20 | Turning movements | “The evidence view shows which trips are unresolved. The scenario shows how a turn matrix could behave under stated assumptions.” Open Scenario and move the slider. |
 | 3:20–4:00 | IIT Gate | “Here is the recorded BOX2 replay at a different junction. Its geometry and detector outputs are still being evaluated.” |
-| 4:00–4:45 | Demo flows and Vehicles | “This simulated day illustrates the scale we could study. Adjusting the time changes modeled demand. At junction level, we can animate vehicles along illustrative paths.” Move the time slider. Circle size shows modeled passages per hour at each site. Click a circle, then Simulate vehicles here. |
+| 4:00–4:45 | Demo flows | “This simulated day illustrates the scale we could study. Adjusting the time changes modeled demand.” Move the time slider to 18:00. Zoom in on a moving stream or choose Allenganj in the dropdown. Individual vehicles appear automatically. Turn on Show junction estimates for optional circles. |
 | 4:45–5:00 | Reset | “The proposed next step is a five-junction pilot, beginning with independent directional counts and a read-only live integration.” |
 
 ## Likely questions
@@ -23,6 +23,10 @@ Use [the local presentation](http://127.0.0.1:5173/?demo=1) on the laptop with t
 - **What would the city need to provide for the pilot?** Read-only access to selected feeds, camera locations and orientations, and a municipal reviewer for independent counts and corridor selection.
 
 ## Rehearsal and backup
+
+**Demo flows** uses accelerated playback at city scale and returns to 1× near street level. The overview samples traffic for legibility. Road colors and density use the nearest modeled junction. Up close, vehicle colors indicate vehicle class. Vehicles loop within separate road segments. The display does not reconstruct trips, simulate signals or measure congestion. Of the 129 mapped sites, 128 have a simulated path within 200 metres. Atal Ghat has none.
+
+Rebuild the 10,552 directed paths with `python experiments/digital_twin/build_kanpur_city_routes.py` from the repository root with Shapely 2 installed. The generator uses KMC polygons of at least 850 square metres and checks that each simplified path stays inside its polygon. Run `node digital-twin/scripts/test-city-vehicles.mjs` for geometry, coverage, demand and level-of-detail checks.
 
 On the demonstration laptop, check camera locations, both recorded playbacks, vehicle overlays, the count interval and PCU toggle, evidence and scenario tabs, simulated time controls, 3D movement and reset. Rehearse once with off-machine requests blocked and once on the presentation display. Keep the local rehearsal backup handy. The local capture directory holds the footage, review clips and screenshots.
 

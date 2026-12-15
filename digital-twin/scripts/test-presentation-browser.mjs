@@ -42,13 +42,23 @@ if (find('[data-run]').textContent.includes('BOX1')) throw Error('Failed preview
 find('[data-play]').click();
 await until('IIT playback', () => find('video[src]').currentTime > .2);
 choose('city');
+const traffic = () => engine.scene.getObjectByName('kanpur-city-traffic');
+await until('moving city traffic', () => pins.hidden && traffic()?.children[0].count > 100);
+const traces = traffic().children[0];
+const frame = traces.instanceMatrix.array[12];
+await until('motion', () => traces.instanceMatrix.array[12] !== frame);
+find('[data-circles]').click();
 await until('city estimates', () => !pins.hidden && visiblePins() === 129);
 const rate = find('[data-flow]').textContent;
 find('[data-minute]').value = 1080;
 find('[data-minute]').dispatchEvent(new Event('input'));
 await until('demand update', () => find('[data-flow]').textContent !== rate);
 find('[data-replay="allenganj"]').click();
-find('[data-drive]').click();
+find('[data-circles]').click();
+await until('street traffic', () => !engine.cameraRig.flyDestination && !traces.count &&
+  traffic().children.slice(1).some(mesh => mesh.count > 0));
+choose('cars');
+if (traffic().visible) throw Error('City vehicles still visible in local simulation');
 const vehicles = () => engine.scene.getObjectByName('kanpur-synthetic-vehicles');
 await until('vehicle instances', () => vehicles()?.children.some(mesh => mesh.count > 0));
 choose('reset');
