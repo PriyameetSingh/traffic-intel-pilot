@@ -61,9 +61,39 @@ function draw(){
   line.forEach(([x,y],i)=>{const c=$(i?'b':'a');c.setAttribute('cx',x);c.setAttribute('cy',y)})
   $('coords').textContent=line.map(p=>'('+p.join(', ')+')').join(' → ')+' px'
 }
-function jump(t){film.pause();film.currentTime=t-item.start}
+let clipUrl,request
+function controls(disabled){
+  for(const id of ['play','playhead','first','second'])$(id).disabled=disabled
+}
+function jump(t){
+  film.pause()
+  film.currentTime=Math.max(0,Math.min(film.duration,t-item.start))
+}
+async function loadClip(pair){
+  request?.abort()
+  request=new AbortController()
+  controls(true)
+  film.pause()
+  film.removeAttribute('src')
+  film.load()
+  if(clipUrl)URL.revokeObjectURL(clipUrl)
+  clipUrl=null
+  const {signal}=request
+  try{
+    // A basic HTTP server may ignore byte ranges, causing seeks to restart at zero.
+    if(location.protocol==='file:')clipUrl=pair.file
+    else{
+      const response=await fetch(pair.file,{signal})
+      if(!response.ok)throw Error('Missing clip')
+      const blob=await response.blob()
+      if(signal.aborted)return
+      clipUrl=URL.createObjectURL(blob)
+    }
+    film.src=clipUrl
+  }catch(error){if(!signal.aborted)$('time').textContent='Clip unavailable'}
+}
 function show(i){
-  pick.selectedIndex=i;item=list[i];film.pause();film.src=item.file
+  pick.selectedIndex=i;item=list[i];loadClip(item)
   $('playhead').value=0;$('time').textContent='Loading…'
   $('prev').disabled=i===0;$('next').disabled=i===list.length-1
   const duplicate=item.reason==='nearby_same_direction'
@@ -104,7 +134,13 @@ $('play').onclick=()=>film.paused?film.play():film.pause()
 film.onplay=()=>$('play').textContent='Pause'
 film.onpause=()=>$('play').textContent='Play'
 film.onerror=()=>$('time').textContent='Clip unavailable'
-film.onloadedmetadata=()=>{$('playhead').max=film.duration;film.playbackRate=+$('speed').value;jump(item.first_media_s)}
+film.onloadeddata=()=>{
+  if(!clipUrl||film.currentSrc!==new URL(clipUrl,location.href).href)return
+  $('playhead').max=film.duration
+  film.playbackRate=+$('speed').value
+  controls(false)
+  jump(item.first_media_s)
+}
 film.ontimeupdate=()=>{$('playhead').value=film.currentTime;$('time').textContent=film.currentTime.toFixed(2)+' s'}
 $('speed').onchange=e=>film.playbackRate=+e.target.value
 $('playhead').oninput=e=>film.currentTime=+e.target.value

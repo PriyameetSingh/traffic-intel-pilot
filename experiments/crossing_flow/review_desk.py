@@ -18,7 +18,11 @@ def make_clip(job):
     seek = ["-ss", str(start)]
     media = ["-i", str(source)]
     # Fast transport-stream seeking can skip the last crossing near a segment end.
-    for inputs in (seek + media, media + seek):
+    # Decode from an earlier keyframe, then trim in decoded time. Seeking straight
+    # to the cut can silently discard up to a GOP at the beginning of a TS clip.
+    preroll = min(start, 5)
+    fast = ["-ss", str(start - preroll)] + media + ["-ss", str(preroll)]
+    for inputs in (fast, media + seek):
         subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-xerror", "-y",
                         *inputs, "-t", str(duration), "-fps_mode", "vfr",
                         "-an", "-vf", "scale=960:-2", "-c:v", "libx264", "-threads", "3",

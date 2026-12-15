@@ -47,6 +47,20 @@ python -m experiments.crossing_flow.review_desk --run local-captures/allenganj-p
 
 Open the generated `index.html` in Chrome or Edge. Keep it with its data.js and clips. Use the camera and case selectors, jump to A and B and check the surrounding footage at reduced speed. Seeking is approximate. Inspect the source if timing or visibility is uncertain. Choose an assessment, enter initials and notes, then export the JSON before closing. Browser storage for local files varies. Draft endpoints use native pixels and remain separate from the frozen configurations. Recounting requires a separate run. The flagged queue includes predictions and cannot establish blind accuracy.
 
+## AI review of the 114 flagged pairs
+
+The review sampled footage around both crossings for every pair, compared the UVH26 boxes and checked ambiguous sequences over longer intervals. Clips were regenerated with decoder preroll to reduce keyframe offsets. The HTTP player now buffers each short clip before seeking. In the first Rave 3 case, the buttons reproduced 2.00 and 8.84 seconds in the browser.
+
+| Approach | Likely duplicate pairs | Likely false reversals | Likely ID switches | Unresolved |
+| --- | ---: | ---: | ---: | ---: |
+| Rave 3 | 16 | 2 | 1 | 2 |
+| Chunni Ganj | 41 | 5 | 1 | 0 |
+| Rajeev Petrol Pump | 29 | 16 | 0 | 1 |
+
+The 86 duplicate pairs form 84 groups. Chunni Ganj cases 43–45 are the three pairings of three IDs on one white MPV. Collapsing all suspected groups would remove 48 entries and 37 exits if confirmed. Review reversal candidates separately for occlusion and contact-point jitter. A switched ID can still represent two legitimate crossings. Keep both events until adjudication.
+
+The local review desk contains a separate flags.html and flags.json for this run. These AI findings are separate from human decisions. No counts were changed. Reviewing a selected subset cannot reveal all missed vehicles or establish accuracy.
+
 ## Reproduce locally
 
 Use the [P0 inputs and audit command](../junction_eval/ALLENGANJ-REVIEW-WINDOW.md#reproduce-the-audit). Extract the matching original `tracks.jsonl` beside each `frame_metrics.jsonl` under `<view>__ch101/uvh26/cold/` in the ignored local cache. Run from the repository root with Python 3.10+. The optional `--previews` switch requires FFmpeg on PATH and Pillow. Leave it out for standard-library counting. Always choose a new output directory.
