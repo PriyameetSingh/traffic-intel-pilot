@@ -1,4 +1,7 @@
 import * as THREE from 'three';
+import { LineSegments2 } from 'three/addons/lines/LineSegments2.js';
+import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { CLASS_STYLES } from './TrafficReplayLayer.js';
 
@@ -88,6 +91,33 @@ function batch(geometry, material, capacity, name) {
   return mesh;
 }
 
+const loadColors = {
+  flowing: new THREE.Color(0x15965c), busy: new THREE.Color(0xf49a14), high: new THREE.Color(0xe33044),
+};
+const trafficInk = new THREE.Color(0x102739);
+
+// Reuse the vehicle paths so road shading and moving traffic agree at every zoom.
+function roadOverlay(paths) {
+  const positions = [];
+  for (const path of paths) {
+    path.segmentStart = positions.length / 6;
+    for (let i=1; i<path.points.length; ++i) {
+      const [x,z] = path.points[i-1], [u,v] = path.points[i];
+      positions.push(x,.08,z,u,.08,v);
+    }
+  }
+  const geometry = new LineSegmentsGeometry();
+  geometry.setPositions(positions);
+  geometry.setColors(new Float32Array(positions.length));
+  const roads = new LineSegments2(geometry, new LineMaterial({
+    vertexColors:true, linewidth:2.4, transparent:true, opacity:.82, depthWrite:false, toneMapped:false,
+    polygonOffset:true, polygonOffsetFactor:-1, polygonOffsetUnits:-2,
+  }));
+  roads.name = 'modeled-road-load';
+  roads.renderOrder = 100;
+  return roads;
+}
+
 export class CityVehicleLayer {
   constructor(scene, routes, sites, mix) {
     this.group = new THREE.Group();
@@ -111,7 +141,9 @@ export class CityVehicleLayer {
       this.group.add(mesh);
       return mesh;
     });
-    scene.add(this.group);
+    this.roads = roadOverlay(this.paths);
+    this.roads.visible = false;
+    scene.add(this.group, this.roads);
   }
 
   hasRoadNear({x,z}, radius = 200) {
@@ -131,12 +163,19 @@ export class CityVehicleLayer {
   }
 
   setDemand(snapshot) {
+    const colors = this.roads.geometry.attributes.instanceColorStart.data;
     for (const path of this.paths) {
       const site = snapshot.junctions[path.site];
       const spacing = Math.max(20, (path.roadClass === 2 ? 40 : 26)/site.load_ratio);
       path.count = Math.floor(path.length/spacing + path.seed);
-      path.color = new THREE.Color({flowing:0x007f88, busy:0xd47900, high:0xc42c4d}[site.band]);
+      path.color = loadColors[site.band];
+      for (let i=0; i<path.points.length-1; i++) {
+        const offset = (path.segmentStart+i)*6;
+        path.color.toArray(colors.array, offset);
+        path.color.toArray(colors.array, offset+3);
+      }
     }
+    colors.needsUpdate = true;
   }
 
   update(dt, camera, distance, height) {
@@ -176,7 +215,7 @@ export class CityVehicleLayer {
         } else {
           matrix.scale(this.scale.set(2.3*metresPerPixel,.6,Math.min(p.length*.6,5*metresPerPixel)));
           matrix.setPosition(pose.x,1,pose.z);
-          traces.setColorAt(traces.count,p.color);
+          traces.setColorAt(traces.count,this.roads.visible ? trafficInk : p.color);
           traces.setMatrixAt(traces.count++,matrix);
         }
       }

@@ -30,8 +30,32 @@ async function json(path) {
 
 export async function mountKanpurPresentation(engine, params) {
   const nav = document.querySelector('.topnav');
-  nav.innerHTML = Object.entries({'2d':'2D', '3d':'3D', ...labels, reset:'Reset'}).map(
+  nav.innerHTML = Object.entries({'2d':'2D', '3d':'3D', reset:'Reset'}).map(
     ([id, label]) => `<button class="navbtn" data-mode="${id}">${label}</button>`).join('');
+  nav.insertAdjacentHTML('afterbegin','<button class="navbtn" data-layers aria-expanded="true" aria-controls="kt-sidebar">Layers</button>');
+  const sidebar = document.createElement('aside');
+  sidebar.id = 'kt-sidebar';
+  const section = (title, ids) => `<section><h3>${title}</h3><div>${ids.map(id =>
+    `<button data-mode="${id}">${labels[id]}</button>`).join('')}</div></section>`;
+  sidebar.innerHTML = `<nav aria-label="Map layers">
+    ${section('City map', ['cameras','city','cars'])}
+    ${section('Recorded junctions', ['allenganj','iitk-gate'])}
+    ${section('Allenganj survey · provisional', ['count','pcu','turns'])}
+  </nav>`;
+  const timeline = document.createElement('section');
+  timeline.className = 'kt-day';
+  timeline.hidden = true;
+  timeline.innerHTML = `
+    <div><button data-clock aria-pressed="false">▶ Play day</button>
+      <span class="kt-clock"><small>SIMULATED</small><output data-time></output></span>
+      <select data-rate-day aria-label="Simulated day duration">
+        <option value="120">2 min / day</option><option value="60" selected>1 min / day</option>
+        <option value="30">30 sec / day</option>
+      </select>
+      <button data-at="540">Morning</button><button data-at="780">Midday</button><button data-at="1080">Evening</button>
+    </div>
+    <input type="range" min="0" max="1439" value="564" data-minute aria-label="Simulated time of day">
+    <div class="kt-ticks"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>`;
   const panel = document.createElement('aside');
   panel.className = 'kt-key';
   panel.innerHTML = `
@@ -46,11 +70,13 @@ export async function mountKanpurPresentation(engine, params) {
       <strong data-flow></strong> passages / hour
       <p data-bands></p>
       <section data-network>
-        <label><input type="checkbox" data-circles> Show junction estimates</label>
+        <label><input type="checkbox" data-motion checked> Moving vehicles</label>
+        <label><input type="checkbox" data-load> Road congestion</label>
+        <label><input type="checkbox" data-circles> Junction estimates</label>
         <p data-speed></p>
       </section>
-      <label>Time of day · <output data-time></output>
-        <input type="range" min="0" max="1439" value="564" data-minute>
+      <label data-local-time>Time of day · <output></output>
+        <input type="range" min="0" max="1439" value="564" data-local-minute>
       </label>
       <details><summary>Vehicle mix & assumptions</summary>
         <div data-mix></div>
@@ -62,8 +88,9 @@ export async function mountKanpurPresentation(engine, params) {
     <button data-drive hidden>Simulate vehicles here</button>`;
   const pins = document.createElement('div');
   pins.className = 'kt-pins';
-  document.body.append(pins, panel);
-  const get = name => panel.querySelector('[data-' + name + ']');
+  sidebar.append(panel);
+  document.body.append(pins, sidebar, timeline);
+  const get = name => panel.querySelector('[data-' + name + ']') ?? timeline.querySelector('[data-' + name + ']');
   get('note').textContent = 'Loading camera locations…';
   const data = await json('simulation/kanpur-ideal-demo');
   let snapshot = citySnapshot(data, 564);
@@ -108,8 +135,8 @@ export async function mountKanpurPresentation(engine, params) {
   rig.orbit.addEventListener('change', project);
 
   function frame() {
-    const inset = innerWidth > 700 ? (panel.hidden ? -390 : 295) : 0;
-    camera.setViewOffset(innerWidth, innerHeight, -inset/2, -24, innerWidth, innerHeight);
+    const inset = innerWidth > 700 ? (sidebar.hidden ? 0 : 304) - (panel.hidden ? 390 : 0) : 0;
+    camera.setViewOffset(innerWidth, innerHeight, -inset/2, timeline.hidden ? -24 : 30, innerWidth, innerHeight);
     scheduler.markDirty();
     project();
   }
@@ -131,7 +158,7 @@ export async function mountKanpurPresentation(engine, params) {
   });
   rig.orbit.addEventListener('start', () => { overview = false; });
   function highlight() {
-    for (const button of nav.children) {
+    for (const button of document.querySelectorAll('[data-mode]')) {
       button.setAttribute('aria-pressed', String([mode, flat?'2d':'3d'].includes(button.dataset.mode)));
     }
   }
@@ -164,6 +191,8 @@ export async function mountKanpurPresentation(engine, params) {
     const metric = local ?? snapshot;
     get('title').textContent = local?.name ?? 'Kanpur · demo flows';
     get('time').textContent = formatSimulatedTime(minute);
+    get('local-minute').value = minute;
+    get('local-time').querySelector('output').textContent = get('time').textContent;
     get('flow').textContent = number(metric.flow_per_hour);
     get('mix').replaceChildren(...metric.class_volumes.map(entry => {
       const row = document.createElement('div');
@@ -185,11 +214,17 @@ export async function mountKanpurPresentation(engine, params) {
       get('note').textContent = paths.length ? 'Illustrative paths and speeds · simulated vehicles' : 'No mapped driving paths here.';
     } else if (mode === 'city') {
       cityTraffic?.setDemand(snapshot);
-      get('note').textContent = local && cityTraffic && !cityTraffic.hasRoadNear(codec.fromGeo(local))
-        ? 'No simulated road within 200 m of this site. Zoom out or choose another junction.'
-        : 'Zoom in or choose a junction to see vehicles. Moving marks show modeled load. Vehicles loop on individual road segments.';
+      updateCityNote();
       paintPins();
     }
+  }
+  function updateCityNote() {
+    let note = 'Zoom in or choose a junction to see vehicles. Vehicles loop on individual road segments.';
+    if (!get('motion').checked) note = get('circles').checked ? 'Select a junction to inspect its modeled flow.' : 'Select a layer to show simulated traffic.';
+    if (get('load').checked) note = 'Road colors use the nearest junction’s modeled demand. Busy starts at 70% of assumed capacity and high at 90%.';
+    if (selected && cityTraffic && !cityTraffic.hasRoadNear(codec.fromGeo(selected)))
+      note = 'No simulated road within 200 m of this site. Zoom out or choose another junction.';
+    if (get('note').textContent !== note) get('note').textContent = note;
   }
   async function animateCity(token) {
     if (!cityTraffic) {
@@ -201,18 +236,50 @@ export async function mountKanpurPresentation(engine, params) {
       cityTraffic = new CityVehicleLayer(engine.scene, network.roads, points, data.class_mix);
     }
     renderDemand();
-    cityTraffic.group.visible = true;
+    showNetwork();
     let last = performance.now();
     stopAnimation = engine.registerTween(() => {
       const now = performance.now();
       if (now-last < 1000/30) return false;
-      cityTraffic.update((now-last)/1000, camera, rig.getView().distance, innerHeight);
+      if (playing) {
+        dayMinute = (dayMinute + Math.min(now-last,1000)*1.44/Number(get('rate-day').value)) % 1440;
+        if (now-lastDemand >= 450) {
+          get('minute').value = Math.floor(dayMinute);
+          renderDemand();
+          lastDemand = now;
+          scheduler.markDirty();
+        }
+      }
+      const distance = rig.getView().distance;
+      cityTraffic.roads.material.linewidth = Math.min(7, 2.4 + 1100/distance);
+      if (!cityTraffic.group.visible) { last = now; return false; }
+      cityTraffic.update((now-last)/1000, camera, distance, innerHeight);
       last = now;
       const speed = cityTraffic.speedFactor;
-      const label = speed > 1.05 ? 'Map playback · ' + speed.toFixed(1) + '×' : 'Map playback · 1×';
+      const label = speed > 1.05 ? 'Vehicle speed · ' + speed.toFixed(1) + '×' : 'Vehicle speed · 1×';
       if (get('speed').textContent !== label) get('speed').textContent = label;
       return true;
     });
+  }
+  function showNetwork() {
+    if (mode === 'city') updateCityNote();
+    if (!cityTraffic) return;
+    cityTraffic.group.visible = mode === 'city' && get('motion').checked;
+    cityTraffic.roads.visible = mode === 'city' && get('load').checked;
+    get('speed').hidden = !cityTraffic.group.visible;
+    scheduler.markDirty();
+  }
+  let playing = false, dayMinute = 0, lastDemand = 0;
+  function playDay(enabled) {
+    playing = enabled;
+    dayMinute = Number(get('minute').value);
+    get('clock').textContent = enabled ? 'Ⅱ Pause' : '▶ Play day';
+    get('clock').setAttribute('aria-pressed', String(enabled));
+  }
+  function seekDay(minute) {
+    playDay(false);
+    get('minute').value = minute;
+    renderDemand();
   }
   function paintPins() {
     pins.classList.toggle('is-demo', mode === 'city');
@@ -295,7 +362,10 @@ export async function mountKanpurPresentation(engine, params) {
     stopAnimation?.();
     stopAnimation = null;
     if (vehicles) vehicles.group.visible = false;
-    if (cityTraffic) cityTraffic.group.visible = false;
+    playDay(false);
+    timeline.hidden = mode !== 'city';
+    get('local-time').hidden = mode !== 'cars';
+    showNetwork();
     highlight();
     overview = false;
     pins.hidden = mode !== 'cameras' && !(mode === 'city' && get('circles').checked);
@@ -353,11 +423,22 @@ export async function mountKanpurPresentation(engine, params) {
   }
 
   get('recorded').onchange = () => { directory(); project(); };
-  get('circles').onchange = () => { pins.hidden = !get('circles').checked; project(); };
+  get('circles').onchange = () => { pins.hidden = !get('circles').checked; project(); updateCityNote(); };
   get('find').onchange = event => choose(byId(event.target.value));
   get('drive').onclick = () => switchMode('cars');
-  get('minute').oninput = renderDemand;
-  nav.onclick = event => {
+  get('minute').oninput = event => seekDay(event.target.value);
+  get('local-minute').oninput = event => seekDay(event.target.value);
+  get('clock').onclick = () => playDay(!playing);
+  timeline.querySelectorAll('[data-at]').forEach(button => {
+    button.onclick = () => seekDay(button.dataset.at);
+  });
+  get('motion').onchange = get('load').onchange = showNetwork;
+  nav.querySelector('[data-layers]').onclick = event => {
+    sidebar.hidden = !sidebar.hidden;
+    event.currentTarget.setAttribute('aria-expanded',String(!sidebar.hidden));
+    frame();
+  };
+  nav.onclick = sidebar.querySelector('nav').onclick = event => {
     const id = event.target.dataset.mode;
     if (!id) return;
     if (id === '2d' || id === '3d') {
@@ -371,6 +452,10 @@ export async function mountKanpurPresentation(engine, params) {
       get('minute').value = '564';
       get('recorded').checked = false;
       get('circles').checked = false;
+      get('motion').checked = true;
+      get('load').checked = false;
+      get('rate-day').value = '60';
+      if (sidebar.hidden) nav.querySelector('[data-layers]').click();
       switchMode('cameras', false);
     } else switchMode(id);
   };

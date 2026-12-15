@@ -11,7 +11,7 @@ Use [the local presentation](http://127.0.0.1:5173/?demo=1) on the laptop with t
 | 1:40–2:40 | Counts and PCU | “A separate half-hour survey on 9 December shows provisional entry and exit proposals by approach and vehicle class. Passenger car units illustrate how we could compare the load from different vehicle types.” Select a 15-minute interval, then click PCU. The survey layers always focus on Allenganj. |
 | 2:40–3:20 | Turning movements | “The evidence view shows which trips are unresolved. The scenario shows how a turn matrix could behave under stated assumptions.” Open Scenario and move the slider. |
 | 3:20–4:00 | IIT Gate | “Here is the recorded BOX2 replay at a different junction. Its geometry and detector outputs are still being evaluated.” |
-| 4:00–4:45 | Demo flows | “This simulated day illustrates the scale we could study. Adjusting the time changes modeled demand.” Move the time slider to 18:00. Zoom in on a moving stream or choose Allenganj in the dropdown. Individual vehicles appear automatically. Turn on Show junction estimates for optional circles. |
+| 4:00–4:45 | Demo flows | “These colors illustrate demand relative to an assumed capacity. They change as the simulated day progresses.” Enable Road congestion, choose Morning, select 30 sec / day and press Play day. Choose Evening to pause at 18:00. Zoom into a moving stream or select Allenganj from the dropdown. |
 | 4:45–5:00 | Reset | “The proposed next step is a five-junction pilot, beginning with independent directional counts and a read-only live integration.” |
 
 ## Likely questions
@@ -23,6 +23,8 @@ Use [the local presentation](http://127.0.0.1:5173/?demo=1) on the laptop with t
 - **What would the city need to provide for the pilot?** Read-only access to selected feeds, camera locations and orientations, and a municipal reviewer for independent counts and corridor selection.
 
 ## Rehearsal and backup
+
+Use **Layers** to collapse or reopen the sidebar. Demo flows lets you independently toggle Moving vehicles, Road congestion and Junction estimates. The timeline controls simulated demand. One day takes 30, 60 or 120 seconds. Scrubbing or choosing a preset pauses it. Vehicles continue driving at the selected demand. The vehicle speed multiplier only affects animation at different zoom levels. The load legend totals all mapped junctions even when inspecting one location.
 
 **Demo flows** uses accelerated playback at city scale and returns to 1× near street level. The overview samples traffic for legibility. Road colors and density use the nearest modeled junction. Up close, vehicle colors indicate vehicle class. Vehicles loop within separate road segments. The display does not reconstruct trips, simulate signals or measure congestion. Of the 129 mapped sites, 128 have a simulated path within 200 metres. Atal Ghat has none.
 
