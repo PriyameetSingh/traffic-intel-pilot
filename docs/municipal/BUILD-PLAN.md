@@ -33,6 +33,8 @@ This is the proposed build order after the December 15 snapshot. Work packages d
 
 ## P2 · Passenger car units
 
+**Offline prototype** — the [Allenganj PCU experiment](../../experiments/crossing_flow/PCU.md) converts the refined proposal calendar using illustrative weights. Engineering approval, independently classified reference counts and PCU error scoring remain open.
+
 **Owner** — traffic engineer and analytics engineer. Depends on qualified P1 classes and a reviewed conversion method.
 
 1. Store each factor set with ID, version, source publication, edition, page/table, facility and control type, movement applicability, vehicle definitions, units, effective dates, reviewer and review status. Keep the mapping from detector labels separate. Require exactly one applicable factor for each converted class.

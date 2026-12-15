@@ -1,0 +1,19 @@
+{
+  "version": "uvh26-demo-1",
+  "labels": {
+    "Hatchback": "car",
+    "Sedan": "car",
+    "SUV": "car",
+    "MUV": "car",
+    "Two-wheeler": "two_wheeler",
+    "Three-wheeler": "three_wheeler",
+    "bicycle": "cycle",
+    "LCV": "light_goods",
+    "Truck": "truck",
+    "Van": "van",
+    "Mini-bus": "minibus",
+    "tempo-traveller": "minibus",
+    "Others": null,
+    "unknown": null
+  }
+}

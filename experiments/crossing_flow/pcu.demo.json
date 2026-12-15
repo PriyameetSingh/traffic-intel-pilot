@@ -1,0 +1,38 @@
+{
+  "id": "allenganj-illustration",
+  "version": "1",
+  "publication": "Synthetic assumptions for software testing only",
+  "edition": "demo-v1",
+  "page_table": "inline examples",
+  "facility": "junction approach",
+  "control": "unspecified",
+  "movements": [
+    "entry",
+    "exit"
+  ],
+  "units": "PCU/vehicle",
+  "effective_from": "2026-12-01",
+  "effective_until": "2027-01-01",
+  "reviewer": null,
+  "status": "illustrative",
+  "factors": {
+    "car": "1",
+    "two_wheeler": "0.5",
+    "three_wheeler": "1.2",
+    "cycle": "0.5",
+    "light_goods": "1.5",
+    "truck": "3",
+    "van": "1.5",
+    "minibus": "2"
+  },
+  "definitions": {
+    "car": "Passenger car including SUV and MUV",
+    "two_wheeler": "Motorized two-wheeler",
+    "three_wheeler": "All detected three-wheelers combined",
+    "cycle": "Bicycle",
+    "light_goods": "Light commercial vehicle",
+    "truck": "Truck",
+    "van": "Van",
+    "minibus": "Mini-bus or tempo traveller"
+  }
+}
