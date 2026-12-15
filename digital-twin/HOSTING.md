@@ -19,7 +19,21 @@ This procedure only stages files locally. Use a separate deployment decision for
 
 ## Shared VMS deployment at /digital-twin/
 
-Sign in at https://vms.airawat.org/ and open https://vms.airawat.org/digital-twin/ in the same browser. Open the city and both replays before presenting. A cold start downloads large map tiles. Keep gzip enabled for binary tiles. The gateway stalled on MP4 responses labeled video/mp4, so this deployment serves the original bytes as application/octet-stream with range support and compression disabled for recordings. Verify decoded frames in Chrome, since the replay clock can advance before the video arrives.
+Sign in at https://vms.airawat.org/ and open https://vms.airawat.org/digital-twin/ in the same browser. Open the city and both replays before presenting. The gateway stalled on MP4 responses labeled video/mp4, so this deployment serves the original bytes as application/octet-stream with range support and compression disabled for recordings. Verify decoded frames in Chrome, since the replay clock can advance before the video arrives.
+
+The Kanpur overview skips the 176 MiB coarse building download. Zooming streams nearby geometry, so details may appear after the roads. For Vite builds with base `/digital-twin/`, prepare lossless copies from the matching data release in the fresh shell directory before activation. Run in Bash with the data link resolved on the host.
+
+```bash
+set -eu
+umask 077
+for f in data/kanpur/*.geojson data/kanpur/tiles/{full,medium,coarse}/*.bin; do
+  mkdir -p "packed/$(dirname "$f")"
+  gzip -4nc "$f" > "packed/$f.pack"
+  gzip -t "packed/$f.pack"
+done
+```
+
+Keep packed files under the same VMS session check. Browsers without DecompressionStream use the originals. Run `node scripts/test-kanpur-startup.mjs` from digital-twin. Check anonymous access to packed roads returns 401. In signed-in Chrome time reload until 129 mapped cameras appear, then verify nearby 3D buildings and replay frames at Allenganj. Two repeat checks on 16 December 2026 took 13.0 and 13.2 seconds to camera controls. The first attempt exceeded the 15-second selector wait after navigation. Timing includes browser automation overhead and varies with network and hardware.
 
 VMS owns port 8080. The HTTPS gateway forwards to the existing VMS web container. The standalone `kanpur-digital-twin` container publishes no host ports. It runs on the VMS Docker network with read-only content mounts. Every page, data file, tile and recording requires a successful GET to the existing VMS session endpoint. All signed-in users have access. Sign-in responses must use HTML even for video URLs.
 

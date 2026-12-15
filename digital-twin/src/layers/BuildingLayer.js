@@ -1,3 +1,4 @@
+import { mapAsset } from '../engine/mapAsset.js';
 // ===================================================================
 // BuildingLayer — two loading paths, chosen by what the buildings-3d
 // layer's URL points at:
@@ -209,6 +210,8 @@ export class BuildingLayer {
       console.warn('[BuildingLayer] manifest has no per-mesh bounding boxes (tiers.<tier>.bounds); three.js will loop over every vertex of every mesh to compute them -- ~24x slower with the JS JIT disabled (boot ~12 s instead of ~9 s, 400 ms stalls per large tile). Run: node scripts/build-building-tiles.mjs --city <id> --bounds-only');
     }
     this._baseUrl = manifestUrl.slice(0, manifestUrl.lastIndexOf('/') + 1);
+    this.deferBuildings = spec.url === 'data/kanpur/tiles/manifest.json';
+    if (this.deferBuildings) this._baseUrl = 'data/kanpur/tiles/';
 
     this.tileRecords = manifest.tiles.map((t) => ({
       centerX: t.centerX, centerZ: t.centerZ, ix: t.ix, iz: t.iz,
@@ -237,6 +240,16 @@ export class BuildingLayer {
       minZ = Math.min(minZ, t.centerZ); maxZ = Math.max(maxZ, t.centerZ);
     }
     const extentDiagonalM = Math.hypot(maxX - minX + tileSizeM, maxZ - minZ + tileSizeM);
+    // Kanpur opens above the height where any buildings are drawn. Let the
+    // existing nearest-first queue stream detail for the first zoom instead.
+    if (this.deferBuildings) {
+      this.coarseOnDemand = true;
+      this._coarseReachM = manifest.radii.mediumRadiusM + tileSizeM;
+      for (const tile of this.tileRecords) tile.lodTier = null;
+      this.onProgress?.(1, 1);
+      this.onDone?.({ tileCount: this.tileRecords.length, streaming: true });
+      return;
+    }
     this.coarseOnDemand = manifest.radii.coarseRadiusM < extentDiagonalM;
     this._coarseReachM = Math.min(FOG_FAR_FOR_LOD, manifest.radii.coarseRadiusM) + tileSizeM;
     const first = this.coarseOnDemand
@@ -439,6 +452,7 @@ export class BuildingLayer {
     const held = [];
     for (const tile of this.tileRecords) {
       let want = 'coarse', d = Infinity;
+      if (this.deferBuildings && !this._tiersActive) want = null;
       if (this.coarseOnDemand) {
         d = Math.hypot(at.x - tile.centerX, at.z - tile.centerZ); // over the ground, to the centre: what updateBuildingLOD() draws by
         if (d > this._coarseReachM + (tile.lodTier === null ? 0 : tileSizeM)) want = null; // a tile already held is kept one tile further out
@@ -539,7 +553,7 @@ export class BuildingLayer {
     const url = this._baseUrl + tierInfo.url;
     this.onTileEvent?.('request', tile, desiredTier, 0);
     this._fetching++;
-    tile.pendingFetch = fetch(url)
+    tile.pendingFetch = mapAsset(url)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`); // see _fetchAndBindTier
         return res.arrayBuffer();

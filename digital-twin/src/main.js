@@ -187,7 +187,9 @@ async function bootViewer() {
   // first byte to 100% once every stage is actually done. Buildings is
   // weighted heaviest since it's by far the largest/slowest fetch (the
   // ~280MB buildings file vs everything else combined).
-  const STAGE_WEIGHTS = { data: 0.15, roads: 0.15, buildings: 0.70 };
+  const STAGE_WEIGHTS = presentation
+    ? { data: 0.4, roads: 0.55, buildings: 0.05 }
+    : { data: 0.15, roads: 0.15, buildings: 0.70 };
   const stageFraction = { data: 0, roads: 0, buildings: 0 };
   function onProgress(stage, done, total) {
     if (!total) return;
@@ -202,6 +204,7 @@ async function bootViewer() {
 
   const canvas = document.getElementById('scene');
   const engine = new TwinEngine(canvas, cityConfig);
+  const presentationModule = presentation ? import('./ui/KanpurPresentation.js').catch(() => null) : null;
   window.__twinEngine = engine; // console access for debugging, harmless in production
 
   // A shared link's ?view=lat,lon,distance,heading,tilt -- given to boot(), so
@@ -231,7 +234,7 @@ async function bootViewer() {
       // into the .catch below, which would cover the map with a fatal screen.
       try {
         if (presentation) {
-          const { mountKanpurPresentation } = await import('./ui/KanpurPresentation.js');
+          const { mountKanpurPresentation } = await presentationModule ?? await import('./ui/KanpurPresentation.js');
           await mountKanpurPresentation(engine, params);
           return;
         } else if (vehicleDemo) {

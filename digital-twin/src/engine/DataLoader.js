@@ -6,6 +6,7 @@
 // the raw file is hundreds of MB (Kanpur's: 283 MB).
 // ===================================================================
 import { LAYER_ROLES } from '../config/city-schema.js';
+import { mapAsset } from './mapAsset.js';
 
 /**
  * A layer's parsed JSON, or null for ANY failure: one missing optional
@@ -16,7 +17,7 @@ import { LAYER_ROLES } from '../config/city-schema.js';
  */
 async function tryLoad(url) {
   try {
-    const res = await fetch(url);
+    const res = await mapAsset(url);
     if (!res.ok) return null;
     return await res.json();
   } catch {
