@@ -25,6 +25,18 @@ The three candidate lines were chosen on the early daylight previews outside the
 - A six-second visual spot check around 13:15, sampled before reading the predictions, showed two-wheelers moving in both directions on Rave 3, vehicles moving away on Chunni Ganj, and a bicycle and motorcycles moving away on Rajeev Petrol Pump. The output contains these movements. At 13:15:00.291 on BOX2, tracks 14082 and 14091 propose two exits about two native pixels apart where one white car is visible. This is a likely duplicate. The spot check supplies no accuracy score.
 - The diagnostics flag 87 same-direction pairs within 150 ms and 40 native pixels in one segment, and 27 tracks with opposite crossings. These exploratory thresholds identify cases for inspection. A pair can involve two real vehicles. No event was suppressed and no reversal was inferred to be a U-turn.
 
+## Chunni Ganj sensitivity check
+
+The same BOX2 input hashes and unchanged region of interest reproduce 399 entries and 804 exits. Moving both endpoints up 100 native pixels yielded 224 entries and 830 exits. Moving them down 100 yielded 410 entries and 729 exits. The region can clip shifted endpoints, and lines at different depths see different portions of the road. These are stress tests of visibility and geometry. They cannot identify the most accurate line without independent counts.
+
+Of 41 nearby pairs, 15 inbound and 10 outbound pairs had at least three shared frames and median bounding-box intersection over union of at least 0.80. This exploratory screen misses the visually suspicious white car at segment 5, second 59.521. Its two tracks shared four frames with median overlap 0.773. Retain all pairs for review. Even removing one exit from every flagged nearby outbound pair (23) would leave 781 exits against 399 entries. Those flags alone cannot account for the imbalance.
+
+Prioritize a manual tally of inbound vehicles near the foliage and at the line endpoints. Compare against an independent view or on-site tally where the lane is hidden. Keep the original gates frozen until a new evaluation period is reserved. The following diagnostic writes a new local file and leaves the P1 outputs unchanged.
+
+```powershell
+python -m experiments.crossing_flow.gate_audit --report local-captures/allenganj-review-window.json --metrics local-captures/replay-inputs-20261210/ALLENGANJ_CURRENT_RESULTS/artifacts/full/ALLENGANJ --output local-captures/box2-gate-audit.json
+```
+
 ## Reproduce locally
 
 Use the [P0 inputs and audit command](../junction_eval/ALLENGANJ-REVIEW-WINDOW.md#reproduce-the-audit). Extract the matching original `tracks.jsonl` beside each `frame_metrics.jsonl` under `<view>__ch101/uvh26/cold/` in the ignored local cache. Run from the repository root with Python 3.10+. The optional `--previews` switch requires FFmpeg on PATH and Pillow. Leave it out for standard-library counting. Always choose a new output directory.
