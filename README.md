@@ -2,6 +2,10 @@
 
 One repository for the browser-based junction twin, camera calibration/review, replay export, media preparation, inputs and original analysis tooling.
 
+## Municipal pilot
+
+Start with the [product roadmap](docs/municipal/ROADMAP.md) for the proposed Kanpur pilot, release criteria and decisions. The [engineering plan](docs/municipal/BUILD-PLAN.md) defines the Allenganj work packages, measurement contracts, PCU calculation and missing-junction evaluation. The working baseline is commit `ce6d4b0`.
+
 Operational replay is **proposal analytics**, not accepted traffic measurement. Capture quality, camera calibration, model accuracy and reviewed truth are separate gates. Camera/model identities are never merged across runs and no zero-count result is inferred from unobserved gaps or unrun gates.
 
 ## Run the digital twin
@@ -31,6 +35,10 @@ Direct replay links:
 The frontend, local map, tracks and replay videos load from this repository. The current setup starts no cloud deployment and requires no external video-upload service. Node development services listen on loopback by default.
 
 ## Synthetic citywide demo
+
+Select a mapped junction and choose **Open 3D traffic** or open [Allenganj in 3D](http://127.0.0.1:5173/?simulation=3d&site=kanpur-002). Switch **3D vehicles** on to run the illustrative two-minute loop. The demand slider selects the modeled time of day. Switching off removes the vehicles and stops their updates. In the separate recorded replay the same switch hides the overlay while video playback continues. Use the port shown by Vite if it differs.
+
+The 3D paths cover 128 sites. Atal Ghat lacks suitable local road geometry. To regenerate paths from the KMC road polygons, install Shapely 2 in the Python environment and run `python experiments/digital_twin/build_kanpur_vehicle_routes.py` from the root. Rendering paths describe neither measured turns nor legal network connectivity.
 
 Open <http://127.0.0.1:5173/?simulation=kanpur> for a **synthetic concept demo**, not live or validated traffic data. It maps the 129 supplied camera locations that have coordinates; BARADEVI and GAUSHALA PRATHAM remain listed as awaiting coordinates. The demo assumes ideal camera availability and visibility, assigns assumed volumes and capacity to each site, and uses only vehicle-class proportions from the four full-duration UVH runs (IITK BOX2 and the three fixed Allenganj approaches). It excludes the short failed-source preview and does not turn raw UVH track rates into traffic counts.
 
