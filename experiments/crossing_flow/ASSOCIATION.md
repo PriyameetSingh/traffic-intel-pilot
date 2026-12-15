@@ -32,3 +32,17 @@ On 1,253 entries away from survey boundaries, shifting exit clocks by −120, �
 Compatibility means similar appearance, with cues such as cargo, roof shape or branding. Cases 15, 17, 18, 27, 29 and 30 show apparent discrepancies in body style or color. Case 29 is partly occluded. Four of seven pairs below eight seconds conflicted, versus two of 28 longer pairs. This split was chosen after inspection. Do not use it as a cutoff. The sample favors distinctive and infrequent vehicles and cannot support route shares.
 
 Next, measure clock offsets independently and collect synchronized wide-view footage covering both gates. Label complete paths including common two-wheelers and missed detections. Fit travel windows per movement on one interval and measure precision, recall and unresolved share on a separate interval before publishing counts.
+
+## Appearance ranking
+
+After generating the sheets, run with Pillow and NumPy. Keep the sheets and leads from the same run in their original order.
+
+```powershell
+python -m experiments.crossing_flow.appearance --folder local-captures/association-v1 --tracks local-captures/replay-inputs-20261210/ALLENGANJ_CURRENT_RESULTS/artifacts/full/ALLENGANJ
+```
+
+The Allenganj prototype takes box dimensions from the nearest UVH26 observation within half a second and anchors the crop at the gate point in the central frame. BOX1 uses 2048×1536 and the other cameras use 1920×1080. The bottom six pixels are omitted to exclude the review marker. Similarity combines whole-crop colour (45%), colour by horizontal third (40%) and aspect ratio (15%). These are heuristic weights. Front and rear views, lighting, foliage and nearby vehicles can change the score.
+
+In appearance.png each group shows entry, proposed exit and the closest other exit from the same destination camera and vehicle group where available. These comparisons deliberately ignore time and only use the 35 review pairs. They test visual distinctiveness and cannot reassign tracks. In appearance.json the margin is proposed similarity minus best alternative similarity. A missing margin means no comparison was possible. Scores are not probabilities.
+
+Against the earlier visual review, 11 of 30 comparable proposals beat every alternative. Nine were visually compatible and two unclear. All four comparable conflicts lost, as did seven compatible pairs. Five proposals lacked alternatives. Five of six conflicts fell in the bottom seven by raw score, alongside compatible trucks 1 and 8. The highest score was inconclusive case 12, which lost to another blue-and-white auto. The review and ranker use the same imagery. No independent accuracy estimate or acceptance threshold follows from this exercise.
