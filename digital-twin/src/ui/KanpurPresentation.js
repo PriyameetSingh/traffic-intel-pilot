@@ -6,6 +6,7 @@ import { TrafficReplayLayer } from '../layers/TrafficReplayLayer.js';
 import { CityVehicleLayer } from '../layers/CityVehicleLayer.js';
 import mountTrafficReplay from './TrafficReplayView.js';
 import { mountFlows } from './ApproachFlowView.js';
+import { junctionInspector } from './JunctionInspector.js';
 
 const labels = {
   cameras: 'Cameras', allenganj: 'Allenganj', 'iitk-gate': 'IIT Gate',
@@ -85,7 +86,7 @@ export async function mountKanpurPresentation(engine, params) {
     </section>
     <select aria-label="Find junction" data-find></select>
     <p data-note role="status"></p>
-    <button data-drive hidden>Simulate vehicles here</button>`;
+    `;
   const pins = document.createElement('div');
   pins.className = 'kt-pins';
   sidebar.append(panel);
@@ -93,6 +94,8 @@ export async function mountKanpurPresentation(engine, params) {
   const get = name => panel.querySelector('[data-' + name + ']') ?? timeline.querySelector('[data-' + name + ']');
   get('note').textContent = 'Loading camera locations…';
   const data = await json('simulation/kanpur-ideal-demo');
+  const inspect = junctionInspector(sidebar, data.class_mix, (id,site) => switchMode(id,true,site));
+  sidebar.append(panel);
   let snapshot = citySnapshot(data, 564);
   const sites = snapshot.junctions;
   const byId = id => sites.find(s => s.id === id);
@@ -178,8 +181,7 @@ export async function mountKanpurPresentation(engine, params) {
     overview = false;
     focused = site.id;
     get('find').value = site.id;
-    get('drive').hidden = mode !== 'cameras';
-    if (mode === 'cameras') get('note').textContent = site.name + ' · Registered location. No recording available.';
+    if (mode === 'cameras') inspect(site,mode,Number(get('minute').value));
     else renderDemand();
     fly(codec.fromGeo({...site, distance:mode==='cameras'?750:215, heading:345, tilt:50}));
   }
@@ -189,6 +191,8 @@ export async function mountKanpurPresentation(engine, params) {
     snapshot = citySnapshot(data, minute);
     const local = snapshot.junctions.find(s => s.id === selected?.id);
     const metric = local ?? snapshot;
+    inspect(mode === 'city' ? local : null,mode,minute);
+    panel.classList.toggle('kt-focused',Boolean(local) && mode === 'city');
     get('title').textContent = local?.name ?? 'Kanpur · demo flows';
     get('time').textContent = formatSimulatedTime(minute);
     get('local-minute').value = minute;
@@ -308,7 +312,7 @@ export async function mountKanpurPresentation(engine, params) {
     }
     if (token !== generation) return;
     const manifest = manifests.get(id);
-    if (focused !== site.id) fly(codec.fromGeo(manifest.default_view));
+    if (focused !== site.id || rig.getView().distance > 400) fly(codec.fromGeo(manifest.default_view));
     focused = site.id;
     if (mode === id) {
       // Keep each clip, timeline and all its scene objects together, even
@@ -349,7 +353,7 @@ export async function mountKanpurPresentation(engine, params) {
     }
   }
 
-  async function switchMode(next, animate = true) {
+  async function switchMode(next, animate = true, target = null) {
     const token = ++generation;
     mode = next;
     for (const [id, entry] of players) {
@@ -373,7 +377,8 @@ export async function mountKanpurPresentation(engine, params) {
     get('network').hidden = mode !== 'city';
     get('registry').hidden = mode !== 'cameras';
     get('scenario').hidden = mode === 'cameras';
-    get('drive').hidden = true;
+    inspect(null);
+    sidebar.scrollTop = 0;
     frame();
     try {
       if (mode === 'city' || mode === 'cameras') {
@@ -385,7 +390,8 @@ export async function mountKanpurPresentation(engine, params) {
           get('note').textContent = 'Orange pins open recorded junctions. Blue pins show registered locations.';
           paintPins();
         }
-        fit(animate);
+        if (target) choose(target);
+        else fit(animate);
         if (mode === 'city') await animateCity(token);
         return;
       }
@@ -413,6 +419,7 @@ export async function mountKanpurPresentation(engine, params) {
         return;
       }
       selected = recorded(mode) ?? recorded('allenganj');
+      inspect(selected,mode,Number(get('minute').value));
       await showRecorded(selected, token);
     } catch (error) {
       if (token !== generation) return;
@@ -425,7 +432,6 @@ export async function mountKanpurPresentation(engine, params) {
   get('recorded').onchange = () => { directory(); project(); };
   get('circles').onchange = () => { pins.hidden = !get('circles').checked; project(); updateCityNote(); };
   get('find').onchange = event => choose(byId(event.target.value));
-  get('drive').onclick = () => switchMode('cars');
   get('minute').oninput = event => seekDay(event.target.value);
   get('local-minute').oninput = event => seekDay(event.target.value);
   get('clock').onclick = () => playDay(!playing);

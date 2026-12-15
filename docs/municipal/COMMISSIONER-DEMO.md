@@ -4,6 +4,8 @@ Use [the local presentation](http://127.0.0.1:5173/?demo=1) on the laptop with t
 
 ## Five-minute walkthrough
 
+Select a camera pin or a junction estimate to inspect a site. The inspector separates the available recordings and provisional survey from the simulated hourly profile and vehicle mix. **Explore on map** keeps the selected site and opens the demand timeline. At Allenganj, **Survey & PCU** opens the 9 December survey.
+
 | Time | Screen | Speaking cue |
 | --- | --- | --- |
 | 0:00–0:40 | Cameras | “This is our research view of Kanpur. The registry has 131 locations, with 129 mapped. The network gives us places to validate traffic observations.” Switch between 2D and 3D. Choose Recorded junctions only and click the Allenganj pin. |

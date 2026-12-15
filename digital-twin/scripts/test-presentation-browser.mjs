@@ -14,6 +14,9 @@ await until('registry', () => document.querySelectorAll('.kt-pins button').lengt
 const engine = window.__twinEngine;
 const pins = find('.kt-pins');
 const visiblePins = () => pins.querySelectorAll('button:not([hidden])').length;
+find('.kt-pins button:not([data-replay])').click();
+if (!find('[data-video-link]').hidden || !find('[data-volume]').textContent) throw Error('Registry evidence mismatch');
+choose('reset');
 find('[data-recorded]').click();
 await until('two recorded pins', () => visiblePins() === 2);
 choose('2d');
@@ -21,6 +24,7 @@ await until('overhead view', () => engine.cameraRig.getView().tiltDeg < 1);
 find('[data-replay="allenganj"]').click();
 await until('junction cameras', () => find('video[src]'));
 const video = find('video[src]');
+if (find('[data-survey-link]').hidden || find('[data-profile]').children.length !== 24) throw Error('Missing inspector');
 find('[data-play]').click();
 await until('replay', () => video.currentTime > .2);
 choose('3d');
@@ -72,6 +76,7 @@ find('[data-minute]').value = 1080;
 find('[data-minute]').dispatchEvent(new Event('input'));
 await until('demand update', () => find('[data-flow]').textContent !== rate);
 find('[data-replay="allenganj"]').click();
+if (find('[data-video-link]').hidden) throw Error('Missing recording link');
 find('[data-circles]').click();
 await until('street traffic', () => !engine.cameraRig.flyDestination && !traces.count &&
   traffic().children.slice(1).some(mesh => mesh.count > 0));
