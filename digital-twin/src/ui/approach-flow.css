@@ -17,3 +17,10 @@
 .approach-flow summary { cursor: pointer; }
 .approach-flow footer { margin-top: 12px; }
 @media(max-width:700px){.approach-flow.traffic-replay { top:auto; bottom:8px; max-height:44vh; right:8px; width:calc(100vw - 16px); }}
+.approach-flow .turn-tabs { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:10px 0; }
+.approach-flow [data-audit] { background:#223646; padding:10px; border-radius:7px; margin-bottom:10px; }
+.approach-flow table { width:100%; table-layout:fixed; text-align:center; font-size:12px; margin:10px 0; }
+.approach-flow td button { width:100%; padding:4px 1px; min-height:48px; }
+.approach-flow [data-detail], .approach-flow output {color:#ffdb80;}
+.approach-flow [data-assume] input,.approach-flow [data-download] {width:100%; accent-color:#ffdb80; margin:8px 0;}
+.approach-flow .turn-scale {display:flex; justify-content:space-between; color:#bccee0; font-size:11px;}

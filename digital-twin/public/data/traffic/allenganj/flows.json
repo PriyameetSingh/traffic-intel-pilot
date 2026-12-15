@@ -19,6 +19,9 @@
         "Two-wheeler": 46,
         "bicycle": 2,
         "unknown": 6
+      },
+      "unresolved": {
+        "entry_without_exit": 82
       }
     },
     {
@@ -38,6 +41,10 @@
         "Two-wheeler": 44,
         "bicycle": 1,
         "unknown": 1
+      },
+      "unresolved": {
+        "entry_without_exit": 66,
+        "u_turn_not_permitted": 2
       }
     },
     {
@@ -56,6 +63,10 @@
         "Two-wheeler": 43,
         "bicycle": 1,
         "unknown": 5
+      },
+      "unresolved": {
+        "entry_without_exit": 69,
+        "exit_before_entry": 1
       }
     },
     {
@@ -75,6 +86,9 @@
         "Two-wheeler": 34,
         "bicycle": 1,
         "unknown": 2
+      },
+      "unresolved": {
+        "entry_without_exit": 65
       }
     },
     {
@@ -93,6 +107,10 @@
         "Three-wheeler": 3,
         "Two-wheeler": 50,
         "unknown": 2
+      },
+      "unresolved": {
+        "entry_without_exit": 70,
+        "exit_before_entry": 1
       }
     },
     {
@@ -111,6 +129,9 @@
         "Two-wheeler": 36,
         "bicycle": 1,
         "unknown": 2
+      },
+      "unresolved": {
+        "entry_without_exit": 61
       }
     },
     {
@@ -129,6 +150,9 @@
         "Sedan": 2,
         "Three-wheeler": 1,
         "Two-wheeler": 32
+      },
+      "unresolved": {
+        "exit_without_entry": 52
       }
     },
     {
@@ -146,6 +170,10 @@
         "Sedan": 3,
         "Three-wheeler": 4,
         "Two-wheeler": 37
+      },
+      "unresolved": {
+        "exit_without_entry": 52,
+        "u_turn_not_permitted": 2
       }
     },
     {
@@ -166,6 +194,10 @@
         "Two-wheeler": 29,
         "bicycle": 1,
         "unknown": 1
+      },
+      "unresolved": {
+        "exit_without_entry": 55,
+        "exit_before_entry": 1
       }
     },
     {
@@ -186,6 +218,9 @@
         "Two-wheeler": 28,
         "Van": 1,
         "bicycle": 1
+      },
+      "unresolved": {
+        "exit_without_entry": 57
       }
     },
     {
@@ -204,6 +239,10 @@
         "Three-wheeler": 2,
         "Two-wheeler": 42,
         "bicycle": 1
+      },
+      "unresolved": {
+        "exit_without_entry": 70,
+        "exit_before_entry": 1
       }
     },
     {
@@ -222,6 +261,9 @@
         "Two-wheeler": 36,
         "bicycle": 1,
         "unknown": 4
+      },
+      "unresolved": {
+        "exit_without_entry": 57
       }
     },
     {
@@ -241,6 +283,9 @@
         "Three-wheeler": 10,
         "Two-wheeler": 26,
         "unknown": 2
+      },
+      "unresolved": {
+        "entry_without_exit": 60
       }
     },
     {
@@ -260,6 +305,10 @@
         "Two-wheeler": 38,
         "bicycle": 1,
         "unknown": 2
+      },
+      "unresolved": {
+        "entry_without_exit": 73,
+        "exit_before_entry": 1
       }
     },
     {
@@ -279,6 +328,9 @@
         "Two-wheeler": 27,
         "Van": 2,
         "unknown": 5
+      },
+      "unresolved": {
+        "entry_without_exit": 66
       }
     },
     {
@@ -299,6 +351,10 @@
         "Two-wheeler": 24,
         "bicycle": 1,
         "unknown": 1
+      },
+      "unresolved": {
+        "entry_without_exit": 57,
+        "u_turn_not_permitted": 3
       }
     },
     {
@@ -317,6 +373,10 @@
         "Three-wheeler": 8,
         "Two-wheeler": 30,
         "bicycle": 1
+      },
+      "unresolved": {
+        "entry_without_exit": 64,
+        "u_turn_not_permitted": 2
       }
     },
     {
@@ -337,6 +397,9 @@
         "Two-wheeler": 21,
         "Van": 1,
         "unknown": 4
+      },
+      "unresolved": {
+        "entry_without_exit": 58
       }
     },
     {
@@ -359,6 +422,9 @@
         "Van": 2,
         "bicycle": 1,
         "unknown": 4
+      },
+      "unresolved": {
+        "exit_without_entry": 140
       }
     },
     {
@@ -380,6 +446,10 @@
         "Van": 3,
         "bicycle": 5,
         "unknown": 2
+      },
+      "unresolved": {
+        "exit_without_entry": 138,
+        "exit_before_entry": 1
       }
     },
     {
@@ -401,6 +471,9 @@
         "Van": 2,
         "bicycle": 2,
         "unknown": 1
+      },
+      "unresolved": {
+        "exit_without_entry": 134
       }
     },
     {
@@ -421,6 +494,10 @@
         "Two-wheeler": 63,
         "bicycle": 5,
         "unknown": 2
+      },
+      "unresolved": {
+        "exit_without_entry": 129,
+        "u_turn_not_permitted": 3
       }
     },
     {
@@ -442,6 +519,10 @@
         "bicycle": 3,
         "tempo-traveller": 1,
         "unknown": 1
+      },
+      "unresolved": {
+        "exit_without_entry": 122,
+        "u_turn_not_permitted": 2
       }
     },
     {
@@ -461,6 +542,9 @@
         "Two-wheeler": 70,
         "bicycle": 2,
         "unknown": 3
+      },
+      "unresolved": {
+        "exit_without_entry": 125
       }
     },
     {
@@ -482,6 +566,10 @@
         "Two-wheeler": 49,
         "Van": 1,
         "unknown": 4
+      },
+      "unresolved": {
+        "entry_without_exit": 105,
+        "u_turn_not_permitted": 1
       }
     },
     {
@@ -501,6 +589,11 @@
         "Two-wheeler": 55,
         "bicycle": 1,
         "unknown": 8
+      },
+      "unresolved": {
+        "entry_without_exit": 99,
+        "exit_before_entry": 2,
+        "u_turn_not_permitted": 1
       }
     },
     {
@@ -522,6 +615,10 @@
         "Van": 1,
         "bicycle": 2,
         "unknown": 7
+      },
+      "unresolved": {
+        "entry_without_exit": 117,
+        "u_turn_not_permitted": 7
       }
     },
     {
@@ -541,6 +638,10 @@
         "Two-wheeler": 54,
         "bicycle": 1,
         "unknown": 5
+      },
+      "unresolved": {
+        "entry_without_exit": 112,
+        "u_turn_not_permitted": 2
       }
     },
     {
@@ -562,6 +663,10 @@
         "bicycle": 2,
         "tempo-traveller": 1,
         "unknown": 6
+      },
+      "unresolved": {
+        "entry_without_exit": 100,
+        "exit_before_entry": 1
       }
     },
     {
@@ -580,6 +685,10 @@
         "Two-wheeler": 67,
         "bicycle": 2,
         "unknown": 5
+      },
+      "unresolved": {
+        "entry_without_exit": 120,
+        "u_turn_not_permitted": 3
       }
     },
     {
@@ -598,6 +707,10 @@
         "Sedan": 5,
         "Three-wheeler": 21,
         "Two-wheeler": 60
+      },
+      "unresolved": {
+        "exit_without_entry": 110,
+        "u_turn_not_permitted": 1
       }
     },
     {
@@ -617,6 +730,11 @@
         "Truck": 1,
         "Two-wheeler": 60,
         "unknown": 1
+      },
+      "unresolved": {
+        "exit_without_entry": 104,
+        "exit_before_entry": 2,
+        "u_turn_not_permitted": 1
       }
     },
     {
@@ -638,6 +756,10 @@
         "Van": 1,
         "bicycle": 1,
         "unknown": 2
+      },
+      "unresolved": {
+        "exit_without_entry": 97,
+        "u_turn_not_permitted": 7
       }
     },
     {
@@ -657,6 +779,10 @@
         "Two-wheeler": 49,
         "bicycle": 2,
         "unknown": 3
+      },
+      "unresolved": {
+        "exit_without_entry": 88,
+        "u_turn_not_permitted": 2
       }
     },
     {
@@ -676,6 +802,10 @@
         "Three-wheeler": 16,
         "Two-wheeler": 58,
         "unknown": 2
+      },
+      "unresolved": {
+        "exit_without_entry": 110,
+        "exit_before_entry": 1
       }
     },
     {
@@ -697,6 +827,10 @@
         "Van": 1,
         "bicycle": 1,
         "unknown": 1
+      },
+      "unresolved": {
+        "exit_without_entry": 111,
+        "u_turn_not_permitted": 3
       }
     }
   ]

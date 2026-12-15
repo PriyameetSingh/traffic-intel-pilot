@@ -46,6 +46,12 @@ This is the proposed build order after the December 15 snapshot. Work packages d
 
 ## P3 · Turning movement counts (E3) and user interface
 
+**Allenganj pilot** — open `?traffic=allenganj&flows=1&turns=1`. The exporter reconciles all 3,249 kept events with the five-minute survey. The 1,471 entries and 1,778 exits have no verified cross-arm association. Evidence cells remain unavailable. Select a cell to highlight its gates. Scenario mode adds a gold connector and hypothetical trip counts. CSV exports distinguish the two modes.
+
+For each five-minute slice the scenario excludes U-turns, assumes all entries leave within that slice and distributes the entry total across exits in proportion to their observed counts using largest-remainder rounding. This leaves 307 excess exits outside the half-hour scenario. With three fixed row totals and three balanced column totals, choosing Rave 3 to Chunni Ganj determines all other off-diagonal cells. The slider interpolates between the nonnegative integer limits in each slice. The midpoint is illustrative. For example, Rajeev Petrol Pump to Chunni Ganj ranges from 383 to 638 trips, with 510 at the midpoint. These limits depend on the assumptions and cannot quantify detection error or substitute for independently verified turns.
+
+Rebuild using the [survey export](../../experiments/crossing_flow/PCU.md) with the original refined logs present. Run `node digital-twin/scripts/test-turns.mjs` from the repository root. A wide junction view or reviewed cross-camera associations, timing validation and confirmation of permitted movements remain necessary for E3 acceptance.
+
 **Owner** — vision and viewer engineers. Depends on P1. P2 can proceed in parallel.
 
 - A completed movement has one confirmed incoming gate followed by one confirmed outgoing gate for a continuous, unambiguous trajectory within the declared time limit. Validate permitted movements with a traffic engineer. U-turns require an explicit rule. Attribute a turn to its exit bin, retain both timestamps, and handle boundary carry-in and carry-out.
