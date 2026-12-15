@@ -13,7 +13,7 @@ MIN_MS, MAX_MS, SLACK = 2000, 15000, 1000
 SHIFTS = (-120, -60, 0, 60, 120)
 
 
-def screen(events, shift=0):
+def candidate_graph(events, shift=0):
     entries = [e for e in events if e["movement"] == "entry"]
     exits = [e for e in events if e["movement"] == "exit"]
     exits.sort(key=lambda e: millis(e["ts"]))
@@ -31,6 +31,11 @@ def screen(events, shift=0):
                 continue
             options[e["event_id"]].append((x, times[k] - t))
             demand[x["event_id"]] += 1
+    return entries, options, demand
+
+
+def screen(events, shift=0):
+    entries, options, demand = candidate_graph(events, shift)
     for e in entries:
         choices = options[e["event_id"]]
         t = millis(e["ts"])

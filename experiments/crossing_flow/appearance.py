@@ -10,12 +10,17 @@ from PIL import Image, ImageDraw
 
 
 def boxes(root, pairs):
+    return event_boxes(root, (((i, j), pair[side]) for i, pair in enumerate(pairs)
+                              for j, side in enumerate(("entry", "exit"))))
+
+
+def event_boxes(root, keyed_events):
     targets = defaultdict(dict)
-    for i, pair in enumerate(pairs):
-        for j, side in enumerate(("entry", "exit")):
-            e = pair[side]
-            tid = int(e["event_id"].split(":")[-3])
-            targets[e["cam"]].setdefault(tid, []).append(((i, j), datetime.fromisoformat(e["ts"])))
+    count = 0
+    for key, e in keyed_events:
+        count += 1
+        tid = int(e["event_id"].split(":")[-3])
+        targets[e["cam"]].setdefault(tid, []).append((key, datetime.fromisoformat(e["ts"])))
     best = {}
     for cam, wanted in targets.items():
         view = cam.split("_")[-1]
@@ -28,7 +33,7 @@ def boxes(root, pairs):
                     delta = abs((datetime.fromisoformat(row["ts"]) - t).total_seconds())
                     if delta < best.get(key, (0.5,))[0]:
                         best[key] = (delta, row["bbox"])
-    if len(best) != 2 * len(pairs):
+    if len(best) != count:
         raise ValueError("Missing nearby track boxes")
     return best
 
