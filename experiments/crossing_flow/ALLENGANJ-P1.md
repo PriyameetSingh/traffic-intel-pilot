@@ -2,7 +2,7 @@
 
 **December 15, 2026 · P1 in review · Offline UVH26 cold run**
 
-See the [independent source-video spot review](ALLENGANJ-VIDEO-REVIEW.md) for the first visual tally and its separate comparison with these proposals.
+See the [two-quarter source-video review](ALLENGANJ-FULL-SOURCE-REVIEW.md) for gate visibility, independent tally samples and the remaining adjudication. The [first-quarter spot review](ALLENGANJ-VIDEO-REVIEW.md) records the initial visual tally.
 
 The [P0 audit](../junction_eval/ALLENGANJ-REVIEW-WINDOW.md) selected December 9, 13:00–13:30 IST. The three fixed views produced **1,514 proposed entries and 1,800 proposed exits**. These are unverified line crossings. A vehicle can appear once on approach and again on departure. Only the entry column contributes to the proposed arrival total. No unique vehicle, turn, accuracy, PCU or citywide estimate is certified.
 
