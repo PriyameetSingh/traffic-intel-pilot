@@ -30,42 +30,41 @@ def _sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def _read_tracks(path):
-    rows = []
+def parse_track(line, line_number):
     required = {"ts", "cam", "tid", "cls", "conf", "px"}
 
     def number(value):
         return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
+    try:
+        row = json.loads(line)
+        if not isinstance(row, dict):
+            raise ValueError("row is not an object")
+        missing = required.difference(row)
+        if missing:
+            raise ValueError(f"missing: {', '.join(sorted(missing))}")
+        timestamp = datetime.fromisoformat(row["ts"])
+        if timestamp.tzinfo is None or timestamp.utcoffset() is None:
+            raise ValueError("timestamp must include a UTC offset")
+        if not isinstance(row["cam"], str) or not row["cam"]:
+            raise ValueError("cam must be a non-empty string")
+        if isinstance(row["tid"], bool) or not isinstance(row["tid"], (str, int)):
+            raise ValueError("tid must be a string or integer")
+        if not isinstance(row["cls"], str) or not row["cls"]:
+            raise ValueError("cls must be a non-empty string")
+        if not number(row["conf"]) or not 0 <= row["conf"] <= 1:
+            raise ValueError("conf must be in [0, 1]")
+        if (not isinstance(row["px"], list) or len(row["px"]) != 2 or
+                not all(number(coordinate) for coordinate in row["px"])):
+            raise ValueError("px must contain two finite numbers")
+    except (json.JSONDecodeError, TypeError, ValueError) as error:
+        raise ValueError(f"track line {line_number}: {error}") from error
+    return row
+
+
+def _read_tracks(path):
     with Path(path).open("r", encoding="utf-8") as handle:
-        for line_number, line in enumerate(handle, 1):
-            if not line.strip():
-                continue
-            try:
-                row = json.loads(line)
-                if not isinstance(row, dict):
-                    raise ValueError("row is not an object")
-                missing = required.difference(row)
-                if missing:
-                    raise ValueError(f"missing: {', '.join(sorted(missing))}")
-                timestamp = datetime.fromisoformat(row["ts"])
-                if timestamp.tzinfo is None or timestamp.utcoffset() is None:
-                    raise ValueError("timestamp must include a UTC offset")
-                if not isinstance(row["cam"], str) or not row["cam"]:
-                    raise ValueError("cam must be a non-empty string")
-                if isinstance(row["tid"], bool) or not isinstance(row["tid"], (str, int)):
-                    raise ValueError("tid must be a string or integer")
-                if not isinstance(row["cls"], str) or not row["cls"]:
-                    raise ValueError("cls must be a non-empty string")
-                if not number(row["conf"]) or not 0 <= row["conf"] <= 1:
-                    raise ValueError("conf must be in [0, 1]")
-                if (not isinstance(row["px"], list) or len(row["px"]) != 2 or
-                        not all(number(coordinate) for coordinate in row["px"])):
-                    raise ValueError("px must contain two finite numbers")
-            except (json.JSONDecodeError, TypeError, ValueError) as error:
-                raise ValueError(f"track line {line_number}: {error}") from error
-            rows.append(row)
-    return rows
+        return [parse_track(line, n) for n, line in enumerate(handle, 1) if line.strip()]
 
 
 def _write_jsonl(path, rows):

@@ -1,5 +1,7 @@
 # Offline crossing-flow foundation (PR1)
 
+For the December 9 three-camera pilot, see the [Allenganj directional run and blind review instructions](ALLENGANJ-P1.md).
+
 Offline, deterministic analysis of existing track JSONL using finite directed gates in image space. The core engine uses only the Python standard library. It does not run inference, open cameras, access the network, or write to the VMS.
 
 ## Quick start

@@ -1,0 +1,56 @@
+# Allenganj directional crossing pilot
+
+**December 15, 2026 · P1 in review · Offline UVH26 cold run**
+
+The [P0 audit](../junction_eval/ALLENGANJ-REVIEW-WINDOW.md) selected December 9, 13:00–13:30 IST. The three fixed views produced **1,514 proposed entries and 1,800 proposed exits**. These are unverified line crossings. A vehicle can appear once on approach and again on departure. Only the entry column contributes to the proposed arrival total. No unique vehicle, turn, accuracy, PCU or citywide estimate is certified.
+
+## Results and interpretation
+
+| Approach | 13:00–13:15 in / out | 13:15–13:30 in / out | Half-hour in / out | Unknown class | Nearby pairs | Reversals to inspect |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [BOX1 · Rave 3](allenganj/BOX1.json) | 224 / 164 | 202 / 187 | 426 / 351 | 25 | 17 | 4 |
+| [BOX2 · Chunni Ganj](allenganj/BOX2.json) | 208 / 417 | 191 / 387 | 399 / 804 | 34 | 41 | 6 |
+| [Box4 · Rajeev Petrol Pump](allenganj/Box4.json) | 342 / 324 | 347 / 321 | 689 / 645 | 53 | 29 | 17 |
+
+All 39,578 eligible scheduled frames reconciled with P0. Each of the 36 five-minute direction rows and 12 quarter-hour rows reconciled with the underlying event IDs and raw classes. Two local runs produced byte-identical event logs, diagnostics and count calendars. All six camera quarters have some excluded time. No missing time was extrapolated.
+
+**First review priority is Chunni Ganj.** Outbound proposals exceed inbound proposals by 405 in two consistently asymmetric quarters. Foliage obscures part of the inbound lane. More vehicles may be leaving than arriving on this arm, but the available evidence cannot separate true demand from visibility and tracking errors. Do not force inbound and outbound counts to balance.
+
+### Visual checks
+
+The three candidate lines were chosen on the early daylight previews outside the evaluation period. The fixed views look away from the junction. A contact point moving toward the bottom across a left-to-right line counts as an entry. Each arm has a single candidate camera. The moving PTZ is excluded. The 3D replay calibration and the synthetic network supply no measurements.
+
+- At 13:01, 13:15 and 13:29 host time the lines remained over the same road areas. Parked vehicles encroach on Rave 3, leaves mask part of Chunni Ganj, and trees obscure the left margin of Rajeev Petrol Pump. A reviewer must confirm endpoint coverage, road ownership, direction and visible limits.
+- Some legible camera clocks appear about one second behind the host labels. The displays have whole-second precision and parts are obscured. Neither clock drift nor segment joins have independent synchronization evidence. No offset correction or cross-camera association was made.
+- A six-second visual spot check around 13:15, sampled before reading the predictions, showed two-wheelers moving in both directions on Rave 3, vehicles moving away on Chunni Ganj, and a bicycle and motorcycles moving away on Rajeev Petrol Pump. The output contains these movements. At 13:15:00.291 on BOX2, tracks 14082 and 14091 propose two exits about two native pixels apart where one white car is visible. This is a likely duplicate. The spot check supplies no accuracy score.
+- The diagnostics flag 87 same-direction pairs within 150 ms and 40 native pixels in one segment, and 27 tracks with opposite crossings. These exploratory thresholds identify cases for inspection. A pair can involve two real vehicles. No event was suppressed and no reversal was inferred to be a U-turn.
+
+## Reproduce locally
+
+Use the [P0 inputs and audit command](../junction_eval/ALLENGANJ-REVIEW-WINDOW.md#reproduce-the-audit). Extract the matching original `tracks.jsonl` beside each `frame_metrics.jsonl` under `<view>__ch101/uvh26/cold/` in the ignored local cache. Run from the repository root with Python 3.10+. The optional `--previews` switch requires FFmpeg on PATH and Pillow. Leave it out for standard-library counting. Always choose a new output directory.
+
+```powershell
+python -m experiments.crossing_flow.allenganj_counts --report local-captures/allenganj-review-window.json --capture local-captures/ALLENGANJ_20261209_SYNCED_CAPTURE_DAY/ALLENGANJ_20261209_SYNCED_CAPTURE --metrics local-captures/replay-inputs-20261210/ALLENGANJ_CURRENT_RESULTS/artifacts/full/ALLENGANJ --previews --output local-captures/allenganj-p1-v1
+python -m unittest discover -s experiments/crossing_flow -p "test_*.py"
+python -m unittest discover -s experiments/junction_eval -p "test_*.py"
+```
+
+For an independently prepared packet use `--review-only` and omit `--metrics`. This mode reads the P0 report, source media and gate configurations only. It creates no prediction files. Keep CCTV, contact sheets, track logs and reviewer records in controlled local storage.
+
+### How to review
+
+1. Give an independent reviewer only the source clips and `blind-review/`. The three CSVs divide the whole window at five-minute boundaries, source changes and P0 exclusions. Each camera has 12 pending slices and six excluded intervals. Seek by the supplied segment-relative seconds. The three JSON files hold the native gate coordinates. The optional JPEGs show the cyan region, yellow gate and signed arrows. The PNGs show the camera clocks.
+2. Confirm geometry on development footage first. Record the reviewer, gate version and approval separately. If a line moves after inspecting results, version the change and reserve a fresh, disjoint evaluation interval. The present interval has been inspected for defects and should not be reused as a final acceptance test after tuning.
+3. Review every usable slice in both directions, including quiet intervals. Record explicit zeros only after full review. Keep unobservable intervals unresolved. Record each observed crossing under the [independent event schema](../junction_eval/ground_truth.schema.json) with evidence, direction, class and reviewer. Use a second reviewer for disagreements. Preserve uncertainty around boundaries and camera clocks.
+4. Freeze the reference class policy before scoring. Count a rider with the vehicle once and keep pedestrians separate. Preserve UVH26 raw classes, including bicycle, three-wheeler, LCV, van, Others and unknown. No inferred fuel type, e-rickshaw, cycle-rickshaw or passenger/goods subdivision is assigned to ambiguous detections. Agree the treatment of these cases with the traffic engineer before PCU conversion.
+5. After locking the independent labels, inspect `proposals/review-pairs.jsonl` and the diagnostics. Reconcile errors per gate, class, direction and quarter. Use the [evaluation workflow](../junction_eval/README.md) with an Allenganj-specific coverage input matching the reviewed intervals. The P0 window report has a different schema from the IIT Gate coverage example. Do not assert review completion before the queues are closed.
+
+### Counting contract
+
+The adapter verifies the 21 source media hashes and three metric hashes against P0, hashes each track file and gate, and reads tracks in metric writer order. Selected rows must match the expected camera, timestamp and frame cardinality. It rejects duplicate IDs within a frame, trailing or missing rows, and mismatched eligible frame totals. Output is staged locally and published only after a successful run.
+
+Identity is scoped by model run, camera, source segment, continuous usable interval, track start and tracker ID. An exclusion, segment change or observation gap over 500 ms breaks continuity. Five-minute and quarter-hour boundaries preserve it. The crossing engine requires 40 pixels of observed span and a 10-pixel dead band on each side. It timestamps an event at the first stable observation across the line. All intervals are half-open. Confidence-weighted votes retain raw class evidence. The engine's `confirmed` status describes geometric crossing only. Review state stays pending.
+
+The per-camera event logs retain segment offsets, raw track IDs, class votes and coordinates. Diagnostic logs explain tracks with no crossing and single-arm events lacking turn partners. Calendar rows retain usable and excluded milliseconds, frame counts, raw class totals and nullable measured counts. A missing five-minute frame denominator blocks its quarter rollup. Partial rows show observed-time proposals only. Summary accuracy and measured arrivals remain null until independent review.
+
+Next steps are tracked in the [municipal build plan](../../docs/municipal/BUILD-PLAN.md#p1--directed-crossing-counts-e2).
