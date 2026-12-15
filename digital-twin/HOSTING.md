@@ -1,4 +1,23 @@
-# Hosting DigiTwin Generator on a Linux server
+# Hosting the Kanpur Digital Twin
+
+## Private, read-only commissioner presentation
+
+On the laptop with the local tiles, recorded videos and replay bundles, run these commands from `digital-twin/` with the locked dependencies installed.
+
+```powershell
+npm.cmd run build
+node scripts/stage-private-demo.mjs
+```
+
+The second command checks tile byte sizes and replay assets, then creates a fresh `local-captures/kanpur-private-*` directory. Use only a directory printed after successful completion. The current build is about 2.49 GB. It contains location data, tracks, three Allenganj clips and one IIT Gate BOX2 clip. The failed IIT preview, raw building source and source maps are excluded. A Git checkout alone lacks local recordings and baked tiles.
+
+1. Confirm the destination server and authorized audience before transferring this directory. Keep it private. The static files contain no access controls. Restrict the whole site including direct media, JSON and tile requests through the organization's authenticated HTTPS gateway or private network.
+2. Serve the directory at the site root with a static server. Keep directory listing off, serve JavaScript modules with the correct MIME type and enable MP4 byte ranges for seeking. Use a separate release directory per build and retain the last working release. The demo needs no upload, editing or admin service.
+3. Check that an unauthorized client cannot fetch recording URLs. On an authorized client, open `/?demo=1`, play both junctions, seek within each recording and verify HTTP 206 responses for byte ranges. Test Road congestion, Play day, zoom and Reset. Test from the actual display network to check tile loading. Keep the local laptop available for fallback.
+
+This procedure only stages files locally. Use a separate deployment decision for live feeds or a public, media-free version.
+
+## Full generator and upload service on Linux
 
 For the IT team deploying DigiTwin Generator on an institute or on-premises Linux server. It assumes you're comfortable with systemd, nginx (or Apache) and TLS certificates. Tested with Node.js 24.19. Anything marked **estimate** has not been measured on a Linux server.
 
