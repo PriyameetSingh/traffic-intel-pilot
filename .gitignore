@@ -12,6 +12,7 @@ __pycache__/
 .mypy_cache/
 
 # Camera captures and generated visual evidence (retain locally)
+/local-captures/
 *.jpg
 *.jpeg
 *.png
@@ -37,3 +38,15 @@ irc/worker.log
 
 # Local geocode results cache (regenerable, avoids stray diffs)
 geo/geocode_cache.json
+
+# Digital-twin dependency installs and production output
+/digital-twin/node_modules/
+/digital-twin/dist/
+/digital-twin/server/node_modules/
+
+# Uploaded-city state and private links (retain locally only)
+/digital-twin/server/storage/
+
+# Generated local replay payloads; manifests/config/source assets stay reviewable
+/digital-twin/public/data/traffic/*/runs/
+/digital-twin/public/data/traffic/*/media/

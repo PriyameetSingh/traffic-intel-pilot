@@ -41,5 +41,52 @@
   },
   "vlm_verdict": "marginal",
   "source": "operator_ui"
+ },
+ "IIT GATE TIRAHA _BOX2": {
+  "site": "IIT GATE TIRAHA",
+  "grade": "operator_verified",
+  "params": {
+   "yaw": 156.0,
+   "pitch": 19.45,
+   "fov": 73.8
+  },
+  "med_px": "pending",
+  "snapped": 4,
+  "n_gcp": 4,
+  "kinds": "strict",
+  "pass": "pass1",
+  "match": "operator_assigned",
+  "arm_bearing": 141.0,
+  "frame": "IIT_GATE_TIRAHA__BOX2.jpg",
+  "frame_wh": [
+   1920,
+   1080
+  ],
+  "H_ground_to_px": [
+   -184.7801234,
+   -311.17414139,
+   960.0,
+   7.83914732,
+   -17.60701315,
+   4160.69325451,
+   0.08859863,
+   -0.19899578,
+   1.0
+  ],
+  "pose": {
+   "yaw": 2.72271363,
+   "pitch": 0.33946654,
+   "h": 13.0,
+   "fx": 1278.59995344,
+   "fy": 1278.59995344,
+   "cx": 960.0,
+   "cy": 540.0,
+   "pole_lat": 26.510842,
+   "pole_lng": 80.247086
+  },
+  "vlm_verdict": "pending_operator",
+  "arm_assignment_source": "operator_cli",
+  "arm_way_id": "1105715128",
+  "source": "operator_ui"
  }
 }

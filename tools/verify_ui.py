@@ -11,6 +11,10 @@ Browser at http://127.0.0.1:8077
 - Save recomputes H from the adjusted pose and writes
   geo/overlay_fit_operator.json (grade=operator_verified); source JSONs are
   never overwritten.
+- For a corrected camera/arm candidate:
+  python tools/verify_ui.py --camera "IIT GATE TIRAHA _BOX2" --arm-way-id 1105715128 --arm-bearing 141 --yaw 141
+  The arm/yaw seed is an operator_candidate in memory. It does not produce or save
+  a new H until the operator reviews the overlay and clicks SAVE.
 """
 import csv, json, math, os, sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -36,7 +40,7 @@ def to_local_eastnorth(lat, lng, p_lat, p_lng):
 PAGE = """<!doctype html><meta charset=utf-8><title>Calibration verify</title>
 <style>
 body{font:13px system-ui;margin:0;background:#111;color:#eee;display:flex;gap:10px}
-#side{width:280px;padding:10px;flex-shrink:0}canvas{max-width:calc(100vw-310px);background:#000}
+#side{width:280px;padding:10px;flex-shrink:0}canvas{max-width:calc(100vw - 310px);height:auto;display:block;background:#000}
 input[type=range]{width:100%}button{margin:2px;padding:4px 10px}.row{margin:8px 0}
 a{color:#7cf}#list a{display:block;padding:2px 0}.ok{color:#5f5}.low{color:#ff5}.bad{color:#f66}
 #save{font-size:15px;padding:8px 18px;background:#284a;color:#fff;border:0}
@@ -179,7 +183,9 @@ class H(BaseHTTPRequestHandler):
 
     def cam_payload(self, cam):
         data = self.server.data
-        v = (data["operator"].get(cam) or data["fit"].get(cam))
+        fit_record = data["fit"].get(cam)
+        v = (fit_record if fit_record and fit_record.get("grade") == "operator_candidate"
+             else (data["operator"].get(cam) or fit_record))
         if not v or "pose" not in v:
             return {"error": "no pose"}
         pose = v["pose"]
@@ -187,8 +193,12 @@ class H(BaseHTTPRequestHandler):
         site = v["site"]
         w, h = v["frame_wh"]
         sfn = os.path.join(OCACHE, re_site(site) + ".json")
-        ways = json.load(open(sfn, encoding="utf-8")).get("elements", []) if os.path.exists(sfn) else []
-        arm_id = str(data["arms_rows"].get(cam, {}).get("arm_way_id", ""))
+        if os.path.exists(sfn):
+            with open(sfn, encoding="utf-8") as handle:
+                ways = json.load(handle).get("elements", [])
+        else:
+            ways = []
+        arm_id = str(v.get("arm_way_id", data["arms_rows"].get(cam, {}).get("arm_way_id", "")))
         wm, wo = [], []
         for e in ways:
             if e.get("type") != "way" or "geometry" not in e:
@@ -208,7 +218,7 @@ class H(BaseHTTPRequestHandler):
                        "pitch": math.degrees(pose["pitch"]), "fov": 62.0}
         meta = (f"match={v.get('match','')} grade={v.get('grade','')} med={v.get('med_px','')}px\n"
                 f"vlm: {v.get('vlm_verdict','')}\npole=({pl},{pg}) h={pose['h']}m\n"
-                f"arm_bearing={v.get('arm_bearing','')}°")
+                f"arm_bearing={v.get('arm_bearing','')}°\narm_way={v.get('arm_way_id', arm_id)}")
         return {"cam": cam, "w": w, "h": h, "frame_url": "/frame?cam=" + cam,
                 "pose": {"yaw": float(params["yaw"]), "pitch": float(params["pitch"]),
                          "fov": float(params["fov"]), "h": pose["h"]},
@@ -242,8 +252,35 @@ class H(BaseHTTPRequestHandler):
         json.dump(data["operator"], open(OP_JSON, "w", encoding="utf-8"), indent=1)
         self._json({"msg": f"saved operator_verified H for {cam}", "grade": "operator_verified"})
 
+def apply_camera_override(fit, arms_rows, camera, *, arm_way_id=None,
+                          arm_bearing=None, yaw=None, pitch=None, fov=None):
+    """Seed one camera for operator review without modifying source calibration files."""
+    if not camera or all(v is None for v in (arm_way_id, arm_bearing, yaw, pitch, fov)):
+        return
+    if camera not in fit:
+        raise ValueError(f"Unknown camera: {camera}")
+    record = fit[camera]
+    record.update({"grade": "operator_candidate", "match": "operator_assigned",
+                   "arm_assignment_source": "operator_cli",
+                   "med_px": "pending", "vlm_verdict": "pending_operator"})
+    if arm_way_id is not None:
+        record["arm_way_id"] = str(arm_way_id)
+        arms_rows.setdefault(camera, {})["arm_way_id"] = str(arm_way_id)
+    if arm_bearing is not None:
+        record["arm_bearing"] = float(arm_bearing)
+    params = record.setdefault("params", {})
+    for name, value in (("yaw", yaw), ("pitch", pitch), ("fov", fov)):
+        if value is not None:
+            params[name] = float(value)
+
+
 def main():
-    port = int(sys.argv[sys.argv.index("--port") + 1]) if "--port" in sys.argv else 8077
+    args = sys.argv[1:]
+    def option(name, convert=str):
+        return convert(args[args.index(name) + 1]) if name in args else None
+
+    port = option("--port", int) or 8077
+    camera = option("--camera")
     fit = json.load(open(os.path.join(GEO, "overlay_fit.json"), encoding="utf-8"))
     ver = {}
     vp = os.path.join(GEO, "vlm_verify.json")
@@ -256,6 +293,11 @@ def main():
             (json.loads(l) for l in open(os.path.join(GEO, "geocode_results.jsonl"), encoding="utf-8"))}
     arms_rows = {r["camera"]: r for r in
                  csv.DictReader(open(os.path.join(GEO, "arm_assignment.csv"), encoding="utf-8"))}
+    apply_camera_override(
+        fit, arms_rows, camera,
+        arm_way_id=option("--arm-way-id"), arm_bearing=option("--arm-bearing", float),
+        yaw=option("--yaw", float), pitch=option("--pitch", float), fov=option("--fov", float),
+    )
     import glob
     profs = {}
     for p in glob.glob(os.path.join(ROOT, "census", "profiles", "*.json")):
@@ -267,6 +309,9 @@ def main():
     srv.data = {"fit": fit, "gres": gres, "arms_rows": arms_rows, "profs": profs,
                 "site_arms": site_arms, "operator": operator}
     print(f"[ui] serving {len(fit)} cameras on http://127.0.0.1:{port}")
+    if camera:
+        from urllib.parse import urlencode
+        print(f"[ui] review candidate: http://127.0.0.1:{port}/cam?{urlencode({'cam': camera})}")
     srv.serve_forever()
 
 if __name__ == "__main__":
