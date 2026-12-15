@@ -37,6 +37,16 @@ Prioritize a manual tally of inbound vehicles near the foliage and at the line e
 python -m experiments.crossing_flow.gate_audit --report local-captures/allenganj-review-window.json --metrics local-captures/replay-inputs-20261210/ALLENGANJ_CURRENT_RESULTS/artifacts/full/ALLENGANJ --output local-captures/box2-gate-audit.json
 ```
 
+## Local review desk
+
+After generating the P1 run below, use FFmpeg and ffprobe to build a fresh private directory.
+
+```powershell
+python -m experiments.crossing_flow.review_desk --run local-captures/allenganj-p1-v1 --capture local-captures/ALLENGANJ_20261209_SYNCED_CAPTURE_DAY/ALLENGANJ_20261209_SYNCED_CAPTURE --output local-captures/review-desk
+```
+
+Open the generated `index.html` in Chrome or Edge. Keep it with its data.js and clips. Use the camera and case selectors, jump to A and B and check the surrounding footage at reduced speed. Seeking is approximate. Inspect the source if timing or visibility is uncertain. Choose an assessment, enter initials and notes, then export the JSON before closing. Browser storage for local files varies. Draft endpoints use native pixels and remain separate from the frozen configurations. Recounting requires a separate run. The flagged queue includes predictions and cannot establish blind accuracy.
+
 ## Reproduce locally
 
 Use the [P0 inputs and audit command](../junction_eval/ALLENGANJ-REVIEW-WINDOW.md#reproduce-the-audit). Extract the matching original `tracks.jsonl` beside each `frame_metrics.jsonl` under `<view>__ch101/uvh26/cold/` in the ignored local cache. Run from the repository root with Python 3.10+. The optional `--previews` switch requires FFmpeg on PATH and Pillow. Leave it out for standard-library counting. Always choose a new output directory.
