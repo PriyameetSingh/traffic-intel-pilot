@@ -68,7 +68,7 @@ function mapLayer(engine) {
   }));
   path.renderOrder=152;
   group.add(path);
-  return (rows,arm,route,modeled) => {
+  function draw(rows,arm,route,modeled) {
     layers.forEach((paint,i)=>paint(rows.filter(r=>r.arm===arms[i]),route?route.includes(i):!arm||arm===arms[i],route));
     path.visible=Boolean(modeled);
     if(modeled){
@@ -80,10 +80,12 @@ function mapLayer(engine) {
       path.geometry=new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(ends[0],new THREE.Vector3(),ends[1]),24,.8,8);
     }
     engine.scheduler.markDirty();
-  };
+  }
+  draw.group = group;
+  return draw;
 }
 
-export async function mountFlows(engine, baseUrl) {
+export async function mountFlows(engine, baseUrl, { integrated = false } = {}) {
   const response=await fetch(baseUrl+'/flows.json');
   if(!response.ok) throw Error('Could not load the Allenganj survey');
   const data=await response.json();
@@ -159,6 +161,21 @@ export async function mountFlows(engine, baseUrl) {
   root.addEventListener('change',update);
   update();
   document.body.append(root);
+  if (integrated) {
+    root.querySelector('footer').remove();
+    root.querySelector('.turn-tabs').hidden = true;
+    return {
+      root,
+      show(mode) {
+        root.hidden = !mode;
+        draw.group.visible = Boolean(mode);
+        if (!mode) return;
+        showTurns = mode === 'turns';
+        if (!showTurns) get('metric').value = mode;
+        update();
+      },
+    };
+  }
   // Keep the junction centered in the unobstructed map area on resize.
   function frameMap() {
     const w = window.innerWidth, h = window.innerHeight;

@@ -1,49 +1,34 @@
 .is-kanpur-presentation .topnav {
-  overflow-x: auto;
-  white-space: nowrap;
-  scrollbar-width: thin;
+  overflow-x:auto; white-space:nowrap; scrollbar-width:thin; min-width:0;
 }
-
-.is-kanpur-presentation .crumb__city,
-.is-kanpur-presentation .topbar__right,
-.is-kanpur-presentation [data-crossing-editor],
-.is-kanpur-presentation .city-simulation [hidden] {
-  display: none;
+.is-kanpur-presentation :is(.crumb__city,.topbar__right,[data-crossing-editor],.traffic-replay [hidden]) { display:none!important }
+.is-kanpur-presentation .topnav .navbtn { cursor:pointer; flex:none; font:500 13px system-ui }
+.is-kanpur-presentation .topnav [aria-pressed=true] { background:#15534e; border-color:#63dcc2; color:#dffff7 }
+.is-kanpur-presentation .topnav [data-mode=cameras] { margin-left:10px }
+.kt-pins { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:12 }
+.kt-pins button {
+  pointer-events:auto; position:absolute; top:0; left:0; padding:0;
+  border:2px solid #fff; border-radius:50%; width:13px; height:13px;
+  background:var(--pin,#13658d); box-shadow:0 1px 4px #081c32aa;
+  color:white; cursor:pointer; translate:-50% -50%;
 }
-
-.kanpur-map-controls {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
-  align-items: center;
-  padding: 10px 16px;
-  background: #12202a;
-  color: #e5edf1;
+.kt-pins button[data-replay] { width:19px; height:19px; background:var(--pin,#e65c12); z-index:2 }
+.kt-pins button:is(:hover,:focus-visible) { z-index:4; outline:3px solid #142638 }
+.kt-pins button:is([data-replay],:hover,:focus-visible)::after {
+  content:attr(aria-label); position:absolute; bottom:calc(100% + 5px); left:50%; transform:translateX(-50%);
+  font:600 12px system-ui; white-space:nowrap; background:#122532; padding:5px 9px; border-radius:5px;
 }
-
-.kanpur-map-controls label {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-}
-
-.is-kanpur-presentation .city-simulation__map {
-  background: #15252e;
-}
-
-.kanpur-recorded-map .city-simulation__stats,
-.kanpur-recorded-map .city-simulation__ideal,
-.kanpur-recorded-map .city-simulation__assumption,
-.kanpur-recorded-map .city-simulation__mix-panel,
-.kanpur-recorded-map .city-simulation__timeline,
-.kanpur-recorded-map .city-simulation__location-tag,
-.kanpur-recorded-map .city-simulation__flow,
-.kanpur-recorded-map .city-simulation__load-label,
-.kanpur-recorded-map .city-simulation__load-track,
-.kanpur-recorded-map .city-simulation__load-note,
-.kanpur-recorded-map .city-simulation__local-mix,
-.kanpur-recorded-map .city-simulation__profile,
-.kanpur-recorded-map .city-simulation__legend,
-.kanpur-recorded-map .city-simulation__tooltip-hint {
-  display: none;
-}
+.kt-pins.is-demo button { width:var(--size); height:var(--size); border-color:#1c303a; box-shadow:0 0 0 4px #10273220 }
+.kt-pins.is-demo button::after { display:none }
+.kt-pins.is-demo button:is(:hover,:focus-visible)::after { display:block }
+.kt-key { position:fixed; z-index:23; left:16px; top:64px; width:min(264px,calc(100vw - 32px)); padding:16px;
+  background:#101e29f5; color:#e7eff6; box-shadow:0 6px 24px #10182836; border-radius:12px; font:13px/1.5 system-ui }
+.kt-key h2 { margin:0 0 6px; font-size:19px }
+.kt-key p { margin:6px 0; color:#bbcfdb }
+.kt-key select,.kt-key input[type=range] { width:100%; margin:8px 0; accent-color:#62dfc4 }
+.kt-key select,.kt-key button { background:#203543; border:1px solid #647d90; border-radius:6px; color:white; padding:8px; cursor:pointer }
+.kt-key strong { font-size:22px; color:#78ecd0 }
+.kt-key small { color:#ffd074; font-weight:bold; letter-spacing:1px }
+.kt-key [data-bands] { display:flex; gap:12px; margin:8px 0 }
+.kt-key [data-mix] div { display:flex; justify-content:space-between }
+@media(max-width:700px){.kt-key {top:auto; bottom:12px; max-height:36vh; overflow:auto} }

@@ -26,19 +26,20 @@ import { makeViewCodec, parseViewParam, formatViewParam, readableUrl } from './e
 //     float over a live scene.
 // ===================================================================
 const params = new URLSearchParams(location.search);
-const presentation = params.get('demo') === '1' || !params.size;
+const presentation = !params.size || (params.get('demo') === '1' &&
+  !['city', 'admin', 'embed', 'upload', 'mycities', 'status'].some(key => params.has(key)));
 
 // The AirawatOS top bar is shared by every mode below, content and chrome
 // alike -- its Upload / My cities links are plain <a href>s, so it needs
 // nothing from the engine.
 mountTopbar();
 if (presentation) {
-  const { mountKanpurPresentation } = await import('./ui/KanpurPresentation.js');
-  mountKanpurPresentation(params);
+  document.body.classList.add('is-kanpur-presentation');
+  document.querySelector('.topnav').replaceChildren();
+  await import('./ui/kanpur-presentation.css');
 }
 
-if ((presentation && !params.has('traffic') && !params.has('simulation')) ||
-    (params.has('simulation') && params.get('simulation') !== '3d')) {
+if (!presentation && params.has('simulation') && params.get('simulation') !== '3d') {
   // Lightweight synthetic concept mode: no observed runs and no 3D engine.
   const { mountCityTrafficSimulation } = await import('./ui/CityTrafficSimulationView.js');
   await mountCityTrafficSimulation({
@@ -218,7 +219,7 @@ async function bootViewer() {
       // requested) -- if you've navigated straight to your own city via a
       // saved link, you're already there and don't need to be told you
       // have cities to go find.
-      if (!isAdminView && !isPublicCityView && !isEmbed && !params.has('traffic') && !vehicleDemo) mountWelcomeBackBanner();
+      if (!presentation && !isAdminView && !isPublicCityView && !isEmbed && !params.has('traffic') && !vehicleDemo) mountWelcomeBackBanner();
       // The uploader's own browser (the city is in its My cities) gets a way to
       // add files from "What's on this map"; a visitor with a shared link, or a
       // host site embedding the city, doesn't.
@@ -229,7 +230,11 @@ async function bootViewer() {
       // Extras on a map that already works -- a failure here must not throw
       // into the .catch below, which would cover the map with a fatal screen.
       try {
-        if (vehicleDemo) {
+        if (presentation) {
+          const { mountKanpurPresentation } = await import('./ui/KanpurPresentation.js');
+          await mountKanpurPresentation(engine, params);
+          return;
+        } else if (vehicleDemo) {
           try {
             const { mountSyntheticTraffic3D } = await import('./ui/SyntheticTraffic3D.js');
             await mountSyntheticTraffic3D({ engine, initialSite: params.get('site') });
@@ -245,9 +250,6 @@ async function bootViewer() {
             const response = await fetch(`${baseUrl}/manifest.json`);
             if (!response.ok) throw new Error(`Replay manifest returned HTTP ${response.status}.`);
             const manifest = await response.json();
-            if (presentation && trafficId === 'iitk-gate') {
-              manifest.runs = manifest.runs?.filter(run => run.camera === 'IIT GATE TIRAHA _BOX2');
-            }
             if (manifest.schema_version !== 'iitk-traffic-replay-v1' || !manifest.runs?.length) {
               throw new Error('Unsupported or empty replay manifest.');
             }

@@ -32,7 +32,7 @@ function qualityCount(run, kind) {
 }
 
 /** Offline proposal-only replay. No accepted-traffic measurements are inferred or displayed. */
-export default async function mountTrafficReplay({ engine, manifest, baseUrl, fetchImpl = fetch, now = () => performance.now() }) {
+export default async function mountTrafficReplay({ engine, manifest, baseUrl, fetchImpl = fetch, now = () => performance.now(), integrated = false, onPanel }) {
   if (!manifest?.runs?.length) throw new Error('Traffic replay manifest contains no runs');
   const abort = new AbortController();
   const { signal } = abort;
@@ -85,6 +85,7 @@ export default async function mountTrafficReplay({ engine, manifest, baseUrl, fe
     <div class="traffic-replay__exports"><button type="button" data-export-events>Export all essential events CSV</button><button type="button" data-export-observations>Export all retained observations CSV</button></div>
     <details class="traffic-replay__events"><summary>Crossing proposal events</summary><div data-events></div></details></div>`;
   document.body.append(root);
+  onPanel?.(root);
 
   const $ = (selector) => root.querySelector(selector);
   $('[data-title]').textContent = manifest.title || manifest.id || 'IITK Gate traffic replay';
@@ -97,6 +98,10 @@ export default async function mountTrafficReplay({ engine, manifest, baseUrl, fe
   $('[data-synthetic]').href = demoSite ? `?simulation=3d&site=${demoSite}` : '?simulation=3d';
   $('[data-close]').addEventListener('click', () => { root.hidden = true; }, { signal });
   const siteSelect = $('[data-site]');
+  if (integrated) {
+    siteSelect.parentElement.hidden = true;
+    root.querySelectorAll('a[href^="?"], [data-top], [data-junction], [data-close]').forEach(node => node.hidden = true);
+  }
   siteSelect.replaceChildren(new Option(manifest.title || manifest.id, manifest.id));
   siteSelect.value = manifest.id;
   siteSelect.addEventListener('change', () => {
@@ -448,7 +453,7 @@ export default async function mountTrafficReplay({ engine, manifest, baseUrl, fe
     if (currentRun && crossingGeometry?.midpoint) download(`${currentRun.run_id}-midpoint-passages.csv`, midpointEventsToCsv(currentRun, crossingAnalytics, crossingFilter));
   }, { signal });
 
-  try {
+  if (!integrated) try {
     const response = await fetchImpl('data/traffic/sites.json', { signal });
     if (response.ok) {
       const sites = await response.json();
@@ -459,9 +464,15 @@ export default async function mountTrafficReplay({ engine, manifest, baseUrl, fe
   } catch { /* the active replay remains available if the launcher registry is unavailable */ }
 
   await loadRun(runSelect.value);
-  if (manifest.default_view) setView(false);
+  if (manifest.default_view && !integrated) setView(false);
 
   return {
+    root,
+    pause() {
+      clock.pause();
+      syncVideoPlayback();
+      renderClock();
+    },
     selectRun: loadRun,
     seek,
     get currentRun() { return currentRun; },
