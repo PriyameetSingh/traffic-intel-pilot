@@ -70,6 +70,16 @@ body:has(.kt-day:not([hidden])) #controlsHint { display:none }
 .kt-inspector button { font:500 12px system-ui; flex:1; padding:7px }
 .kt-inspector [data-explore] { margin-top:8px; width:100%; background:#15534e; border-color:#63dcc2 }
 .kt-inspector summary { margin-top:6px }
+#kt-sidebar nav [data-mode=closure] { width:100%; margin-top:12px; color:#ffd381; border-color:#967442 }
+.kt-closure button { flex:1; font:600 12px system-ui }
+.kt-closure [aria-pressed=true] { background:#15534e; border-color:#63dcc2 }
+.kt-closure [data-close-road][aria-pressed=true] { background:#732e3c; border-color:#ff8088 }
+.kt-closure label { display:block; margin-top:8px }
+.kt-closure output { color:#78ecd0; font-weight:700 }
+.kt-closure table { width:100%; text-align:right; font-variant-numeric:tabular-nums }
+.kt-closure th:first-child { text-align:left }
+.kt-closure td,.kt-closure th { padding:4px 0; border-bottom:1px solid #425462 }
+.kt-closure [data-result] { color:#ffd381; font-weight:600 }
 .kt-focused [data-scenario] { font-size:0 }
 .kt-focused [data-scenario] > :is(small,h2,strong,details,[data-bands]) { display:none }
 .kt-focused [data-network] { font-size:13px }

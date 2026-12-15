@@ -7,14 +7,16 @@ import { CityVehicleLayer } from '../layers/CityVehicleLayer.js';
 import mountTrafficReplay from './TrafficReplayView.js';
 import { mountFlows } from './ApproachFlowView.js';
 import { junctionInspector } from './JunctionInspector.js';
+import { closureView } from './ClosureView.js';
 
 const labels = {
-  cameras: 'Cameras', allenganj: 'Allenganj', 'iitk-gate': 'IIT Gate',
+  cameras: 'Cameras', allenganj: 'Allenganj', 'iitk-gate': 'IIT Gate', closure: 'What if · Road closure',
   count: 'Counts', pcu: 'PCU', turns: 'Turning movements', city: 'Demo flows', cars: 'Vehicles',
 };
 const number = n => n.toLocaleString('en-IN');
 
 function initialMode(params) {
+  if (params.get('simulation') === 'closure') return 'closure';
   if (params.get('simulation') === '3d') return 'cars';
   if (params.get('simulation') === 'kanpur') return 'city';
   if (params.get('traffic') === 'iitk-gate') return 'iitk-gate';
@@ -42,6 +44,7 @@ export async function mountKanpurPresentation(engine, params) {
     ${section('City map', ['cameras','city','cars'])}
     ${section('Recorded junctions', ['allenganj','iitk-gate'])}
     ${section('Allenganj survey · provisional', ['count','pcu','turns'])}
+    <button data-mode="closure">${labels.closure}</button>
   </nav>`;
   const timeline = document.createElement('section');
   timeline.className = 'kt-day';
@@ -115,6 +118,7 @@ export async function mountKanpurPresentation(engine, params) {
   let flat = false, mode, selected = byId(params.get('site')), generation = 0;
   let survey, vehicles, routes, cityTraffic, stopAnimation, focused, overview = true;
   const players = new Map();
+  let closure;
   const pinsBySite = sites.map((site, i) => {
     const button = document.createElement('button');
     if (site.observed_replay) button.dataset.replay = site.observed_replay;
@@ -138,7 +142,7 @@ export async function mountKanpurPresentation(engine, params) {
   rig.orbit.addEventListener('change', project);
 
   function frame() {
-    const inset = innerWidth > 700 ? (sidebar.hidden ? 0 : 304) - (panel.hidden ? 390 : 0) : 0;
+    const inset = innerWidth > 700 ? (sidebar.hidden ? 0 : 304) - (panel.hidden && mode !== 'closure' ? 390 : 0) : 0;
     camera.setViewOffset(innerWidth, innerHeight, -inset/2, timeline.hidden ? -24 : 30, innerWidth, innerHeight);
     scheduler.markDirty();
     project();
@@ -364,6 +368,7 @@ export async function mountKanpurPresentation(engine, params) {
     }
     survey?.then(view => view.show(null), () => {});
     stopAnimation?.();
+    closure?.hide();
     stopAnimation = null;
     if (vehicles) vehicles.group.visible = false;
     playDay(false);
@@ -381,6 +386,14 @@ export async function mountKanpurPresentation(engine, params) {
     sidebar.scrollTop = 0;
     frame();
     try {
+      if (mode === 'closure') {
+        selected = recorded('allenganj');
+        focused = null;
+        closure ??= closureView(engine,sidebar,selected,data.class_mix);
+        stopAnimation = closure.start();
+        fly({x:796,z:3908,distance:145,headingDeg:0,tiltDeg:32},animate);
+        return;
+      }
       if (mode === 'city' || mode === 'cameras') {
         selected = null;
         directory();

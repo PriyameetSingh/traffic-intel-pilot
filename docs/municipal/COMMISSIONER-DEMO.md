@@ -13,10 +13,13 @@ Select a camera pin or a junction estimate to inspect a site. The inspector sepa
 | 1:40–2:40 | Counts and PCU | “A separate half-hour survey on 9 December shows provisional entry and exit proposals by approach and vehicle class. Passenger car units illustrate how we could compare the load from different vehicle types.” Select a 15-minute interval, then click PCU. The survey layers always focus on Allenganj. |
 | 2:40–3:20 | Turning movements | “The evidence view shows which trips are unresolved. The scenario shows how a turn matrix could behave under stated assumptions.” Open Scenario and move the slider. |
 | 3:20–4:00 | IIT Gate | “Here is the recorded BOX2 replay at a different junction. Its geometry and detector outputs are still being evaluated.” |
-| 4:00–4:45 | Demo flows | “These colors illustrate demand relative to an assumed capacity. They change as the simulated day progresses.” Enable Road congestion, choose Morning, select 30 sec / day and press Play day. Choose Evening to pause at 18:00. Zoom into a moving stream or select Allenganj from the dropdown. |
+| 4:00–4:25 | Demo flows | “These colors illustrate demand relative to an assumed capacity. They change as the simulated day progresses.” Enable Road congestion, choose Morning, select 30 sec / day and press Play day. Choose Evening to pause at 18:00. |
+| 4:25–4:45 | What if · Road closure | Close the road. At 18:00, the assumed alternate capacity of 350 passages per hour leaves 94 unserved. Increase capacity to 500 to absorb the balance. “This illustrates how we could compare options before commissioning a field study.” |
 | 4:45–5:00 | Reset | “The proposed next step is a five-junction pilot, beginning with independent directional counts and a read-only live integration.” |
 
 ## Likely questions
+
+- **Can we implement the diversion?** The two paths fit KMC polygons on one block west of Allenganj. Legal access, road widths, turn restrictions and capacities require field review. The model assigns half of junction demand to this block and splits that demand 60/40 before closure. Unserved means demand above the assumed capacity. It is not a queue length or travel time. Vehicle density is illustrative.
 
 - **Is this live?** The two junctions use stored recordings. The citywide demand is simulated. The live-feed box is the next integration step after the recorded walkthrough is stable.
 - **Can we report these counts officially?** The survey shows detector proposals. The Allenganj full-bin manual tally and second review are still open. Chunni Ganj inbound needs a clearer angle or a timed on-site count.
