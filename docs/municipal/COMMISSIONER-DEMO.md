@@ -29,6 +29,10 @@ The two nearby sites illustrate a hypothetical equal split of diverted traffic. 
 
 ## Rehearsal and backup
 
+The hosted Chrome rehearsal of release `46ed28c` passed all six stops, Back and Finish. If Full screen shows **Use F11**, press **F11** in Chrome. All three Allenganj recordings advanced together. IIT Gate playback and the turning evidence and scenario views also worked outside the tour. Signed-out HTTPS checks returned 401 for the page, packed roads, site data and all four recording URLs.
+
+For a repeat check, the provisional entering/exiting display showed 752/897 for the first quarter hour and 719/881 for the second. Switching the first interval to PCU retained the interval and showed 545.5/683.8 with partial coverage. These are software checks only. Independent field validation remains open.
+
 Use **Layers** to collapse or reopen the sidebar. Demo flows lets you independently toggle Moving vehicles, Road congestion and Junction estimates. The timeline controls simulated demand. One day takes 30, 60 or 120 seconds. Scrubbing or choosing a preset pauses it. Vehicles continue driving at the selected demand. The vehicle speed multiplier only affects animation at different zoom levels. The load legend totals all mapped junctions even when inspecting one location.
 
 **Demo flows** uses accelerated playback at city scale and returns to 1× near street level. The overview samples traffic for legibility. Road colors and density use the nearest modeled junction. Up close, vehicle colors indicate vehicle class. Vehicles loop within separate road segments. The display does not reconstruct trips, simulate signals or measure congestion. Of the 129 mapped sites, 128 have a simulated path within 200 metres. Atal Ghat has none.
