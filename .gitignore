@@ -37,3 +37,28 @@ irc/worker.log
 
 # Local geocode results cache (regenerable, avoids stray diffs)
 geo/geocode_cache.json
+
+# Downloaded experiment datasets/models and generated benchmark runs
+data/
+models/
+experiments/indian_vehicle_zero_shot/runs/
+
+# Local experiment outputs and benchmark reports
+/experiments/indian_vehicle_zero_shot/manifest.jsonl
+/experiments/indian_vehicle_zero_shot/annotation_queue.jsonl
+/experiments/indian_vehicle_zero_shot/SILVER-EVALUATION.md
+/experiments/crossing_flow/previews/IIT_GATE_TIRAHA__BOX2.proposal-clear.svg
+/e1_results/video_benchmark/
+
+# Generated two-site run files
+/analytics_runs/20261209_coco_uvh_both_sites/.tools/
+/analytics_runs/20261209_coco_uvh_both_sites/*CHECKPOINT.*
+/analytics_runs/20261209_coco_uvh_both_sites/artifacts/
+/analytics_runs/20261209_coco_uvh_both_sites/checkpoints/
+/analytics_runs/20261209_coco_uvh_both_sites/checks/
+/analytics_runs/20261209_coco_uvh_both_sites/configs/*.timing.json
+/analytics_runs/20261209_coco_uvh_both_sites/configs/input_inventory.json
+/analytics_runs/20261209_coco_uvh_both_sites/configs/provenance.json
+/analytics_runs/20261209_coco_uvh_both_sites/current_snapshot_packages/
+/analytics_runs/20261209_coco_uvh_both_sites/logs/
+/analytics_runs/20261209_coco_uvh_both_sites/quality-review/

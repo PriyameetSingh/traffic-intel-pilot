@@ -1,0 +1,154 @@
+{
+  "allow_u_turn": false,
+  "author": "Hermes calibration-derived proposal",
+  "bin_timezone": "+05:30",
+  "camera_view": "IIT_GATE_TIRAHA__BOX2__wzyld3__SUB102",
+  "class_rollups": {
+    "Bus": "passenger",
+    "Hatchback": "personal",
+    "LCV": "goods",
+    "MUV": "unmapped",
+    "Mini-bus": "passenger",
+    "Other": "unmapped",
+    "Others": "unmapped",
+    "SUV": "personal",
+    "Sedan": "personal",
+    "Tempo-traveller": "passenger",
+    "Three-wheeler": "passenger",
+    "Truck": "goods",
+    "Two-wheeler": "personal",
+    "Van": "unmapped",
+    "auto_rickshaw": "passenger",
+    "bicycle": "personal",
+    "bus": "passenger",
+    "car": "personal",
+    "hatchback": "personal",
+    "lcv": "goods",
+    "mini_bus": "passenger",
+    "motorcycle": "personal",
+    "muv": "unmapped",
+    "person": "other",
+    "sedan": "personal",
+    "suv": "personal",
+    "tempo-traveller": "passenger",
+    "tempo_traveller": "passenger",
+    "three_wheeler": "passenger",
+    "truck": "goods",
+    "two_wheeler": "personal",
+    "unknown": "unknown",
+    "van": "unmapped"
+  },
+  "class_vote": {
+    "min_confidence": 0.25,
+    "min_total_weight": 0.5,
+    "min_winner_fraction": 0.5
+  },
+  "config_version": "iit-gate-box2-proposal-sub102-v1-run-local-exact-rollup-v1",
+  "gates": [
+    {
+      "arm_id": "IIT Kanpur Main Road",
+      "end": [
+        459.03,
+        277.013
+      ],
+      "gate_id": "main_road_entry",
+      "hysteresis_px": 1.1,
+      "inward_sign": 1,
+      "movement": "entry",
+      "start": [
+        -149.71,
+        362.827
+      ]
+    },
+    {
+      "arm_id": "IIT Kanpur Main Road",
+      "end": [
+        459.03,
+        277.013
+      ],
+      "gate_id": "main_road_exit",
+      "hysteresis_px": 1.1,
+      "inward_sign": 1,
+      "movement": "exit",
+      "start": [
+        -149.71,
+        362.827
+      ]
+    },
+    {
+      "arm_id": "NH34@318",
+      "end": [
+        1065.24,
+        658.187
+      ],
+      "gate_id": "nh34_318_entry",
+      "hysteresis_px": 1.1,
+      "inward_sign": 1,
+      "movement": "entry",
+      "start": [
+        439.523,
+        389.867
+      ]
+    },
+    {
+      "arm_id": "NH34@318",
+      "end": [
+        1065.24,
+        658.187
+      ],
+      "gate_id": "nh34_318_exit",
+      "hysteresis_px": 1.1,
+      "inward_sign": 1,
+      "movement": "exit",
+      "start": [
+        439.523,
+        389.867
+      ]
+    }
+  ],
+  "input_cameras": [
+    "IIT GATE TIRAHA _BOX2"
+  ],
+  "max_observation_gap_seconds": 2.0,
+  "max_turn_seconds": 30.0,
+  "min_observed_span_px": 1.833,
+  "movement_roi": [
+    [
+      0,
+      0
+    ],
+    [
+      703,
+      0
+    ],
+    [
+      703,
+      575
+    ],
+    [
+      0,
+      575
+    ]
+  ],
+  "provenance": {
+    "calibration_version": "analytics.sqlite:IIT GATE TIRAHA _BOX2:auto_fit_ok:good:med_fit_px=12.9",
+    "coordinate_transform": "display-config x*704/1920, y*576/1080",
+    "dataset_version": "e0_capture/20261030T123154+0530:existing-e1-track-smoke",
+    "gate_derivation": "radial ground-plane guides projected through H_ground_to_px; main-road r=40m halfwidth=25m; NH34 r=25m halfwidth=12m",
+    "input_stream": "Hikvision /Streaming/Channels/102",
+    "model_version": "yolo11n.pt-existing-e1-run",
+    "rescaled_from_config_version": "iit-gate-box2-proposal-v2",
+    "run_local_copy": "Only added exact raw model label tempo-traveller -> passenger to match approved model_mappings rollup semantics; all physical gate geometry, ROI, class vote, and proposal review state unchanged.",
+    "shared_config_sha256": "28b5b7444a9e91db53f54d6db466180b75651f1ff8349751fbe67a9d671358c2",
+    "source_resolution": [
+      704,
+      576
+    ],
+    "tracker_version": "bytetrack.yaml-existing-e1-run",
+    "validation_note": "Endpoints are calibration-derived, not human-reviewed against imagery. VLM image review timed out. No operational count or accuracy claim.",
+    "validation_status": "SUBSTREAM_GATE_VLM_REVIEW_PENDING_NOT_ACCURACY"
+  },
+  "reviewer": "PENDING_HUMAN_REVIEW",
+  "schema_version": "1.0",
+  "source_frame_reference": "e0_capture/substream102_probe_20261202T133333/box2_102_frame15s.jpg"
+}
