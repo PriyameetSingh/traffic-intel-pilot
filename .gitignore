@@ -12,6 +12,7 @@ __pycache__/
 .mypy_cache/
 
 # Camera captures and generated visual evidence (retain locally)
+/local-captures/
 *.jpg
 *.jpeg
 *.png
@@ -39,7 +40,7 @@ irc/worker.log
 geo/geocode_cache.json
 
 # Downloaded experiment datasets/models and generated benchmark runs
-data/
+/data/
 models/
 experiments/indian_vehicle_zero_shot/runs/
 
@@ -62,3 +63,15 @@ experiments/indian_vehicle_zero_shot/runs/
 /analytics_runs/20261209_coco_uvh_both_sites/current_snapshot_packages/
 /analytics_runs/20261209_coco_uvh_both_sites/logs/
 /analytics_runs/20261209_coco_uvh_both_sites/quality-review/
+
+# Digital-twin dependency installs and production output
+/digital-twin/node_modules/
+/digital-twin/dist/
+/digital-twin/server/node_modules/
+
+# Uploaded-city state and private links (retain locally only)
+/digital-twin/server/storage/
+
+# Generated local replay payloads; manifests/config/source assets stay reviewable
+/digital-twin/public/data/traffic/*/runs/
+/digital-twin/public/data/traffic/*/media/

@@ -1,0 +1,172 @@
+{
+  "schema_version": "iitk-traffic-replay-v1",
+  "id": "allenganj",
+  "title": "Allenganj junction replay",
+  "status": "proposal_analytics",
+  "notice": "Offline proposal analytics using an unvalidated homography; not accepted traffic measurements.",
+  "default_run_id": "allenganj-box1-uvh26",
+  "default_view": {
+    "lat": 26.4852888,
+    "lon": 80.3244183,
+    "distance": 240,
+    "heading": 345,
+    "tilt": 55
+  },
+  "runs": [
+    {
+      "id": "allenganj-box1-uvh26",
+      "label": "BOX1 \u00b7 Rave 3 \u00b7 UVH26",
+      "model": "uvh26",
+      "camera": "ALLENGANJ_BOX1",
+      "url": "runs/allenganj-box1-uvh26.json",
+      "start_ms": 0,
+      "end_ms": 299842,
+      "duration_ms": 299842,
+      "observations": 34346,
+      "accepted_observations": 22209,
+      "tracks": 637,
+      "events": 0,
+      "media_url": "media/allenganj-box1-seg_000016.mp4",
+      "crossing_allowed": true,
+      "source_status": "fixed_view_daylight_capture",
+      "source_note": "Rave 3 approach. Road-aligned proposal projection within the calibrated area. Timing uses approximate capture-host timestamps.",
+      "event_status": "not_run_no_compatible_reviewed_gate_config"
+    },
+    {
+      "id": "allenganj-box1-coco",
+      "label": "BOX1 \u00b7 Rave 3 \u00b7 COCO",
+      "model": "coco",
+      "camera": "ALLENGANJ_BOX1",
+      "url": "runs/allenganj-box1-coco.json",
+      "start_ms": 0,
+      "end_ms": 299842,
+      "duration_ms": 299842,
+      "observations": 22492,
+      "accepted_observations": 17014,
+      "tracks": 677,
+      "events": 0,
+      "media_url": "media/allenganj-box1-seg_000016.mp4",
+      "crossing_allowed": true,
+      "source_status": "fixed_view_daylight_capture",
+      "source_note": "Rave 3 approach. Road-aligned proposal projection within the calibrated area. Timing uses approximate capture-host timestamps.",
+      "event_status": "not_run_no_compatible_reviewed_gate_config"
+    },
+    {
+      "id": "allenganj-box2-uvh26",
+      "label": "BOX2 \u00b7 Chunni Ganj \u00b7 UVH26",
+      "model": "uvh26",
+      "camera": "ALLENGANJ_BOX2",
+      "url": "runs/allenganj-box2-uvh26.json",
+      "start_ms": 0,
+      "end_ms": 300042,
+      "duration_ms": 300042,
+      "observations": 25986,
+      "accepted_observations": 7627,
+      "tracks": 465,
+      "events": 0,
+      "media_url": "media/allenganj-box2-seg_000016.mp4",
+      "crossing_allowed": true,
+      "source_status": "fixed_view_daylight_capture",
+      "source_note": "Chunni Ganj approach. Road-aligned proposal projection within the calibrated area. Timing uses approximate capture-host timestamps.",
+      "event_status": "not_run_no_compatible_reviewed_gate_config"
+    },
+    {
+      "id": "allenganj-box2-coco",
+      "label": "BOX2 \u00b7 Chunni Ganj \u00b7 COCO",
+      "model": "coco",
+      "camera": "ALLENGANJ_BOX2",
+      "url": "runs/allenganj-box2-coco.json",
+      "start_ms": 0,
+      "end_ms": 300042,
+      "duration_ms": 300042,
+      "observations": 20879,
+      "accepted_observations": 8624,
+      "tracks": 544,
+      "events": 0,
+      "media_url": "media/allenganj-box2-seg_000016.mp4",
+      "crossing_allowed": true,
+      "source_status": "fixed_view_daylight_capture",
+      "source_note": "Chunni Ganj approach. Road-aligned proposal projection within the calibrated area. Timing uses approximate capture-host timestamps.",
+      "event_status": "not_run_no_compatible_reviewed_gate_config"
+    },
+    {
+      "id": "allenganj-box4-uvh26",
+      "label": "Box4 \u00b7 Rajeev Petrol Pump \u00b7 UVH26",
+      "model": "uvh26",
+      "camera": "ALLENGANJ_Box4",
+      "url": "runs/allenganj-box4-uvh26.json",
+      "start_ms": 0,
+      "end_ms": 299963,
+      "duration_ms": 299963,
+      "observations": 38436,
+      "accepted_observations": 16151,
+      "tracks": 552,
+      "events": 0,
+      "media_url": "media/allenganj-box4-seg_000016.mp4",
+      "crossing_allowed": true,
+      "source_status": "fixed_view_daylight_capture",
+      "source_note": "Rajeev Petrol Pump approach. Road-aligned proposal projection within the calibrated area. Timing uses approximate capture-host timestamps.",
+      "event_status": "not_run_no_compatible_reviewed_gate_config"
+    },
+    {
+      "id": "allenganj-box4-coco",
+      "label": "Box4 \u00b7 Rajeev Petrol Pump \u00b7 COCO",
+      "model": "coco",
+      "camera": "ALLENGANJ_Box4",
+      "url": "runs/allenganj-box4-coco.json",
+      "start_ms": 0,
+      "end_ms": 299963,
+      "duration_ms": 299963,
+      "observations": 37493,
+      "accepted_observations": 18647,
+      "tracks": 702,
+      "events": 0,
+      "media_url": "media/allenganj-box4-seg_000016.mp4",
+      "crossing_allowed": true,
+      "source_status": "fixed_view_daylight_capture",
+      "source_note": "Rajeev Petrol Pump approach. Road-aligned proposal projection within the calibrated area. Timing uses approximate capture-host timestamps.",
+      "event_status": "not_run_no_compatible_reviewed_gate_config"
+    }
+  ],
+  "junction_replays": [
+    {
+      "id": "allenganj-junction-uvh26",
+      "label": "Whole junction \u00b7 UVH26",
+      "duration_ms": 296393,
+      "views": [
+        {
+          "run_id": "allenganj-box1-uvh26",
+          "seek_offset_ms": 0
+        },
+        {
+          "run_id": "allenganj-box2-uvh26",
+          "seek_offset_ms": 493
+        },
+        {
+          "run_id": "allenganj-box4-uvh26",
+          "seek_offset_ms": 3570
+        }
+      ]
+    },
+    {
+      "id": "allenganj-junction-coco",
+      "label": "Whole junction \u00b7 COCO",
+      "duration_ms": 296393,
+      "views": [
+        {
+          "run_id": "allenganj-box1-coco",
+          "seek_offset_ms": 0
+        },
+        {
+          "run_id": "allenganj-box2-coco",
+          "seek_offset_ms": 493
+        },
+        {
+          "run_id": "allenganj-box4-coco",
+          "seek_offset_ms": 3570
+        }
+      ]
+    }
+  ],
+  "default_junction_replay_id": "allenganj-junction-uvh26"
+}

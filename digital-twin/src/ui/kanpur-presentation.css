@@ -1,0 +1,180 @@
+.is-kanpur-presentation .topnav {
+  overflow-x:auto; white-space:nowrap; scrollbar-width:thin; min-width:0;
+}
+.is-kanpur-presentation :is(.crumb__city,.topbar__right,[data-crossing-editor],.traffic-replay [hidden]) { display:none!important }
+.is-kanpur-presentation .topnav .navbtn { cursor:pointer; flex:none; font:500 13px system-ui }
+.is-kanpur-presentation .topnav [aria-pressed=true] { background:#15534e; border-color:#63dcc2; color:#dffff7 }
+.is-kanpur-presentation .topnav [data-mode=cameras] { margin-left:10px }
+.kt-pins { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:12 }
+.kt-pins button {
+  pointer-events:auto; position:absolute; top:0; left:0; padding:0;
+  border:2px solid #fff; border-radius:50%; width:13px; height:13px;
+  background:var(--pin,#13658d); box-shadow:0 1px 4px #081c32aa;
+  color:white; cursor:pointer; translate:-50% -50%;
+}
+.kt-pins button[data-replay] { width:19px; height:19px; background:var(--pin,#e65c12); z-index:2 }
+.kt-pins button:is(:hover,:focus-visible) { z-index:4; outline:3px solid #142638 }
+.kt-pins button:is([data-replay],:hover,:focus-visible)::after {
+  content:attr(aria-label); position:absolute; bottom:calc(100% + 5px); left:50%; transform:translateX(-50%);
+  font:600 12px system-ui; white-space:nowrap; background:#122532; padding:5px 9px; border-radius:5px;
+}
+.kt-pins.is-demo button { width:var(--size); height:var(--size); border-color:#1c303a; box-shadow:0 0 0 4px #10273220 }
+.kt-pins.is-demo button::after { display:none }
+.kt-pins.is-demo button:is(:hover,:focus-visible)::after { display:block }
+#kt-sidebar,.kt-day {
+  position:fixed; z-index:23; padding:14px; color:#e7eff6; background:#101e29f7;
+  border:1px solid #40505c; box-shadow:0 6px 24px #10182836; border-radius:14px;
+  font:13px/1.45 system-ui; color-scheme:dark; box-sizing:border-box;
+}
+#kt-sidebar { left:14px; top:60px; width:292px; max-height:calc(100dvh - 76px); overflow:auto; scrollbar-width:thin }
+#kt-sidebar h3 { margin:0 0 6px; font:600 10px system-ui; letter-spacing:1.25px; text-transform:uppercase; color:#a9becd }
+#kt-sidebar nav section+section { margin-top:14px }
+#kt-sidebar nav section div,.kt-day div { display:flex; gap:5px; align-items:center }
+#kt-sidebar nav button,.kt-day button,.kt-day select {
+  flex:auto; padding:7px 5px; border-radius:7px; border:1px solid #405567; background:#203342;
+  color:#edf5fa; font:500 12px system-ui; cursor:pointer;
+}
+#kt-sidebar nav button:hover,.kt-day button:hover { background:#324f60 }
+#kt-sidebar nav button[aria-pressed=true],.kt-day [data-clock] {
+  background:#15534e; border-color:#63dcc2; color:#dffff7;
+}
+.kt-key { margin-top:16px; padding-top:14px; border-top:1px solid #40505c }
+.kt-key [data-network] label { display:block; padding:4px 0 }
+.kt-key input { vertical-align:middle; accent-color:#62dfc4; margin:0 6px 0 0 }
+.kt-key summary { cursor:pointer; color:#b1deed }
+.kt-key [data-speed],.kt-key [data-note] { font-size:12px }
+.kt-day { bottom:15px; left:calc(50% + 145px); translate:-50% 0; width:min(630px,calc(100vw - 360px)); z-index:25 }
+.kt-day output { font:600 21px system-ui; font-variant-numeric:tabular-nums; margin:0 9px }
+.kt-clock { text-align:center; line-height:1 }
+.kt-clock small { display:block; font-size:9px; letter-spacing:1px; color:#ffd074 }
+.kt-day input { width:100%; margin:10px 0 0; accent-color:#62dfc4; cursor:pointer }
+.kt-ticks { justify-content:space-between; font:500 11px system-ui; color:#bbcfdb }
+#kt-sidebar[hidden] ~ .kt-day { left:50% }
+body:has(.kt-day:not([hidden])) #controlsHint { display:none }
+.is-kanpur-presentation :is(#kt-sidebar,.kt-day)[hidden],#kt-sidebar [hidden] { display:none!important }
+.kt-key h2 { margin:0 0 6px; font-size:19px }
+.kt-key p { margin:6px 0; color:#bbcfdb }
+.kt-key select,.kt-key input[type=range] { width:100%; margin:8px 0; accent-color:#62dfc4 }
+.kt-key select,.kt-key button { background:#203543; border:1px solid #647d90; border-radius:6px; color:white; padding:8px; cursor:pointer }
+.kt-key strong { font-size:22px; color:#78ecd0 }
+.kt-key small { color:#ffd074; font-weight:bold; letter-spacing:1px }
+.kt-key [data-bands] { display:flex; gap:12px; margin:8px 0 }
+.kt-key [data-mix] div { display:flex; justify-content:space-between }
+.kt-inspector h2 { font-size:16px; margin:4px 0 }
+.kt-inspector [data-location] { font-size:11px; color:#93abba }
+.kt-inspector [data-profile] { display:flex; gap:3px; align-items:end; height:40px }
+.kt-inspector [data-profile] i { flex:1; background:#398989; border-radius:2px 2px 0 0 }
+.kt-inspector [data-profile] .current { background:#ffd074 }
+.kt-inspector .kt-ticks,.kt-inspector [data-breakdown] div,.kt-actions { display:flex; justify-content:space-between; gap:5px }
+.kt-inspector .kt-estimate { margin-top:12px; padding:10px; border-radius:9px; background:#203442 }
+.kt-inspector button { font:500 12px system-ui; flex:1; padding:7px }
+.kt-inspector [data-explore] { margin-top:8px; width:100%; background:#15534e; border-color:#63dcc2 }
+.kt-inspector summary { margin-top:6px }
+#kt-sidebar nav [data-mode=closure] { width:100%; margin-top:12px; color:#ffd381; border-color:#967442 }
+.kt-closure button { flex:1; font:600 12px system-ui }
+.kt-closure [aria-pressed=true] { background:#15534e; border-color:#63dcc2 }
+.kt-closure [data-close-road][aria-pressed=true] { background:#732e3c; border-color:#ff8088 }
+.kt-closure label { display:block; margin-top:8px }
+.kt-closure output { color:#78ecd0; font-weight:700 }
+.kt-closure table { width:100%; text-align:right; font-variant-numeric:tabular-nums }
+.kt-closure th:first-child { text-align:left }
+.kt-closure td,.kt-closure th { padding:4px 0; border-bottom:1px solid #425462 }
+.kt-closure [data-result] { color:#ffd381; font-weight:600 }
+.kt-focused [data-scenario] > :is(small,[data-summary-metric],details) { display:none }
+.kt-focused [data-network] { font-size:13px }
+@media(max-width:940px){
+  .kt-day [data-at] { display:none }
+}
+@media(max-width:700px){
+  #kt-sidebar { top:56px; max-height:39dvh; width:min(292px,calc(100vw - 28px)); z-index:35 }
+  .kt-day { left:50%; width:calc(100vw - 24px); padding:10px }
+  .is-kanpur-presentation .crumb { display:none }
+}
+.is-kanpur-presentation .topbar { background:#101e29; color:#f1f7fa; border-bottom:1px solid #355362 }
+.is-kanpur-presentation .topbar .crumb { font:600 15px system-ui; color:#eaf3f7 }
+.is-kanpur-presentation .brand .spark { background:#5de2cc; box-shadow:0 0 0 4px #55cebb20 }
+.is-kanpur-presentation .topnav { flex:1; align-items:center }
+.is-kanpur-presentation .topnav .navbtn { background:#213443; color:#edf6fa; border:1px solid #415562; padding:7px 12px }
+.is-kanpur-presentation .topnav .navbtn:is([aria-pressed=true],[data-tour],[data-next]) { background:#14534f; border-color:#58d6bf }
+.is-kanpur-presentation .topnav .navbtn:hover { border-color:#c9eae4 }
+.kt-presenter { margin-left:auto; display:flex; gap:7px; align-items:center }
+.kt-presenter [hidden] { display:none!important }
+.kt-presenter [data-step] { font:600 13px system-ui; color:#acebdc; padding:0 6px }
+.kt-presenter button:disabled { opacity:.45 }
+.is-kanpur-presentation #controlsHint { display:none }
+.is-kanpur-presentation button:focus-visible { outline:2px solid #ffd381; outline-offset:1px }
+@media(max-width:1050px) {
+  .is-kanpur-presentation .topnav .navbtn { padding:6px 8px }
+  .is-kanpur-presentation .topbar:has([data-step]:not([hidden])) .crumb { display:none }
+}
+
+/* Presentation layout */
+.is-kanpur-presentation { --sea:#72ead2; --ink:#0c1c2c; --line:#30485c }
+.is-kanpur-presentation .topbar { background:var(--ink); box-shadow:0 3px 12px #081a2c29 }
+.is-kanpur-presentation .brand .logo { color:var(--sea); letter-spacing:.06em }
+.is-kanpur-presentation .topnav .navbtn { border-radius:8px; font-weight:600 }
+.is-kanpur-presentation .topnav :is([data-tour],[data-next]):not([hidden]) { background:var(--sea); color:#08372f }
+.kt-touring .topnav [data-tour]:not([hidden]) { background:transparent; color:#c6d9e5; border-color:var(--line) }
+.is-kanpur-presentation :is(#kt-sidebar,.kt-day,.traffic-replay) {
+  background:linear-gradient(155deg,#132c40fa,#0b1928fa); border:1px solid var(--line);
+  box-shadow:0 12px 34px #06182a38; border-radius:16px; scrollbar-width:thin;
+}
+.kt-overview { display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:17px }
+.kt-overview div { padding:9px 0; text-align:center; font-size:11px; color:#c3d8e5; background:#213d50; border-radius:9px }
+.kt-overview b { display:block; font:650 23px/1.3 system-ui; color:var(--sea) }
+#kt-sidebar h3 { color:#a3c3d6; font-weight:700 }
+#kt-sidebar nav button { background:#1b3246; font-weight:600; min-height:35px }
+#kt-sidebar nav button[aria-pressed=true] { box-shadow:inset 0 -2px #63dcc2 }
+.kt-key [data-coverage] { display:flex; gap:7px; align-items:center; margin:12px 0 }
+.kt-key [data-coverage] i { width:10px;height:10px;background:#13658d;border:2px solid white;border-radius:50% }
+.kt-key [data-coverage] i+i { background:#e65c12;margin-left:10px }
+.kt-scale { display:flex;height:7px;border-radius:5px;overflow:hidden;margin-bottom:5px }
+.kt-scale+.kt-ticks { display:flex;margin-bottom:10px }
+.kt-key [data-flow] { font-size:27px;font-variant-numeric:tabular-nums }
+.kt-key [data-bands] { justify-content:space-between;font-weight:650 }
+.kt-cue { position:fixed;bottom:20px;left:calc(50% + 150px);translate:-50% 0;z-index:22;
+  width:min(500px,calc(100vw - 390px));box-sizing:border-box;overflow:hidden;
+  color:white;background:#0c1c2cf5;box-shadow:0 5px 24px #0c1c2c35;border-radius:13px;
+  font:500 15px/1.45 system-ui;padding:13px 18px;pointer-events:none }
+.kt-cue small { text-transform:uppercase;letter-spacing:1.5px;color:#ffd381;font:700 10px system-ui }
+.kt-cue p { margin:4px 0 }
+.kt-cue div { height:3px;position:absolute;bottom:0;left:0;background:var(--sea);transition:width .35s }
+.kt-cue[data-scene=city] { left:14px;translate:none;width:292px;font-size:14px }
+body:has(.kt-day:not([hidden])) .label3d.key-label { opacity:.22!important }
+@media(min-width:761px) {
+  .kt-touring:has(.kt-day:not([hidden])) #kt-sidebar { max-height:calc(100dvh - 226px) }
+  .kt-touring:has(.kt-day:not([hidden])) #kt-sidebar .kt-overview { display:none }
+}
+.kt-cue:is([data-scene=allenganj],[data-scene=count],[data-scene=pcu]) {
+  left:calc(50% - 48px);width:min(480px,calc(100vw - 750px))
+}
+.kt-touring #kt-sidebar nav,.kt-touring #kt-sidebar:has(.kt-closure:not([hidden])) .kt-overview,
+.kt-touring .kt-inspector .kt-estimate,.kt-touring .traffic-replay__field,
+.kt-touring .traffic-replay__source-note,.kt-touring .traffic-replay__crossing,
+.kt-touring .traffic-replay__exports,.kt-touring .traffic-replay__provenance,
+.kt-touring .traffic-replay__status:has(+ [data-retry][hidden]):not([aria-busy=true] *) { display:none }
+.kt-touring #kt-sidebar:has(.kt-closure:not([hidden])) .kt-closure { border:0;margin:0;padding:0 }
+.is-kanpur-presentation .traffic-replay__notice { background:#513d23;color:#ffda8e; font:700 11px system-ui;letter-spacing:.07em }
+.is-kanpur-presentation .traffic-replay [data-play] { background:#72ead2; color:#093730;font-weight:650 }
+.is-kanpur-presentation .traffic-replay__mode-link { display:none }
+.is-kanpur-presentation .traffic-replay__cameras figure:first-child { grid-column:1/-1 }
+.is-kanpur-presentation .traffic-replay__cameras video { max-height:min(21vh,185px);background:#081421 }
+.is-kanpur-presentation .traffic-replay__cameras span { color:var(--sea) }
+@media(max-width:1050px) {
+  .kt-cue:is([data-scene=allenganj],[data-scene=count],[data-scene=pcu]) { left:16px;translate:none;width:min(290px,calc(100vw - 435px)) }
+  .kt-touring .topnav [data-full] { display:none }
+}
+@media(max-width:760px),(max-height:540px) {
+  .kt-cue,.kt-touring .topnav > [data-mode],.kt-touring .topnav > [data-layers] { display:none }
+  .kt-touring .topnav .kt-presenter { margin:auto; gap:4px }
+}
+.kt-capacity { display:flex; flex-wrap:wrap; justify-content:space-between; margin:10px 0 }
+.kt-capacity meter { width:100%; height:14px }
+.kt-closure [data-neighbors] div { display:flex; justify-content:space-between; text-transform:capitalize }
+.kt-closure [data-neighbors] b { font-variant-numeric:tabular-nums; color:var(--sea) }
+.kt-closure [data-neighbors]+p { font-size:11px }
+.kt-closure [data-road] { margin:3px 0 8px }
+.kt-touring .kt-closure label { margin-top:4px }
+.kt-touring .kt-closure input[type=range] { margin:4px 0 }
+.kt-touring .kt-closure td,.kt-touring .kt-closure th { padding:2px 0 }
+.kt-touring .kt-closure h2 { font-size:17px }

@@ -1,5 +1,7 @@
 # Junction coverage and independent evaluation
 
+For the Allenganj multi-feed daylight capture, use the [review-window command and December 9 results](ALLENGANJ-REVIEW-WINDOW.md). The legacy `coverage` command below reads a different recorder JSONL format.
+
 Offline support for IIT GATE TIRAHA BOX2 and Box4 banked E0 video. It audits manifest coverage, maps timestamps to review segments, creates blank review queues, validates independent crossing/turn ground truth, scores candidate events, and extracts local review media.
 
 No live camera, VLM, network, or VMS writes are used. Command output is stdout unless an explicit `--output`/`--output-dir` is supplied.

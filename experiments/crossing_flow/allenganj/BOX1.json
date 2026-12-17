@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "config_version": "allenganj-BOX1-p1-v1",
+  "camera_view": "ALLENGANJ_BOX1",
+  "input_cameras": [
+    "ALLENGANJ_BOX1"
+  ],
+  "author": "Codex",
+  "reviewer": "PENDING_HUMAN_REVIEW",
+  "source_frame_reference": "previews/day/BOX1__ch101/early.jpg",
+  "frame_wh": [2048, 1536],
+  "bin_timezone": "+05:30",
+  "max_observation_gap_seconds": 0.5,
+  "max_turn_seconds": 30,
+  "min_observed_span_px": 40,
+  "movement_roi": [
+    [60, 1400],
+    [550, 630],
+    [1180, 630],
+    [1450, 1400]
+  ],
+  "allow_u_turn": false,
+  "class_vote": {
+    "min_confidence": 0.25,
+    "min_total_weight": 0.5,
+    "min_winner_fraction": 0.5
+  },
+  "class_rollups": {
+    "Two-wheeler": "two_wheeler",
+    "Three-wheeler": "three_wheeler",
+    "Sedan": "car",
+    "Hatchback": "car",
+    "MUV": "car",
+    "SUV": "car",
+    "Van": "van",
+    "LCV": "lcv",
+    "Truck": "truck",
+    "Bus": "bus",
+    "Mini-bus": "mini_bus",
+    "tempo-traveller": "tempo_traveller",
+    "bicycle": "bicycle",
+    "Others": "unknown",
+    "unknown": "unknown"
+  },
+  "provenance": {
+    "model_version": "UVH-26-MV-YOLOv11-S",
+    "tracker_version": "ultralytics 8.4.193 bytetrack.yaml",
+    "calibration_version": "candidate-image-gate-v1",
+    "dataset_version": "ALLENGANJ_20261209_DAY_uvh26_cold"
+  },
+  "gates": [
+    {
+      "gate_id": "BOX1_entry",
+      "arm_id": "Rave 3",
+      "movement": "entry",
+      "start": [324, 1013],
+      "end": [1267, 1013],
+      "inward_sign": 1,
+      "hysteresis_px": 10
+    },
+    {
+      "gate_id": "BOX1_exit",
+      "arm_id": "Rave 3",
+      "movement": "exit",
+      "start": [324, 1013],
+      "end": [1267, 1013],
+      "inward_sign": 1,
+      "hysteresis_px": 10
+    }
+  ]
+}

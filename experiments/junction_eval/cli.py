@@ -8,6 +8,7 @@ from .coverage import audit_manifest
 from .evaluate import evaluate_events
 from .evidence import make_review_queue, map_timestamps, probe_media_duration
 from .extract import build_clip_command, build_contact_sheet_command, run_extraction
+from .review_window import audit_allenganj
 
 
 def _json(path):
@@ -76,6 +77,12 @@ def build_parser():
     coverage.add_argument("--window", help="capture-window path substring")
     coverage.add_argument("--output", help="JSON output (default: stdout)")
 
+    review = commands.add_parser("review-window", help="audit Allenganj fixed-camera review windows")
+    review.add_argument("--capture", type=Path, required=True, help="daylight capture directory with MANIFEST.json")
+    review.add_argument("--configs", type=Path, required=True, help="timing and provenance directory")
+    review.add_argument("--metrics", type=Path, required=True, help="root containing each view's UVH26 cold metrics")
+    review.add_argument("--output", help="JSON output (default: stdout)")
+
     mapping = commands.add_parser("map", help="map track/event timestamps to review segments")
     mapping.add_argument("--manifest", required=True)
     mapping.add_argument("--input", required=True, help="tracks or candidate events JSONL")
@@ -119,6 +126,9 @@ def build_parser():
 
 def main(argv=None):
     args = build_parser().parse_args(argv)
+    if args.command == "review-window":
+        _emit_json(audit_allenganj(args.capture, args.configs, args.metrics), args.output)
+        return 0
     if args.command == "coverage":
         audit = _filter_audit(audit_manifest(args.manifest), args.camera, args.window)
         _emit_json(audit, args.output)

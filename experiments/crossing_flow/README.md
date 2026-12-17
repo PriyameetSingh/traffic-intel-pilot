@@ -1,5 +1,7 @@
 # Offline crossing-flow foundation (PR1)
 
+For the December 9 three-camera pilot, see the [Allenganj directional run and blind review instructions](ALLENGANJ-P1.md).
+
 Offline, deterministic analysis of existing track JSONL using finite directed gates in image space. The core engine uses only the Python standard library. It does not run inference, open cameras, access the network, or write to the VMS.
 
 ## Quick start
@@ -20,7 +22,7 @@ Run from the repository root with the project venv:
   --width 640 --height 360
 
 # Run this experiment's tests.
-.venv/bin/python -m unittest discover -s experiments/crossing_flow -p 'test_*.py' -v
+.venv/bin/python -m unittest discover -s experiments/crossing_flow -t . -v
 ```
 
 `--background` on the overlay CLI accepts an image path/URI to embed as an SVG `<image>` reference. It does not read or modify the image. Gate coordinates in the example are synthetic and must not be used for a real camera.

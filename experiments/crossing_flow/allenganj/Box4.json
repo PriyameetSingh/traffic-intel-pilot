@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "config_version": "allenganj-Box4-p1-v1",
+  "camera_view": "ALLENGANJ_Box4",
+  "input_cameras": [
+    "ALLENGANJ_Box4"
+  ],
+  "author": "Codex",
+  "reviewer": "PENDING_HUMAN_REVIEW",
+  "source_frame_reference": "previews/day/Box4__ch101/early.jpg",
+  "frame_wh": [1920, 1080],
+  "bin_timezone": "+05:30",
+  "max_observation_gap_seconds": 0.5,
+  "max_turn_seconds": 30,
+  "min_observed_span_px": 40,
+  "movement_roi": [
+    [260, 290],
+    [1220, 165],
+    [1919, 530],
+    [1919, 1000],
+    [610, 1079]
+  ],
+  "allow_u_turn": false,
+  "class_vote": {
+    "min_confidence": 0.25,
+    "min_total_weight": 0.5,
+    "min_winner_fraction": 0.5
+  },
+  "class_rollups": {
+    "Two-wheeler": "two_wheeler",
+    "Three-wheeler": "three_wheeler",
+    "Sedan": "car",
+    "Hatchback": "car",
+    "MUV": "car",
+    "SUV": "car",
+    "Van": "van",
+    "LCV": "lcv",
+    "Truck": "truck",
+    "Bus": "bus",
+    "Mini-bus": "mini_bus",
+    "tempo-traveller": "tempo_traveller",
+    "bicycle": "bicycle",
+    "Others": "unknown",
+    "unknown": "unknown"
+  },
+  "provenance": {
+    "model_version": "UVH-26-MV-YOLOv11-S",
+    "tracker_version": "ultralytics 8.4.193 bytetrack.yaml",
+    "calibration_version": "candidate-image-gate-v1",
+    "dataset_version": "ALLENGANJ_20261209_DAY_uvh26_cold"
+  },
+  "gates": [
+    {
+      "gate_id": "Box4_entry",
+      "arm_id": "Rajeev Petrol Pump",
+      "movement": "entry",
+      "start": [440, 654],
+      "end": [1674, 476],
+      "inward_sign": 1,
+      "hysteresis_px": 10
+    },
+    {
+      "gate_id": "Box4_exit",
+      "arm_id": "Rajeev Petrol Pump",
+      "movement": "exit",
+      "start": [440, 654],
+      "end": [1674, 476],
+      "inward_sign": 1,
+      "hysteresis_px": 10
+    }
+  ]
+}
